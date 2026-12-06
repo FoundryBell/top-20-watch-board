@@ -26,7 +26,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient kitchen/location sound; no narration. Music: n/d.",
-     "transition": "Jump cut",
+     "transition": "JUMP CUT",
      "cont": "Subject centered throughout, eyeline to lens. The axis is the counter line — never crossed; the camera stays on the room side."
     },
     {
@@ -43,7 +43,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound; mixer noise. Music: n/d.",
-     "transition": "Jump cut",
+     "transition": "JUMP CUT",
      "cont": "Tool enters frame-right; the work's screen direction (hands, bowl) stays center-frame."
     },
     {
@@ -60,7 +60,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut",
+     "transition": "JUMP CUT",
      "cont": "A moving reframe, not a cut: the camera follows her down, so spatial continuity is carried by the move (Murch #6 preserved by motion)."
     },
     {
@@ -77,7 +77,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut",
+     "transition": "JUMP CUT",
      "cont": "Ingredient sources staged left and right of center, hands crossing center — the frame's geography repeats shot 1's counter setup."
     },
     {
@@ -94,7 +94,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut",
+     "transition": "JUMP CUT",
      "cont": "Eyeline breaks off-axis to the off-camera adult — the only look that leaves the lens axis, and it reads because every other look is to camera."
     },
     {
@@ -111,7 +111,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Push-in lands on the face; eyeline returns to lens for the laugh — the eye-trace ends where it began (Murch #4)."
     }
    ],
@@ -137,14 +137,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "MS → CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Slow push-in (CGI)",
      "action": "CGI leg with an open vertical wound on the shin. A suture thread enters frame and begins a continuous spiral weave down the wound. Blocking: wound centered, thread enters from frame left.",
      "staging": "KEY POSE: open wound vertical, center-frame; the thread enters screen-left and the spiral begins at the top of the wound. One subject, one read.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Screen direction is vertical: the process descends center-frame. The thread enters screen-left — the film's one lateral direction, kept consistent."
     },
     {
@@ -154,14 +154,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in continues",
      "action": "The weave completes; the thread pulls the wound edges together and the final knot/tail is trimmed. Wound closed — a neat stitch line.",
      "staging": "KEY POSE: closed wound — the stitch line runs straight down the center of frame, the 'after' silhouette against the open wound of shot 1.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Same axis, tighter: the stitch line holds the center column — planarity exact across the join (Murch #5)."
     },
     {
@@ -171,14 +171,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in continues",
      "action": "Time-lapse healing: tissue around the stitches reddens and swells (inflammation), then begins to knit.",
      "staging": "KEY POSE: stitch line held center; tissue swells symmetrically around it. The pose holds while time passes — a held key with internal change.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Held key: position and axis unchanged while time passes — continuity here is temporal, not spatial."
     },
     {
@@ -188,14 +188,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "ECU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in to macro",
      "action": "Macro cross-section under the stitch line: tissue layers and vessel-like structures reconnect and reorganize in bright red/orange; the stitches sit on top like scaffolding.",
      "staging": "KEY POSE: cross-section — the stitch line reads as a lid over reconnecting tissue layers and vessels below.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Cut to cross-section on the same center line: the 'lid' reads because the line above it never moved — graphic continuity carries the cut."
     },
     {
@@ -205,14 +205,14 @@
      "dur": "5s",
      "frames": "~150f",
      "size": "FS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Pull-back",
      "action": "Stitches dissolved; the scar fades to a faint line. Pull-back to the full leg — the character walks off frame in shorts and sneakers.",
      "staging": "KEY POSE: full leg restored, scar a faint line; the figure walks out of frame — exit as punctuation.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End",
+     "transition": "END",
      "cont": "The figure exits frame — the exit is the film's final punctuation; the scar stays on the center axis to the last frame."
     }
    ],
@@ -238,14 +238,14 @@
      "dur": "10s",
      "frames": "~300f",
      "size": "FS + CU inset",
-     "angle": "Eye level (inset); animation frontal",
+     "angle": "Eye level / frontal",
      "camera": "Static composite",
      "action": "Zack animation full-frame: a dermatome shaves the burned area on a shoulder. Gartner watches from a small circular inset, top-left. Blocking: animation carries the frame; reactor held small so the process stays primary.",
      "staging": "LEVELS: L1 Zack animation full-frame · L2 Gartner CU in a circular inset, top-left · L3 caption line, lower third. The process stays primary; the reactor is held small.",
      "dialogue": "Gartner reacts/narrates over the animation; exact spoken lines n/d — the burned captions carry the text.",
      "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Three levels in fixed positions (animation full-frame, inset top-left, captions lower third) — the composite's geography never changes, so the eye never re-searches (eye-trace, Murch #4)."
     },
     {
@@ -262,7 +262,7 @@
      "dialogue": "Gartner, mid-correction: shows/media mix up what a dermatome does (exact line n/d).",
      "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "The stack collapses to one level for the correction — a deliberate planarity change, marked by the format itself."
     },
     {
@@ -271,15 +271,15 @@
      "tc_out": "0:24",
      "dur": "8s",
      "frames": "~240f",
-     "size": "Split screen + inserts",
-     "angle": "Eye level; inserts frontal",
+     "size": "MS + FS (inserts)",
+     "angle": "Eye level / frontal",
      "camera": "Static composite",
      "action": "Split screen — Gartner talking (top), animation below. Insert: a photo of an actual dermatome device, labeled. Diagram card: “Split thickness — PARTIAL” skin-layer cross-section.",
      "staging": "Split screen, horizontal: Gartner top, animation bottom. The device photo and the layer diagram enter as full-frame inserts — evidence beats inside a reaction format.",
      "dialogue": "Gartner continues over the split (exact lines n/d).",
      "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Split screen, horizontal: speaker top, animation bottom; inserts enter full-frame — the eyeline drops from speaker to evidence and returns."
     },
     {
@@ -289,14 +289,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "FS + inset",
-     "angle": "Eye level (inset); animation frontal",
+     "angle": "Eye level / frontal",
      "camera": "Static composite",
      "action": "Animation: the harvested sheet is carried over and placed on the burned shoulder. Gartner's inset returns.",
      "staging": "Shot 1's stack restored: animation full-frame with the inset returned — the graft placement plays at full size, not in split screen.",
      "dialogue": "Gartner continues (exact lines n/d).",
      "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Shot 1's stack restored exactly — the return to the established composite is the continuity anchor."
     },
     {
@@ -313,7 +313,7 @@
      "dialogue": "Gartner closes to camera (exact line n/d).",
      "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Cross-section, then the speaker alone: the last eyeline is to lens — the credential closes on axis."
     }
    ],
@@ -346,7 +346,7 @@
      "dialogue": "Bowring speaks throughout; the word-by-word captions transcribe her speech — see TEXT.",
      "text": "“POOP — mean if…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Direct address: eyeline to lens, prop dead center — screen geography is a single point, established in the first second."
     },
     {
@@ -363,7 +363,7 @@
      "dialogue": "Speech continues under the insert (captions continue).",
      "text": "Word-by-word captions continue.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Insert of a surrogate face: the eyeline match is emotional, not spatial — the reaction stands in for the viewer's."
     },
     {
@@ -380,7 +380,7 @@
      "dialogue": "Bowring to camera — the disappearing / “ghost” stool idea delivered as a reveal.",
      "text": "“The poop… but it's gone…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Desk staging set: presenter centered, backdrop fixed — the set becomes the axis every return cut relies on."
     },
     {
@@ -389,7 +389,7 @@
      "tc_out": "0:15",
      "dur": "3s",
      "frames": "~90f",
-     "size": "Overhead insert",
+     "size": "FS",
      "angle": "Overhead (top-down)",
      "camera": "Static (top-down)",
      "action": "Full-screen flat-lay of fiber foods — vegetables, legumes, seeds, avocado.",
@@ -397,7 +397,7 @@
      "dialogue": "Speech continues (captions continue).",
      "text": "“FIBER”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Flat-lay insert: no person, no eyeline — a graphic beat; continuity carried by topic, not space (compilation logic inside a continuity format)."
     },
     {
@@ -414,7 +414,7 @@
      "dialogue": "Bowring to camera — the not-enough-fiber diagnosis.",
      "text": "“I don't… got enough…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Desk staging identical to shot 3 — the matched return is the point: expression changes, geography doesn't."
     },
     {
@@ -423,15 +423,15 @@
      "tc_out": "0:27",
      "dur": "6s",
      "frames": "~180f",
-     "size": "Graphic card + stock",
-     "angle": "Frontal (graphic); stock",
+     "size": "FS",
+     "angle": "Frontal",
      "camera": "Static",
      "action": "Graphic card: “Your CIRCADIAN RHYTHMS” clock/head diagram; then a sunrise-over-mountains stock shot.",
      "staging": "Graphic card centered on white; then a stock sunrise. Two inserts stacked in one beat — the board notes the join is a cut inside the beat.",
      "dialogue": "Speech continues (captions continue).",
      "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Two inserts in one beat (card, then stock sunrise) — the board flags the internal cut the format tries to hide."
     },
     {
@@ -448,7 +448,7 @@
      "dialogue": "Closing line (captions continue).",
      "text": "“natural” · “Following” (UI graphic)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Return to the desk axis for the close; the platform UI overlays lower-right — the end card sits inside the established frame geography."
     }
    ],
@@ -474,14 +474,14 @@
      "dur": "3s",
      "frames": "~90f",
      "size": "MS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking (CGI)",
      "action": "Transparent anatomical figure against a green background bites a whole green chili. Blocking: figure centered, head at top of frame — the start of the descent path.",
      "staging": "KEY POSE: figure upright and centered, chili at the mouth — the top of the descent path. The body is the map the camera will travel; the staging states the whole video in one frame.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "The body is the map: figure centered, the descent path vertical. Every later shot is a station on this axis."
     },
     {
@@ -491,14 +491,14 @@
      "dur": "3s",
      "frames": "~90f",
      "size": "ECU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in",
      "action": "Extreme close-up of the mouth chewing; glowing orange spark particles read as capsaicin “heat”.",
      "staging": "KEY POSE: mouth in ECU; spark particles cluster at the teeth — the ingredient's 'heat' rendered as a visible effect layer.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "ECU on the same axis — magnification changes, direction doesn't (the template's planarity rule)."
     },
     {
@@ -508,14 +508,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking down",
      "action": "The chili travels down the esophagus into the stomach; a second chili follows. Stomach contents begin to sparkle and break apart.",
      "staging": "KEY POSE: two chilies rest in the stomach pouch, center-frame, sparks beginning — the process beat staged inside a single organ.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Single-organ staging, center-frame: the path pauses, the axis holds."
     },
     {
@@ -525,14 +525,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking",
      "action": "Chopped chili pieces move through the coils of the small intestine.",
      "staging": "KEY POSE: pieces distributed through the intestinal coils; the path reads top-to-bottom down the frame — vertical staging doing the work lateral staging does in 16:9.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "The path reads top-to-bottom — vertical screen direction doing the work lateral staging does in live action."
     },
     {
@@ -542,14 +542,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "ECU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in to cross-section",
      "action": "Villus cross-section: glowing particles are absorbed through the intestinal wall into the capillaries.",
      "staging": "KEY POSE: villi staged as a comb of fingers; particles cross the wall into red/blue capillaries — absorption shown as a border crossing.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Border crossing staged at the villi wall: particles move from lumen to capillaries — direction of travel consistent with the descent."
     },
     {
@@ -559,14 +559,14 @@
      "dur": "3s",
      "frames": "~90f",
      "size": "CU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking",
      "action": "Heart cross-section — particles arrive and glow inside the chambers.",
      "staging": "KEY POSE: heart chambers opened like a cutaway, particles pooled inside — arrival staged as a destination, not a pass-through.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous",
+     "transition": "CONT",
      "cont": "Opened-heart cutaway view: arrival staged as a destination; the axis completes at the body's center."
     },
     {
@@ -576,14 +576,14 @@
      "dur": "3s",
      "frames": "~90f",
      "size": "FS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Pull-back",
      "action": "Full-body transparent figure; the whole circulatory network is lit with particles. The descent resolves into a body-wide map.",
      "staging": "KEY POSE: full figure, the circulatory network lit head-to-toe — the opening map, completed. The final frame mirrors shot 1's framing.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Full figure restored — the final frame mirrors shot 1's framing: the tour closes its own map (affinity of framing, Block)."
     }
    ],
@@ -616,7 +616,7 @@
      "dialogue": "María speaks throughout (Spanish); the overlays carry the script — see TEXT.",
      "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)",
+     "transition": "CONT (overlay beat)",
      "cont": "One locked axis for the whole post: presenter centered MCU, shelving behind. Nothing crosses anything — continuity is absolute because the camera never moves."
     },
     {
@@ -633,7 +633,7 @@
      "dialogue": "María continues (Spanish).",
      "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)",
+     "transition": "CONT (overlay beat)",
      "cont": "Same framing; the information layer moves, the geography doesn't — eye-trace is managed by overlay position (low-center, caption band)."
     },
     {
@@ -650,7 +650,7 @@
      "dialogue": "María continues (Spanish).",
      "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)",
+     "transition": "CONT (overlay beat)",
      "cont": "First card enters beside the presenter — a fixed screen position is established for the decision tree."
     },
     {
@@ -667,7 +667,7 @@
      "dialogue": "María continues (Spanish).",
      "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)",
+     "transition": "CONT (overlay beat)",
      "cont": "Card 2 in the identical position: repetition of staging is the continuity system — the viewer reads position, not novelty."
     },
     {
@@ -684,7 +684,7 @@
      "dialogue": "María continues (Spanish).",
      "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)",
+     "transition": "CONT (overlay beat)",
      "cont": "Card 3, same position; only the curve's shape changes — graphic difference inside total spatial affinity."
     },
     {
@@ -701,7 +701,7 @@
      "dialogue": "María, closing (Spanish).",
      "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Cards cleared: the twist is staged by subtraction — the axis, empty for the first time, is the emphasis."
     }
    ],
@@ -727,14 +727,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "ECU",
-     "angle": "— (CGI insert)",
+     "angle": "n/d",
      "camera": "Static (CGI insert)",
      "action": "CGI artery cross-section: plaque buildup squeezes the red blood cells through a narrowing passage.",
      "staging": "Artery cross-section fills the frame vertically — vessel walls at both edges, red cells forced single-file through the center. The blockage reads before a word lands.",
      "dialogue": "Synthetic narration throughout; exact script n/d — the captions transcribe it, see TEXT.",
      "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Vessel vertical, cells forced single-file through center — the flow direction (top-to-bottom) is set in the first frame."
     },
     {
@@ -744,14 +744,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU",
-     "angle": "— (stylized render)",
+     "angle": "n/d",
      "camera": "Static (stylized render)",
      "action": "Stylized vessel sequence: the passage narrows further as deposits grow.",
      "staging": "Vessel runs diagonally down the frame; the deposit grows from one wall — the narrowing is staged as a closing door.",
      "dialogue": "Synthetic narration continues.",
      "text": "“WHERE FAT AND… MAKING IT HARDER”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Vessel diagonal, deposit growing from one wall — the narrowing reads against shot 1's open axis."
     },
     {
@@ -761,14 +761,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU",
-     "angle": "— (still photo)",
-     "camera": "Static (still photo)",
+     "angle": "n/d",
+     "camera": "Static (still)",
      "action": "Still photos of garlic bulbs fill the frame — the remedy, presented as a product shot.",
      "staging": "Garlic bulbs stacked center-frame — still-life product staging; the remedy presented like an advertisement inside an explainer.",
      "dialogue": "Synthetic narration continues.",
      "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Cutaway to a product still-life: spatial continuity suspended — compilation cutting (Mascelli) under narration."
     },
     {
@@ -778,14 +778,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU → MS",
-     "angle": "— (still photos)",
-     "camera": "Static (stills)",
+     "angle": "n/d",
+     "camera": "Static (still)",
      "action": "Garlic and chili frying in a pan; then a cut to a stock photo of a doctor at a desk — the disclaimer beat, staged as a person.",
      "staging": "Pan shot top-down, then the doctor still in profile at a desk — the only human in the video, shown not speaking: the disclaimer staged as a person.",
      "dialogue": "Synthetic narration continues.",
      "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut",
+     "transition": "CUT",
      "cont": "Top-down pan, then the only human, in profile, not speaking — the disclaimer staged as a person; the eyeline never meets the lens."
     },
     {
@@ -795,14 +795,14 @@
      "dur": "7s",
      "frames": "~210f",
      "size": "CU",
-     "angle": "— (still photo)",
-     "camera": "Static (still photo)",
+     "angle": "n/d",
+     "camera": "Static (still)",
      "action": "Garlic bulb close-ups hold to the end — the remedy gets the final frame.",
      "staging": "A single bulb in macro, center-frame, held to the end — the remedy gets the final frame, as the hook got the first.",
      "dialogue": "Synthetic narration concludes.",
      "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "End",
+     "transition": "END",
      "cont": "Macro bulb held to the end — the remedy takes the final frame, mirroring the hook's first: framing affinity closes the post."
     }
    ],
@@ -835,7 +835,7 @@
      "dialogue": "Carvalho speaks to camera throughout (not transcribed in the viewing evidence).",
      "text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -844,14 +844,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "FS",
-     "angle": "Inset/PiP",
+     "angle": "Frontal",
      "camera": "Static (graphic)",
      "action": "Full-screen data graphics on a deep-blue field, Carvalho reduced to a circular picture-in-picture: an Ezetimibe bottle beside a 100-person pictogram array; LDL figures — baseline ~120 mg/dL, then 69.5 vs 42.5. A 'Coming up' card bridges inside the movement.",
      "staging": "The presenter shrinks to a corner circle while the pictogram array owns the frame — authority moves from the man to the array. For the 'coming up' bridge he returns full-frame; the alternation is the lecture's pulse.",
      "dialogue": "Carvalho narrates over the graphics (not transcribed).",
      "text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -860,14 +860,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "FS → ECU",
-     "angle": "Inset/PiP → Frontal (CGI insert)",
+     "angle": "Frontal (inset → full-frame)",
      "camera": "Static (graphic / CGI)",
      "action": "Outcome percentages build on the pictogram (38% vs 65%; a side-effect row at 13.6%); insert: a CGI artery cross-section with plaque and cells.",
      "staging": "Numbers accumulate row by row under the array — the build is the argument. The artery insert is the movement's only body image, placed as evidence, not spectacle.",
      "dialogue": "Carvalho narrates (not transcribed).",
      "text": "38% / 65% · 13.6% (outcome rows as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -876,14 +876,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "FS → MS",
-     "angle": "Inset/PiP → Eye level",
+     "angle": "Frontal → eye level",
      "camera": "Static",
      "action": "More outcome rows resolve (21.1%; then 20% / 41.7% / 28.2%); back to full-frame Carvalho with heart and brain graphics — the no-heart-disease, no-dementia readings.",
      "staging": "The data block closes and the presenter returns full-frame to interpret it — the cycle's rhythm: evidence, then the man.",
      "dialogue": "Carvalho narrates, then to camera (not transcribed).",
      "text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -892,14 +892,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "FS",
-     "angle": "Inset/PiP",
+     "angle": "Frontal",
      "camera": "Static (graphic)",
      "action": "LDL-reduction pictogram arrays: rows of person icons recolor as the graphic compares the groups.",
      "staging": "The array fills the frame edge to edge; the recoloring icons are the only motion — absolute risk made visible, his signature device at full size.",
      "dialogue": "Carvalho narrates (not transcribed).",
      "text": "“LDL REDUCTION” (pictogram arrays as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 6,
@@ -908,14 +908,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "FS",
-     "angle": "Inset/PiP → Frontal (graphic card)",
+     "angle": "Frontal (inset → full-frame)",
      "camera": "Static (graphic)",
      "action": "Head-to-head block: statin vs placebo — LDL reduction 48 vs 16 mg/dL, cardiovascular events 6.0% vs 8.3%. A heart-illustration card bridges: 'Coming up: Side effects'.",
      "staging": "Two columns, two bottles, two numbers — the comparison staged as a balance sheet. The illustrated heart card is the movement's hinge into side effects.",
      "dialogue": "Carvalho narrates (not transcribed).",
      "text": "“STATIN” / “PLACEBO” · “LDL REDUCTION ↓48 mg/dL” / “↓16 mg/dL” · “Coming up: Side effects”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 7,
@@ -924,14 +924,14 @@
      "dur": "120s",
      "frames": "~3600f",
      "size": "FS",
-     "angle": "Inset/PiP",
+     "angle": "Frontal",
      "camera": "Static (graphic)",
      "action": "The evidence movement: the actual trial paper is shown on screen; side-effect tables resolve — dementia and disability 'No significant difference', muscle/bone/joint complaints 29.4%, serious events 0.2%, and a blood-sugar row.",
      "staging": "The paper itself is staged as a prop — the source, not a summary of it. Tables replace the pictograms on the same blue field: denser type, same grammar.",
      "dialogue": "Carvalho narrates (not transcribed).",
      "text": "“Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults” (paper as shown) · “PLACEBO” / “STATIN” · “DEMENTIA — No significant difference” · “MUSCLE, BONE & JOINT COMPLAINTS 29.4%” · “SERIOUS 0.2%”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 8,
@@ -940,14 +940,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "MS",
-     "angle": "Eye level (stock insert, PiP)",
+     "angle": "Eye level",
      "camera": "Static",
      "action": "Carvalho full-frame, then stock footage: a doctor consulting an older woman — the decision staged as a clinical conversation.",
      "staging": "The stock consultation is the video's only staged scene with a second person — the abstract numbers land in a doctor's office, where the audience's own decision sits.",
      "dialogue": "Carvalho narrates / to camera (not transcribed).",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 9,
@@ -963,7 +963,7 @@
      "dialogue": "Carvalho to camera (not transcribed).",
      "text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 10,
@@ -972,14 +972,14 @@
      "dur": "33s",
      "frames": "~990f",
      "size": "MS → FS",
-     "angle": "Eye level → Frontal (CGI)",
+     "angle": "Eye level → frontal",
      "camera": "Static",
      "action": "Close: back to full-frame talking head, hands making the summarizing point; a glowing-heart render carries the final line.",
      "staging": "KEY IMAGE: the glowing heart in the torso — the lecture's single spectacle shot, saved for the verdict.",
      "dialogue": "Carvalho closes to camera (not transcribed).",
      "text": "“LOWER RISK”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Statins after 60?",
@@ -1011,7 +1011,7 @@
      "dialogue": "None.",
      "text": "“What do tears look like under the microscope?”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1027,7 +1027,7 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1036,14 +1036,14 @@
      "dur": "14s",
      "frames": "~420f",
      "size": "ECU",
-     "angle": "Frontal (microscope camera)",
+     "angle": "Frontal",
      "camera": "Static (microscope camera)",
      "action": "Pure microscopy: dried-tear crystallization ('ferning') — fern and fractal crystal structures fill the frame, teal-green fields first.",
      "staging": "KEY POSE: the fern rosette — a single crystal formation owns the whole frame. One idea per frame, at maximum magnification.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1052,14 +1052,14 @@
      "dur": "15s",
      "frames": "~450f",
      "size": "ECU",
-     "angle": "Frontal (microscope camera)",
+     "angle": "Frontal",
      "camera": "Static (microscope camera)",
      "action": "Microscopy continues: star crystals and fern fronds on magenta and deep-blue polarized fields; pattern density varies from sparse stars to dense forests.",
      "staging": "KEY POSE: the single fern frond against deep blue — the gallery's most graphic image; color, not structure, is the variation between beats.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -1068,14 +1068,14 @@
      "dur": "15s",
      "frames": "~450f",
      "size": "ECU",
-     "angle": "Frontal (microscope camera)",
+     "angle": "Frontal",
      "camera": "Static (microscope camera)",
      "action": "Microscopy closes: the densest crystal forests, teal-blue fields packed edge to edge.",
      "staging": "KEY POSE: the full forest — density peaks as the gallery ends; the last field is the richest, a closing crescendo staged by selection.",
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 6,
@@ -1083,15 +1083,15 @@
      "tc_out": "0:56",
      "dur": "4s",
      "frames": "~120f",
-     "size": "n/d",
-     "angle": "Frontal (graphic card)",
+     "size": "FS",
+     "angle": "Frontal",
      "camera": "Static",
      "action": "Black end card: her tardigrade logo and handle.",
      "staging": "Brand card full-frame — the only text after the hook is her own name.",
      "dialogue": "None.",
      "text": "“@tardibabe”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Tears drying under a microscope",
@@ -1116,14 +1116,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "MS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking (CGI descent)",
      "action": "An anatomical figure drinks a raw egg from a glass; the yolk descends the esophagus.",
      "staging": "KEY POSE: figure mid-swallow, glass at lips; the yolk is the single bright mover against the translucent tract — one idea per frame.",
      "dialogue": "Narration throughout (synthetic voice); the word-by-word captions carry it — see TEXT.",
      "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 2,
@@ -1132,14 +1132,14 @@
      "dur": "12s",
      "frames": "~360f",
      "size": "CU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Push-in (CGI)",
      "action": "Stomach sequence: two yolks sit in rising stomach fluid as the narration sets up digestion.",
      "staging": "KEY POSE: the two intact yolks held center-frame in the stomach — the 'before' state the next shot destroys.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 3,
@@ -1148,14 +1148,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "CU → ECU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Push-in (CGI)",
      "action": "Breakdown: stomach acid and digestive enzymes dissolve the yolks into particles.",
      "staging": "KEY POSE: yolks losing their shape, edges fraying into particle clouds — the breakdown pose between intact food and absorbed molecules.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 4,
@@ -1164,14 +1164,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "ECU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Static (CGI)",
      "action": "The risk twist: green bacteria colonies appear on the intestinal wall.",
      "staging": "KEY POSE: green colonies against the pink gut wall — the only color break in the video, staged as an alarm. One shot, one new read: danger.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 5,
@@ -1180,14 +1180,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "ECU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Push-in (CGI)",
      "action": "Absorption: amino-acid particles pass through the villi of the small intestine into the bloodstream.",
      "staging": "KEY POSE: villi filling the frame, particles streaming through them into a vessel — the mechanism shot, held long enough to read.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 6,
@@ -1196,14 +1196,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "FS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Pull-back (CGI)",
      "action": "Delivery and verdict: muscle tissue lit with an energy effect, then a full-body X-ray view delivers the efficiency verdict.",
      "staging": "KEY POSE: the whole body in X-ray — the descent's starting framing inverted; the verdict lands on the widest shot of the video.",
      "dialogue": "Narration closes; see TEXT.",
      "text": "“BUT HERE'S THE CATCH” · “DELIVERS THEM TO YOUR MUSCLES…” · “FROM DAILY MOVEMENT OR EXERCISE” · “YOUR BODY ABSORBS ONLY…” · “MEANING MORE EFFORT LESS BENEFIT”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "What Happens When You Drink Raw Eggs?",
@@ -1235,7 +1235,7 @@
      "dialogue": "None.",
      "text": "“Part 3 Finale — Small molecules 'Seasoning'” (header, throughout)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1251,7 +1251,7 @@
      "dialogue": "None.",
      "text": "Header continues: “Part 3 Finale — Small molecules 'Seasoning'”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1260,14 +1260,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "CU",
-     "angle": "Frontal (screen recording)",
+     "angle": "Frontal",
      "camera": "Static (screen recording)",
      "action": "Screen recordings: instrument software, method settings, a chromatogram peak rising, compound tables resolving.",
      "staging": "Full-frame screen; the rising chromatogram peak is the only motion and the shot's key pose — the graph is the protagonist.",
      "dialogue": "None.",
      "text": "Instrument software UI: method settings, chromatogram, compound tables (as displayed).",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1276,14 +1276,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "CU",
-     "angle": "Frontal (screen / graphic)",
+     "angle": "Frontal",
      "camera": "Static",
      "action": "The reveal, as a text list over the data: the compounds found in the seasoning.",
      "staging": "The list is the end card and the payoff in one; putrescine — the one inherently shareable fact — arrives as the last line of the table.",
      "dialogue": "None.",
      "text": "“Carnosine 🥩, Theobromine 🍫, Carnitine 🥩, Cholesterol 🧈, Citric acid 🍋, Putrescine 🤢”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Taco Bell series — Part 3 Finale: Small Molecules “Seasoning”",
@@ -1309,13 +1309,13 @@
      "frames": "~720f",
      "size": "MS",
      "angle": "Frontal",
-     "camera": "Static (CGI / still)",
+     "camera": "Static",
      "action": "Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling capsules, a mortar and pestle, then history — a sepia pyramid photograph (garlic in ancient Egypt).",
      "staging": "Objects centered on white and pastel fields, one per beat; channel logo pinned top-left, held throughout. Every image is a noun — the argument assembles from objects.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "“Mechanical Strain” (vessel diagram)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1331,7 +1331,7 @@
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1340,14 +1340,14 @@
      "dur": "24s",
      "frames": "~720f",
      "size": "CU",
-     "angle": "Frontal (graphic)",
+     "angle": "Frontal",
      "camera": "Static (CGI)",
      "action": "Molecule cards name the chemistry: 'Alliin (Amino Acid)' and 'Alliinase (Enzyme)' combine into the 'Allicin' card; a particle cluster resolves.",
      "staging": "The cards are staged like a chemistry equation — two labeled molecules in, one named compound out. The explainer's thesis in one composition.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1356,14 +1356,14 @@
      "dur": "24s",
      "frames": "~720f",
      "size": "CU → ECU",
-     "angle": "Profile → Overhead → Frontal (CGI)",
-     "camera": "Static / Static (CGI)",
+     "angle": "Profile → overhead → frontal",
+     "camera": "Static",
      "action": "A woman holds a clove at her lips; hands mince fresh garlic; inside the body, red blood cells carry particles through a vessel.",
      "staging": "KEY POSE: red cells streaming with particles — ingestion becomes circulation in two cuts; the human beats (lips, hands) are the last people in the video.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -1372,14 +1372,14 @@
      "dur": "24s",
      "frames": "~720f",
      "size": "CU",
-     "angle": "Frontal (graphic / CGI)",
+     "angle": "Frontal",
      "camera": "Static (CGI)",
      "action": "Gas labels appear — H₂S, NO — then a brick-pattern vessel-wall diagram: the mechanism drawn as masonry.",
      "staging": "KEY POSE: the brick wall of the vessel — the video's most abstract image; signaling gases reduced to two chemical labels and a pattern.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "“H₂S” · “NO”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 6,
@@ -1388,14 +1388,14 @@
      "dur": "30s",
      "frames": "~900f",
      "size": "CU → ECU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Static (CGI)",
      "action": "Artery cross-sections with cells flowing through; a kidney illustration; vessel interiors; a molecule cluster — the system tour completes.",
      "staging": "Cross-sections all — the body presented as plumbing diagrams, pastel and unhurried; no gore anywhere in the tour.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 7,
@@ -1404,14 +1404,14 @@
      "dur": "30s",
      "frames": "~900f",
      "size": "MS",
-     "angle": "Frontal (graphic)",
+     "angle": "Frontal",
      "camera": "Static (graphic)",
      "action": "The evidence card: a bar chart of the clinical trial — systolic blood pressure, baseline vs post-trial, a drop of 11.2 mmHg as drawn; then a garlic clove and a capsule converge by arrows on the same vessel cross-section.",
      "staging": "KEY POSE: clove and capsule, two arrows, one vessel — food and supplement staged as equivalents arriving at the same destination. The chart precedes it: evidence first, then the equivalence claim.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 8,
@@ -1421,13 +1421,13 @@
      "frames": "~720f",
      "size": "CU",
      "angle": "Frontal",
-     "camera": "Static (CGI / still)",
+     "camera": "Static",
      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass — time and preparation as the conditions.",
      "staging": "KEY POSE: the hourglass alone on white — the video's thesis about consistency given a single object.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "“TEMP” · “Alliin (Precursor)”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 9,
@@ -1443,7 +1443,7 @@
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 10,
@@ -1453,13 +1453,13 @@
      "frames": "~690f",
      "size": "MS",
      "angle": "Frontal",
-     "camera": "Static (still / CGI)",
+     "camera": "Static",
      "action": "Final beats: a board with garlic; a lifestyle triptych — trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
      "staging": "KEY POSE: the triptych — trainers, water, pills in a row; garlic takes its place inside an ordinary healthy routine, and the bulb on the leaf is the closing signature.",
      "dialogue": "n/d — not established by the viewing evidence.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "What Actually Happens Inside Your Body When You Eat Garlic?",
@@ -1484,14 +1484,14 @@
      "dur": "12s",
      "frames": "~360f",
      "size": "CU",
-     "angle": "Frontal (AI still)",
+     "angle": "Frontal",
      "camera": "Slow zoom (on AI stills)",
      "action": "Glossy AI stills with slow zooms: garlic bulbs in dramatic firelight and smoke; a halved bulb glowing inside a blue vessel-like space.",
      "staging": "KEY POSE: the halved bulb glowing inside the vessel — ingredient as jewel. Atmosphere is the staging; nothing in frame carries information.",
      "dialogue": "Narration throughout (not transcribed in the viewing evidence); no captions in any sampled frame.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Dissolve"
+     "transition": "DISS"
     },
     {
      "n": 2,
@@ -1500,14 +1500,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "ECU",
-     "angle": "Frontal (AI still)",
+     "angle": "Frontal",
      "camera": "Slow zoom (on AI stills)",
      "action": "Fiery orange fluid with molecular structures; red blood cells drifting; a glowing molecule chain beside a single large cell.",
      "staging": "KEY POSE: the glowing molecule chain beside the cell — the closest the slideshow comes to a mechanism image, still decorative.",
      "dialogue": "Narration continues (not transcribed).",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Dissolve"
+     "transition": "DISS"
     },
     {
      "n": 3,
@@ -1516,14 +1516,14 @@
      "dur": "16s",
      "frames": "~480f",
      "size": "CU",
-     "angle": "Frontal (AI still, cross-section)",
+     "angle": "Frontal",
      "camera": "Slow zoom (on AI stills)",
      "action": "Artery-wall cross-sections: cells begin flowing and golden light builds inside the vessel until it is fully lit.",
      "staging": "KEY POSE: the fully lit vessel — the payoff image of the piece, staged as illumination rather than explanation.",
      "dialogue": "Narration continues (not transcribed).",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Dissolve"
+     "transition": "DISS"
     },
     {
      "n": 4,
@@ -1531,15 +1531,15 @@
      "tc_out": "0:47",
      "dur": "3s",
      "frames": "~90f",
-     "size": "n/d",
-     "angle": "Frontal (graphic card)",
+     "size": "FS",
+     "angle": "Frontal",
      "camera": "Static",
      "action": "Title card closes the Reel.",
      "staging": "Brand card full-frame; the only text in the video is the channel's own name.",
      "dialogue": "None.",
      "text": "“Inside Your Body — Daily”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Garlic goes to work inside you",
@@ -1564,14 +1564,14 @@
      "dur": "5s",
      "frames": "~150f",
      "size": "CU",
-     "angle": "Profile (CGI)",
+     "angle": "Profile",
      "camera": "Static (CGI)",
      "action": "A man's profile with anatomy exposed — lungs, heart, vessels visible under the skin.",
      "staging": "KEY POSE: the exposed-anatomy profile — the template's standard opening silhouette; the caption asks the question the descent will answer.",
      "dialogue": "Narration throughout; the captions carry it — see TEXT.",
      "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 2,
@@ -1580,14 +1580,14 @@
      "dur": "5s",
      "frames": "~150f",
      "size": "MS",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Tracking (CGI descent)",
      "action": "Torso view: a golden stream descends through the body.",
      "staging": "KEY POSE: the golden stream mid-torso — the active compound rendered as light, the template's signature device.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 3,
@@ -1596,14 +1596,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "CU",
-     "angle": "Frontal (CGI cross-section)",
+     "angle": "Frontal",
      "camera": "Push-in (CGI)",
      "action": "Stomach particles, then the intestine with bacteria.",
      "staging": "KEY POSE: the gut interior with bacteria — the descent reaches its destination organ.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“IT REACHES YOUR GUT”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 4,
@@ -1612,14 +1612,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "CU → ECU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Push-in (CGI)",
      "action": "Heart and vessel map, then a vessel interior with red cells.",
      "staging": "KEY POSE: red cells streaming through the vessel interior — distribution staged as circulation, system-wide in one move.",
      "dialogue": "Narration continues; see TEXT.",
      "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "CONT"
     },
     {
      "n": 5,
@@ -1628,14 +1628,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "ECU",
-     "angle": "Frontal (CGI)",
+     "angle": "Frontal",
      "camera": "Static (CGI)",
      "action": "Glowing immune cells in close-up for the closing claim.",
      "staging": "KEY POSE: the glowing cells fill the frame — the widest claim ('whole body') delivered on the tightest shot, the template's closing inversion.",
      "dialogue": "Narration closes; see TEXT.",
      "text": "“ONE CLOVE, YOUR WHOLE BODY”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "What Happens When You Eat Garlic? One Clove, Your Whole Body",
@@ -1660,14 +1660,14 @@
      "dur": "33s",
      "frames": "~990f",
      "size": "MCU + inset",
-     "angle": "Inset/PiP (stitch)",
+     "angle": "Frontal",
      "camera": "Static",
      "action": "Stitch format: another creator's video plays in an inset (pouring water over pre-shredded cheese to 'wash off' the coating) while Erin reacts in the main frame, captions carrying her response.",
      "staging": "Two levels: the scare video small, the reactor large — the layout ranks the credibility before she says a word.",
      "dialogue": "Erin responds over the stitched clip: “…maybe we shouldn't shame people for their valid concerns about food additives”.",
      "text": "Word-by-word captions throughout (incl. the stitched clip's own line about pouring filtered water over the cheese).",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1683,7 +1683,7 @@
      "dialogue": "“can be used as a medication… because the dose in that medication is a lot larger than the dose in food”",
      "text": "Word-by-word captions throughout.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1692,14 +1692,14 @@
      "dur": "90s",
      "frames": "~2700f",
      "size": "MCU",
-     "angle": "Eye level / document overlay",
+     "angle": "Eye level",
      "camera": "Static",
      "action": "The documents come on screen and stay: the CFR regulation text, then the WHO/JECFA safety evaluation (ninety-ninth meeting, November 2024). She reads the exposure estimates off the page, the evaluation's own tables behind her.",
      "staging": "The document is the backdrop and she is its reader — the receipts are staged behind the claim, not linked below it. Half the runtime is spent inside the paperwork.",
      "dialogue": "She reads the estimates aloud: mean estimates up to 0.12, up to 0.18 mg/kg body weight per day for adults; the reaffirmed ADI of 0–0.3 mg/kg.",
      "text": "CFR text: “approved for use on cheese” · JECFA document (as displayed): “3.3 Estimates of dietary exposure to natamycin” · “mean estimates range up to 0.12”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1715,7 +1715,7 @@
      "dialogue": "“that doesn't mean that it's unsafe to consume either… you don't need to be afraid of this ingredient in your food… scaring people about perfectly safe additives really isn't helpful and just adds to unnecessary fear surrounding food choices”",
      "text": "Word-by-word captions throughout.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Shredded-cheese additives",
@@ -1729,7 +1729,7 @@
    "board": 6,
    "duration": "6:07",
    "duration_s": 367,
-   "form": "The board pick (no #1 metric exists for the account — views n/d). One continuous split-screen video-call interview for the full runtime: Chloe Valentine with a Monash University FODMAP-team research dietitian, under a persistent title card, captions throughout. Panels mark topic sections within the single take, not cuts. Calm expert Q&A, zero hook mechanics, zero spectacle — service content for a diagnosed audience that already knows why it's watching. The longest video in the set after Carvalho, and like his, it works (for its niche) by completeness rather than compression.",
+   "form": "The board pick (no #1 metric exists for the account — views n/d). One continuous split-screen video-call interview for the full runtime: Alana Scott (host) with Monash University FODMAP-team research dietitian Chloe Valentine, under a persistent title card, captions throughout. Panels mark topic sections within the single take, not cuts. Calm expert Q&A, zero hook mechanics, zero spectacle — service content for a diagnosed audience that already knows why it's watching. The longest video in the set after Carvalho, and like his, it works (for its niche) by completeness rather than compression.",
    "id": "06-alittlebityummy",
    "platform": "Facebook",
    "shots": [
@@ -1740,14 +1740,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Introductions, and the problem named: onion and garlic are in everything, and people feel their loss.",
      "staging": "Two frames side by side under the title card; the card never leaves — the video is filed under its own title for the full six minutes. One take, held: in this format the section break is a sentence, not a cut.",
      "dialogue": "Conversation throughout, captioned; the host introduces her guest — see TEXT.",
      "text": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 2,
@@ -1756,14 +1756,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "The elimination phase: what to avoid — no fresh onion and garlic.",
      "staging": "Same split-screen held. The rule is delivered as plain speech between the two frames — nothing is visualized; the authority is the dietitian's presence.",
      "dialogue": "Conversation continues, captioned.",
      "text": "Caption: “So no fresh onion and garlic”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 3,
@@ -1772,14 +1772,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Why infused oils are low FODMAP: the fructans are water-soluble — the water is removed, the FODMAPs go with it, and they don't leach into oil.",
      "staging": "Same framing. This is the video's one mechanism section, and it is carried entirely by the sentence — the explainer's chemistry happens in the captions.",
      "dialogue": "The dietitian explains the mechanism, captioned — see TEXT.",
      "text": "Caption: “…if you put your garlic and onion in oil the flavour from the…” (as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 4,
@@ -1788,14 +1788,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "How to make or buy infused oil; the bought products are 'a bit of an investment' that pays off.",
      "staging": "Same framing held; the practical turn — from mechanism to shopping — is marked only by the topic.",
      "dialogue": "Conversation continues, captioned.",
      "text": "Caption: “So even though it feels like it's a bit of an investment these products do…” (as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 5,
@@ -1804,14 +1804,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Dosing: start with a few drops — about a quarter teaspoon — added at the end of cooking; the control is the point.",
      "staging": "Same framing. The video's most actionable numbers arrive as conversation, unadorned — service content trusts its audience to take notes.",
      "dialogue": "Conversation continues, captioned.",
      "text": "Caption: “That way you've got a lot more control”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 6,
@@ -1820,14 +1820,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Leek leaves chopped finely as an onion stand-in — the bulb itself avoided; a tiny amount carries the impression of onion.",
      "staging": "Same framing. The substitute is a technique, not a product — described, never shown; the audience is expected to cook it, not watch it.",
      "dialogue": "“only a tinsey bit but it feels like there's onion in a meal”",
      "text": "Caption: “…we want to be avoiding the bulb that looks you know a bit like an onion” (as displayed)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 7,
@@ -1836,14 +1836,14 @@
      "dur": "46s",
      "frames": "~1380f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Dried herbs and spices blooming in oil — flavour rebuilt from the pantry.",
      "staging": "Same framing; both speakers smiling through this section — the recap energy arrives a beat early, in the faces rather than the structure.",
      "dialogue": "Conversation continues, captioned.",
      "text": "Captions throughout (no single line documented for this section).",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (section beat)"
+     "transition": "CONT (section beat)"
     },
     {
      "n": 8,
@@ -1852,14 +1852,14 @@
      "dur": "45s",
      "frames": "~1350f",
      "size": "MCU (split-screen)",
-     "angle": "Split-screen",
+     "angle": "Frontal",
      "camera": "Static (video call)",
      "action": "Recap: the ways to recapture flavour, gathered up; the interview closes warmly.",
      "staging": "The take ends as it ran: two frames, one title card, no outro graphics. The completeness is the production value.",
      "dialogue": "Closing exchange, captioned — see TEXT.",
      "text": "Caption: “Awesome” (closing beat)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Replacing Onion & Garlic",
@@ -1884,14 +1884,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "'Doc Broc', a broccoli character in a suit and glasses, stands in a red-lit control room; the screens behind him flash glucose alarms.",
      "staging": "KEY POSE: the hero small before a wall of alarm screens — the control room is the stakes, stated in one composition.",
      "dialogue": "AI character voices; word-by-word captions carry the lines — see TEXT.",
      "text": "Screens: “CRITICAL GLUCOSE LEVELS” · “ON AIR” · captions: “KNOCK… IT'S… RISING”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1900,14 +1900,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "MS → CU",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "The Sugar King — a crystal-armored figure on a throne, glowing pink skull emblem — delivers his threat.",
      "staging": "KEY POSE: the King enthroned center-frame, staff raised — the court arranged as a portrait of power.",
      "dialogue": "The King's lines, captioned word-by-word — see TEXT.",
      "text": "Captions: “TONIGHT… BELONGS… WE…” (threat, word-by-word)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1916,14 +1916,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "The villain court stands ready: crystal knights and a fries-headed enforcer.",
      "staging": "KEY POSE: the enforcers flanking the crystal knight — a lineup shot; the fries head is the only food-costume joke in the court.",
      "dialogue": "The threat concludes, captioned — see TEXT.",
      "text": "Captions: “…CRUSH”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1932,14 +1932,14 @@
      "dur": "6s",
      "frames": "~180f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "A hologram table renders a glowing human figure with its heart, the court assembled around it.",
      "staging": "KEY POSE: the hologram body above the table — the one 'body' image in the episode, and it is a war-room prop, not an explanation.",
      "dialogue": "Dialogue continues, captioned word-by-word.",
      "text": "Word-by-word captions throughout.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -1948,14 +1948,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "CU → ECU",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Push-in (AI animation)",
      "action": "The infiltration lands: the King's face fills a screen, then the frame itself, wreathed in lightning.",
      "staging": "KEY POSE: the King's face at full frame, lightning over the crown — the villain's scale peaks here; the hero is absent from his own climax.",
      "dialogue": "Dialogue continues, captioned — see TEXT.",
      "text": "Screen: “ALERT: SUGAR KING INFILTRATION” · captions: “DETECTED… COLLAPSE… TOMORROW”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 6,
@@ -1964,14 +1964,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "CU",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "Doc Broc's closing beat in the control room — the episode fragment ends on the hero, mid-crisis: a cliffhanger.",
      "staging": "KEY POSE: Doc Broc squared to camera, mic beside him — the reaction shot the serial form runs on; resolution is deferred to an episode the feed may never show this viewer.",
      "dialogue": "Closing line, captioned — see TEXT.",
      "text": "Captions: “READY” · “EPISODE” (fragment)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Food Heroes vs Villains",
@@ -1996,14 +1996,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "Lemmy, a lemon character, on the counter by the microwave — the first hack beat plays out around the appliance.",
      "staging": "KEY POSE: the lemon inside the lit microwave — the hack staged as a predicament; the appliance is the set piece.",
      "dialogue": "AI character voices; word-by-word captions carry the lines — see TEXT.",
      "text": "Captions: “STUBBORN… COUNTER” (fragments, word-by-word)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -2012,14 +2012,14 @@
      "dur": "12s",
      "frames": "~360f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "A pineapple character stands in a pot of stew, flames rising, trading lines with a meat character.",
      "staging": "KEY POSE: the pineapple waist-deep in the stew pot, flames at its shoulders — the hack and the peril in one image.",
      "dialogue": "The characters trade lines, captioned — see TEXT.",
      "text": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -2028,14 +2028,14 @@
      "dur": "8s",
      "frames": "~240f",
      "size": "CU",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "A cucumber-slice character steams inside a glass jar.",
      "staging": "KEY POSE: the cucumber's face behind glass and steam — the jar is both the hack's apparatus and the character's frame.",
      "dialogue": "Dialogue continues, captioned — see TEXT.",
      "text": "Captions: “EQUAL… IN” (fragments)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -2044,14 +2044,14 @@
      "dur": "9s",
      "frames": "~270f",
      "size": "MS",
-     "angle": "Frontal (AI animation)",
+     "angle": "Frontal",
      "camera": "Static (AI animation)",
      "action": "Closing on a lemon-girl chef character — apron, glasses, spoon and whisk — with a FOLLOW button graphic.",
      "staging": "KEY POSE: the chef squared to camera, tools in hand — the channel's host persona presented as the sign-off; the FOLLOW button is part of the costume of the shot.",
      "dialogue": "Closing line, captioned — see TEXT.",
      "text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Kitchen hacks",
@@ -2083,7 +2083,7 @@
      "dialogue": "None.",
      "text": "“ADDITIVE ALERT! What's really in your energy bar?”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -2099,7 +2099,7 @@
      "dialogue": "None.",
      "text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky additives”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -2115,7 +2115,7 @@
      "dialogue": "None.",
      "text": "Nutri-Grain: “Mono- & diglycerides · Calcium phosphate · Carrageenan · Cellulose” · Made Good: “No risky additives” · David: “Sucralose · Acesulfame K”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -2131,7 +2131,7 @@
      "dialogue": "None.",
      "text": "RXBAR: “No risky additives” · Barebells: “Sucralose” · GoMacro: “No risky additives”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -2147,7 +2147,7 @@
      "dialogue": "None.",
      "text": "ALOHA: “No risky additives”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "END"
     }
    ],
    "title": "Additive Alert: What's really in your energy bar?",
