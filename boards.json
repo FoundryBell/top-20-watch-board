@@ -8,7 +8,7 @@
    "board": 16,
    "duration": "0:59",
    "duration_s": 59,
-   "form": "Handheld home video, natural light, jump cuts between steps. No text overlay, no narration. Zero ingredient/health content — a toddler-competence charm video; the channel's reach engine and content engine are different machines.",
+   "form": "Handheld home video, natural light, jump cuts between steps. No text overlay, no narration. Zero ingredient/health content — a toddler-competence charm video; the channel's reach engine and content engine are different machines. Beat board: the panels mark the six baking steps; the steps themselves contain further jump cuts — 16 discontinuities detected in 59 s.",
    "id": "16-parrish",
    "platform": "YouTube Short",
    "shots": [
@@ -817,7 +817,7 @@
    "board": 1,
    "duration": "14:33",
    "duration_s": 873,
-   "form": "Claim → pictogram trial data → the paper itself → implication, cycled for 14 minutes. The 100-person pictogram array is his signature device — absolute risk made visible. An evidence lecture, not a short: his #1 succeeds on the opposite grammar from the Shorts winners, duration as thoroughness, aimed at a decision (take the drug or not) his audience is actively facing after 60. Boarded at movement granularity, per the standard's beat-panel convention.",
+   "form": "Claim → pictogram trial data → the paper itself → implication, cycled for 14 minutes. The 100-person pictogram array is his signature device — absolute risk made visible. An evidence lecture, not a short: his #1 succeeds on the opposite grammar from the Shorts winners, duration as thoroughness, aimed at a decision (take the drug or not) his audience is actively facing after 60. Boarded at movement granularity, per the standard's beat-panel convention. Beat board: the ten panels mark argument sections, not individual shots — objective cut detection counts 111 discontinuities across the lecture's cutaways.",
    "id": "01-carvalho",
    "platform": "YouTube",
    "shots": [
@@ -993,7 +993,7 @@
    "board": 4,
    "duration": "0:56",
    "duration_s": 56,
-   "form": "Question → instrument → gallery → brand card. No claims, no narration text after the hook, nothing to agree or disagree with — the content is pure visual beauty, and the 'result' is a pattern no one predicted. Her most-liked post is the one with the least information in the set. No view count is published for the Reel; the documented figure is likes.",
+   "form": "Question → instrument → gallery → brand card. No claims, no narration text after the hook, nothing to agree or disagree with — the content is pure visual beauty, and the 'result' is a pattern no one predicted. Her most-liked post is the one with the least information in the set. No view count is published for the Reel; the documented figure is likes. Beat board in the gallery section: panels mark specimens and stages; cut detection counts 7 discontinuities.",
    "id": "04-tardibabe",
    "platform": "Instagram Reel",
    "shots": [
@@ -1123,7 +1123,7 @@
      "dialogue": "Narration throughout (synthetic voice); the word-by-word captions carry it — see TEXT.",
      "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1139,7 +1139,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1155,7 +1155,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1171,7 +1171,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -1187,7 +1187,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 6,
@@ -1209,15 +1209,15 @@
    "title": "What Happens When You Drink Raw Eggs?",
    "views": "1,184,321 views",
    "fps": 30,
-   "technique": "Template anatomy tour with a verdict structure — hook, tour, risk beat, verdict: the risk beat is the story turn (Murch's second criterion) the template usually lacks.",
-   "continuity": "The swarm template's vertical descent axis; the risk beat keeps the path and reverses its meaning."
+   "technique": "Template anatomy tour assembled from separately generated segments: the descent is an editing effect — matched staging and morph joins make cut-joined clips read as one continuous tour — plus the two upgrades the template usually lacks, a mid-video risk subplot and an explicit verdict (Murch's second criterion).",
+   "continuity": "Continuity is simulated, not shot. Objective cut detection finds joins at 0:08, 0:21, 0:36, 0:52 and 1:00; the 0:44 join is a morph below the detection threshold, and SH 05 contains the 0:52 join inside it. Affinity of framing and the unbroken caption stream carry the eye across the joins (Block; Murch #4 spent to protect #1–#2)."
   },
   {
    "account": "MassSpecEverything / Ben Katz",
    "board": 5,
    "duration": "1:00",
    "duration_s": 60,
-   "form": "PROVENANCE: this copy is a @MyMassSpecWorld repost of the series finale, not the TikTok original — the footage is Katz's lab and his series; the file is a re-upload, and the board should be understood that way. No face, no hook shot: a lab procedure shown at working speed, and the payoff is a compound list. The anti-viral construction in the set — the most rigorous account's content is structurally incapable of the numbers the animations get.",
+   "form": "PROVENANCE: this copy is a @MyMassSpecWorld repost of the series finale, not the TikTok original — the footage is Katz's lab and his series; the file is a re-upload, and the board should be understood that way. No face, no hook shot: a lab procedure shown at working speed, and the payoff is a compound list. The anti-viral construction in the set — the most rigorous account's content is structurally incapable of the numbers the animations get. Beat board: the panels mark the finale's process stages; cut detection counts 8 discontinuities in 60 s.",
    "id": "05-massspec",
    "platform": "YouTube Short",
    "shots": [
@@ -1297,7 +1297,7 @@
    "board": 9,
    "duration": "4:11",
    "duration_s": 251,
-   "form": "Calm minimalist 3D explainer — pastel palette, soft renders, no body horror, no face, channel logo pinned top-left. The anti-AI-anatomy aesthetic: where the swarm channels use gore-glow spectacle, FoodActions uses a chart. It is the board's flagship by default — no tracker publishes any count for the channel (views n/d) — but as craft it is the most editorially restrained long-form in the set. Boarded at movement granularity, per the standard's beat-panel convention.",
+   "form": "Calm minimalist 3D explainer — pastel palette, soft renders, no body horror, no face, channel logo pinned top-left. The anti-AI-anatomy aesthetic: where the swarm channels use gore-glow spectacle, FoodActions uses a chart. It is the board's flagship by default — no tracker publishes any count for the channel (views n/d) — but as craft it is the most editorially restrained long-form in the set. Boarded at movement granularity, per the standard's beat-panel convention. Beat board: the panels mark the descent's stages; cut detection counts 15 discontinuities.",
    "id": "09-foodactions",
    "platform": "YouTube",
    "shots": [
@@ -1571,7 +1571,7 @@
      "dialogue": "Narration throughout; the captions carry it — see TEXT.",
      "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 2,
@@ -1587,7 +1587,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 3,
@@ -1603,7 +1603,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“IT REACHES YOUR GUT”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 4,
@@ -1619,7 +1619,7 @@
      "dialogue": "Narration continues; see TEXT.",
      "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "CONT"
+     "transition": "CUT"
     },
     {
      "n": 5,
@@ -1641,15 +1641,15 @@
    "title": "What Happens When You Eat Garlic? One Clove, Your Whole Body",
    "views": "n/d",
    "fps": 30,
-   "technique": "Close-up rationing inverted (Mascelli's fourth C): the ECU mechanism hook comes first, the organ tour after — the impact is spent at the open, not saved.",
-   "continuity": "Mechanism-to-organ path on one vertical axis; text beats land at the same lower-third position throughout."
+   "technique": "Close-up rationing inverted (Mascelli's fourth C): the ECU mechanism hook comes first, the organ tour after. A caption-beat board — the panels mark caption beats while the footage underneath is clip-joined AI segments.",
+   "continuity": "No continuous camera exists here: 7 discontinuities detected in 33 s, several inside the logged beats. The caption stream and the fixed vertical axis manufacture the continuity — graphic continuity and affinity doing the work an uncut shot does elsewhere."
   },
   {
    "account": "Food Science Babe",
    "board": 2,
    "duration": "3:36",
    "duration_s": 216,
-   "form": "This is her board pick; her #1 is the canning call-out, which has no board — no copy in hand. Myth-response built on primary documents: the regulation and the safety evaluation are literally on screen behind her for half the runtime. Structurally the same move as her #1 — a credentialed response to someone else's scare content, out-performing original content. The dose-makes-the-poison argument is her entire thesis, delivered with receipts.",
+   "form": "This is her board pick; her #1 is the canning call-out, which has no board — no copy in hand. Myth-response built on primary documents: the regulation and the safety evaluation are literally on screen behind her for half the runtime. Structurally the same move as her #1 — a credentialed response to someone else's scare content, out-performing original content. The dose-makes-the-poison argument is her entire thesis, delivered with receipts. Beat board: the panels mark the duet's argument beats; cut detection counts 7 discontinuities in the full post.",
    "id": "02-foodsciencebabe",
    "platform": "Facebook",
    "shots": [
