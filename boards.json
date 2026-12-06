@@ -23,7 +23,7 @@
      "camera": "Handheld",
      "action": "Rose (floral dress, pink bow) at a kitchen counter with an adult-height bowl. She cracks eggs into a glass bowl; one egg misses and goes to the floor. She looks to camera and smiles, holding an egg.",
      "staging": "Rose centered at counter height; bowl in the lower third, eggs at frame left. The workspace fills the frame; no adult appears in shot.",
-     "dialogue": "None.",
+     "dialogue": "two hands oh dirty",
      "text": "None.",
      "sound": "Ambient kitchen/location sound; no narration. Music: n/d.",
      "transition": "JUMP CUT",
@@ -57,7 +57,7 @@
      "camera": "Handheld",
      "action": "She adds dry ingredients from a small bowl and a bag of baking mix; the batter thickens. Spill beat — she bends down and wipes up.",
      "staging": "The counter setup is held across the beat; the spill takes her out of the counter framing and the camera follows her down.",
-     "dialogue": "None.",
+     "dialogue": "oh dirty whoa",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
      "transition": "JUMP CUT",
@@ -91,7 +91,7 @@
      "camera": "Handheld",
      "action": "An empty baking pan sits on the table; batter is scraped and poured in with a spatula. She licks batter, chocolate on her face, grinning at someone off-camera.",
      "staging": "Pan staged on the table at her eye level; her face turns off-axis to the off-camera adult — the eyeline out of frame is the beat.",
-     "dialogue": "None.",
+     "dialogue": "easy girl",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
      "transition": "JUMP CUT",
@@ -124,7 +124,9 @@
     "discontinuities": 16,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "two hands oh dirty oh dirty whoa easy girl"
   },
   {
    "account": "Zack D. Films",
@@ -146,9 +148,9 @@
      "camera": "Slow push-in (CGI)",
      "action": "CGI leg with an open vertical wound on the shin. A suture thread enters frame and begins a continuous spiral weave down the wound. Blocking: wound centered, thread enters from frame left.",
      "staging": "KEY POSE: open wound vertical, center-frame; the thread enters screen-left and the spiral begins at the top of the wound. One subject, one read.",
-     "dialogue": "None.",
+     "dialogue": "When you get stitches, a doctor threads a needle through your wound and pulls it",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT",
      "cont": "Screen direction is vertical: the process descends center-frame. The thread enters screen-left — the film's one lateral direction, kept consistent."
     },
@@ -163,9 +165,9 @@
      "camera": "Push-in continues",
      "action": "The weave completes; the thread pulls the wound edges together and the final knot/tail is trimmed. Wound closed — a neat stitch line.",
      "staging": "KEY POSE: closed wound — the stitch line runs straight down the center of frame, the 'after' silhouette against the open wound of shot 1.",
-     "dialogue": "None.",
+     "dialogue": "tight to close the skin. As the stitches hold the edges together, the wound becomes",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT",
      "cont": "Same axis, tighter: the stitch line holds the center column — planarity exact across the join (Murch #5)."
     },
@@ -180,9 +182,9 @@
      "camera": "Push-in continues",
      "action": "Time-lapse healing: tissue around the stitches reddens and swells (inflammation), then begins to knit.",
      "staging": "KEY POSE: stitch line held center; tissue swells symmetrically around it. The pose holds while time passes — a held key with internal change.",
-     "dialogue": "None.",
+     "dialogue": "inflamed as new cells begin to repair the tissue. Afterwards, connective tissues and collagen start to create skin, then blood",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT",
      "cont": "Held key: position and axis unchanged while time passes — continuity here is temporal, not spatial."
     },
@@ -197,9 +199,9 @@
      "camera": "Push-in to macro",
      "action": "Macro cross-section under the stitch line: tissue layers and vessel-like structures reconnect and reorganize in bright red/orange; the stitches sit on top like scaffolding.",
      "staging": "KEY POSE: cross-section — the stitch line reads as a lid over reconnecting tissue layers and vessels below.",
-     "dialogue": "None.",
+     "dialogue": "vessels form to nourish these developing tissues, filling in the area. And over a few weeks,",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT",
      "cont": "Cut to cross-section on the same center line: the 'lid' reads because the line above it never moved — graphic continuity carries the cut."
     },
@@ -214,9 +216,9 @@
      "camera": "Pull-back",
      "action": "Stitches dissolved; the scar fades to a faint line. Pull-back to the full leg — the character walks off frame in shorts and sneakers.",
      "staging": "KEY POSE: full leg restored, scar a faint line; the figure walks out of frame — exit as punctuation.",
-     "dialogue": "None.",
+     "dialogue": "the wound will have healed together and",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END",
      "cont": "The figure exits frame — the exit is the film's final punctuation; the scar stays on the center axis to the last frame."
     }
@@ -230,7 +232,9 @@
     "discontinuities": 0,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "When you get stitches, a doctor threads a needle through your wound and pulls it tight to close the skin. As the stitches hold the edges together, the wound becomes inflamed as new cells begin to repair the tissue. Afterwards, connective tissues and collagen start to create skin, then blood vessels form to nourish these developing tissues, filling in the area. And over a few weeks, the wound will have healed together and"
   },
   {
    "account": "Dr. Michael Gartner",
@@ -252,9 +256,9 @@
      "camera": "Static composite",
      "action": "Zack animation full-frame: a dermatome shaves the burned area on a shoulder. Gartner watches from a small circular inset, top-left. Blocking: animation carries the frame; reactor held small so the process stays primary.",
      "staging": "LEVELS: L1 Zack animation full-frame · L2 Gartner CU in a circular inset, top-left · L3 caption line, lower third. The process stays primary; the reactor is held small.",
-     "dialogue": "Gartner reacts/narrates over the animation; exact spoken lines n/d — the burned captions carry the text.",
+     "dialogue": "If you get a really bad burn, a doctor will scrape off all of the dead damaged skin. Then they will cut off a piece of healthy skin from another part of your body.",
      "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Three levels in fixed positions (animation full-frame, inset top-left, captions lower third) — the composite's geography never changes, so the eye never re-searches (eye-trace, Murch #4)."
     },
@@ -269,9 +273,9 @@
      "camera": "Static",
      "action": "Animation: a sheet of healthy skin is cut and lifted from the back. Cut to Gartner full-frame in his office (white coat, surgical cap), mid-correction.",
      "staging": "The level stack collapses to a single talking head for the correction — the only full-frame Gartner beat in the opening half.",
-     "dialogue": "Gartner, mid-correction: shows/media mix up what a dermatome does (exact line n/d).",
+     "dialogue": "They mixed this up a little bit. This video shows like a whole thickness skin removal of the lower back.",
      "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "The stack collapses to one level for the correction — a deliberate planarity change, marked by the format itself."
     },
@@ -286,9 +290,9 @@
      "camera": "Static composite",
      "action": "Split screen — Gartner talking (top), animation below. Insert: a photo of an actual dermatome device, labeled. Diagram card: “Split thickness — PARTIAL” skin-layer cross-section.",
      "staging": "Split screen, horizontal: Gartner top, animation bottom. The device photo and the layer diagram enter as full-frame inserts — evidence beats inside a reaction format.",
-     "dialogue": "Gartner continues over the split (exact lines n/d).",
+     "dialogue": "That's not how it's done. Actually, that thing when you scrape off is actually dermatome, which helps you get partial thickness of the skin graft. So then",
      "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Split screen, horizontal: speaker top, animation bottom; inserts enter full-frame — the eyeline drops from speaker to evidence and returns."
     },
@@ -303,9 +307,9 @@
      "camera": "Static composite",
      "action": "Animation: the harvested sheet is carried over and placed on the burned shoulder. Gartner's inset returns.",
      "staging": "Shot 1's stack restored: animation full-frame with the inset returned — the graft placement plays at full size, not in split screen.",
-     "dialogue": "Gartner continues (exact lines n/d).",
+     "dialogue": "that partial thickness skin graft is placed over the burnt skin that's removed and stitched in. So this video doesn't explain how the donor site is",
      "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Shot 1's stack restored exactly — the return to the established composite is the continuity anchor."
     },
@@ -320,9 +324,9 @@
      "camera": "Static",
      "action": "Medical-animation cross-sections of the healing phases. Gartner closes to camera.",
      "staging": "Cross-section medical animation full-frame, then Gartner alone to close — credential gets the last frame.",
-     "dialogue": "Gartner closes to camera (exact line n/d).",
+     "dialogue": "closed. And so that's my explanation. Partial thickness graft, the skin",
      "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END",
      "cont": "Cross-section, then the speaker alone: the last eyeline is to lens — the credential closes on axis."
     }
@@ -336,7 +340,9 @@
     "discontinuities": 6,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "If you get a really bad burn, a doctor will scrape off all of the dead damaged skin. Then they will cut off a piece of healthy skin from another part of your body. They mixed this up a little bit. This video shows like a whole thickness skin removal of the lower back. That's not how it's done. Actually, that thing when you scrape off is actually dermatome, which helps you get partial thickness of the skin graft. So then that partial thickness skin graft is placed over the burnt skin that's removed and stitched in. So this video doesn't explain how the donor site is closed. And so that's my explanation. Partial thickness graft, the skin"
   },
   {
    "account": "Dr. Janine Bowring, ND",
@@ -358,9 +364,9 @@
      "camera": "Static",
      "action": "Hook prop: Bowring (white coat, studio desk set with green wall) holds a metal tray of fake stool models in several shapes and colors toward camera.",
      "staging": "Tray held toward camera at chest height, dead center — the prop reads as silhouette before the caption lands. One idea, one frame: the hook is staging, not editing.",
-     "dialogue": "Bowring speaks throughout; the word-by-word captions transcribe her speech — see TEXT.",
+     "dialogue": "What does this poop mean? If you have this type of poop,",
      "text": "“POOP — mean if…”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Direct address: eyeline to lens, prop dead center — screen geography is a single point, established in the first second."
     },
@@ -375,9 +381,9 @@
      "camera": "Static",
      "action": "Cutaway insert: a woman grimacing and recoiling — the “patient reaction” beat.",
      "staging": "Insert: a reaction face fills the frame — the viewer's surrogate, staged between the prop and the explanation.",
-     "dialogue": "Speech continues under the insert (captions continue).",
+     "dialogue": "you may just be the healthiest person on the planet. And",
      "text": "Word-by-word captions continue.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Insert of a surrogate face: the eyeline match is emotional, not spatial — the reaction stands in for the viewer's."
     },
@@ -392,9 +398,9 @@
      "camera": "Static",
      "action": "Bowring to camera, wide-eyed, hands spread flat on the desk — the disappearing / “ghost” stool idea delivered as a reveal.",
      "staging": "Bowring centered behind the desk, palms flat and spread on its surface; green-wall studio backdrop. The desk works as a stage; the reveal is played in her face and hands.",
-     "dialogue": "Bowring to camera — the disappearing / “ghost” stool idea delivered as a reveal.",
+     "dialogue": "it is the ghost poop, the poop that you look in the toilet, you're like, I'm sure I pooped, but it's gone. Well, it's",
      "text": "“The poop… but it's gone…”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Desk staging set: presenter centered, backdrop fixed — the set becomes the axis every return cut relies on."
     },
@@ -409,9 +415,9 @@
      "camera": "Static (top-down)",
      "action": "Full-screen flat-lay of fiber foods — vegetables, legumes, seeds, avocado.",
      "staging": "Flat-lay: fiber foods arranged in a ring, filling the frame — a graphic, not a place. The only non-person shot at full size.",
-     "dialogue": "Speech continues (captions continue).",
+     "dialogue": "gone. Why? Because you probably have enough fiber. You even wipe",
      "text": "“FIBER”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Flat-lay insert: no person, no eyeline — a graphic beat; continuity carried by topic, not space (compilation logic inside a continuity format)."
     },
@@ -426,9 +432,9 @@
      "camera": "Static",
      "action": "Back to Bowring at the desk, concerned expression — the not-enough-fiber diagnosis.",
      "staging": "Desk staging identical to shot 3 — the expression, not the set, carries the change to the diagnosis beat.",
-     "dialogue": "Bowring to camera — the not-enough-fiber diagnosis.",
+     "dialogue": "and you're like, I thought I pooped. I don't see anything. It's because you've got that fiber. You've got enough of those essential fatty",
      "text": "“I don't… got enough…”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Desk staging identical to shot 3 — the matched return is the point: expression changes, geography doesn't."
     },
@@ -443,9 +449,9 @@
      "camera": "Static",
      "action": "Graphic card: “Your CIRCADIAN RHYTHMS” clock/head diagram; then a sunrise-over-mountains stock shot.",
      "staging": "Graphic card centered on white; then a stock sunrise. Two inserts stacked in one beat — the board notes the join is a cut inside the beat.",
-     "dialogue": "Speech continues (captions continue).",
+     "dialogue": "acids. Your circadian rhythms are in tune with nature with the light and dark cycle of the day. And you've got that ghost",
      "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT",
      "cont": "Two inserts in one beat (card, then stock sunrise) — the board flags the internal cut the format tries to hide."
     },
@@ -460,9 +466,9 @@
      "camera": "Static",
      "action": "Bowring closing beat at the desk; a “Following” button graphic sits on screen.",
      "staging": "Desk staging; a platform “Following” button graphic overlays the lower right — UI as an end card.",
-     "dialogue": "Closing line (captions continue).",
+     "dialogue": "poop.",
      "text": "“natural” · “Following” (UI graphic)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END",
      "cont": "Return to the desk axis for the close; the platform UI overlays lower-right — the end card sits inside the established frame geography."
     }
@@ -476,7 +482,9 @@
     "discontinuities": 5,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "What does this poop mean? If you have this type of poop, you may just be the healthiest person on the planet. And it is the ghost poop, the poop that you look in the toilet, you're like, I'm sure I pooped, but it's gone. Well, it's gone. Why? Because you probably have enough fiber. You even wipe and you're like, I thought I pooped. I don't see anything. It's because you've got that fiber. You've got enough of those essential fatty acids. Your circadian rhythms are in tune with nature with the light and dark cycle of the day. And you've got that ghost poop."
   },
   {
    "account": "InsideBody Lab 1",
@@ -500,7 +508,7 @@
      "staging": "KEY POSE: figure upright and centered, chili at the mouth — the top of the descent path. The body is the map the camera will travel; the staging states the whole video in one frame.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "The body is the map: figure centered, the descent path vertical. Every later shot is a station on this axis."
     },
@@ -517,7 +525,7 @@
      "staging": "KEY POSE: mouth in ECU; spark particles cluster at the teeth — the ingredient's 'heat' rendered as a visible effect layer.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "ECU on the same axis — magnification changes, direction doesn't (the template's planarity rule)."
     },
@@ -534,7 +542,7 @@
      "staging": "KEY POSE: two chilies rest in the stomach pouch, center-frame, sparks beginning — the process beat staged inside a single organ.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "Single-organ staging, center-frame: the path pauses, the axis holds."
     },
@@ -551,7 +559,7 @@
      "staging": "KEY POSE: pieces distributed through the intestinal coils; the path reads top-to-bottom down the frame — vertical staging doing the work lateral staging does in 16:9.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "The path reads top-to-bottom — vertical screen direction doing the work lateral staging does in live action."
     },
@@ -568,7 +576,7 @@
      "staging": "KEY POSE: villi staged as a comb of fingers; particles cross the wall into red/blue capillaries — absorption shown as a border crossing.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "Border crossing staged at the villi wall: particles move from lumen to capillaries — direction of travel consistent with the descent."
     },
@@ -585,7 +593,7 @@
      "staging": "KEY POSE: heart chambers opened like a cutaway, particles pooled inside — arrival staged as a destination, not a pass-through.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CONT",
      "cont": "Opened-heart cutaway view: arrival staged as a destination; the axis completes at the body's center."
     },
@@ -602,7 +610,7 @@
      "staging": "KEY POSE: full figure, the circulatory network lit head-to-toe — the opening map, completed. The final frame mirrors shot 1's framing.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "END",
      "cont": "Full figure restored — the final frame mirrors shot 1's framing: the tour closes its own map (affinity of framing, Block)."
     }
@@ -616,7 +624,9 @@
     "discontinuities": 0,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": ""
   },
   {
    "account": "María & Vicente Pérez Colmenero",
@@ -638,9 +648,9 @@
      "camera": "Locked-off (single take)",
      "action": "María in a white pharmacist coat in front of pharmacy shelving, to camera. Hook overlay sets the premise. Blocking: presenter centered, shelving as credential backdrop.",
      "staging": "Presenter centered MCU; pharmacy shelving as a credential backdrop. She never moves — in this format the information layer does the blocking.",
-     "dialogue": "María speaks throughout (Spanish); the overlays carry the script — see TEXT.",
+     "dialogue": "melatonina para dormir, cuál es la mejor según tu problema de sueño. El efecto de la melatonina dura apenas",
      "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (overlay beat)",
      "cont": "One locked axis for the whole post: presenter centered MCU, shelving behind. Nothing crosses anything — continuity is absolute because the camera never moves."
     },
@@ -655,9 +665,9 @@
      "camera": "Locked-off",
      "action": "Same framing. Key-fact overlay lands — the one fact the whole decision tree hangs on.",
      "staging": "Same framing held. The key-fact overlay lands low-center, inside the caption safe band.",
-     "dialogue": "María continues (Spanish).",
+     "dialogue": "una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si",
      "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (overlay beat)",
      "cont": "Same framing; the information layer moves, the geography doesn't — eye-trace is managed by overlay position (low-center, caption band)."
     },
@@ -672,9 +682,9 @@
      "camera": "Locked-off",
      "action": "Problem card 1 appears beside her: instant-release product box (Chronobiane) plus a release-curve graphic peaking at ~2h.",
      "staging": "Problem card 1 composited beside her: product box and release-curve graphic enter as a unit — symptom, formulation and product in one staged block.",
-     "dialogue": "María continues (Spanish).",
+     "dialogue": "lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la vía sublingual y va directamente al cerebro y así te dormirás más rápido. Si lo",
      "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (overlay beat)",
      "cont": "First card enters beside the presenter — a fixed screen position is established for the decision tree."
     },
@@ -689,9 +699,9 @@
      "camera": "Locked-off",
      "action": "Problem card 2: prolonged-release box plus a flatter, longer curve graphic.",
      "staging": "Card 2 replaces card 1 in the same screen position — the repetition of the staging is the format: a decision tree with three identical nodes.",
-     "dialogue": "María continues (Spanish).",
+     "dialogue": "que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberación prolongada que se va liberando poco a poco en el estómago y el efecto sostenido durante la noche y si",
      "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (overlay beat)",
      "cont": "Card 2 in the identical position: repetition of staging is the continuity system — the viewer reads position, not novelty."
     },
@@ -706,9 +716,9 @@
      "camera": "Locked-off",
      "action": "Problem card 3: delayed-release (diferida) box plus a late-rising curve.",
      "staging": "Card 3, same position and layout; only the curve's shape changes — the graphic, not the presenter, differentiates the products.",
-     "dialogue": "María continues (Spanish).",
+     "dialogue": "lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberación diferida, es decir que se empiece a liberar en las últimas horas de sueño. Para dormir",
      "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (overlay beat)",
      "cont": "Card 3, same position; only the curve's shape changes — graphic difference inside total spatial affinity."
     },
@@ -723,9 +733,9 @@
      "camera": "Locked-off",
      "action": "Twist closer — she smiles; end. The category, not the product, is the punchline.",
      "staging": "Cards cleared; presenter alone for the twist — the one beat staged by subtraction.",
-     "dialogue": "María, closing (Spanish).",
+     "dialogue": "mejor no solo existe la melatonina también hay otras alternativas como por ejemplo el magnesio. Próximamente te",
      "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END",
      "cont": "Cards cleared: the twist is staged by subtraction — the axis, empty for the first time, is the emphasis."
     }
@@ -739,7 +749,9 @@
     "discontinuities": 0,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "Spanish",
+   "transcript": "melatonina para dormir, cuál es la mejor según tu problema de sueño. El efecto de la melatonina dura apenas una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la vía sublingual y va directamente al cerebro y así te dormirás más rápido. Si lo que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberación prolongada que se va liberando poco a poco en el estómago y el efecto sostenido durante la noche y si lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberación diferida, es decir que se empiece a liberar en las últimas horas de sueño. Para dormir mejor no solo existe la melatonina también hay otras alternativas como por ejemplo el magnesio. Próximamente te"
   },
   {
    "account": "Inside Human Lab",
@@ -761,7 +773,7 @@
      "camera": "Static (CGI insert)",
      "action": "CGI artery cross-section: plaque buildup squeezes the red blood cells through a narrowing passage.",
      "staging": "Artery cross-section fills the frame vertically — vessel walls at both edges, red cells forced single-file through the center. The blockage reads before a word lands.",
-     "dialogue": "Synthetic narration throughout; exact script n/d — the captions transcribe it, see TEXT.",
+     "dialogue": "Here's one natural remedy that may help clear atherosclerosis. Atherosclerosis is",
      "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
      "sound": "Synthetic voice. Music: n/d.",
      "transition": "CUT",
@@ -778,7 +790,7 @@
      "camera": "Static (stylized render)",
      "action": "Stylized vessel sequence: the passage narrows further as deposits grow.",
      "staging": "Vessel runs diagonally down the frame; the deposit grows from one wall — the narrowing is staged as a closing door.",
-     "dialogue": "Synthetic narration continues.",
+     "dialogue": "a condition where fat and cholesterol build up in the arteries, making it harder for blood to flow.",
      "text": "“WHERE FAT AND… MAKING IT HARDER”",
      "sound": "Synthetic voice. Music: n/d.",
      "transition": "CUT",
@@ -795,7 +807,7 @@
      "camera": "Static (still)",
      "action": "Still photos of garlic bulbs fill the frame — the remedy, presented as a product shot.",
      "staging": "Garlic bulbs stacked center-frame — still-life product staging; the remedy presented like an advertisement inside an explainer.",
-     "dialogue": "Synthetic narration continues.",
+     "dialogue": "Garlic is known to reduce bad cholesterol, lower blood pressure, and slow plaque build",
      "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
      "sound": "Synthetic voice. Music: n/d.",
      "transition": "CUT",
@@ -812,7 +824,7 @@
      "camera": "Static (still)",
      "action": "Garlic and chili frying in a pan; then a cut to a stock photo of a doctor at a desk — the disclaimer beat, staged as a person.",
      "staging": "Pan shot top-down, then the doctor still in profile at a desk — the only human in the video, shown not speaking: the disclaimer staged as a person.",
-     "dialogue": "Synthetic narration continues.",
+     "dialogue": "up. You can eat it raw, cooked, or as a supplement, but always check with your",
      "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
      "sound": "Synthetic voice. Music: n/d.",
      "transition": "CUT",
@@ -829,7 +841,7 @@
      "camera": "Static (still)",
      "action": "Garlic bulb close-ups hold to the end — the remedy gets the final frame.",
      "staging": "A single bulb in macro, center-frame, held to the end — the remedy gets the final frame, as the hook got the first.",
-     "dialogue": "Synthetic narration concludes.",
+     "dialogue": "doctor first. Adding garlic to your daily routine may support cleaner",
      "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
      "sound": "Synthetic voice. Music: n/d.",
      "transition": "END",
@@ -845,7 +857,9 @@
     "discontinuities": 4,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Here's one natural remedy that may help clear atherosclerosis. Atherosclerosis is a condition where fat and cholesterol build up in the arteries, making it harder for blood to flow. Garlic is known to reduce bad cholesterol, lower blood pressure, and slow plaque build up. You can eat it raw, cooked, or as a supplement, but always check with your doctor first. Adding garlic to your daily routine may support cleaner"
   },
   {
    "account": "Gil Carvalho / Nutrition Made Simple!",
@@ -867,9 +881,9 @@
      "camera": "Static (studio)",
      "action": "Carvalho at his studio desk (bookshelves, broadcast mic) opens the question; hexagon icons beside him name the fears the lecture will examine — muscle, brain, dementia.",
      "staging": "Presenter center-frame at the desk, bookshelf wall as credential backdrop. The icon row enters beside him: the fears are staged as objects to be examined, not argued with.",
-     "dialogue": "Carvalho speaks to camera throughout (not transcribed in the viewing evidence).",
+     "dialogue": "you're over 60, your doctor wants you to start a statin, but you're not sure about it. Brand new evidence just came out looking exactly at your situation, and they report an effect on plaque in the arteries that honestly surprised me. I didn't realize this was possible in such a short period of time. They also show that one type of plaque got smaller, but another type of plaque actually grew, got bigger. So I'll show you what all of that means. And they also looked at actual heart attacks and strokes in people over 60 and even over 70. So does a statin help you prevent those or not? And another huge question is the statin going to cause some harm? Is it going to mess up your muscles or your brain? Does it cause dementia? So we'll go over all of that. I'll also tell you about someone in my own family who started a statin and had some side effects and how we dealt with all that. So brand new study just came out of Denmark, and they looked at people with an average age of 64, and they had a lot of plaque in their coronary arteries. So these are the arteries that feed blood to the heart muscle. They had blockage of at least 50% of the diameter of the blood vessel. So they looked at what happens to their plaque over a period of a year and a half. Does it get worse? Does it stay steady? Or can we reverse some of it? They gave half the participants a drug called lipitor, 40 milligrams. So that's a type of statin called atorvastatin, and that's a pretty high dose. But the other group got",
      "text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -883,9 +897,9 @@
      "camera": "Static (graphic)",
      "action": "Full-screen data graphics on a deep-blue field, Carvalho reduced to a circular picture-in-picture: an Ezetimibe bottle beside a 100-person pictogram array; LDL figures — baseline ~120 mg/dL, then 69.5 vs 42.5. A 'Coming up' card bridges inside the movement.",
      "staging": "The presenter shrinks to a corner circle while the pictogram array owns the frame — authority moves from the man to the array. For the 'coming up' bridge he returns full-frame; the alternation is the lecture's pulse.",
-     "dialogue": "Carvalho narrates over the graphics (not transcribed).",
+     "dialogue": "an even stronger, more intense treatment. They got another drug called crestor, also 40 milligrams. And that's a different type of statin called rosuvastatin. And then they also got a second drug on top called the ezetimibe, 10 milligrams of that. All of these drugs lower your cholesterol, but they do it in different ways. Statins put the brakes on your body's production of cholesterol. Zetomybe puts the brakes on your intestine, absorbing cholesterol. But in both cases, the liver has less cholesterol available, so it's going to pull more of it from the blood, and your blood levels are going to come down. And because they have slightly different modes of action, the typical side effects that we sometimes see on statins like muscle pains, we don't really see that on a ezetimibe. So that becomes important for later. So this trial is comparing intense treatment with even more intense treatment. There's no group with no treatment. These people are coming in with a lot of plaque already. You can't leave them untreated. So let's look at what happened to their blood work. Their LDL cholesterol was about 120 milligrams per deciliter before the trial. Normal is usually under 100, and it dropped to about 70 on the intense treatment and about 40 on the more intense treatment. So that's a 38% drop versus a 65% drop. And when I said that something happened to their arteries that I didn't know was possible, this is what I meant. They got this scan. It's called the CTA, where you get a dye, a contrast injected into your bloodstream, and then you",
      "text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -899,9 +913,9 @@
      "camera": "Static (graphic / CGI)",
      "action": "Outcome percentages build on the pictogram (38% vs 65%; a side-effect row at 13.6%); insert: a CGI artery cross-section with plaque and cells.",
      "staging": "Numbers accumulate row by row under the array — the build is the argument. The artery insert is the movement's only body image, placed as evidence, not spectacle.",
-     "dialogue": "Carvalho narrates (not transcribed).",
+     "dialogue": "go through a CAT scan. And they can basically image your blood vessels. And total plaque volume in all the coronary territories that the imaged shrink in the intense treatment by 13.6% and in the more intense treatment by 21%. Just to put that in context, we knew from older trials that on statins you can see some reduction of plaque. But usually the numbers we see are smaller. It's 1%, 2%, 5 % may be reduction of plaque over a year or so. Now it's different trials, different populations, and the techniques are also different, so we can't really compare head to head. But this is a very encouraging result. You built plaque over years and years over a lifetime, and over a year and a half you can drop 21% of that plaque. That's a pretty exciting result. This shows that the disease is not static, it's not irreversible. We can intervene and change this thing. And this gets even better, because they looked at specific types of plaque. So there's two main types of plaque, soft plaque and hardened or calcified plaque. And soft plaque is the more vulnerable type of plaque that's more likely to rupture and cause a heart attack. And their soft plaque shrank by 20% on the intense treatment. These are averages of all the participants and by 28% on the more intense treatment. In this more intense group, 51 out of 52 participants had a reduction in",
      "text": "38% / 65% · 13.6% (outcome rows as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -915,9 +929,9 @@
      "camera": "Static",
      "action": "More outcome rows resolve (21.1%; then 20% / 41.7% / 28.2%); back to full-frame Carvalho with heart and brain graphics — the no-heart-disease, no-dementia readings.",
      "staging": "The data block closes and the presenter returns full-frame to interpret it — the cycle's rhythm: evidence, then the man.",
-     "dialogue": "Carvalho narrates, then to camera (not transcribed).",
+     "dialogue": "their soft plaque, almost everyone. And the authors noticed a clear pattern. The lower their LDL was pushed, the more the plaque shrank. And the type of plaque that I told you got bigger, it was the calcified plaque. It went up in both groups by 42% on the intense treatment and by 62% on the more intense treatment. Although the difference between the two groups didn't reach statistical significance, but clearly both went up. So from everything we know, these changes would be expected to make the plaque more stable overall because there's less soft plaque. And that's the vulnerable part. And there's more of this harder, more stable material. But here's the catch. And it's a big one. Looking at changes in plaque morphology is not the same thing as actually measuring heart attacks and showing that there's fewer heart attacks. At the end of the day, what you want to know is, does the statin prevent a heart attack? And does it keep me out of the hospital? Or a coffin? So a second brand new trial that also just came out they came out at almost the same time looked at exactly this question in people a lot like you they rounded up about ten thousand people massive trial all over 70 so average age was 75 and they had no diagnosed heart disease dementia or diabetes so this was a relatively healthy population healthier than the folks in the other trial we saw that had a lot of plaque and another cool thing about this one is that they were about 50 50 men and women and this becomes interesting for later",
      "text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -931,9 +945,9 @@
      "camera": "Static (graphic)",
      "action": "LDL-reduction pictogram arrays: rows of person icons recolor as the graphic compares the groups.",
      "staging": "The array fills the frame edge to edge; the recoloring icons are the only motion — absolute risk made visible, his signature device at full size.",
-     "dialogue": "Carvalho narrates (not transcribed).",
+     "dialogue": "so they gave half the participants 40 milligrams of Lipitor, atorvastatin that's the same treatment as the intense group in the previous trial and they gave the other half a placebo a dummy pill here they can actually do that these participants don't have diagnosed heart disease or chest pain or something like that and they're basically asking in this healthier population lower risk population do the statin still help and the participants didn't know which pill they're getting of course and the doctors that are in contact with them also don't know so it's pretty unbiased and here they follow them for longer almost six years of follow up because you're looking at actual heart attacks those take a while to show up so first let's look at their blood work their LDL was about 127 milligrams per deciliter before the trial on the statin it dropped 48 points to 79 roughly on the placebo still dropped a little bit 16 points sometimes this happens they know they're in a trial they know they're being watched sometimes people clean up their act a little they start eating a little cleaner or they start exercising a bit more so the main thing they measured was a combo of these bad cardiovascular events so heart attacks and specifically they're looking at nonfatal heart attacks heart attacks that don't kill or strokes also nonfatal also that don't kill or deaths from cardiovascular disease or an intervention like getting a stent put in any of those four combined so on the placebo",
      "text": "“LDL REDUCTION” (pictogram arrays as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -947,9 +961,9 @@
      "camera": "Static (graphic)",
      "action": "Head-to-head block: statin vs placebo — LDL reduction 48 vs 16 mg/dL, cardiovascular events 6.0% vs 8.3%. A heart-illustration card bridges: 'Coming up: Side effects'.",
      "staging": "Two columns, two bottles, two numbers — the comparison staged as a balance sheet. The illustrated heart card is the movement's hinge into side effects.",
-     "dialogue": "Carvalho narrates (not transcribed).",
+     "dialogue": "group 8.3% of people had one of those so most did not again it's a relatively healthy population no heart disease diagnosed if this was a sicker population we would expect more of these issues and on the statin that number was 6% so the statin is avoiding about one in four of these issues so that's for that combo of all those different issues when they looked just at heart attacks total heart attacks of any kind the number was 2.75% of people on the placebo group again pretty low risk population and 1.6% on the statin so the statin is avoiding about two out of every five heart attacks now you might be wondering these people didn't have diagnosed heart disease how come some of them are having heart attacks they likely had smaller amounts of plaque that didn't cause any symptoms and hadn't been detected we call this subclinical plaque and if it ruptures if it breaks it can still cause problems in a smaller percentage of people looking just at strokes alone there was no significant effect so no significant reduction of strokes on the statin and they also looked at deaths the vast majority of deaths 80% were not from cardiovascular causes again it's a group without a plaque diagnosed or heart disease diagnosed at baseline and in fact the statin did not significantly reduce the number of deaths when we look at general statin data not restricted to a specific age we do see a reduction in deaths so this depends on the characteristics of the population we're looking at likelihood of dying and causes of death and all that all",
      "text": "“STATIN” / “PLACEBO” · “LDL REDUCTION ↓48 mg/dL” / “↓16 mg/dL” · “Coming up: Side effects”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -963,9 +977,9 @@
      "camera": "Static (graphic)",
      "action": "The evidence movement: the actual trial paper is shown on screen; side-effect tables resolve — dementia and disability 'No significant difference', muscle/bone/joint complaints 29.4%, serious events 0.2%, and a blood-sugar row.",
      "staging": "The paper itself is staged as a prop — the source, not a summary of it. Tables replace the pictograms on the same blue field: denser type, same grammar.",
-     "dialogue": "Carvalho narrates (not transcribed).",
+     "dialogue": "right next we're going to take a look at side effects on the statin which is really important just real quick on funding which is a common question many of these trials looking at medications are supported or have ties to the pharmaceutical industry and the first trial we looked at did this one didn't this one was completely independent and this is becoming more common now that statins are generic and cheap some of these trials are popping up even these large ones that are not pharmaceutical industry funded okay so big question do the statins cause some harm namely are they going to harm your brain do they cause dementia so the study looked at that they saw no significant difference in dementia between the two groups and permanent physical disability also no difference between them so the statin didn't seem to help didn't seem to hurt either when it came to those outcomes okay what about muscle pains because that's pretty common on statins so on the placebo group about 29% of participants had some muscle or bone or joint complaint that's a pretty high number this is an elderly population it's pretty common to have some aches and pains and the number was 32% on the statin so maybe a little higher and then the majority of those issues are not serious the percentage that was serious was .2% in both groups looking at liver issues which is another thing that sometimes happens on statins 0.9% on the placebo group had liver problems and 3.3% on the statin so yeah a little higher there the most common issue pertaining to liver is the liver enzymes going up on a blood test serious liver or gallbladder issues were .1% and .2% and then blood sugar and diabetes related issues this is another very common question when it comes to statins 2.7% on placebo and 4% on statins so it is something to keep an eye on and out of those the percentage that was serious issues was less than .1% in both groups and finally nervous system complaints were the same in both groups 23.5%",
      "text": "“Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults” (paper as shown) · “PLACEBO” / “STATIN” · “DEMENTIA — No significant difference” · “MUSCLE, BONE & JOINT COMPLAINTS 29.4%” · “SERIOUS 0.2%”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -979,9 +993,9 @@
      "camera": "Static",
      "action": "Carvalho full-frame, then stock footage: a doctor consulting an older woman — the decision staged as a clinical conversation.",
      "staging": "The stock consultation is the video's only staged scene with a second person — the abstract numbers land in a doctor's office, where the audience's own decision sits.",
-     "dialogue": "Carvalho narrates / to camera (not transcribed).",
+     "dialogue": "now I've actually dealt with some of this in my own family a very close family member started a statin not long ago and shortly after complained of some pain on her back that's not typical of statins but just in case we stopped the statin and the pain went away a couple days later and then we started the statin again at half dose and she had no complaints and her blood work looked great at that dose everything on target she actually responded really well so we just left it at that half dose so sometimes you can solve the issue that simply another strategy is taking the statin every other day also some people can't tolerate Lipitor but they do fine on Crestor so that's another thing to bear in mind and with all of these work with your doctor on this don't do this alone and also different medications that have a similar end result to statins we talked about ezetimibe and Repatha is another one great medication that's becoming more commonly used all of this of course is if you need the meds if you have great numbers just with diet and exercise perfect but if you already have a lot of plaque or you can't optimize your numbers just with diet then the meds can help now we said it got interesting when we looked at men versus women and what they found is that the benefit of statins that reduction in cardiovascular events like heart attacks was only significant in men in women there was no significant difference between the statin and the placebo group women have fewer heart attacks",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -995,9 +1009,9 @@
      "camera": "Static (studio)",
      "action": "Synthesis at the desk: a lower-third decision graphic ties the benefit to a blood-pressure threshold.",
      "staging": "Presenter full-frame with the rule as a lower-third — the lecture compresses into one conditional the viewer can carry away.",
-     "dialogue": "Carvalho to camera (not transcribed).",
+     "dialogue": "to begin with fewer heart issues in general when matched for age so that's probably part of the explanation also the authors warn that they didn't perform statistical adjustments for multiple comparisons and also they didn't statistically compare between men and women so we don't really know if they're officially statistically different so some caveats there it's an interesting observation to keep an eye on and this actually was similar for blood pressure and BMI so they saw that benefit of the statins with a systolic blood pressure that's the higher value in your reading over 128 but people who had it under 128 millimeters mercury there was no significant difference between statin and placebo and for BMI they saw the benefit for overweight or obese BMI over 25 but under 25 again no significant benefit interesting observations again the exact same statistical caveats that we said for the sexes apply here when we look at general statin data the large data sets not restricting to this age we don't really see this there's a large meta analysis looking at 26 randomized control trials and they found the benefit of statins reducing cardiovascular events like heart attacks in both men and women it was actually a little stronger than men it was like 30 something percent reduction in men and 27 percent in women but significant in both and also for all blood pressure and all BMI ranges they see a significant benefit so",
      "text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1011,9 +1025,9 @@
      "camera": "Static",
      "action": "Close: back to full-frame talking head, hands making the summarizing point; a glowing-heart render carries the final line.",
      "staging": "KEY IMAGE: the glowing heart in the torso — the lecture's single spectacle shot, saved for the verdict.",
-     "dialogue": "Carvalho closes to camera (not transcribed).",
+     "dialogue": "interesting observation here with this older population to keep in mind TBD to some extent this makes sense if your blood pressure is great and you're a healthy body weight your overall risk cardiovascular and risk of disease in general is lower so there's less to prevent all good things to bring up in your conversations with your doctor what if you want to shrink your plaque just by playing with your foods not using any medication is that possible we went over exactly how to do that in this previous video watch that next",
      "text": "“LOWER RISK”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1026,7 +1040,9 @@
     "discontinuities": 111,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "you're over 60, your doctor wants you to start a statin, but you're not sure about it. Brand new evidence just came out looking exactly at your situation, and they report an effect on plaque in the arteries that honestly surprised me. I didn't realize this was possible in such a short period of time. They also show that one type of plaque got smaller, but another type of plaque actually grew, got bigger. So I'll show you what all of that means. And they also looked at actual heart attacks and strokes in people over 60 and even over 70. So does a statin help you prevent those or not? And another huge question is the statin going to cause some harm? Is it going to mess up your muscles or your brain? Does it cause dementia? So we'll go over all of that. I'll also tell you about someone in my own family who started a statin and had some side effects and how we dealt with all that. So brand new study just came out of Denmark, and they looked at people with an average age of 64, and they had a lot of plaque in their coronary arteries. So these are the arteries that feed blood to the heart muscle. They had blockage of at least 50% of the diameter of the blood vessel. So they looked at what happens to their plaque over a period of a year and a half. Does it get worse? Does it stay steady? Or can we reverse some of it? They gave half the participants a drug called lipitor, 40 milligrams. So that's a type of statin called atorvastatin, and that's a pretty high dose. But the other group got an even stronger, more intense treatment. They got another drug called crestor, also 40 milligrams. And that's a different type of statin called rosuvastatin. And then they also got a second drug on top called the ezetimibe, 10 milligrams of that. All of these drugs lower your cholesterol, but they do it in different ways. Statins put the brakes on your body's production of cholesterol. Zetomybe puts the brakes on your intestine, absorbing cholesterol. But in both cases, the liver has less cholesterol available, so it's going to pull more of it from the blood, and your blood levels are going to come down. And because they have slightly different modes of action, the typical side effects that we sometimes see on statins like muscle pains, we don't really see that on a ezetimibe. So that becomes important for later. So this trial is comparing intense treatment with even more intense treatment. There's no group with no treatment. These people are coming in with a lot of plaque already. You can't leave them untreated. So let's look at what happened to their blood work. Their LDL cholesterol was about 120 milligrams per deciliter before the trial. Normal is usually under 100, and it dropped to about 70 on the intense treatment and about 40 on the more intense treatment. So that's a 38% drop versus a 65% drop. And when I said that something happened to their arteries that I didn't know was possible, this is what I meant. They got this scan. It's called the CTA, where you get a dye, a contrast injected into your bloodstream, and then you go through a CAT scan. And they can basically image your blood vessels. And total plaque volume in all the coronary territories that the imaged shrink in the intense treatment by 13.6% and in the more intense treatment by 21%. Just to put that in context, we knew from older trials that on statins you can see some reduction of plaque. But usually the numbers we see are smaller. It's 1%, 2%, 5 % may be reduction of plaque over a year or so. Now it's different trials, different populations, and the techniques are also different, so we can't really compare head to head. But this is a very encouraging result. You built plaque over years and years over a lifetime, and over a year and a half you can drop 21% of that plaque. That's a pretty exciting result. This shows that the disease is not static, it's not irreversible. We can intervene and change this thing. And this gets even better, because they looked at specific types of plaque. So there's two main types of plaque, soft plaque and hardened or calcified plaque. And soft plaque is the more vulnerable type of plaque that's more likely to rupture and cause a heart attack. And their soft plaque shrank by 20% on the intense treatment. These are averages of all the participants and by 28% on the more intense treatment. In this more intense group, 51 out of 52 participants had a reduction in their soft plaque, almost everyone. And the authors noticed a clear pattern. The lower their LDL was pushed, the more the plaque shrank. And the type of plaque that I told you got bigger, it was the calcified plaque. It went up in both groups by 42% on the intense treatment and by 62% on the more intense treatment. Although the difference between the two groups didn't reach statistical significance, but clearly both went up. So from everything we know, these changes would be expected to make the plaque more stable overall because there's less soft  plaque. And that's the vulnerable part. And there's more of this harder, more stable material. But here's the catch. And it's a big one. Looking at changes in plaque morphology is not the same thing as actually measuring heart attacks and showing that there's fewer heart attacks. At the end of the day, what you want to know is, does the statin prevent a heart attack? And does it keep me out of the hospital? Or a coffin? So a second brand new trial that also just came out they came out at almost the same time looked at exactly this question in people a lot like you they rounded up about ten thousand people massive trial all over 70 so average age was 75 and they had no diagnosed heart disease dementia or diabetes so this was a relatively healthy population healthier than the folks in the other trial we saw that had a lot of plaque and another cool thing about this one is that they were about 50 50 men and women and this becomes interesting for later so they gave half the participants 40 milligrams of Lipitor, atorvastatin that's the same treatment as the intense group in the previous trial and they gave the other half a placebo a dummy pill here they can actually do that these participants don't have diagnosed heart disease or chest pain or something like that and they're basically asking in this healthier population lower risk population do the statin still help and the participants didn't know which pill they're getting of course and the doctors that are in contact with them also don't know so it's pretty unbiased and here they follow them for longer almost six years of follow up because you're looking at actual heart attacks those take a while to show up so first let's look at their blood work their LDL was about 127 milligrams per deciliter before the trial on the statin it dropped 48 points to 79 roughly on the placebo still dropped a little bit 16 points sometimes this happens they know they're in a trial they know they're being watched sometimes people clean up their act a little they start eating a little cleaner or they start exercising a bit more so the main thing they measured was a combo of these bad cardiovascular events so heart attacks and specifically they're looking at nonfatal heart attacks heart attacks that don't kill or strokes also nonfatal also that don't kill or deaths from cardiovascular disease or an intervention like getting a stent put in any of those four combined so on the placebo group 8.3% of people had one of those so most did not again it's a relatively healthy population no heart disease diagnosed if this was a sicker population we would expect more of these issues and on the statin that number was 6% so the statin is avoiding about one in four of these issues so that's for that combo of all those different issues when they looked just at heart attacks total heart attacks of any kind the number was 2.75% of people on the placebo group again pretty low risk population and 1.6% on the statin so the statin is avoiding about two out of every five heart attacks now you might be wondering these people didn't have diagnosed heart disease how come some of them are having heart attacks they likely had smaller amounts of plaque that didn't cause any symptoms and hadn't been detected we call this subclinical plaque and if it ruptures if it breaks it can still cause problems in a smaller percentage of people looking just at strokes alone there was no significant effect so no significant reduction of strokes on the statin and they also looked at deaths the vast majority of deaths 80% were not from cardiovascular causes again it's a group without a plaque diagnosed or heart disease diagnosed at baseline and in fact the statin did not significantly reduce the number of deaths when we look at general statin data not restricted to a specific age we do see a reduction in deaths so this depends on the characteristics of the population we're looking at likelihood of dying and causes of death and all that all right next we're going to take a look at side effects on the statin which is really important just real quick on funding which is a common question many of these trials looking at medications are supported or have ties to the pharmaceutical industry and the first trial we looked at did this one didn't this one was completely independent and this is becoming more common now that statins are generic and cheap some of these trials are popping up even these large ones that are not pharmaceutical industry funded okay so big question do the statins cause some harm namely are they going to harm your brain do they cause dementia so the study looked at that they saw no significant difference in dementia between the two groups and permanent physical disability also no difference between them so the statin didn't seem to help didn't seem to hurt either when it came to those outcomes okay what about muscle pains because that's pretty common on statins so on the placebo group about 29% of participants had some muscle or bone or joint complaint that's a pretty high number this is an elderly population it's pretty common to have some aches and pains and the number was 32% on the statin so maybe a little higher and then the majority of those issues are not serious the percentage that was serious was .2% in both groups looking at liver issues which is another thing that sometimes happens on statins 0.9% on the placebo group had liver problems and 3.3% on the statin so yeah a little higher there the most common issue pertaining to liver is the liver enzymes going up on a blood test serious liver or gallbladder issues were .1% and .2% and then blood sugar and diabetes related issues this is another very common question when it comes to statins 2.7% on placebo and 4% on statins so it is something to keep an eye on and out of those the percentage that was serious issues was less than .1% in both groups and finally nervous system complaints were the same in both groups 23.5% now I've actually dealt with some of this in my own family a very close family member started a statin not long ago and shortly after complained of some pain on her back that's not typical of statins but just in case we stopped the statin and the pain went away a couple days later and then we started the statin again at half dose and she had no complaints and her blood work looked great at that dose everything on target she actually responded really well so we just left it at that half dose so sometimes you can solve the issue that simply another strategy is taking the statin every other day also some people can't tolerate Lipitor but they do fine on Crestor so that's another thing to bear in mind and with all of these work with your doctor on this don't do this alone and also different medications that have a similar end result to statins we talked about ezetimibe and Repatha is another one great medication that's becoming more commonly used all of this of course is if you need the meds if you have great numbers just with diet and exercise perfect but if you already have a lot of plaque or you can't optimize your numbers just with diet then the meds can help now we said it got interesting when we looked at men versus women and what they found is that the benefit of statins that reduction in cardiovascular events like heart attacks was only significant in men in women there was no significant difference between the statin and the placebo group women have fewer heart attacks to begin with fewer heart issues in general when matched for age so that's probably part of the explanation also the authors warn that they didn't perform statistical adjustments for multiple comparisons and also they didn't statistically compare between men and women so we don't really know if they're officially statistically different so some caveats there it's an interesting observation to keep an eye on and this actually was similar for blood pressure and BMI so they saw that benefit of the statins with a systolic blood pressure that's the higher value in your reading over 128 but people who had it under 128 millimeters mercury there was no significant difference between statin and placebo and for BMI they saw the benefit for overweight or obese BMI over 25 but under 25 again no significant benefit interesting observations again the exact same statistical caveats that we said for the sexes apply here when we look at general statin data the large data sets not restricting to this age we don't really see this there's a large meta analysis looking at 26 randomized control trials and they found the benefit of statins reducing cardiovascular events like heart attacks in both men and women it was actually a little stronger than men it was like 30 something percent reduction in men and 27 percent in women but significant in both and also for all blood pressure and all BMI ranges they see a significant benefit so interesting observation here with this older population to keep in mind TBD to some extent this makes sense if your blood pressure is great and you're a healthy body weight your overall risk cardiovascular and risk of disease in general is lower so there's less to prevent all good things to bring up in your conversations with your doctor what if you want to shrink your plaque just by playing with your foods not using any medication is that possible we went over exactly how to do that in this previous video watch that next"
   },
   {
    "account": "Tardibabe / Chloé Savard",
@@ -1050,7 +1066,7 @@
      "staging": "KEY POSE: face filling the frame, swab at the cheek — the sample is her own tear; the experiment's subject and scientist are the same person.",
      "dialogue": "None.",
      "text": "“What do tears look like under the microscope?”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1066,7 +1082,7 @@
      "staging": "The instrument is staged like a reveal prop — purple light, dark room; the lab as theatre before any result appears.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1082,7 +1098,7 @@
      "staging": "KEY POSE: the fern rosette — a single crystal formation owns the whole frame. One idea per frame, at maximum magnification.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1098,7 +1114,7 @@
      "staging": "KEY POSE: the single fern frond against deep blue — the gallery's most graphic image; color, not structure, is the variation between beats.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1114,7 +1130,7 @@
      "staging": "KEY POSE: the full forest — density peaks as the gallery ends; the last field is the richest, a closing crescendo staged by selection.",
      "dialogue": "None.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1130,7 +1146,7 @@
      "staging": "Brand card full-frame — the only text after the hook is her own name.",
      "dialogue": "None.",
      "text": "“@tardibabe”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1143,7 +1159,9 @@
     "discontinuities": 7,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": ""
   },
   {
    "account": "Inside Your Body",
@@ -1165,9 +1183,9 @@
      "camera": "Tracking (CGI descent)",
      "action": "An anatomical figure drinks a raw egg from a glass; the yolk descends the esophagus.",
      "staging": "KEY POSE: figure mid-swallow, glass at lips; the yolk is the single bright mover against the translucent tract — one idea per frame.",
-     "dialogue": "Narration throughout (synthetic voice); the word-by-word captions carry it — see TEXT.",
+     "dialogue": "Most people think eating raw eggs gives you more protein. But what actually happens inside your body when you swallow one?",
      "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1181,9 +1199,9 @@
      "camera": "Push-in (CGI)",
      "action": "Stomach sequence: two yolks sit in rising stomach fluid as the narration sets up digestion.",
      "staging": "KEY POSE: the two intact yolks held center-frame in the stomach — the 'before' state the next shot destroys.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "The moment you drink it, the raw egg slides smoothly down your esophagus and drops straight into your stomach. But here's what most people don't realize. Your body treats it very",
      "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1197,9 +1215,9 @@
      "camera": "Push-in (CGI)",
      "action": "Breakdown: stomach acid and digestive enzymes dissolve the yolks into particles.",
      "staging": "KEY POSE: yolks losing their shape, edges fraying into particle clouds — the breakdown pose between intact food and absorbed molecules.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "differently than a cooked egg. Your stomach acid immediately attacks it, unfolding the egg's proteins and starting to break its structure apart. Then, digestive enzymes step in like tiny scissors, cutting those long proteins into smaller pieces called peptides.",
      "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1213,9 +1231,9 @@
      "camera": "Static (CGI)",
      "action": "The risk twist: green bacteria colonies appear on the intestinal wall.",
      "staging": "KEY POSE: green colonies against the pink gut wall — the only color break in the video, staged as an alarm. One shot, one new read: danger.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "But at the same time, there's a hidden risk. Bacteria like salmonella can survive and move into your",
      "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1229,9 +1247,9 @@
      "camera": "Push-in (CGI)",
      "action": "Absorption: amino-acid particles pass through the villi of the small intestine into the bloodstream.",
      "staging": "KEY POSE: villi filling the frame, particles streaming through them into a vessel — the mechanism shot, held long enough to read.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "intestines. As the mixture moves into your small intestine, those peptides are broken down even further into amino acids. Tiny finger-like structures called villi absorb these amino acids, pulling them into your bloodstream. From there, your",
      "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1245,9 +1263,9 @@
      "camera": "Pull-back (CGI)",
      "action": "Delivery and verdict: muscle tissue lit with an energy effect, then a full-body X-ray view delivers the efficiency verdict.",
      "staging": "KEY POSE: the whole body in X-ray — the descent's starting framing inverted; the verdict lands on the widest shot of the video.",
-     "dialogue": "Narration closes; see TEXT.",
+     "dialogue": "body delivers them to your muscles, helping repair and rebuild microscopic damage from daily movement or exercise. But here's the catch. With a raw egg, your body absorbs only about half the protein, meaning more effort, less",
      "text": "“BUT HERE'S THE CATCH” · “DELIVERS THEM TO YOUR MUSCLES…” · “FROM DAILY MOVEMENT OR EXERCISE” · “YOUR BODY ABSORBS ONLY…” · “MEANING MORE EFFORT LESS BENEFIT”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1260,7 +1278,9 @@
     "discontinuities": 5,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Most people think eating raw eggs gives you more protein. But what actually happens inside your body when you swallow one? The moment you drink it, the raw egg slides smoothly down your esophagus and drops straight into your stomach. But here's what most people don't realize. Your body treats it very differently than a cooked egg. Your stomach acid immediately attacks it, unfolding the egg's proteins and starting to break its structure apart. Then, digestive enzymes step in like tiny scissors, cutting those long proteins into smaller pieces called peptides. But at the same time, there's a hidden risk. Bacteria like salmonella can survive and move into your intestines. As the mixture moves into your small intestine, those peptides are broken down even further into amino acids. Tiny finger-like structures called villi absorb these amino acids, pulling them into your bloodstream. From there, your body delivers them to your muscles, helping repair and rebuild microscopic damage from daily movement or exercise. But here's the catch. With a raw egg, your body absorbs only about half the protein, meaning more effort, less"
   },
   {
    "account": "MassSpecEverything / Ben Katz",
@@ -1282,9 +1302,9 @@
      "camera": "Handheld",
      "action": "Hands-only lab work: gloved hands pipette a yellow sauce sample; tubes sit in an orange rack; a vial of H2O; samples are loaded into a centrifuge rotor.",
      "staging": "Hands and bench fill the frame; the orange rack is the color anchor. The header card rides the top of frame throughout — the series branding does the framing work a face would do elsewhere.",
-     "dialogue": "None.",
+     "dialogue": "what is in the meat, with some meat in it, add one mil of water, going to sonicate the mixture. The fatty layer going to",
      "text": "“Part 3 Finale — Small molecules 'Seasoning'” (header, throughout)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1298,9 +1318,9 @@
      "camera": "Handheld",
      "action": "Two microcentrifuge tubes are held to camera with orange layers separated; tubes are racked; the mass spectrometer (a Waters Xevo-class instrument) and its plumbing.",
      "staging": "Tubes presented to lens like evidence exhibits — the closest this format comes to a reveal beat. The instrument fills the frame as the authority shot.",
-     "dialogue": "None.",
+     "dialogue": "the top, let's spin this out. Spin this guy out, analyze the murky layer in the middle. Alright so there's the layer separated and it's into the end.",
      "text": "Header continues: “Part 3 Finale — Small molecules 'Seasoning'”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1314,9 +1334,9 @@
      "camera": "Static (screen recording)",
      "action": "Screen recordings: instrument software, method settings, a chromatogram peak rising, compound tables resolving.",
      "staging": "Full-frame screen; the rising chromatogram peak is the only motion and the shot's key pose — the graph is the protagonist.",
-     "dialogue": "None.",
+     "dialogue": "Small molecules on the big boy, the Xevo. Feets off, like this, quick preview how we're doing things, no exclusion list, ramp on the collision energy, but",
      "text": "Instrument software UI: method settings, chromatogram, compound tables (as displayed).",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1330,9 +1350,9 @@
      "camera": "Static",
      "action": "The reveal, as a text list over the data: the compounds found in the seasoning.",
      "staging": "The list is the end card and the payoff in one; putrescine — the one inherently shareable fact — arrives as the last line of the table.",
-     "dialogue": "None.",
+     "dialogue": "look at the gradient. The emz mine and looks like this and then you can probably feel identified. We have a carnicine, feel bromine, a carnitin, it's",
      "text": "“Carnosine 🥩, Theobromine 🍫, Carnitine 🥩, Cholesterol 🧈, Citric acid 🍋, Putrescine 🤢”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1345,7 +1365,9 @@
     "discontinuities": 8,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "what is in the meat, with some meat in it, add one mil of water, going to sonicate the mixture. The fatty layer going to the top, let's spin this out. Spin this guy out, analyze the murky layer in the middle. Alright so there's the layer separated and it's into the end. Small molecules on the big boy, the Xevo. Feets off, like this, quick preview how we're doing things, no exclusion list, ramp on the collision energy, but look at the gradient. The emz mine and looks like this and then you can probably feel identified. We have a carnicine, feel bromine, a carnitin, it's"
   },
   {
    "account": "FoodActions",
@@ -1367,9 +1389,9 @@
      "camera": "Static",
      "action": "Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling capsules, a mortar and pestle, then history — a sepia pyramid photograph (garlic in ancient Egypt).",
      "staging": "Objects centered on white and pastel fields, one per beat; channel logo pinned top-left, held throughout. Every image is a noun — the argument assembles from objects.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if",
      "text": "“Mechanical Strain” (vessel diagram)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1383,9 +1405,9 @@
      "camera": "Static (CGI)",
      "action": "A clean 3D garlic clove on a plate; a honeycomb structure; a knife slices the clove; a cell shatters into fragments around a sphere — crushing as molecular release, visualized.",
      "staging": "KEY POSE: the knife through the clove — the one physical action in the video, staged dead-center; everything after it is consequence.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "you swallow a whole clove of garlic, you won't get any of those benefits. A completely intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1399,9 +1421,9 @@
      "camera": "Static (CGI)",
      "action": "Molecule cards name the chemistry: 'Alliin (Amino Acid)' and 'Alliinase (Enzyme)' combine into the 'Allicin' card; a particle cluster resolves.",
      "staging": "The cards are staged like a chemistry equation — two labeled molecules in, one named compound out. The explainer's thesis in one composition.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as",
      "text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1415,9 +1437,9 @@
      "camera": "Static",
      "action": "A woman holds a clove at her lips; hands mince fresh garlic; inside the body, red blood cells carry particles through a vessel.",
      "staging": "KEY POSE: red cells streaming with particles — ingestion becomes circulation in two cuts; the human beats (lips, hands) are the last people in the video.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1431,9 +1453,9 @@
      "camera": "Static (CGI)",
      "action": "Gas labels appear — H₂S, NO — then a brick-pattern vessel-wall diagram: the mechanism drawn as masonry.",
      "staging": "KEY POSE: the brick wall of the vessel — the video's most abstract image; signaling gases reduced to two chemical labels and a pattern.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are forced to relax and widen. Within 15 minutes",
      "text": "“H₂S” · “NO”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1447,9 +1469,9 @@
      "camera": "Static (CGI)",
      "action": "Artery cross-sections with cells flowing through; a kidney illustration; vessel interiors; a molecule cluster — the system tour completes.",
      "staging": "Cross-sections all — the body presented as plumbing diagrams, pastel and unhurried; no gore anywhere in the tour.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "of eating that crushed clove, you have physically expanded your body's internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process. They bind to the",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1463,9 +1485,9 @@
      "camera": "Static (graphic)",
      "action": "The evidence card: a bar chart of the clinical trial — systolic blood pressure, baseline vs post-trial, a drop of 11.2 mmHg as drawn; then a garlic clove and a capsule converge by arrows on the same vessel cross-section.",
      "staging": "KEY POSE: clove and capsule, two arrows, one vessel — food and supplement staged as equivalents arriving at the same destination. The chart precedes it: evidence first, then the equivalence claim.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds actively intercept your organ's natural",
      "text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1479,9 +1501,9 @@
      "camera": "Static",
      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass — time and preparation as the conditions.",
      "staging": "KEY POSE: the hourglass alone on white — the video's thesis about consistency given a single object.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely,",
      "text": "“TEMP” · “Alliin (Precursor)”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1495,9 +1517,9 @@
      "camera": "Static (still)",
      "action": "Still lifes alternate the two forms — garlic measured out, peeled cloves, capsules in a tray and spilling from a bottle — and a vintage market photograph grounds the ingredient in ordinary food history.",
      "staging": "Food and supplement given identical still-life treatment — the equivalence argument restated in objects, without a word.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1511,9 +1533,9 @@
      "camera": "Static",
      "action": "Final beats: a board with garlic; a lifestyle triptych — trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
      "staging": "KEY POSE: the triptych — trainers, water, pills in a row; garlic takes its place inside an ordinary healthy routine, and the bulb on the leaf is the closing signature.",
-     "dialogue": "n/d — not established by the viewing evidence.",
+     "dialogue": "people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1526,7 +1548,9 @@
     "discontinuities": 15,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if you swallow a whole clove of garlic, you won't get any of those benefits. A completely intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are forced to relax and widen. Within 15 minutes of eating that crushed clove, you have physically expanded your body's internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process. They bind to the ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a"
   },
   {
    "account": "Inside Your Body Daily",
@@ -1548,9 +1572,9 @@
      "camera": "Slow zoom (on AI stills)",
      "action": "Glossy AI stills with slow zooms: garlic bulbs in dramatic firelight and smoke; a halved bulb glowing inside a blue vessel-like space.",
      "staging": "KEY POSE: the halved bulb glowing inside the vessel — ingredient as jewel. Atmosphere is the staging; nothing in frame carries information.",
-     "dialogue": "Narration throughout (not transcribed in the viewing evidence); no captions in any sampled frame.",
+     "dialogue": "You crushed garlic into dinner last night, so where is it right now? Not in your stomach anymore. Chewing breaks the cloves open and an enzyme wakes up a sulfur compound",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "DISS"
     },
     {
@@ -1564,9 +1588,9 @@
      "camera": "Slow zoom (on AI stills)",
      "action": "Fiery orange fluid with molecular structures; red blood cells drifting; a glowing molecule chain beside a single large cell.",
      "staging": "KEY POSE: the glowing molecule chain beside the cell — the closest the slideshow comes to a mechanism image, still decorative.",
-     "dialogue": "Narration continues (not transcribed).",
+     "dialogue": "called allicin. Your stomach acid takes the garlic apart, freeing those compounds into your gut. From the gut, they slip into your bloodstream, riding the blood like tiny messengers, heading straight for your blood vessels. Inside the vessel walls, research suggests those",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "DISS"
     },
     {
@@ -1580,9 +1604,9 @@
      "camera": "Slow zoom (on AI stills)",
      "action": "Artery-wall cross-sections: cells begin flowing and golden light builds inside the vessel until it is fully lit.",
      "staging": "KEY POSE: the fully lit vessel — the payoff image of the piece, staged as illumination rather than explanation.",
-     "dialogue": "Narration continues (not transcribed).",
+     "dialogue": "compounds help the vessels relax and widen a little, so blood flows more freely. That is real biology, not a miracle cure, just chemistry doing its quiet work.",
      "text": "None.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "DISS"
     },
     {
@@ -1598,7 +1622,7 @@
      "staging": "Brand card full-frame; the only text in the video is the channel's own name.",
      "dialogue": "None.",
      "text": "“Inside Your Body — Daily”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech in this shot. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1611,7 +1635,9 @@
     "discontinuities": 3,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "You crushed garlic into dinner last night, so where is it right now? Not in your stomach anymore. Chewing breaks the cloves open and an enzyme wakes up a sulfur compound called allicin. Your stomach acid takes the garlic apart, freeing those compounds into your gut. From the gut, they slip into your bloodstream, riding the blood like tiny messengers, heading straight for your blood vessels. Inside the vessel walls, research suggests those compounds help the vessels relax and widen a little, so blood flows more freely. That is real biology, not a miracle cure, just chemistry doing its quiet work."
   },
   {
    "account": "AnatomyBite",
@@ -1633,9 +1659,9 @@
      "camera": "Static (CGI)",
      "action": "A man's profile with anatomy exposed — lungs, heart, vessels visible under the skin.",
      "staging": "KEY POSE: the exposed-anatomy profile — the template's standard opening silhouette; the caption asks the question the descent will answer.",
-     "dialogue": "Narration throughout; the captions carry it — see TEXT.",
+     "dialogue": "None.",
      "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1649,9 +1675,9 @@
      "camera": "Tracking (CGI descent)",
      "action": "Torso view: a golden stream descends through the body.",
      "staging": "KEY POSE: the golden stream mid-torso — the active compound rendered as light, the template's signature device.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "None.",
      "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1665,9 +1691,9 @@
      "camera": "Push-in (CGI)",
      "action": "Stomach particles, then the intestine with bacteria.",
      "staging": "KEY POSE: the gut interior with bacteria — the descent reaches its destination organ.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "None.",
      "text": "“IT REACHES YOUR GUT”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1681,9 +1707,9 @@
      "camera": "Push-in (CGI)",
      "action": "Heart and vessel map, then a vessel interior with red cells.",
      "staging": "KEY POSE: red cells streaming through the vessel interior — distribution staged as circulation, system-wide in one move.",
-     "dialogue": "Narration continues; see TEXT.",
+     "dialogue": "None.",
      "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1697,9 +1723,9 @@
      "camera": "Static (CGI)",
      "action": "Glowing immune cells in close-up for the closing claim.",
      "staging": "KEY POSE: the glowing cells fill the frame — the widest claim ('whole body') delivered on the tightest shot, the template's closing inversion.",
-     "dialogue": "Narration closes; see TEXT.",
+     "dialogue": "None.",
      "text": "“ONE CLOVE, YOUR WHOLE BODY”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1712,7 +1738,9 @@
     "discontinuities": 7,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": ""
   },
   {
    "account": "Food Science Babe",
@@ -1734,9 +1762,9 @@
      "camera": "Static",
      "action": "Stitch format: another creator's video plays in an inset (pouring water over pre-shredded cheese to 'wash off' the coating) while Erin reacts in the main frame, captions carrying her response.",
      "staging": "Two levels: the scare video small, the reactor large — the layout ranks the credibility before she says a word.",
-     "dialogue": "Erin responds over the stitched clip: “…maybe we shouldn't shame people for their valid concerns about food additives”.",
+     "dialogue": "Shredded cheese here. Pre-shredded. This is filtered water. And let's pour some water over the pre-shredded cheese. Do you see that water? It was completely clear. Now, look at the water. This is what all the anti-caking agents... Oh no, search makes water cloudy! Ah, but did you know that there's also natamycin added to shredded cheese, which is an anti-fungal medication that isn't indicated for oral use and it can also be utilized as a pesticide in the agricultural industry that's directly added to your cheese? Ah, maybe we shouldn't shame people for their valid concerns about food additives. Ah, okay, so natamycin",
      "text": "Word-by-word captions throughout (incl. the stitched clip's own line about pouring filtered water over the cheese).",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1750,9 +1778,9 @@
      "camera": "Static",
      "action": "Full-frame to camera at home (green fleece): the pivot from mockery to dose — natamycin the medication vs natamycin in food.",
      "staging": "The stitch scaffolding drops away; one person, one room, direct address — the argument's turn is staged as a format change.",
-     "dialogue": "“can be used as a medication… because the dose in that medication is a lot larger than the dose in food”",
+     "dialogue": "is an anti-fungal, which is why it can be used as a medication, and it can also be used in food to prevent mold growth. So one, dose matters. Yes, the medication that is supposed to be used in your eyes is not indicated for oral consumption because the dose in that medication is a lot larger than the dose in food. Of course, the medication that is supposed to be used in your eyes is not supposed to be ingested. As you can see here, it's a proof for use on cheese on amounts not to exceed 20 parts per million. The dose prescribed for a fungal eye medication is about 40 milligrams per day. An acceptable daily intake was also established",
      "text": "Word-by-word captions throughout.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1766,9 +1794,9 @@
      "camera": "Static",
      "action": "The documents come on screen and stay: the CFR regulation text, then the WHO/JECFA safety evaluation (ninety-ninth meeting, November 2024). She reads the exposure estimates off the page, the evaluation's own tables behind her.",
      "staging": "The document is the backdrop and she is its reader — the receipts are staged behind the claim, not linked below it. Half the runtime is spent inside the paperwork.",
-     "dialogue": "She reads the estimates aloud: mean estimates up to 0.12, up to 0.18 mg/kg body weight per day for adults; the reaffirmed ADI of 0–0.3 mg/kg.",
+     "dialogue": "by the World Health Organization of 0 to 0.3 milligrams per kilogram of body weight. According to a World Health Organization report, if you were to assume that all of the cheese that somebody were to consume contained natamycin, which isn't the case, but if you were to assume that it did, somebody who consumes a lot of cheese would be exposed to about 0 .02 milligrams per kilogram of body weight per day, which amounts to about 1.4 milligrams per day for somebody weighing about 150 pounds. Again, the dose in the eye medication is about 40 milligrams per day, which is why you should not consume the eye medication. This is actually a very timely topic, considering Jack Fah's recent safety evaluation of certain food additives, which includes natamycin. This was published November 4th, 2024, so very recently. So in this report, they have estimates of dietary exposure to natamycin. In estimates range up to 0.12 milligrams per kilogram of body weight per day for children and 0.09 milligrams per kilogram of body weight per day for adults. Estimates of high dietary exposure, so assuming that all of those foods that could contain natamycin were at the highest levels, that would end up being 0.25 milligrams per kilogram of body weight per day for children and up to 0.18 milligrams per kilogram of body weight per day for adults. So even at that highest estimate, it's still below the 0.3 milligrams per kilogram of body weight per day, ADI established by the World Health Organization. I reaffirmed that ADI of 0.2.3 milligrams per kilogram of body weight per day. And concluded that dietary exposure to natamycin was of no toxicological concern. And the fact that it can be used as a pesticide in agriculture, again at much higher doses than we",
      "text": "CFR text: “approved for use on cheese” · JECFA document (as displayed): “3.3 Estimates of dietary exposure to natamycin” · “mean estimates range up to 0.12”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1782,9 +1810,9 @@
      "camera": "Static",
      "action": "Close: natamycin is an antifungal, also used as a pesticide/fungicide — and the conclusion is addressed to the fear itself.",
      "staging": "Same framing as the pivot — the video ends where its argument began, with the documents gone and the verdict delivered face to camera.",
-     "dialogue": "“that doesn't mean that it's unsafe to consume either… you don't need to be afraid of this ingredient in your food… scaring people about perfectly safe additives really isn't helpful and just adds to unnecessary fear surrounding food choices”",
+     "dialogue": "consume in foods, of course, yes, because pesticide is an umbrella term that includes things like fungicides. It is an antifungal, and so it can be used as a pesticide or fungicide. So really, this just comes down to dose. The dose in the eye medication is of course much higher than the dose that you would consume in foods. And also just because something can be used as a pesticide, that doesn't mean that it's unsafe to consume either. I mean, things like vinegar can be used to kill weeds that would be considered a pesticide, but obviously vinegar can be consumed safely as well. So yeah, no shaming here, just a science-based explanation about why you don't need to be afraid of this ingredient in your food. And of course, it is on the label, so if you do want to avoid it for some reason, it's on the label, and you don't need to buy shredded cheese with that ingredient in it. However, scaring people about perfectly safe additives like the starch in that video that was stitched, as well as this ingredient, a mold inhibitor, really isn't helpful and just adds to unnecessary",
      "text": "Word-by-word captions throughout.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1797,7 +1825,9 @@
     "discontinuities": 7,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Shredded cheese here. Pre-shredded. This is filtered water. And let's pour some water over the pre-shredded cheese. Do you see that water? It was completely clear. Now, look at the water. This is what all the anti-caking agents... Oh no, search makes water cloudy! Ah, but did you know that there's also natamycin added to shredded cheese, which is an anti-fungal medication that isn't indicated for oral use and it can also be utilized as a pesticide in the agricultural industry that's directly added to your cheese? Ah, maybe we shouldn't shame people for their valid concerns about food additives. Ah, okay, so natamycin is an anti-fungal, which is why it can be used as a medication, and it can also be used in food to prevent mold growth. So one, dose matters. Yes, the medication that is supposed to be used in your eyes is not indicated for oral consumption because the dose in that medication is a lot larger than the dose in food. Of course, the medication that is supposed to be used in your eyes is not supposed to be ingested. As you can see here, it's a proof for use on cheese on amounts not to exceed 20 parts per million. The dose prescribed for a fungal eye medication is about 40 milligrams per day. An acceptable daily intake was also established by the World Health Organization of 0 to 0.3 milligrams per kilogram of body weight. According to a World Health Organization report, if you were to assume that all of the cheese that somebody were to consume contained natamycin, which isn't the case, but if you were to assume that it did, somebody who consumes a lot of cheese would be exposed to about 0 .02 milligrams per kilogram of body weight per day, which amounts to about 1.4 milligrams per day for somebody weighing about 150 pounds. Again, the dose in the eye medication is about 40 milligrams per day, which is why you should not consume the eye medication. This is actually a very timely topic, considering Jack Fah's recent safety evaluation of certain food additives, which includes natamycin. This was published November 4th, 2024, so very recently. So in this report, they have estimates of dietary exposure to natamycin. In estimates range up to 0.12 milligrams per kilogram of body weight per day for children and 0.09 milligrams per kilogram of body weight per day for adults. Estimates of high dietary exposure, so assuming that all of those foods that could contain natamycin were at the highest levels, that would end up being 0.25 milligrams per kilogram of body weight per day for children and up to 0.18 milligrams per kilogram of body weight per day for adults. So even at that highest estimate, it's still below the 0.3 milligrams per kilogram of body weight per day, ADI established by the World Health Organization. I reaffirmed that ADI of 0.2.3 milligrams per kilogram of body weight per day. And concluded that dietary exposure to natamycin was of no toxicological concern. And the fact that it can be used as a pesticide in agriculture, again at much higher doses than we consume in foods, of course, yes, because pesticide is an umbrella term that includes things like fungicides. It is an antifungal, and so it can be used as a pesticide or fungicide. So really, this just comes down to dose. The dose in the eye medication is of course much higher than the dose that you would consume in foods. And also just because something can be used as a pesticide, that doesn't mean that it's unsafe to consume either. I mean, things like vinegar can be used to kill weeds that would be considered a pesticide, but obviously vinegar can be consumed safely as well. So yeah, no shaming here, just a science-based explanation about why you don't need to be afraid of this ingredient in your food. And of course, it is on the label, so if you do want to avoid it for some reason, it's on the label, and you don't need to buy shredded cheese with that ingredient in it. However, scaring people about perfectly safe additives like the starch in that video that was stitched, as well as this ingredient, a mold inhibitor, really isn't helpful and just adds to unnecessary"
   },
   {
    "account": "A Little Bit Yummy",
@@ -1819,9 +1849,9 @@
      "camera": "Static (video call)",
      "action": "Introductions, and the problem named: onion and garlic are in everything, and people feel their loss.",
      "staging": "Two frames side by side under the title card; the card never leaves — the video is filed under its own title for the full six minutes. One take, held: in this format the section break is a sentence, not a cut.",
-     "dialogue": "Conversation throughout, captioned; the host introduces her guest — see TEXT.",
+     "dialogue": "Going without onion and garlic is a huge pain point on the low FODMAP diet. These ingredients are in so many dishes and a lot of people feel like their food is just going to be bland and boring without them. But there are some really good news. There are some easy ways you can bring that flavour back into your dishes while you settle your symptoms on the low FODMAP diet. Today I'm talking to Chloe Valentine. She is a research dietitian from the Monash University dietitian team. She's here to talk to us about onion and garlic infused oil and how they can be included during the first phase. Hi Chloe. Hi Alana. Now Chloe, just before we get started let's talk about onion and garlic no-gos on the diet. What should we be avoiding in the",
      "text": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1835,9 +1865,9 @@
      "camera": "Static (video call)",
      "action": "The elimination phase: what to avoid — no fresh onion and garlic.",
      "staging": "Same split-screen held. The rule is delivered as plain speech between the two frames — nothing is visualized; the authority is the dietitian's presence.",
-     "dialogue": "Conversation continues, captioned.",
+     "dialogue": "first phase? Sure. I think everyone starting the FODMAP diet, I feel like the first thing they always know is that onion and garlic are those really concentrated source of FODMAPs. But some of them we often get asked about and I'm sure you do as well, is powdered or dried onion and garlic. Now these are actually really even more concentrated versions of onion and garlic because the water is removed and we've actually got a lot of FODMAPs in there. So no fresh onion and garlic, no dried or powdered onion and garlic either. Okay. So there's your baseline. We are removing those. So how do we get that flavour back in our diet? Why onion and garlic infused oils considered low FODMAP? So this is what we get into a bit of a science, I guess, the nitty gritty of the FODMAPs and the carbohydrates. So the",
      "text": "Caption: “So no fresh onion and garlic”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1851,9 +1881,9 @@
      "camera": "Static (video call)",
      "action": "Why infused oils are low FODMAP: the fructans are water-soluble — the water is removed, the FODMAPs go with it, and they don't leach into oil.",
      "staging": "Same framing. This is the video's one mechanism section, and it is carried entirely by the sentence — the explainer's chemistry happens in the captions.",
-     "dialogue": "The dietitian explains the mechanism, captioned — see TEXT.",
+     "dialogue": "FODMAPs that we find in onion and garlic, so this is usually fructans, they're what's called water soluble carbohydrates. So that means when it comes into water, they can actually leech out of the food itself and go into the water. However, when these water soluble carbohydrates come in contact with oil, they don't leech out. So what that means is with the garlic infused oils and onion infused oils is that if you put your garlic and onion in oil, the flavour from the garlic and onion can infuse into the oil, but the FODMAPs themselves aren't transferred into that oil. So you can either do that through just cooking the oil with garlic and onion, remove it, or there's the commercial infused oils as well. Absolutely. That's such a good way to get that base flavour back in. Now Chloe, do you want me to talk about how we use those in our",
      "text": "Caption: “…if you put your garlic and onion in oil the flavour from the…” (as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1867,9 +1897,9 @@
      "camera": "Static (video call)",
      "action": "How to make or buy infused oil; the bought products are 'a bit of an investment' that pays off.",
      "staging": "Same framing held; the practical turn — from mechanism to shopping — is marked only by the topic.",
-     "dialogue": "Conversation continues, captioned.",
+     "dialogue": "test kitchen over on a little bit yummy? Please. Your meals look so nice. Tell me what you do. Okay. So the first thing to understand about these infused oils, we tend to use the commercial ones in our kitchen. It's less messing round at the start of a recipe. And one bottle will last you like a good month or so when you buy it. So even though it feels like it's a bit of an embarrassment, these products do last in your kitchen. Now if you are using garlic infused oil or even onion infused oil and you're using it in say like spaghetti bolognese that you're making, we would start by going one tablespoon to four serves and we'd just swap out your regular olive oil with that. Now if you're doing like a, I don't know, a low form",
      "text": "Caption: “So even though it feels like it's a bit of an investment these products do…” (as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1883,9 +1913,9 @@
      "camera": "Static (video call)",
      "action": "Dosing: start with a few drops — about a quarter teaspoon — added at the end of cooking; the control is the point.",
      "staging": "Same framing. The video's most actionable numbers arrive as conversation, unadorned — service content trusts its audience to take notes.",
-     "dialogue": "Conversation continues, captioned.",
+     "dialogue": "of aioli, so you're trying to make something that's suitable, you don't want to add a tablespoon of that. It's going to be way too much. It's going to be super overpowering and it'll taste really weird. So if you're doing something like an infused mayonnaise or a salad dressing, we'd suggest you start with a few drops or like quarter of a teaspoon and then you build up the flavor from there. That way you've got a lot more control. And if you really love onion or garlic and those flavors, you can always add an extra drizzle of the garlic infused oils to your meals at the end of cooking and it will just boost the flavor right back up again. So that's how we use them. Yeah, super easy, very simple, definitely a staple here for us. Now Chloe, some people are going",
      "text": "Caption: “That way you've got a lot more control”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1899,9 +1929,9 @@
      "camera": "Static (video call)",
      "action": "Leek leaves chopped finely as an onion stand-in — the bulb itself avoided; a tiny amount carries the impression of onion.",
      "staging": "Same framing. The substitute is a technique, not a product — described, never shown; the audience is expected to cook it, not watch it.",
-     "dialogue": "“only a tinsey bit but it feels like there's onion in a meal”",
+     "dialogue": "to say, but I don't have access to the onion or garlic infused oils. What do I do now? And there are some other low format options. Could you talk to us about those? Sure. So looking at other things that are sort of in that onion and garlic family. So you've got things like chives, garlic chives, asin chives, even things like leeks. So we want to be evolving the bulb that looks a bit like an onion, but using the leaves, it can still have that sort of flavor. Same with spring onions using the green leaves. They're really handy. And a really interesting one that's sort of popping up a lot more in the format community is it's called asafoetida powder. So it's often quite often used in Indian cooking, but just a little note on that one is it's quite pungent. So you actually only need Yeah,",
      "text": "Caption: “…we want to be avoiding the bulb that looks you know a bit like an onion” (as displayed)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1915,9 +1945,9 @@
      "camera": "Static (video call)",
      "action": "Dried herbs and spices blooming in oil — flavour rebuilt from the pantry.",
      "staging": "Same framing; both speakers smiling through this section — the recap energy arrives a beat early, in the faces rather than the structure.",
-     "dialogue": "Conversation continues, captioned.",
+     "dialogue": "yeah. But it feels like there's onion and meal. So there's some options. What do you guys use for replacements? Yeah, so we love chives and fresh herbs and bringing in some other most dried herbs and spices have a low fob map serving size. So you can definitely use those just to bring lots of flavor into your meal. The asafoetida powder, you never know if I'm saying that correctly, but powder double bag it if it's going into your pantry because it will make everything smell. And it's really important that if you're using that, you add it to oil. The flavors need to bloom. So you would add a small pinch to oil. You'll you'll smell it change and then continue cooking other ingredients. Definitely don't throw that in at the end",
      "text": "Captions throughout (no single line documented for this section).",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CONT (section beat)"
     },
     {
@@ -1931,9 +1961,9 @@
      "camera": "Static (video call)",
      "action": "Recap: the ways to recapture flavour, gathered up; the interview closes warmly.",
      "staging": "The take ends as it ran: two frames, one title card, no outro graphics. The completeness is the production value.",
-     "dialogue": "Closing exchange, captioned — see TEXT.",
+     "dialogue": "of cooking because it's not it might not end well for you in terms of the flavor profile. So yeah, so we love we love leek leaves as well with leek leaves and make sure you top them finally just like an onion and then fry them off at the start of your meal and then continue adding the rest of your ingredients. So you're greatly on track with exactly how we like to use them. Awesome. Now that's a little segment on onion and garlic today. Chloe, thank you for sharing your knowledge with us. If you are looking for more tips on low FODMAP ways to recapture flavor, then please go and check out the Monash University FODMAP blog. That's MonashFODMAP.com or www.ElizabethYummy.com for more information. Thanks Chloe.",
      "text": "Caption: “Awesome” (closing beat)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -1946,7 +1976,9 @@
     "discontinuities": 0,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Going without onion and garlic is a huge pain point on the low FODMAP diet. These ingredients are in so many dishes and a lot of people feel like their food is just going to be bland and boring without them. But there are some really good news. There are some easy ways you can bring that flavour back into your dishes while you settle your symptoms on the low FODMAP diet. Today I'm talking to Chloe Valentine. She is a research dietitian from the Monash University dietitian team. She's here to talk to us about onion and garlic infused oil and how they can be included during the first phase. Hi Chloe. Hi Alana. Now Chloe, just before we get started let's talk about onion and garlic no-gos on the diet. What should we be avoiding in the first phase? Sure. I think everyone starting the FODMAP diet, I feel like the first thing they always know is that onion and garlic are those really concentrated source of FODMAPs. But some of them we often get asked about and I'm sure you do as well, is powdered or dried onion and garlic. Now these are actually really even more concentrated versions of onion and garlic because the water is removed and we've actually got a lot of FODMAPs in there. So no fresh onion and garlic, no dried or powdered onion and garlic either. Okay. So there's your baseline. We are removing those. So how do we get that flavour back in our diet? Why onion and garlic infused oils considered low FODMAP? So this is what we get into a bit of a science, I guess, the nitty gritty of the FODMAPs and the carbohydrates. So the FODMAPs that we find in onion and garlic, so this is usually fructans, they're what's called water soluble carbohydrates. So that means when it comes into water, they can actually leech out of the food itself and go into the water. However, when these water soluble carbohydrates come in contact with oil, they don't leech out. So what that means is with the garlic infused oils and onion infused oils is that if you put your garlic and onion in oil, the flavour from the garlic and onion can infuse into the oil, but the FODMAPs themselves aren't transferred into that oil. So you can either do that through just cooking the oil with garlic and onion, remove it, or there's the commercial infused oils as well. Absolutely. That's such a good way to get that base flavour back in. Now Chloe, do you want me to talk about how we use those in our test kitchen over on a little bit yummy? Please. Your meals look so nice. Tell me what you do. Okay. So the first thing to understand about these infused oils, we tend to use the commercial ones in our kitchen. It's less messing round at the start of a recipe. And one bottle will last you like a good month or so when you buy it. So even though it feels like it's a bit of an embarrassment, these products do last in your kitchen. Now if you are using garlic infused oil or even onion infused oil and you're using it in say like spaghetti bolognese that you're making, we would start by going one tablespoon to four serves and we'd just swap out your regular olive oil with that. Now if you're doing like a, I don't know, a low form of aioli, so you're trying to make something that's suitable, you don't want to add a tablespoon of that. It's going to be way too much. It's going to be super overpowering and it'll taste really weird. So if you're doing something like an infused mayonnaise or a salad dressing, we'd suggest you start with a few drops or like quarter of a teaspoon and then you build up the flavor from there. That way you've got a lot more control. And if you really love onion or garlic and those flavors, you can always add an extra drizzle of the garlic infused oils to your meals at the end of cooking and it will just boost the flavor right back up again. So that's how we use them. Yeah, super easy, very simple, definitely a staple here for us. Now Chloe, some people are going to say, but I don't have access to the onion or garlic infused oils. What do I do now? And there are some other low format options. Could you talk to us about those? Sure. So looking at other things that are sort of in that onion and garlic family. So you've got things like chives, garlic chives, asin chives, even things like leeks. So we want to be evolving the bulb that looks a bit like an onion, but using the leaves, it can still have that sort of flavor. Same with spring onions using the green leaves. They're really handy. And a really interesting one that's sort of popping up a lot more in the format community is it's called asafoetida powder. So it's often quite often used in Indian cooking, but just a little note on that one is it's quite pungent. So you actually only need Yeah, yeah. But it feels like there's onion and meal. So there's some options. What do you guys use for replacements? Yeah, so we love chives and fresh herbs and bringing in some other most dried herbs and spices have a low fob map serving size. So you can definitely use those just to bring lots of flavor into your meal. The asafoetida powder, you never know if I'm saying that correctly, but powder double bag it if it's going into your pantry because it will make everything smell. And it's really important that if you're using that, you add it to oil. The flavors need to bloom. So you would add a small pinch to oil. You'll you'll smell it change and then continue cooking other ingredients. Definitely don't throw that in at the end of cooking because it's not it might not end well for you in terms of the flavor profile. So yeah, so we love we love leek leaves as well with leek leaves and make sure you top them finally just like an onion and then fry them off at the start of your meal and then continue adding the rest of your ingredients. So you're greatly on track with exactly how we like to use them. Awesome. Now that's a little segment on onion and garlic today. Chloe, thank you for sharing your knowledge with us. If you are looking for more tips on low FODMAP ways to recapture flavor, then please go and check out the Monash University FODMAP blog. That's MonashFODMAP.com or www.ElizabethYummy.com for more information. Thanks Chloe."
   },
   {
    "account": "Smart Food Speaks AI",
@@ -1968,9 +2000,9 @@
      "camera": "Static (AI animation)",
      "action": "'Doc Broc', a broccoli character in a suit and glasses, stands in a red-lit control room; the screens behind him flash glucose alarms.",
      "staging": "KEY POSE: the hero small before a wall of alarm screens — the control room is the stakes, stated in one composition.",
-     "dialogue": "AI character voices; word-by-word captions carry the lines — see TEXT.",
+     "dialogue": "Knock knock it's Doc Brock a dark forces gathering the villains are rising",
      "text": "Screens: “CRITICAL GLUCOSE LEVELS” · “ON AIR” · captions: “KNOCK… IT'S… RISING”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -1984,9 +2016,9 @@
      "camera": "Static (AI animation)",
      "action": "The Sugar King — a crystal-armored figure on a throne, glowing pink skull emblem — delivers his threat.",
      "staging": "KEY POSE: the King enthroned center-frame, staff raised — the court arranged as a portrait of power.",
-     "dialogue": "The King's lines, captioned word-by-word — see TEXT.",
+     "dialogue": "inside the body The body belongs to sweetness Tonight we take control Tonight we",
      "text": "Captions: “TONIGHT… BELONGS… WE…” (threat, word-by-word)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2000,9 +2032,9 @@
      "camera": "Static (AI animation)",
      "action": "The villain court stands ready: crystal knights and a fries-headed enforcer.",
      "staging": "KEY POSE: the enforcers flanking the crystal knight — a lineup shot; the fries head is the only food-costume joke in the court.",
-     "dialogue": "The threat concludes, captioned — see TEXT.",
+     "dialogue": "strike. I'll overload their energy. I'll crush their defenses. I'll break their minds We attack",
      "text": "Captions: “…CRUSH”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2016,9 +2048,9 @@
      "camera": "Static (AI animation)",
      "action": "A hologram table renders a glowing human figure with its heart, the court assembled around it.",
      "staging": "KEY POSE: the hologram body above the table — the one 'body' image in the episode, and it is a war-room prop, not an explanation.",
-     "dialogue": "Dialogue continues, captioned word-by-word.",
+     "dialogue": "the heart first then the brain follows sugar",
      "text": "Word-by-word captions throughout.",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2032,9 +2064,9 @@
      "camera": "Push-in (AI animation)",
      "action": "The infiltration lands: the King's face fills a screen, then the frame itself, wreathed in lightning.",
      "staging": "KEY POSE: the King's face at full frame, lightning over the crown — the villain's scale peaks here; the hero is absent from his own climax.",
-     "dialogue": "Dialogue continues, captioned — see TEXT.",
+     "dialogue": "surge detected for Collapse",
      "text": "Screen: “ALERT: SUGAR KING INFILTRATION” · captions: “DETECTED… COLLAPSE… TOMORROW”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2048,9 +2080,9 @@
      "camera": "Static (AI animation)",
      "action": "Doc Broc's closing beat in the control room — the episode fragment ends on the hero, mid-crisis: a cliffhanger.",
      "staging": "KEY POSE: Doc Broc squared to camera, mic beside him — the reaction shot the serial form runs on; resolution is deferred to an episode the feed may never show this viewer.",
-     "dialogue": "Closing line, captioned — see TEXT.",
+     "dialogue": "the villains are ready And next episode the battle",
      "text": "Captions: “READY” · “EPISODE” (fragment)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -2063,7 +2095,9 @@
     "discontinuities": 5,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Knock knock it's Doc Brock a dark forces gathering the villains are rising inside the body The body belongs to sweetness Tonight we take control Tonight we strike. I'll overload their energy. I'll crush their defenses. I'll break their minds We attack the heart first then the brain follows sugar surge detected for Collapse the villains are ready And next episode the battle"
   },
   {
    "account": "Foodie Fun",
@@ -2085,9 +2119,9 @@
      "camera": "Static (AI animation)",
      "action": "Lemmy, a lemon character, on the counter by the microwave — the first hack beat plays out around the appliance.",
      "staging": "KEY POSE: the lemon inside the lit microwave — the hack staged as a predicament; the appliance is the set piece.",
-     "dialogue": "AI character voices; word-by-word captions carry the lines — see TEXT.",
+     "dialogue": "Stop struggling to squeeze cold stubborn citrus. Microwave me for just 10 seconds, then roll me firmly on the counter. The heat weakens my cell walls giving you way more juice",
      "text": "Captions: “STUBBORN… COUNTER” (fragments, word-by-word)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2101,9 +2135,9 @@
      "camera": "Static (AI animation)",
      "action": "A pineapple character stands in a pot of stew, flames rising, trading lines with a meat character.",
      "staging": "KEY POSE: the pineapple waist-deep in the stew pot, flames at its shoulders — the hack and the peril in one image.",
-     "dialogue": "The characters trade lines, captioned — see TEXT.",
+     "dialogue": "with half the effort. Stop throwing me in the trash. Toss me into your stew pot with those cheap chewy cuts. My natural enzymes break down stubborn fibers, turning tough meat into melt-in-your-mouth perfection. Stop waiting weeks for a good crunch.",
      "text": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2117,9 +2151,9 @@
      "camera": "Static (AI animation)",
      "action": "A cucumber-slice character steams inside a glass jar.",
      "staging": "KEY POSE: the cucumber's face behind glass and steam — the jar is both the hack's apparatus and the character's frame.",
-     "dialogue": "Dialogue continues, captioned — see TEXT.",
+     "dialogue": "Pour equal parts boiling water and white vinegar over me with a dash of salt. In just minutes, I magically become a crunchy tangy pickle ready for your",
      "text": "Captions: “EQUAL… IN” (fragments)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2133,9 +2167,9 @@
      "camera": "Static (AI animation)",
      "action": "Closing on a lemon-girl chef character — apron, glasses, spoon and whisk — with a FOLLOW button graphic.",
      "staging": "KEY POSE: the chef squared to camera, tools in hand — the channel's host persona presented as the sign-off; the FOLLOW button is part of the costume of the shot.",
-     "dialogue": "Closing line, captioned — see TEXT.",
+     "dialogue": "sandwiches. Want to cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your",
      "text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "Speech — see Dialogue. Music: n/d.",
      "transition": "END"
     }
    ],
@@ -2148,7 +2182,9 @@
     "discontinuities": 3,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": "Stop struggling to squeeze cold stubborn citrus. Microwave me for just 10 seconds, then roll me firmly on the counter. The heat weakens my cell walls giving you way more juice with half the effort. Stop throwing me in the trash. Toss me into your stew pot with those cheap chewy cuts. My natural enzymes break down stubborn fibers, turning tough meat into melt-in-your-mouth perfection. Stop waiting weeks for a good crunch. Pour equal parts boiling water and white vinegar over me with a dash of salt. In just minutes, I magically become a crunchy tangy pickle ready for your sandwiches. Want to cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your"
   },
   {
    "account": "Yuka (official)",
@@ -2172,7 +2208,7 @@
      "staging": "The aisle fills the frame — shelf stock as the cast list. Title and carrot mark top-left; the question is posed by the shelf itself.",
      "dialogue": "None.",
      "text": "“ADDITIVE ALERT! What's really in your energy bar?”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2188,7 +2224,7 @@
      "staging": "Product center-frame in the hand, the app's verdict overlay riding above it — the interface composited over the physical shelf; the hand never becomes a presenter.",
      "dialogue": "None.",
      "text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky additives”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2204,7 +2240,7 @@
      "staging": "Same composition three times — hand, product, verdict. The repetition is the format: a scanner does not vary its staging.",
      "dialogue": "None.",
      "text": "Nutri-Grain: “Mono- & diglycerides · Calcium phosphate · Carrageenan · Cellulose” · Made Good: “No risky additives” · David: “Sucralose · Acesulfame K”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2220,7 +2256,7 @@
      "staging": "Same composition again — flagged and cleared alternate like a rhythm section; the verdict color is the only drama.",
      "dialogue": "None.",
      "text": "RXBAR: “No risky additives” · Barebells: “Sucralose” · GoMacro: “No risky additives”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "CUT"
     },
     {
@@ -2236,7 +2272,7 @@
      "staging": "The last product gets the same framing as the first — the video ends mid-gesture, as if the shelf went on; the scan is the whole story.",
      "dialogue": "None.",
      "text": "ALOHA: “No risky additives”",
-     "sound": "n/d — not established by the viewing evidence.",
+     "sound": "No speech (transcription-verified). Music: n/d.",
      "transition": "END"
     }
    ],
@@ -2249,7 +2285,9 @@
     "discontinuities": 3,
     "threshold": 0.35,
     "date": "2026-12-06"
-   }
+   },
+   "language": "English",
+   "transcript": ""
   }
  ],
  "standard": "storyboard-standard-2026-12-06.md (v1.0)",
@@ -2262,7 +2300,9 @@
    "practice",
    "deepest (detection)",
    "paranoid (frame-level)",
-   "apparatus (references/format/tools/techniques/system/vocabulary)"
-  ]
+   "apparatus (references/format/tools/techniques/system/vocabulary)",
+   "transcription (dialogue layer)"
+  ],
+  "transcription": "Dialogue layer added 2026-12-06: every boarded video transcribed locally (faster-whisper, Whisper small, automatic language detection); per-shot Dialogue slugged from the timed segments; full transcript on each board. Proper-name and terminology spellings normalized against on-screen text and context — the full normalization list is filed in the archive report transcripts-2026-12-06.md."
  }
 }

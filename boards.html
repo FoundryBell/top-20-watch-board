@@ -27,6 +27,9 @@
   .vhead h2{margin:0;font-size:20px}
   .vhead .meta{color:var(--mut);font-size:13.5px;margin-top:2px}
   .vhead .form{margin-top:8px;max-width:85ch;color:#d8d8d8}
+  .vhead details.tx{margin-top:8px;max-width:85ch}
+  .vhead details.tx summary{cursor:pointer;color:#d8d8d8;font-size:14px}
+  .vhead details.tx p{color:#b5b5b5;font-size:13.5px;line-height:1.6;margin:6px 0 2px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
   .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
@@ -114,7 +117,7 @@
   <p class="note">Panels are frames from the actual video files: exact shot midpoints on shot-level boards (verified frame-for-frame, 2026-12-06), representative frames from within the section on beat boards. Breakdowns were logged by direct viewing of the files, 2026-12-06.</p>
 </section>
 <div id="boards"><p class="note">Loading boards…</p></div>
-<footer>Boards v2.0 · 2026-12-06 · Standard: storyboard-standard-v2-2026-12-06.md · Data: boards.json — new videos slot in as data, no restructuring.</footer>
+<footer>Boards v2.0 · 2026-12-06 · Standard: storyboard-standard-v2-2026-12-06.md · Dialogue transcribed 2026-12-06 (Whisper small, local) · Data: boards.json — new videos slot in as data, no restructuring.</footer>
 </main>
 <script>
 const F=[["action","Action"],["staging","Staging"],["cont","Continuity"],["dialogue","Dialogue"],["text","Text"],["sound","Sound"]];
@@ -126,7 +129,8 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
       <div class="meta">Board card ${String(v.board).padStart(2,'0')} · ${v.platform} · ${v.duration} · ${v.views} · ${v.shots.length} shots</div>
       <p class="form">${v.form}</p>
       <p class="form"><b>Technique.</b> ${v.technique}</p>
-      <p class="form"><b>Continuity.</b> ${v.continuity}</p></div>`;
+      <p class="form"><b>Continuity.</b> ${v.continuity}</p>
+      ${v.transcript ? `<details class="tx"><summary><b>Transcript (${v.language}).</b></summary><p>${v.transcript.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</p></details>` : `<p class="form"><b>Transcript.</b> No speech in this video — verified by transcription, 2026-12-06.</p>`}</div>`;
     const g=document.createElement('div'); g.className='grid';
     v.shots.forEach(s=>{
       const p=document.createElement('article'); p.className='panel';
