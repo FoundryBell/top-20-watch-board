@@ -138,6 +138,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
     });
     sec.appendChild(g); host.appendChild(sec);
   });
+  if(location.hash){ const t=document.getElementById(decodeURIComponent(location.hash.slice(1))); if(t) t.scrollIntoView(); }
 }).catch(e=>{document.getElementById('boards').innerHTML='<p class="err">Boards data failed to load.</p>';});
 </script>
 </body>
