@@ -13,16 +13,21 @@
   header.top a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink)}
   header.top span{color:var(--mut);font-size:13px}
   main{max-width:1180px;margin:0 auto;padding:8px 16px 64px}
-  section.std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0 8px}
-  section.std h2{margin:0 0 4px;font-size:17px}
-  section.std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
-  section.std p{margin:6px 0;color:#d8d8d8;max-width:75ch}
+  .std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0 8px}
+  .std h2{margin:0 0 4px;font-size:17px}
+  .std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+  .std p{margin:6px 0;color:#d8d8d8;max-width:75ch}
+  .std summary{cursor:pointer;font-size:16px;font-weight:600;padding:2px 0}
+  .std summary span{color:var(--mut);font-weight:400;font-size:13px}
+  nav#boardnav{position:sticky;top:42px;z-index:4;background:rgba(14,14,14,.96);display:flex;gap:6px;overflow-x:auto;padding:8px 2px;scrollbar-width:none}
+  nav#boardnav::-webkit-scrollbar{display:none}
+  nav#boardnav a{flex:0 0 auto;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 11px;font-size:12.5px}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:var(--mut);font-weight:600;white-space:nowrap}
   td code{font:12.5px ui-monospace,Menlo,monospace}
   .note{font-size:13px;color:var(--mut)}
-  section.vid{margin-top:34px;scroll-margin-top:64px}
+  section.vid{margin-top:34px;scroll-margin-top:106px}
   .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
   .vhead h2{margin:0;font-size:20px}
   .vhead .meta{color:var(--mut);font-size:13.5px;margin-top:2px}
@@ -45,7 +50,7 @@
 <body>
 <header class="top"><b>Boards</b><span>storyboard documentation</span><a href="index.html">Watch board</a></header>
 <main>
-<section class="std" id="standard">
+<details class="std" id="standard"><summary>The standard — v2.0 <span>framework · fields · vocabulary · sources</span></summary>
   <h2>The standard — v2.0</h2>
   <p>These boards document finished posts the way studios document planned ones. Four professional traditions are combined: the <b>storyboard</b> (one panel per shot, fields under each frame), <b>layout &amp; staging</b> practice from animation (blocking, key poses, levels), the <b>exposure sheet</b> (timing in frames, holds named as holds), and the <b>edit decision list</b> (numbered events, timecodes, transition codes). Version 2.0 rebuilds the analysis on the professional literature below: every board now carries a named <b>Technique</b> and a <b>Continuity</b> read, and the flagship boards log continuity shot by shot. The full standard — field-by-field rationale, the traditions compared, the practice-to-source mapping — is filed in the private archive as <i>reports/storyboard-standard-v2-2026-12-06.md</i>.</p>
   <h3>The professional framework</h3>
@@ -115,7 +120,8 @@
     <tr><th>X-sheet practice</th><td>Exposure/dope sheet conventions as documented in Toon Boom Harmony documentation (glossary: exposure sheet, slugging) and Richard Williams, <i>The Animator's Survival Kit</i>, Faber &amp; Faber, 2001 — frame counting, holds, track reading, bar sheets.</td></tr>
   </table>
   <p class="note">Panels are frames from the actual video files: exact shot midpoints on shot-level boards (verified frame-for-frame, 2026-12-06), representative frames from within the section on beat boards. Breakdowns were logged by direct viewing of the files, 2026-12-06.</p>
-</section>
+</details>
+<nav id="boardnav" aria-label="Jump to a board"></nav>
 <div id="boards"><p class="note">Loading boards…</p></div>
 <footer>Boards v2.0 · 2026-12-06 · Standard: storyboard-standard-v2-2026-12-06.md · Dialogue transcribed 2026-12-06 (Whisper small, local) · Data: boards.json — new videos slot in as data, no restructuring.</footer>
 </main>
@@ -123,6 +129,8 @@
 const F=[["action","Action"],["staging","Staging"],["cont","Continuity"],["dialogue","Dialogue"],["text","Text"],["sound","Sound"]];
 fetch('boards.json').then(r=>r.json()).then(d=>{
   const host=document.getElementById('boards'); host.innerHTML='';
+  const nav=document.getElementById('boardnav');
+  nav.innerHTML=d.videos.map(v=>`<a href="#${v.id}">${String(v.board).padStart(2,'0')} ${v.account.split(' /')[0].split(' — ')[0]}</a>`).join('');
   d.videos.forEach(v=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
