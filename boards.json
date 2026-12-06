@@ -119,7 +119,12 @@
    "views": "2.09B views",
    "fps": 30,
    "technique": "Jump-cut ellipsis: one setup per step, time removed inside the action — Murch's hierarchy in practice (rhythm and emotion kept, spatial continuity spent). No coverage exists; the master is the edit.",
-   "continuity": "Jump cuts break spatial continuity by design; centering and the lens eyeline hold the thread (Murch #4 over #6)."
+   "continuity": "Jump cuts break spatial continuity by design; centering and the lens eyeline hold the thread (Murch #4 over #6).",
+   "detection": {
+    "discontinuities": 16,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Zack D. Films",
@@ -220,7 +225,12 @@
    "views": "255.9M views",
    "fps": 30,
    "technique": "The oner: a single continuous CGI shot whose escalating push-in does the work of coverage. Match-on-action is total — the process never breaks, so no cut has to hide.",
-   "continuity": "One shot — continuity is internal: a single descending axis, magnification the only variable."
+   "continuity": "One shot — continuity is internal: a single descending axis, magnification the only variable.",
+   "detection": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Dr. Michael Gartner",
@@ -321,7 +331,12 @@
    "views": "85.1M views",
    "fps": 30,
    "technique": "Reaction format as layered coverage: a borrowed master (the animation), a picture-in-picture inset, and full-frame evidence inserts — the credential annotates coverage it did not shoot.",
-   "continuity": "A fixed three-level composite; the eye is never asked to re-search the frame."
+   "continuity": "A fixed three-level composite; the eye is never asked to re-search the frame.",
+   "detection": {
+    "discontinuities": 6,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Dr. Janine Bowring, ND",
@@ -456,7 +471,12 @@
    "views": "14.2M plays · 1.1M likes",
    "fps": 30,
    "technique": "Direct-address master with two insert classes — prop and graphic — plus a surrogate reaction face: classical coverage compressed into one studio set.",
-   "continuity": "One set, one axis: every return to the desk is a matched return."
+   "continuity": "One set, one axis: every return to the desk is a matched return.",
+   "detection": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "InsideBody Lab 1",
@@ -591,7 +611,12 @@
    "views": "7.9M plays · 111.6K likes",
    "fps": 30,
    "technique": "Template staging as series grammar: seven stations on one vertical axis, each a key pose; the final frame mirrors the first (Block's affinity applied to framing).",
-   "continuity": "Vertical descent axis across all seven stations; first and last frames mirror."
+   "continuity": "Vertical descent axis across all seven stations; first and last frames mirror.",
+   "detection": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "María & Vicente Pérez Colmenero",
@@ -709,7 +734,12 @@
    "views": "1.4M plays · 15.1K likes",
    "fps": 30,
    "technique": "The locked-off master: one setup, no coverage — a decision tree staged in the information layer while the camera holds a single MCU for 56 seconds.",
-   "continuity": "Absolute continuity — a single locked frame; only the overlays move."
+   "continuity": "Absolute continuity — a single locked frame; only the overlays move.",
+   "detection": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Inside Human Lab",
@@ -810,7 +840,12 @@
    "views": "194,300 plays · 2,840 likes",
    "fps": 30,
    "technique": "Compilation cutting (Mascelli's second kind): stock and animation assembled under narration — continuity is graphic and verbal, not spatial.",
-   "continuity": "Graphic continuity only: flow direction and framing affinity link shots that share no space."
+   "continuity": "Graphic continuity only: flow direction and framing affinity link shots that share no space.",
+   "detection": {
+    "discontinuities": 4,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Gil Carvalho / Nutrition Made Simple!",
@@ -986,7 +1021,12 @@
    "views": "1,537,558 views",
    "fps": 30,
    "technique": "Talking-head master with evidence cutaways — the paper and the 100-person pictogram enter as full-frame documents; the cutaway (material outside the master) is kept distinct from the insert (detail inside it).",
-   "continuity": "Single-speaker axis throughout; every cut returns to the same desk framing — the documents interrupt, they never relocate."
+   "continuity": "Single-speaker axis throughout; every cut returns to the same desk framing — the documents interrupt, they never relocate.",
+   "detection": {
+    "discontinuities": 111,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Tardibabe / Chloé Savard",
@@ -1098,7 +1138,12 @@
    "views": "240K likes · views n/d",
    "fps": 30,
    "technique": "The extreme close-up as the whole film (Mascelli's fourth C): microscopy holds one scale for 56 seconds; structure comes from the specimen changing, not the camera.",
-   "continuity": "No axis to cross — one field of view; continuity is the specimen's own transformation under polarized light."
+   "continuity": "No axis to cross — one field of view; continuity is the specimen's own transformation under polarized light.",
+   "detection": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Inside Your Body",
@@ -1210,7 +1255,12 @@
    "views": "1,184,321 views",
    "fps": 30,
    "technique": "Template anatomy tour assembled from separately generated segments: the descent is an editing effect — matched staging and morph joins make cut-joined clips read as one continuous tour — plus the two upgrades the template usually lacks, a mid-video risk subplot and an explicit verdict (Murch's second criterion).",
-   "continuity": "Continuity is simulated, not shot. Objective cut detection finds joins at 0:08, 0:21, 0:36, 0:52 and 1:00; the 0:44 join is a morph below the detection threshold, and SH 05 contains the 0:52 join inside it. Affinity of framing and the unbroken caption stream carry the eye across the joins (Block; Murch #4 spent to protect #1–#2)."
+   "continuity": "Continuity is simulated, not shot. Objective cut detection finds joins at 0:08, 0:21, 0:36, 0:52 and 1:00; the 0:44 join is a morph below the detection threshold, and SH 05 contains the 0:52 join inside it. Affinity of framing and the unbroken caption stream carry the eye across the joins (Block; Murch #4 spent to protect #1–#2).",
+   "detection": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "MassSpecEverything / Ben Katz",
@@ -1290,7 +1340,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Process coverage in the lab grammar: master of the instrument, inserts of the readout. This board documents a three-part serial's finale — a repost (@MyMassSpecWorld), not the creator's original upload.",
-   "continuity": "Bench geography held across the finale; machine inserts return to the same master framing."
+   "continuity": "Bench geography held across the finale; machine inserts return to the same master framing.",
+   "detection": {
+    "discontinuities": 8,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "FoodActions",
@@ -1466,7 +1521,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Restrained deep-space staging with a single evidence insert — the trial chart — used the way classical coverage uses a cutaway: once, for proof.",
-   "continuity": "Deep space stays consistent; the garlic's path keeps the template's vertical axis without the swarm's effects layer."
+   "continuity": "Deep space stays consistent; the garlic's path keeps the template's vertical axis without the swarm's effects layer.",
+   "detection": {
+    "discontinuities": 15,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Inside Your Body Daily",
@@ -1546,7 +1606,12 @@
    "views": "n/d",
    "fps": 24,
    "technique": "Swarm template, second channel: staging grammar identical to the parent format — affinity as a production system.",
-   "continuity": "Vertical descent axis, centered organs — the daily cadence depends on the geography never changing."
+   "continuity": "Vertical descent axis, centered organs — the daily cadence depends on the geography never changing.",
+   "detection": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "AnatomyBite",
@@ -1642,7 +1707,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Close-up rationing inverted (Mascelli's fourth C): the ECU mechanism hook comes first, the organ tour after. A caption-beat board — the panels mark caption beats while the footage underneath is clip-joined AI segments.",
-   "continuity": "No continuous camera exists here: 7 discontinuities detected in 33 s, several inside the logged beats. The caption stream and the fixed vertical axis manufacture the continuity — graphic continuity and affinity doing the work an uncut shot does elsewhere."
+   "continuity": "No continuous camera exists here: 7 discontinuities detected in 33 s, several inside the logged beats. The caption stream and the fixed vertical axis manufacture the continuity — graphic continuity and affinity doing the work an uncut shot does elsewhere.",
+   "detection": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Food Science Babe",
@@ -1722,7 +1792,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Duet coverage as a sustained split-screen two-shot; document inserts (the CFR text, the WHO/JECFA evaluation) carry the evidence beats.",
-   "continuity": "Two faces, two fixed frame positions, held for the full post — the split screen is the axis; documents interrupt at full frame and return."
+   "continuity": "Two faces, two fixed frame positions, held for the full post — the split screen is the axis; documents interrupt at full frame and return.",
+   "detection": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "A Little Bit Yummy",
@@ -1866,7 +1941,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Interview coverage in a split frame — the two-shot and the reverse composited into one image; substitution graphics play as inserts.",
-   "continuity": "Both speakers hold their frame halves throughout; eyelines meet across the composite's center line."
+   "continuity": "Both speakers hold their frame halves throughout; eyelines meet across the composite's center line.",
+   "detection": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Smart Food Speaks AI",
@@ -1978,7 +2058,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Character staging (Thomas & Johnston): anthropomorphic figures posed so the argument reads in silhouette — staging, not narration, carries the claim.",
-   "continuity": "Two-character geography fixed like a stage set; entrances and exits keep screen direction across beats."
+   "continuity": "Two-character geography fixed like a stage set; entrances and exits keep screen direction across beats.",
+   "detection": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Foodie Fun",
@@ -2058,7 +2143,12 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Overhead master — the plan view — for hands-only process coverage: the countertop is the stage, the hands the only cast.",
-   "continuity": "The top-down axis never changes; each hack re-enters the same frame geography, so the cuts read as one continuous counter."
+   "continuity": "The top-down axis never changes; each hack re-enters the same frame geography, so the cuts read as one continuous counter.",
+   "detection": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   },
   {
    "account": "Yuka (official)",
@@ -2154,8 +2244,25 @@
    "views": "n/d",
    "fps": 30,
    "technique": "Scanner coverage: product close-up and app-UI insert in strict alternation — verdict first, evidence second, five times.",
-   "continuity": "The alternation itself is the continuity system: product, verdict UI, product — position and order never vary."
+   "continuity": "The alternation itself is the continuity system: product, verdict UI, product — position and order never vary.",
+   "detection": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   }
   }
  ],
- "standard": "storyboard-standard-2026-12-06.md (v1.0)"
+ "standard": "storyboard-standard-2026-12-06.md (v1.0)",
+ "meta": {
+  "standard": "Storyboard standard v2.0 (archive: reports/storyboard-standard-v2-2026-12-06.md)",
+  "workbook": "Practice Workbook (archive: reports/practice-workbook-2026-12-06.md)",
+  "verification": "Transitions detection-verified 2026-12-06 (ffmpeg scene score > 0.35); counts are raw discontinuities — dissolves can double-count, similar-framing cuts can under-count; flagged boundaries were adjudicated visually. Panels frame-verified 2026-12-06.",
+  "audits": [
+   "clerical",
+   "practice",
+   "deepest (detection)",
+   "paranoid (frame-level)",
+   "apparatus (references/format/tools/techniques/system/vocabulary)"
+  ]
+ }
 }
