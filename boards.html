@@ -133,7 +133,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
       let h=`<img loading="lazy" src="panels/${v.id}/shot-${String(s.n).padStart(2,'0')}.jpg" alt="${v.account} shot ${s.n}">
       <div class="pbody"><div class="prow"><span><b>SC 1 · SH ${String(s.n).padStart(2,'0')}</b></span><span>TC ${s.tc_in}–${s.tc_out}</span><span>${s.dur} · ${s.frames}</span><span>${s.transition.toUpperCase()}</span></div>
       <div class="f"><span class="k">Size · Angle · Camera</span>${s.size} · ${s.angle} · ${s.camera}</div>`;
-      F.forEach(([k,label])=>{ h+=`<div class="f"><span class="k">${label}</span>${s[k]}</div>`; });
+      F.forEach(([k,label])=>{ if(s[k]!==undefined){ h+=`<div class="f"><span class="k">${label}</span>${s[k]}</div>`; } });
       p.innerHTML=h+'</div>'; g.appendChild(p);
     });
     sec.appendChild(g); host.appendChild(sec);
