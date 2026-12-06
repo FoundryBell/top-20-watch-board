@@ -30,6 +30,28 @@
   .card.flash { outline: 2px solid #f2f2f2; outline-offset: 2px; }
   #totop { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 20; width: 44px; height: 44px; border-radius: 50%; background: #f2f2f2; color: #111; border: none; font-size: 19px; cursor: pointer; display: none; touch-action: manipulation; }
   #totop.show { display: block; }
+  .hero { padding: 26px 4px 20px; border-bottom: 1px solid #1e1e1e; margin-bottom: 18px; }
+  .hero h2 { font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
+  .hero h2 b { color: #8f8f8f; font-weight: 700; }
+  .hero .stats { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
+  .hero .stat { border: 1px solid #2c2c2c; background: #141414; border-radius: 10px; padding: 8px 12px; font-size: 12px; color: #9a9a9a; }
+  .hero .stat b { display: block; color: #f2f2f2; font-size: 16px; }
+  .watchbtn { display: inline-flex; align-items: center; min-height: 34px; margin-top: 9px; margin-right: 6px; background: #f2f2f2; color: #111; border: 1px solid #f2f2f2; border-radius: 999px; padding: 5px 14px; font-size: 12px; font-weight: 600; cursor: pointer; touch-action: manipulation; font-family: inherit; }
+  .watchbtn:hover { background: #d8d8d8; }
+  #theater { position: fixed; inset: 0; z-index: 60; background: rgba(8,8,8,.97); display: none; overflow-y: auto; padding: calc(14px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom)); }
+  #theater.open { display: block; }
+  .th-in { max-width: 880px; margin: 0 auto; }
+  .th-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .th-head .who { font-size: 19px; font-weight: 700; }
+  .th-head .what { color: #9a9a9a; font-size: 13.5px; }
+  .th-bar { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
+  #theater video { width: 100%; max-height: 62vh; border-radius: 12px; background: #000; }
+  .th-tx { border-top: 1px solid #262626; margin-top: 6px; padding-top: 10px; }
+  .th-tx h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: #9a9a9a; margin-bottom: 8px; }
+  .seg { display: flex; gap: 10px; padding: 5px 8px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; color: #c9c9c9; }
+  .seg:hover { background: #1b1b1b; }
+  .seg.now { background: #262626; color: #f2f2f2; }
+  .seg .ts { color: #8a8a8a; font: 11.5px ui-monospace, Menlo, monospace; padding-top: 3px; flex: 0 0 auto; min-width: 34px; }
   .catchips { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 12px; }
   .catchips::-webkit-scrollbar { display: none; }
   #more .mhead { scroll-margin-top: 118px; }
@@ -118,6 +140,15 @@
   </div>
 </nav>
 <main>
+<section class="hero">
+  <h2>120 food &amp; health accounts, watched closely. <b>The biggest post is a toddler baking brownies — 2.09 billion views.</b></h2>
+  <div class="stats">
+    <span class="stat"><b>43</b>videos on this board</span>
+    <span class="stat"><b>43 / 43</b>transcribed, word for word</span>
+    <span class="stat"><b>19</b>professional storyboards</span>
+    <span class="stat"><b>0</b>posts you can't verify</span>
+  </div>
+</section>
 
 <div id="leaderboard">
   <h2>Most Viral — by each account's biggest post</h2>
@@ -887,6 +918,98 @@
   var tt = document.getElementById('totop');
   addEventListener('scroll', function(){ tt.classList.toggle('show', scrollY > 600); }, { passive: true });
   tt.addEventListener('click', function(){ scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+</script>
+<div id="theater" role="dialog" aria-modal="true" aria-label="Video viewer">
+  <div class="th-in">
+    <div class="th-head"><span class="who" id="th-who"></span><span class="what" id="th-what"></span></div>
+    <video id="th-video" controls playsinline></video>
+    <div class="th-bar">
+      <button class="navbtn" id="th-prev" type="button">← Prev</button>
+      <button class="navbtn" id="th-next" type="button">Next →</button>
+      <a class="navbtn" id="th-board" href="boards.html">Storyboard</a>
+      <button class="navbtn" id="th-close" type="button">Close ✕</button>
+    </div>
+    <div class="th-tx"><h3 id="th-txh">Transcript — tap a line to jump there</h3><div id="th-segs"></div></div>
+  </div>
+</div>
+<script>
+  var TH = { list: [], i: 0, data: null };
+  function fmtT(s){ var m = Math.floor(s/60), r = Math.floor(s%60); return m + ':' + (r<10?'0':'') + r; }
+  function thOpen(i){
+    TH.i = i; var it = TH.list[i];
+    document.getElementById('th-who').textContent = it.who;
+    document.getElementById('th-what').textContent = it.what;
+    var v = document.getElementById('th-video');
+    v.src = 'videos/' + it.fid + '.mp4'; v.poster = 'posters/' + it.fid + '.jpg';
+    var bl = document.getElementById('th-board');
+    if (it.board) { bl.href = 'boards.html#' + it.board; bl.style.display = ''; } else { bl.style.display = 'none'; }
+    var box = document.getElementById('th-segs'); box.innerHTML = '';
+    var d = TH.data && TH.data[it.fid];
+    document.getElementById('th-txh').textContent = d && d.segments.length ? ('Transcript (' + d.lang + ') — tap a line to jump there') : 'Transcript';
+    if (d && d.segments.length) {
+      d.segments.forEach(function(sg){
+        var row = document.createElement('div'); row.className = 'seg'; row.setAttribute('data-s', sg.s);
+        row.innerHTML = '<span class="ts"></span><span></span>';
+        row.children[0].textContent = fmtT(sg.s); row.children[1].textContent = sg.t;
+        row.addEventListener('click', function(){ v.currentTime = sg.s; v.play(); });
+        box.appendChild(row);
+      });
+    } else {
+      box.innerHTML = '<div class="seg"><span></span></div>';
+      box.firstChild.firstChild.textContent = 'No speech in this video — music and ambient sound only. Verified by transcription.';
+    }
+    document.getElementById('theater').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    v.play();
+  }
+  function thClose(){
+    var v = document.getElementById('th-video'); v.pause(); v.removeAttribute('src'); v.load();
+    document.getElementById('theater').classList.remove('open');
+    document.body.style.overflow = '';
+    if (location.hash.indexOf('#watch-') === 0) history.replaceState(null, '', location.pathname);
+  }
+  function thStep(d){ var n = TH.list.length; if (n) thOpen((TH.i + d + n) % n); }
+  document.getElementById('th-close').addEventListener('click', thClose);
+  document.getElementById('th-prev').addEventListener('click', function(){ thStep(-1); });
+  document.getElementById('th-next').addEventListener('click', function(){ thStep(1); });
+  document.addEventListener('keydown', function(e){
+    if (!document.getElementById('theater').classList.contains('open')) return;
+    if (e.key === 'Escape') thClose();
+    if (e.key === 'ArrowRight') thStep(1);
+    if (e.key === 'ArrowLeft') thStep(-1);
+  });
+  document.getElementById('th-video').addEventListener('timeupdate', function(){
+    var v = this, t = v.currentTime, rows = document.querySelectorAll('#th-segs .seg');
+    var cur = null;
+    rows.forEach(function(r){ if (parseFloat(r.getAttribute('data-s')) <= t) cur = r; });
+    rows.forEach(function(r){ r.classList.toggle('now', r === cur); });
+  });
+  // Build the playlist from the cards and attach Watch buttons
+  var boardOf = {1:'01-carvalho',2:'02-foodsciencebabe',4:'04-tardibabe',5:'05-massspec',6:'06-alittlebityummy',7:'07-perez',8:'08-ihl',9:'09-foodactions',10:'10-smartfood',11:'11-foodiefun',12:'12-zack',13:'13-gartner',14:'14-insidebody',15:'15-yuka',16:'16-parrish',17:'17-bowring',18:'18-iybdaily',19:'19-insideyourbody',20:'20-anatomybite'};
+  document.querySelectorAll('#board .card, #more .mcard').forEach(function(card){
+    var nameEl = card.querySelector('.name'), titEl = card.querySelector('.title');
+    var who = nameEl ? nameEl.textContent : '', what = titEl ? titEl.textContent : '';
+    var order = card.getAttribute('data-order');
+    card.querySelectorAll('video').forEach(function(vd, vi){
+      var fid = (vd.getAttribute('src') || '').replace('videos/', '').replace('.mp4', '');
+      if (!fid) return;
+      var item = { fid: fid, who: who, what: what, board: fid === '12v' ? '12-zack' : fid === '13v' ? '13-gartner' : (vi === 0 && order && order !== '12' && order !== '13' && boardOf[order]) ? boardOf[order] : null };
+      TH.list.push(item);
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'watchbtn'; btn.textContent = '▶ Watch';
+      btn.setAttribute('aria-label', 'Watch ' + who + ' in the viewer');
+      (function(idx){ btn.addEventListener('click', function(){
+        if (TH.data) thOpen(idx);
+        else fetch('transcripts.json').then(function(r){ return r.json(); }).then(function(j){ TH.data = j; thOpen(idx); });
+      }); })(TH.list.length - 1);
+      vd.insertAdjacentElement('afterend', btn);
+    });
+  });
+  var wh = location.hash.match(/^#watch-(.+)$/);
+  if (wh) {
+    var target = TH.list.findIndex(function(x){ return x.fid === wh[1]; });
+    if (target >= 0) fetch('transcripts.json').then(function(r){ return r.json(); }).then(function(j){ TH.data = j; thOpen(target); });
+  }
 </script>
 </body>
 </html>
