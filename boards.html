@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boards — Storyboard Documentation · Top 20 Watch Board</title>
+<style>
+  :root{--ink:#111;--mut:#6b6b6b;--line:#e3e3e0;--bg:#fafaf8;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:16px;align-items:baseline;z-index:5}
+  header.top b{font-size:16px;letter-spacing:.02em}
+  header.top a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink)}
+  header.top span{color:var(--mut);font-size:13px}
+  main{max-width:1180px;margin:0 auto;padding:8px 16px 64px}
+  section.std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0 8px}
+  section.std h2{margin:0 0 4px;font-size:17px}
+  section.std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+  section.std p{margin:6px 0;color:#222;max-width:75ch}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
+  th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+  th{color:var(--mut);font-weight:600;white-space:nowrap}
+  td code{font:12.5px ui-monospace,Menlo,monospace}
+  .note{font-size:13px;color:var(--mut)}
+  section.vid{margin-top:34px}
+  .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
+  .vhead h2{margin:0;font-size:20px}
+  .vhead .meta{color:var(--mut);font-size:13.5px;margin-top:2px}
+  .vhead .form{margin-top:8px;max-width:85ch;color:#222}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+  .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+  .pbody{padding:8px 10px 10px;font-size:12.8px}
+  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12px ui-monospace,Menlo,monospace;color:#333}
+  .prow b{color:var(--ink)}
+  .f{margin:5px 0}
+  .f .k{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin-bottom:1px}
+  .err{color:#a00;padding:20px 0}
+  footer{color:var(--mut);font-size:12.5px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<header class="top"><b>Boards</b><span>storyboard documentation</span><a href="index.html">Watch board</a></header>
+<main>
+<section class="std" id="standard">
+  <h2>The standard</h2>
+  <p>These boards document finished posts the way studios document planned ones. They combine four professional traditions: the <b>storyboard</b> (one panel per shot, fields under each frame), <b>layout &amp; staging</b> practice from animation (blocking, key poses, levels), the <b>exposure sheet</b> (timing in frames, holds named as holds), and the <b>edit decision list</b> (numbered events, timecodes, transition codes). The full standard — field-by-field rationale, the traditions compared, sources — is filed in the private archive as <i>reports/storyboard-standard-2026-12-06.md</i> (v1.0).</p>
+  <h3>Fields, per panel</h3>
+  <table>
+    <tr><th>SH</th><td>Shot number in story order (SC is always 1 — one sequence per post). Added shots take a letter suffix, never a renumber.</td></tr>
+    <tr><th>TC</th><td>In–out on the finished post's timeline (EDL record timecode). Approximate to the 2–3 s viewing grid the shots were logged on.</td></tr>
+    <tr><th>DUR</th><td>Seconds, plus frames at the 30 fps delivery rate. Frame counts are marked ~.</td></tr>
+    <tr><th>SIZE</th><td>Shot size on the standard scale: EWS · WS · FS · MLS · MS · MCU · CU · BCU · ECU — defined by where the frame cuts the subject.</td></tr>
+    <tr><th>ANGLE</th><td>Eye level, high, low, overhead, POV, inset/PiP, split-screen — stated where it isn't plain eye level, or where the composite is the point.</td></tr>
+    <tr><th>CAMERA</th><td>Static / locked-off (a hold), push-in, pull-back, pan, tilt, tracking, handheld, composite. In CGI, the virtual camera.</td></tr>
+    <tr><th>ACTION</th><td>What happens, present tense, only what can be seen.</td></tr>
+    <tr><th>STAGING</th><td>Blocking: placement and movement in frame, eyelines, layers — and, in animation, the beat's key pose. Staging = presenting one idea so it is unmistakably clear (Thomas &amp; Johnston).</td></tr>
+    <tr><th>DIALOGUE</th><td>The exact spoken line or narration; “None” where there is none.</td></tr>
+    <tr><th>TEXT</th><td>Words on screen, quoted exactly — kept separate from dialogue, as commercial boards keep them: in short-form posts the text is often the real script.</td></tr>
+    <tr><th>SOUND</th><td>Music, effects, ambience — or n/d where the evidence doesn't establish it.</td></tr>
+    <tr><th>TRANS</th><td>Join to the next shot: CUT · CONT (continuous — a beat inside one uncut shot) · DISS · END.</td></tr>
+  </table>
+  <h3>Vertical adaptation</h3>
+  <p>The shot-size scale is defined on the subject, so it survives the 9:16 frame — but the resting size changes: short-form work rests at MCU, uses CU for beats and ECU for hooks and mechanisms, and cuts wide only to deliver information the close sizes can't. Lens is deliberately omitted: phone and CGI posts carry no honest lens metadata, and an equivalent-millimetre guess would be decoration. A field the footage doesn't support reads <b>n/d</b> — never filled decoratively. Shot durations in each board sum to the post's stated runtime.</p>
+  <p class="note">Panels are representative frames extracted from the actual video files at each shot's midpoint. Breakdowns were logged by direct viewing of the files, 2026-12-06.</p>
+</section>
+<div id="boards"><p class="note">Loading boards…</p></div>
+<footer>Boards v1.0 · 2026-12-06 · Standard: storyboard-standard-2026-12-06.md · Data: boards.json — new videos slot in as data, no restructuring.</footer>
+</main>
+<script>
+const F=[["action","Action"],["staging","Staging"],["dialogue","Dialogue"],["text","Text"],["sound","Sound"]];
+fetch('boards.json').then(r=>r.json()).then(d=>{
+  const host=document.getElementById('boards'); host.innerHTML='';
+  d.videos.forEach(v=>{
+    const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
+    sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
+      <div class="meta">Board card ${String(v.board).padStart(2,'0')} · ${v.platform} · ${v.duration} · ${v.views} · ${v.shots.length} shots</div>
+      <p class="form">${v.form}</p></div>`;
+    const g=document.createElement('div'); g.className='grid';
+    v.shots.forEach(s=>{
+      const p=document.createElement('article'); p.className='panel';
+      let h=`<img loading="lazy" src="panels/${v.id}/shot-${String(s.n).padStart(2,'0')}.jpg" alt="${v.account} shot ${s.n}">
+      <div class="pbody"><div class="prow"><span><b>SC 1 · SH ${String(s.n).padStart(2,'0')}</b></span><span>TC ${s.tc_in}–${s.tc_out}</span><span>${s.dur} · ${s.frames}</span><span>${s.transition.toUpperCase()}</span></div>
+      <div class="f"><span class="k">Size · Angle · Camera</span>${s.size} · ${s.angle} · ${s.camera}</div>`;
+      F.forEach(([k,label])=>{ h+=`<div class="f"><span class="k">${label}</span>${s[k]}</div>`; });
+      p.innerHTML=h+'</div>'; g.appendChild(p);
+    });
+    sec.appendChild(g); host.appendChild(sec);
+  });
+}).catch(e=>{document.getElementById('boards').innerHTML='<p class="err">Boards data failed to load.</p>';});
+</script>
+</body>
+</html>
