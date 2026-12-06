@@ -116,7 +116,9 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
       <div class="meta">Board card ${String(v.board).padStart(2,'0')} · ${v.platform} · ${v.duration} · ${v.views} · ${v.shots.length} shots</div>
-      <p class="form">${v.form}</p></div>`;
+      <p class="form">${v.form}</p>
+      <p class="form"><b>Technique.</b> ${v.technique}</p>
+      <p class="form"><b>Continuity.</b> ${v.continuity}</p></div>`;
     const g=document.createElement('div'); g.className='grid';
     v.shots.forEach(s=>{
       const p=document.createElement('article'); p.className='panel';
