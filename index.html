@@ -12,6 +12,8 @@
   .brand { font-size: 17px; font-weight: 600; margin-right: 12px; }
   .navbtn { background: #1b1b1b; color: #c9c9c9; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; }
   .navbtn.active { background: #f2f2f2; color: #111; border-color: #f2f2f2; font-weight: 600; }
+  a.navbtn { text-decoration: none; display: inline-block; }
+  .navlink { margin-left: auto; }
   main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 56px; }
   #board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; align-items: start; }
   @media (max-width: 1099px) { #board { grid-template-columns: repeat(3, 1fr); } }
@@ -27,7 +29,7 @@
   .title { color: #c9c9c9; font-size: 12.5px; margin-bottom: 8px; line-height: 1.3; }
   .metric { color: #8f8f8f; font-size: 11px; line-height: 1.4; margin-top: 8px; }
   .metric b { color: #d8d8d8; font-weight: 600; }
-  .src { display: block; color: #666; font-family: ui-monospace, Menlo, monospace; font-size: 9.5px; word-break: break-all; margin-top: 8px; line-height: 1.45; }
+  .src { display: block; color: #666; font-family: ui-monospace, Menlo, monospace; font-size: 9.5px; word-break: break-word; overflow-wrap: break-word; margin-top: 8px; line-height: 1.45; }
   video { width: 100%; border-radius: 8px; display: block; background: #000; }
   .card img.full { width: 100%; border-radius: 8px; display: block; }
   .vlabel { color: #8a8a8a; font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; margin: 12px 0 5px; }
@@ -45,7 +47,6 @@
 </head>
 <body>
 <nav>
-<a href="boards.html">Boards</a>
   <div class="nav-in">
     <span class="brand">Top 20</span>
     <button class="navbtn active" data-view="all">All</button>
@@ -57,6 +58,7 @@
     <button class="navbtn" data-view="scanner">Scanner</button>
     <button class="navbtn" data-view="persona">Persona</button>
     <button class="navbtn" data-view="swarm">Swarm</button>
+    <a class="navbtn navlink" href="boards.html">Boards</a>
   </div>
 </nav>
 <main>
@@ -87,7 +89,7 @@
   <div class="title">Statins after 60? New Evidence Changes the Conversation</div>
   <video controls playsinline preload="none" poster="posters/01.jpg" src="videos/01.mp4"></video>
   <div class="metric">Most viral post: “Statins after 60?” — <b>1.54M views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.youtube.com/watch?v=kRR-AGI8_zY</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=kRR-AGI8_zY</span>
 </article>
 
 <article class="card" data-tier="evidence" data-order="2" data-views="1300000" data-viral="1">
@@ -96,7 +98,7 @@
   <div class="title">Shredded-cheese additives</div>
   <video controls playsinline preload="none" poster="posters/02.jpg" src="videos/02.mp4"></video>
   <div class="metric">Most viral post: “Pickle canning call-out” — <b>1.3M+ views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.facebook.com/foodsciencebabe/videos/477198438723920/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>foodsciencebabe/<wbr>videos/<wbr>477198438723920/<wbr></span>
 </article>
 
 <article class="card" data-tier="evidence" data-order="3">
@@ -104,7 +106,7 @@
   <div class="name">Compound Interest / Andy Brunning</div>
   <div class="title">The Chemistry of Garlic</div>
   <img class="full" src="garlic-chemistry.png" alt="The Chemistry of Garlic — Compound Interest">
-  <span class="src">https://www.compoundchem.com/2014/05/05/what-compounds-cause-garlic-breath-the-chemistry-of-garlic/</span>
+  <span class="src">https:/<wbr>/<wbr>www.compoundchem.com/<wbr>2014/<wbr>05/<wbr>05/<wbr>what-compounds-cause-garlic-breath-the-chemistry-of-garlic/<wbr></span>
 </article>
 
 <article class="card" data-tier="evidence" data-order="4" data-views="0" data-viral="1">
@@ -113,7 +115,7 @@
   <div class="title">Tears under a microscope</div>
   <video controls playsinline preload="none" poster="posters/04.jpg" src="videos/04.mp4"></video>
   <div class="metric">Most viral post: “Tears under a microscope” — <b>240K likes</b>, no view count published · checked Dec 5, 2026</div>
-  <span class="src">https://www.instagram.com/reel/DHRDIVdOxzP/</span>
+  <span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>reel/<wbr>DHRDIVdOxzP/<wbr></span>
 </article>
 
 <article class="card" data-tier="evidence" data-order="5">
@@ -121,7 +123,7 @@
   <div class="name">MassSpecEverything</div>
   <div class="title">Taco Bell — What's in the Meat?!</div>
   <video controls playsinline preload="none" poster="posters/05.jpg" src="videos/05.mp4"></video>
-  <span class="src">https://www.tiktok.com/@massspec_everything/video/7511774582471167262</span>
+  <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@massspec_everything/<wbr>video/<wbr>7511774582471167262</span>
 </article>
 
 <article class="card" data-tier="evidence" data-order="6">
@@ -129,7 +131,7 @@
   <div class="name">A Little Bit Yummy</div>
   <div class="title">Replacing Onion and Garlic on the Low FODMAP Diet</div>
   <video controls playsinline preload="none" poster="posters/06.jpg" src="videos/06.mp4"></video>
-  <span class="src">https://www.facebook.com/reel/1333649408694814/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1333649408694814/<wbr></span>
 </article>
 
 <div class="tier" data-tier="non-english">Non-English</div>
@@ -140,7 +142,7 @@
   <div class="title">Elige bien el suplemento de melatonina</div>
   <video controls playsinline preload="none" poster="posters/07.jpg" src="videos/07.mp4"></video>
   <div class="metric">Most viral post: “Melatonin supplement guide” — <b>1.4M plays</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.tiktok.com/@perez.farmaceuticos/video/7337773497491541280</span>
+  <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@perez.farmaceuticos/<wbr>video/<wbr>7337773497491541280</span>
 </article>
 
 <article class="card" data-tier="non-english" data-order="8" data-views="194300" data-viral="1">
@@ -149,7 +151,7 @@
   <div class="title">Natural Ways to Clean Arteries</div>
   <video controls playsinline preload="none" poster="posters/08.jpg" src="videos/08.mp4"></video>
   <div class="metric">Most viral post: “Natural Ways to Clean Arteries” — <b>194K plays</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.tiktok.com/@insidehumanlab/video/7528480891484638486</span>
+  <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidehumanlab/<wbr>video/<wbr>7528480891484638486</span>
 </article>
 
 <div class="tier" data-tier="transparent-ai">Transparent AI</div>
@@ -159,7 +161,7 @@
   <div class="name">FoodActions</div>
   <div class="title">What Actually Happens Inside Your Body When You Eat Garlic?</div>
   <video controls playsinline preload="none" poster="posters/09.jpg" src="videos/09.mp4"></video>
-  <span class="src">https://www.youtube.com/watch?v=jpStoAoSS3E</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=jpStoAoSS3E</span>
 </article>
 
 <article class="card" data-tier="transparent-ai" data-order="10">
@@ -167,7 +169,7 @@
   <div class="name">Smart Food Speaks AI</div>
   <div class="title">Food Heroes vs Villains</div>
   <video controls playsinline preload="none" poster="posters/10.jpg" src="videos/10.mp4"></video>
-  <span class="src">https://www.instagram.com/reel/DXEnUt7gSuJ/</span>
+  <span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>reel/<wbr>DXEnUt7gSuJ/<wbr></span>
 </article>
 
 <article class="card" data-tier="transparent-ai" data-order="11">
@@ -175,7 +177,7 @@
   <div class="name">Foodie Fun</div>
   <div class="title">Kitchen hacks</div>
   <video controls playsinline preload="none" poster="posters/11.jpg" src="videos/11.mp4"></video>
-  <span class="src">https://www.facebook.com/reel/691987350676192/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>691987350676192/<wbr></span>
 </article>
 
 <div class="tier" data-tier="craft">Craft</div>
@@ -186,10 +188,10 @@
   <div class="title">One Chip Challenge</div>
   <video controls playsinline preload="none" poster="posters/12.jpg" src="videos/12.mp4"></video>
   <div class="metric">Most viral post: “How Stitches Work” — <b>255.9M views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.facebook.com/reel/1326164462769402/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1326164462769402/<wbr></span>
   <div class="vlabel">Most viral</div>
   <video controls playsinline preload="none" poster="posters/12v.jpg" src="videos/12v.mp4"></video>
-  <span class="src">https://www.youtube.com/watch?v=ttuKeS5k4Uo</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=ttuKeS5k4Uo</span>
 </article>
 
 <article class="card" data-tier="craft" data-order="13" data-views="85128283" data-viral="1">
@@ -198,10 +200,10 @@
   <div class="title">Surgeon reacts: how strong is stomach acid?</div>
   <video controls playsinline preload="none" poster="posters/13.jpg" src="videos/13.mp4"></video>
   <div class="metric">Most viral post: “How Skin Grafts Work — Surgeon Reacts” — <b>85.1M views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.facebook.com/reel/1785530109472898/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1785530109472898/<wbr></span>
   <div class="vlabel">Most viral</div>
   <video controls playsinline preload="none" poster="posters/13v.jpg" src="videos/13v.mp4"></video>
-  <span class="src">https://www.youtube.com/watch?v=RVSMBpySCek</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=RVSMBpySCek</span>
 </article>
 
 <article class="card" data-tier="craft" data-order="14" data-views="7900000" data-viral="1">
@@ -210,7 +212,7 @@
   <div class="title">What Happens Inside Your Body When You Eat Green Chili?</div>
   <video controls playsinline preload="none" poster="posters/14.jpg" src="videos/14.mp4"></video>
   <div class="metric">Most viral post: “When You Eat Green Chili” — <b>7.9M plays</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.tiktok.com/@insidebodylab12/video/7696423521139903775</span>
+  <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidebodylab12/<wbr>video/<wbr>7696423521139903775</span>
 </article>
 
 <div class="tier" data-tier="scanner">Scanner</div>
@@ -221,7 +223,7 @@
   <div class="title">Additive Alert</div>
   <video controls playsinline preload="none" poster="posters/15.jpg" src="videos/15.mp4"></video>
   <div class="metric">Most viral post: “The Dangers of Aspartame” — <b>2M views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.facebook.com/reel/836124242297342/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>836124242297342/<wbr></span>
 </article>
 
 <article class="card" data-tier="scanner" data-order="16" data-views="2089503200" data-viral="1">
@@ -230,7 +232,7 @@
   <div class="title">Rose Makes Brownies</div>
   <video controls playsinline preload="none" poster="posters/16.jpg" src="videos/16.mp4"></video>
   <div class="metric">Most viral post: “Rose Makes Brownies” — <b>2.09B views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.youtube.com/shorts/qeGTXIFn3gQ</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>qeGTXIFn3gQ</span>
 </article>
 
 <div class="tier" data-tier="persona">Persona</div>
@@ -241,7 +243,7 @@
   <div class="title">What Does THIS Poop Mean?</div>
   <video controls playsinline preload="none" poster="posters/17.jpg" src="videos/17.mp4"></video>
   <div class="metric">Most viral post: “What Does This Poop Mean?” — <b>14.2M plays</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.tiktok.com/@j9naturally/video/7244553800336493829</span>
+  <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@j9naturally/<wbr>video/<wbr>7244553800336493829</span>
 </article>
 
 <div class="tier" data-tier="swarm">Swarm</div>
@@ -251,7 +253,7 @@
   <div class="name">Inside Your Body Daily</div>
   <div class="title">Garlic goes to work inside you</div>
   <video controls playsinline preload="none" poster="posters/18.jpg" src="videos/18.mp4"></video>
-  <span class="src">https://www.facebook.com/reel/2458649587877774/</span>
+  <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>2458649587877774/<wbr></span>
 </article>
 
 <article class="card" data-tier="swarm" data-order="19" data-views="1184321" data-viral="1">
@@ -260,7 +262,7 @@
   <div class="title">What Happens Inside Your Body If You Swallow a Raw Egg?</div>
   <video controls playsinline preload="none" poster="posters/19.jpg" src="videos/19.mp4"></video>
   <div class="metric">Most viral post: “Swallow a Raw Egg?” — <b>1.18M views</b> · checked Dec 5, 2026</div>
-  <span class="src">https://www.youtube.com/shorts/C53s6AjMi2s</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>C53s6AjMi2s</span>
 </article>
 
 <article class="card" data-tier="swarm" data-order="20">
@@ -268,7 +270,7 @@
   <div class="name">AnatomyBite</div>
   <div class="title">What Happens When You Eat Garlic? One Clove, Your Whole Body</div>
   <video controls playsinline preload="none" poster="posters/20.jpg" src="videos/20.mp4"></video>
-  <span class="src">https://www.youtube.com/shorts/0R4CQNnNqs8</span>
+  <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>0R4CQNnNqs8</span>
 </article>
 
 </div>
