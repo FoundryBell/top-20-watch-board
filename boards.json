@@ -26,7 +26,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient kitchen/location sound; no narration. Music: n/d.",
-     "transition": "Jump cut"
+     "transition": "Jump cut",
+     "cont": "Subject centered throughout, eyeline to lens. The axis is the counter line — never crossed; the camera stays on the room side."
     },
     {
      "n": 2,
@@ -42,7 +43,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound; mixer noise. Music: n/d.",
-     "transition": "Jump cut"
+     "transition": "Jump cut",
+     "cont": "Tool enters frame-right; the work's screen direction (hands, bowl) stays center-frame."
     },
     {
      "n": 3,
@@ -58,7 +60,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut"
+     "transition": "Jump cut",
+     "cont": "A moving reframe, not a cut: the camera follows her down, so spatial continuity is carried by the move (Murch #6 preserved by motion)."
     },
     {
      "n": 4,
@@ -74,7 +77,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut"
+     "transition": "Jump cut",
+     "cont": "Ingredient sources staged left and right of center, hands crossing center — the frame's geography repeats shot 1's counter setup."
     },
     {
      "n": 5,
@@ -90,7 +94,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "Jump cut"
+     "transition": "Jump cut",
+     "cont": "Eyeline breaks off-axis to the off-camera adult — the only look that leaves the lens axis, and it reads because every other look is to camera."
     },
     {
      "n": 6,
@@ -106,12 +111,15 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "Ambient location sound. Music: n/d.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Push-in lands on the face; eyeline returns to lens for the laugh — the eye-trace ends where it began (Murch #4)."
     }
    ],
    "title": "Rose Makes Brownies #shorts",
    "views": "2.09B views",
-   "fps": 30
+   "fps": 30,
+   "technique": "Jump-cut ellipsis: one setup per step, time removed inside the action — Murch's hierarchy in practice (rhythm and emotion kept, spatial continuity spent). No coverage exists; the master is the edit.",
+   "continuity": "Jump cuts break spatial continuity by design; centering and the lens eyeline hold the thread (Murch #4 over #6)."
   },
   {
    "account": "Zack D. Films",
@@ -136,7 +144,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Screen direction is vertical: the process descends center-frame. The thread enters screen-left — the film's one lateral direction, kept consistent."
     },
     {
      "n": 2,
@@ -152,7 +161,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Same axis, tighter: the stitch line holds the center column — planarity exact across the join (Murch #5)."
     },
     {
      "n": 3,
@@ -168,7 +178,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Held key: position and axis unchanged while time passes — continuity here is temporal, not spatial."
     },
     {
      "n": 4,
@@ -184,7 +195,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Cut to cross-section on the same center line: the 'lid' reads because the line above it never moved — graphic continuity carries the cut."
     },
     {
      "n": 5,
@@ -200,12 +212,15 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "The figure exits frame — the exit is the film's final punctuation; the scar stays on the center axis to the last frame."
     }
    ],
    "title": "How Stitches Work",
    "views": "255.9M views",
-   "fps": 30
+   "fps": 30,
+   "technique": "The oner: a single continuous CGI shot whose escalating push-in does the work of coverage. Match-on-action is total — the process never breaks, so no cut has to hide.",
+   "continuity": "One shot — continuity is internal: a single descending axis, magnification the only variable."
   },
   {
    "account": "Dr. Michael Gartner",
@@ -230,7 +245,8 @@
      "dialogue": "Gartner reacts/narrates over the animation; exact spoken lines n/d — the burned captions carry the text.",
      "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Three levels in fixed positions (animation full-frame, inset top-left, captions lower third) — the composite's geography never changes, so the eye never re-searches (eye-trace, Murch #4)."
     },
     {
      "n": 2,
@@ -246,7 +262,8 @@
      "dialogue": "Gartner, mid-correction: shows/media mix up what a dermatome does (exact line n/d).",
      "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "The stack collapses to one level for the correction — a deliberate planarity change, marked by the format itself."
     },
     {
      "n": 3,
@@ -262,7 +279,8 @@
      "dialogue": "Gartner continues over the split (exact lines n/d).",
      "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Split screen, horizontal: speaker top, animation bottom; inserts enter full-frame — the eyeline drops from speaker to evidence and returns."
     },
     {
      "n": 4,
@@ -278,7 +296,8 @@
      "dialogue": "Gartner continues (exact lines n/d).",
      "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Shot 1's stack restored exactly — the return to the established composite is the continuity anchor."
     },
     {
      "n": 5,
@@ -294,12 +313,15 @@
      "dialogue": "Gartner closes to camera (exact line n/d).",
      "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Cross-section, then the speaker alone: the last eyeline is to lens — the credential closes on axis."
     }
    ],
    "title": "How Skin Grafts Work — Surgeon Reacts",
    "views": "85.1M views",
-   "fps": 30
+   "fps": 30,
+   "technique": "Reaction format as layered coverage: a borrowed master (the animation), a picture-in-picture inset, and full-frame evidence inserts — the credential annotates coverage it did not shoot.",
+   "continuity": "A fixed three-level composite; the eye is never asked to re-search the frame."
   },
   {
    "account": "Dr. Janine Bowring, ND",
@@ -324,7 +346,8 @@
      "dialogue": "Bowring speaks throughout; the word-by-word captions transcribe her speech — see TEXT.",
      "text": "“POOP — mean if…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Direct address: eyeline to lens, prop dead center — screen geography is a single point, established in the first second."
     },
     {
      "n": 2,
@@ -340,7 +363,8 @@
      "dialogue": "Speech continues under the insert (captions continue).",
      "text": "Word-by-word captions continue.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Insert of a surrogate face: the eyeline match is emotional, not spatial — the reaction stands in for the viewer's."
     },
     {
      "n": 3,
@@ -356,7 +380,8 @@
      "dialogue": "Bowring to camera — the disappearing / “ghost” stool idea delivered as a reveal.",
      "text": "“The poop… but it's gone…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Desk staging set: presenter centered, backdrop fixed — the set becomes the axis every return cut relies on."
     },
     {
      "n": 4,
@@ -372,7 +397,8 @@
      "dialogue": "Speech continues (captions continue).",
      "text": "“FIBER”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Flat-lay insert: no person, no eyeline — a graphic beat; continuity carried by topic, not space (compilation logic inside a continuity format)."
     },
     {
      "n": 5,
@@ -388,7 +414,8 @@
      "dialogue": "Bowring to camera — the not-enough-fiber diagnosis.",
      "text": "“I don't… got enough…”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Desk staging identical to shot 3 — the matched return is the point: expression changes, geography doesn't."
     },
     {
      "n": 6,
@@ -404,7 +431,8 @@
      "dialogue": "Speech continues (captions continue).",
      "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Two inserts in one beat (card, then stock sunrise) — the board flags the internal cut the format tries to hide."
     },
     {
      "n": 7,
@@ -420,12 +448,15 @@
      "dialogue": "Closing line (captions continue).",
      "text": "“natural” · “Following” (UI graphic)",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Return to the desk axis for the close; the platform UI overlays lower-right — the end card sits inside the established frame geography."
     }
    ],
    "title": "What Does THIS Poop Mean?",
    "views": "14.2M plays · 1.1M likes",
-   "fps": 30
+   "fps": 30,
+   "technique": "Direct-address master with two insert classes — prop and graphic — plus a surrogate reaction face: classical coverage compressed into one studio set.",
+   "continuity": "One set, one axis: every return to the desk is a matched return."
   },
   {
    "account": "InsideBody Lab 1",
@@ -450,7 +481,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "The body is the map: figure centered, the descent path vertical. Every later shot is a station on this axis."
     },
     {
      "n": 2,
@@ -466,7 +498,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "ECU on the same axis — magnification changes, direction doesn't (the template's planarity rule)."
     },
     {
      "n": 3,
@@ -482,7 +515,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Single-organ staging, center-frame: the path pauses, the axis holds."
     },
     {
      "n": 4,
@@ -498,7 +532,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "The path reads top-to-bottom — vertical screen direction doing the work lateral staging does in live action."
     },
     {
      "n": 5,
@@ -514,7 +549,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Border crossing staged at the villi wall: particles move from lumen to capillaries — direction of travel consistent with the descent."
     },
     {
      "n": 6,
@@ -530,7 +566,8 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous"
+     "transition": "Continuous",
+     "cont": "Opened-heart cutaway view: arrival staged as a destination; the axis completes at the body's center."
     },
     {
      "n": 7,
@@ -546,12 +583,15 @@
      "dialogue": "None.",
      "text": "None.",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Full figure restored — the final frame mirrors shot 1's framing: the tour closes its own map (affinity of framing, Block)."
     }
    ],
    "title": "What Happens Inside Your Body When You Eat Green Chili?",
    "views": "7.9M plays · 111.6K likes",
-   "fps": 30
+   "fps": 30,
+   "technique": "Template staging as series grammar: seven stations on one vertical axis, each a key pose; the final frame mirrors the first (Block's affinity applied to framing).",
+   "continuity": "Vertical descent axis across all seven stations; first and last frames mirror."
   },
   {
    "account": "María & Vicente Pérez Colmenero",
@@ -576,7 +616,8 @@
      "dialogue": "María speaks throughout (Spanish); the overlays carry the script — see TEXT.",
      "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)"
+     "transition": "Continuous (overlay beat)",
+     "cont": "One locked axis for the whole post: presenter centered MCU, shelving behind. Nothing crosses anything — continuity is absolute because the camera never moves."
     },
     {
      "n": 2,
@@ -592,7 +633,8 @@
      "dialogue": "María continues (Spanish).",
      "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)"
+     "transition": "Continuous (overlay beat)",
+     "cont": "Same framing; the information layer moves, the geography doesn't — eye-trace is managed by overlay position (low-center, caption band)."
     },
     {
      "n": 3,
@@ -608,7 +650,8 @@
      "dialogue": "María continues (Spanish).",
      "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)"
+     "transition": "Continuous (overlay beat)",
+     "cont": "First card enters beside the presenter — a fixed screen position is established for the decision tree."
     },
     {
      "n": 4,
@@ -624,7 +667,8 @@
      "dialogue": "María continues (Spanish).",
      "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)"
+     "transition": "Continuous (overlay beat)",
+     "cont": "Card 2 in the identical position: repetition of staging is the continuity system — the viewer reads position, not novelty."
     },
     {
      "n": 5,
@@ -640,7 +684,8 @@
      "dialogue": "María continues (Spanish).",
      "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "Continuous (overlay beat)"
+     "transition": "Continuous (overlay beat)",
+     "cont": "Card 3, same position; only the curve's shape changes — graphic difference inside total spatial affinity."
     },
     {
      "n": 6,
@@ -656,12 +701,15 @@
      "dialogue": "María, closing (Spanish).",
      "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
      "sound": "n/d — not established by the viewing evidence.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Cards cleared: the twist is staged by subtraction — the axis, empty for the first time, is the emphasis."
     }
    ],
    "title": "Elige bien el suplemento de melatonina",
    "views": "1.4M plays · 15.1K likes",
-   "fps": 30
+   "fps": 30,
+   "technique": "The locked-off master: one setup, no coverage — a decision tree staged in the information layer while the camera holds a single MCU for 56 seconds.",
+   "continuity": "Absolute continuity — a single locked frame; only the overlays move."
   },
   {
    "account": "Inside Human Lab",
@@ -686,7 +734,8 @@
      "dialogue": "Synthetic narration throughout; exact script n/d — the captions transcribe it, see TEXT.",
      "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Vessel vertical, cells forced single-file through center — the flow direction (top-to-bottom) is set in the first frame."
     },
     {
      "n": 2,
@@ -702,7 +751,8 @@
      "dialogue": "Synthetic narration continues.",
      "text": "“WHERE FAT AND… MAKING IT HARDER”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Vessel diagonal, deposit growing from one wall — the narrowing reads against shot 1's open axis."
     },
     {
      "n": 3,
@@ -718,7 +768,8 @@
      "dialogue": "Synthetic narration continues.",
      "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Cutaway to a product still-life: spatial continuity suspended — compilation cutting (Mascelli) under narration."
     },
     {
      "n": 4,
@@ -734,7 +785,8 @@
      "dialogue": "Synthetic narration continues.",
      "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "Cut"
+     "transition": "Cut",
+     "cont": "Top-down pan, then the only human, in profile, not speaking — the disclaimer staged as a person; the eyeline never meets the lens."
     },
     {
      "n": 5,
@@ -750,12 +802,15 @@
      "dialogue": "Synthetic narration concludes.",
      "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
      "sound": "Synthetic voice. Music: n/d.",
-     "transition": "End"
+     "transition": "End",
+     "cont": "Macro bulb held to the end — the remedy takes the final frame, mirroring the hook's first: framing affinity closes the post."
     }
    ],
    "title": "Natural Ways to Clean Arteries",
    "views": "194,300 plays · 2,840 likes",
-   "fps": 30
+   "fps": 30,
+   "technique": "Compilation cutting (Mascelli's second kind): stock and animation assembled under narration — continuity is graphic and verbal, not spatial.",
+   "continuity": "Graphic continuity only: flow direction and framing affinity link shots that share no space."
   },
   {
    "account": "Gil Carvalho / Nutrition Made Simple!",
@@ -929,7 +984,9 @@
    ],
    "title": "Statins after 60?",
    "views": "1,537,558 views",
-   "fps": 30
+   "fps": 30,
+   "technique": "Talking-head master with evidence cutaways — the paper and the 100-person pictogram enter as full-frame documents; the cutaway (material outside the master) is kept distinct from the insert (detail inside it).",
+   "continuity": "Single-speaker axis throughout; every cut returns to the same desk framing — the documents interrupt, they never relocate."
   },
   {
    "account": "Tardibabe / Chloé Savard",
@@ -1039,7 +1096,9 @@
    ],
    "title": "Tears drying under a microscope",
    "views": "240K likes · views n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "The extreme close-up as the whole film (Mascelli's fourth C): microscopy holds one scale for 56 seconds; structure comes from the specimen changing, not the camera.",
+   "continuity": "No axis to cross — one field of view; continuity is the specimen's own transformation under polarized light."
   },
   {
    "account": "Inside Your Body",
@@ -1149,7 +1208,9 @@
    ],
    "title": "What Happens When You Drink Raw Eggs?",
    "views": "1,184,321 views",
-   "fps": 30
+   "fps": 30,
+   "technique": "Template anatomy tour with a verdict structure — hook, tour, risk beat, verdict: the risk beat is the story turn (Murch's second criterion) the template usually lacks.",
+   "continuity": "The swarm template's vertical descent axis; the risk beat keeps the path and reverses its meaning."
   },
   {
    "account": "MassSpecEverything / Ben Katz",
@@ -1227,7 +1288,9 @@
    ],
    "title": "Taco Bell series — Part 3 Finale: Small Molecules “Seasoning”",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Process coverage in the lab grammar: master of the instrument, inserts of the readout. This board documents a three-part serial's finale — a repost (@MyMassSpecWorld), not the creator's original upload.",
+   "continuity": "Bench geography held across the finale; machine inserts return to the same master framing."
   },
   {
    "account": "FoodActions",
@@ -1401,7 +1464,9 @@
    ],
    "title": "What Actually Happens Inside Your Body When You Eat Garlic?",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Restrained deep-space staging with a single evidence insert — the trial chart — used the way classical coverage uses a cutaway: once, for proof.",
+   "continuity": "Deep space stays consistent; the garlic's path keeps the template's vertical axis without the swarm's effects layer."
   },
   {
    "account": "Inside Your Body Daily",
@@ -1479,7 +1544,9 @@
    ],
    "title": "Garlic goes to work inside you",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Swarm template, second channel: staging grammar identical to the parent format — affinity as a production system.",
+   "continuity": "Vertical descent axis, centered organs — the daily cadence depends on the geography never changing."
   },
   {
    "account": "AnatomyBite",
@@ -1573,7 +1640,9 @@
    ],
    "title": "What Happens When You Eat Garlic? One Clove, Your Whole Body",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Close-up rationing inverted (Mascelli's fourth C): the ECU mechanism hook comes first, the organ tour after — the impact is spent at the open, not saved.",
+   "continuity": "Mechanism-to-organ path on one vertical axis; text beats land at the same lower-third position throughout."
   },
   {
    "account": "Food Science Babe",
@@ -1651,7 +1720,9 @@
    ],
    "title": "Shredded-cheese additives",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Duet coverage as a sustained split-screen two-shot; document inserts (the CFR text, the WHO/JECFA evaluation) carry the evidence beats.",
+   "continuity": "Two faces, two fixed frame positions, held for the full post — the split screen is the axis; documents interrupt at full frame and return."
   },
   {
    "account": "A Little Bit Yummy",
@@ -1793,7 +1864,9 @@
    ],
    "title": "Replacing Onion & Garlic",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Interview coverage in a split frame — the two-shot and the reverse composited into one image; substitution graphics play as inserts.",
+   "continuity": "Both speakers hold their frame halves throughout; eyelines meet across the composite's center line."
   },
   {
    "account": "Smart Food Speaks AI",
@@ -1903,7 +1976,9 @@
    ],
    "title": "Food Heroes vs Villains",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Character staging (Thomas & Johnston): anthropomorphic figures posed so the argument reads in silhouette — staging, not narration, carries the claim.",
+   "continuity": "Two-character geography fixed like a stage set; entrances and exits keep screen direction across beats."
   },
   {
    "account": "Foodie Fun",
@@ -1981,7 +2056,9 @@
    ],
    "title": "Kitchen hacks",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Overhead master — the plan view — for hands-only process coverage: the countertop is the stage, the hands the only cast.",
+   "continuity": "The top-down axis never changes; each hack re-enters the same frame geography, so the cuts read as one continuous counter."
   },
   {
    "account": "Yuka (official)",
@@ -2075,7 +2152,9 @@
    ],
    "title": "Additive Alert: What's really in your energy bar?",
    "views": "n/d",
-   "fps": 30
+   "fps": 30,
+   "technique": "Scanner coverage: product close-up and app-UI insert in strict alternation — verdict first, evidence second, five times.",
+   "continuity": "The alternation itself is the continuity system: product, verdict UI, product — position and order never vary."
   }
  ],
  "standard": "storyboard-standard-2026-12-06.md (v1.0)"
