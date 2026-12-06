@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e0e0e">
 <title>Top 20</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { color-scheme: dark; }
   body { background: #0e0e0e; color: #f2f2f2; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
   nav { position: sticky; top: 0; z-index: 10; background: rgba(14,14,14,.96); border-bottom: 1px solid #262626; padding: 10px 16px; }
   .nav-in { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -17,6 +19,20 @@
   .brand { font-size: 17px; font-weight: 600; margin-right: 12px; }
   .navbtn { background: #1b1b1b; color: #c9c9c9; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; }
   .navbtn.active { background: #f2f2f2; color: #111; border-color: #f2f2f2; font-weight: 600; }
+  .navbtn { min-height: 38px; display: inline-flex; align-items: center; touch-action: manipulation; }
+  .navbtn:hover { background: #262626; color: #f2f2f2; }
+  .navbtn.active:hover { background: #f2f2f2; color: #111; }
+  a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #f2f2f2; outline-offset: 2px; }
+  .skip { position: absolute; left: -999px; top: 0; background: #f2f2f2; color: #111; padding: 10px 16px; z-index: 50; font-size: 14px; }
+  .skip:focus { left: 8px; top: 8px; }
+  .cardbtn { display: inline-flex; align-items: center; min-height: 34px; margin-top: 9px; background: #1b1b1b; color: #d8d8d8; border: 1px solid #2c2c2c; border-radius: 999px; padding: 5px 12px; font-size: 12px; text-decoration: none; touch-action: manipulation; }
+  .cardbtn:hover { background: #262626; color: #f2f2f2; }
+  .card.flash { outline: 2px solid #f2f2f2; outline-offset: 2px; }
+  #totop { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 20; width: 44px; height: 44px; border-radius: 50%; background: #f2f2f2; color: #111; border: none; font-size: 19px; cursor: pointer; display: none; touch-action: manipulation; }
+  #totop.show { display: block; }
+  .catchips { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 12px; }
+  .catchips::-webkit-scrollbar { display: none; }
+  #more .mhead { scroll-margin-top: 118px; }
   a.navbtn { text-decoration: none; display: inline-block; }
   .navlink { margin-left: auto; }
   main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 56px; }
@@ -78,11 +94,12 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#board">Skip to cards</a>
 <nav>
   <div class="nav-in">
     <div class="navrow top">
-      <span class="brand">Top 20</span>
-      <input id="search" type="search" placeholder="Search accounts, foods, platforms…" autocomplete="off">
+      <h1 class="brand">Top 20</h1>
+      <input id="search" type="search" aria-label="Search accounts, foods, platforms" placeholder="Search accounts, foods, platforms…" autocomplete="off">
     </div>
     <div class="navrow views">
       <button class="navbtn active" data-view="all">All</button>
@@ -122,27 +139,29 @@
 
 <div class="tier" data-tier="evidence">Evidence</div>
 
-<article class="card" data-tier="evidence" data-order="1" data-views="1537558" data-viral="1">
+<article id="card-01" class="card" data-tier="evidence" data-order="1" data-views="1537558" data-viral="1">
   <div class="meta"><span class="rank">01</span><span class="platform">YouTube</span></div>
   <div class="name">Gil Carvalho / Nutrition Made Simple!</div>
   <div class="title">Statins after 60? New Evidence Changes the Conversation</div>
   <video controls playsinline preload="none" poster="posters/01.jpg" src="videos/01.mp4"></video>
       <details class="tx" data-tx="01"><summary>Transcript</summary><p>you&#x27;re over 60, your doctor wants you to start a statin, but you&#x27;re not sure about it. Brand new evidence just came out looking exactly at your situation, and they report an effect on plaque in the arteries that honestly surprised me. I didn&#x27;t realize this was possible in such a short period of time. They also show that one type of plaque got smaller, but another type of plaque actually grew, got bigger. So I&#x27;ll show you what all of that means. And they also looked at actual heart attacks and strokes in people over 60 and even over 70. So does a statin help you prevent those or not? And another huge question is the statin going to cause some harm? Is it going to mess up your muscles or your brain? Does it cause dementia? So we&#x27;ll go over all of that. I&#x27;ll also tell you about someone in my own family who started a statin and had some side effects and how we dealt with all that. So brand new study just came out of Denmark, and they looked at people with an average age of 64, and they had a lot of plaque in their coronary arteries. So these are the arteries that feed blood to the heart muscle. They had blockage of at least 50% of the diameter of the blood vessel. So they looked at what happens to their plaque over a period of a year and a half. Does it get worse? Does it stay steady? Or can we reverse some of it? They gave half the participants a drug called lipitor, 40 milligrams. So that&#x27;s a type of statin called atorvastatin, and that&#x27;s a pretty high dose. But the other group got an even stronger, more intense treatment. They got another drug called crestor, also 40 milligrams. And that&#x27;s a different type of statin called rosuvastatin. And then they also got a second drug on top called the ezetimibe, 10 milligrams of that. All of these drugs lower your cholesterol, but they do it in different ways. Statins put the brakes on your body&#x27;s production of cholesterol. Zetomybe puts the brakes on your intestine, absorbing cholesterol. But in both cases, the liver has less cholesterol available, so it&#x27;s going to pull more of it from the blood, and your blood levels are going to come down. And because they have slightly different modes of action, the typical side effects that we sometimes see on statins like muscle pains, we don&#x27;t really see that on a ezetimibe. So that becomes important for later. So this trial is comparing intense treatment with even more intense treatment. There&#x27;s no group with no treatment. These people are coming in with a lot of plaque already. You can&#x27;t leave them untreated. So let&#x27;s look at what happened to their blood work. Their LDL cholesterol was about 120 milligrams per deciliter before the trial. Normal is usually under 100, and it dropped to about 70 on the intense treatment and about 40 on the more intense treatment. So that&#x27;s a 38% drop versus a 65% drop. And when I said that something happened to their arteries that I didn&#x27;t know was possible, this is what I meant. They got this scan. It&#x27;s called the CTA, where you get a dye, a contrast injected into your bloodstream, and then you go through a CAT scan. And they can basically image your blood vessels. And total plaque volume in all the coronary territories that the imaged shrink in the intense treatment by 13.6% and in the more intense treatment by 21%. Just to put that in context, we knew from older trials that on statins you can see some reduction of plaque. But usually the numbers we see are smaller. It&#x27;s 1%, 2%, 5 % may be reduction of plaque over a year or so. Now it&#x27;s different trials, different populations, and the techniques are also different, so we can&#x27;t really compare head to head. But this is a very encouraging result. You built plaque over years and years over a lifetime, and over a year and a half you can drop 21% of that plaque. That&#x27;s a pretty exciting result. This shows that the disease is not static, it&#x27;s not irreversible. We can intervene and change this thing. And this gets even better, because they looked at specific types of plaque. So there&#x27;s two main types of plaque, soft plaque and hardened or calcified plaque. And soft plaque is the more vulnerable type of plaque that&#x27;s more likely to rupture and cause a heart attack. And their soft plaque shrank by 20% on the intense treatment. These are averages of all the participants and by 28% on the more intense treatment. In this more intense group, 51 out of 52 participants had a reduction in their soft plaque, almost everyone. And the authors noticed a clear pattern. The lower their LDL was pushed, the more the plaque shrank. And the type of plaque that I told you got bigger, it was the calcified plaque. It went up in both groups by 42% on the intense treatment and by 62% on the more intense treatment. Although the difference between the two groups didn&#x27;t reach statistical significance, but clearly both went up. So from everything we know, these changes would be expected to make the plaque more stable overall because there&#x27;s less soft  plaque. And that&#x27;s the vulnerable part. And there&#x27;s more of this harder, more stable material. But here&#x27;s the catch. And it&#x27;s a big one. Looking at changes in plaque morphology is not the same thing as actually measuring heart attacks and showing that there&#x27;s fewer heart attacks. At the end of the day, what you want to know is, does the statin prevent a heart attack? And does it keep me out of the hospital? Or a coffin? So a second brand new trial that also just came out they came out at almost the same time looked at exactly this question in people a lot like you they rounded up about ten thousand people massive trial all over 70 so average age was 75 and they had no diagnosed heart disease dementia or diabetes so this was a relatively healthy population healthier than the folks in the other trial we saw that had a lot of plaque and another cool thing about this one is that they were about 50 50 men and women and this becomes interesting for later so they gave half the participants 40 milligrams of Lipitor, atorvastatin that&#x27;s the same treatment as the intense group in the previous trial and they gave the other half a placebo a dummy pill here they can actually do that these participants don&#x27;t have diagnosed heart disease or chest pain or something like that and they&#x27;re basically asking in this healthier population lower risk population do the statin still help and the participants didn&#x27;t know which pill they&#x27;re getting of course and the doctors that are in contact with them also don&#x27;t know so it&#x27;s pretty unbiased and here they follow them for longer almost six years of follow up because you&#x27;re looking at actual heart attacks those take a while to show up so first let&#x27;s look at their blood work their LDL was about 127 milligrams per deciliter before the trial on the statin it dropped 48 points to 79 roughly on the placebo still dropped a little bit 16 points sometimes this happens they know they&#x27;re in a trial they know they&#x27;re being watched sometimes people clean up their act a little they start eating a little cleaner or they start exercising a bit more so the main thing they measured was a combo of these bad cardiovascular events so heart attacks and specifically they&#x27;re looking at nonfatal heart attacks heart attacks that don&#x27;t kill or strokes also nonfatal also that don&#x27;t kill or deaths from cardiovascular disease or an intervention like getting a stent put in any of those four combined so on the placebo group 8.3% of people had one of those so most did not again it&#x27;s a relatively healthy population no heart disease diagnosed if this was a sicker population we would expect more of these issues and on the statin that number was 6% so the statin is avoiding about one in four of these issues so that&#x27;s for that combo of all those different issues when they looked just at heart attacks total heart attacks of any kind the number was 2.75% of people on the placebo group again pretty low risk population and 1.6% on the statin so the statin is avoiding about two out of every five heart attacks now you might be wondering these people didn&#x27;t have diagnosed heart disease how come some of them are having heart attacks they likely had smaller amounts of plaque that didn&#x27;t cause any symptoms and hadn&#x27;t been detected we call this subclinical plaque and if it ruptures if it breaks it can still cause problems in a smaller percentage of people looking just at strokes alone there was no significant effect so no significant reduction of strokes on the statin and they also looked at deaths the vast majority of deaths 80% were not from cardiovascular causes again it&#x27;s a group without a plaque diagnosed or heart disease diagnosed at baseline and in fact the statin did not significantly reduce the number of deaths when we look at general statin data not restricted to a specific age we do see a reduction in deaths so this depends on the characteristics of the population we&#x27;re looking at likelihood of dying and causes of death and all that all right next we&#x27;re going to take a look at side effects on the statin which is really important just real quick on funding which is a common question many of these trials looking at medications are supported or have ties to the pharmaceutical industry and the first trial we looked at did this one didn&#x27;t this one was completely independent and this is becoming more common now that statins are generic and cheap some of these trials are popping up even these large ones that are not pharmaceutical industry funded okay so big question do the statins cause some harm namely are they going to harm your brain do they cause dementia so the study looked at that they saw no significant difference in dementia between the two groups and permanent physical disability also no difference between them so the statin didn&#x27;t seem to help didn&#x27;t seem to hurt either when it came to those outcomes okay what about muscle pains because that&#x27;s pretty common on statins so on the placebo group about 29% of participants had some muscle or bone or joint complaint that&#x27;s a pretty high number this is an elderly population it&#x27;s pretty common to have some aches and pains and the number was 32% on the statin so maybe a little higher and then the majority of those issues are not serious the percentage that was serious was .2% in both groups looking at liver issues which is another thing that sometimes happens on statins 0.9% on the placebo group had liver problems and 3.3% on the statin so yeah a little higher there the most common issue pertaining to liver is the liver enzymes going up on a blood test serious liver or gallbladder issues were .1% and .2% and then blood sugar and diabetes related issues this is another very common question when it comes to statins 2.7% on placebo and 4% on statins so it is something to keep an eye on and out of those the percentage that was serious issues was less than .1% in both groups and finally nervous system complaints were the same in both groups 23.5% now I&#x27;ve actually dealt with some of this in my own family a very close family member started a statin not long ago and shortly after complained of some pain on her back that&#x27;s not typical of statins but just in case we stopped the statin and the pain went away a couple days later and then we started the statin again at half dose and she had no complaints and her blood work looked great at that dose everything on target she actually responded really well so we just left it at that half dose so sometimes you can solve the issue that simply another strategy is taking the statin every other day also some people can&#x27;t tolerate Lipitor but they do fine on Crestor so that&#x27;s another thing to bear in mind and with all of these work with your doctor on this don&#x27;t do this alone and also different medications that have a similar end result to statins we talked about ezetimibe and Repatha is another one great medication that&#x27;s becoming more commonly used all of this of course is if you need the meds if you have great numbers just with diet and exercise perfect but if you already have a lot of plaque or you can&#x27;t optimize your numbers just with diet then the meds can help now we said it got interesting when we looked at men versus women and what they found is that the benefit of statins that reduction in cardiovascular events like heart attacks was only significant in men in women there was no significant difference between the statin and the placebo group women have fewer heart attacks to begin with fewer heart issues in general when matched for age so that&#x27;s probably part of the explanation also the authors warn that they didn&#x27;t perform statistical adjustments for multiple comparisons and also they didn&#x27;t statistically compare between men and women so we don&#x27;t really know if they&#x27;re officially statistically different so some caveats there it&#x27;s an interesting observation to keep an eye on and this actually was similar for blood pressure and BMI so they saw that benefit of the statins with a systolic blood pressure that&#x27;s the higher value in your reading over 128 but people who had it under 128 millimeters mercury there was no significant difference between statin and placebo and for BMI they saw the benefit for overweight or obese BMI over 25 but under 25 again no significant benefit interesting observations again the exact same statistical caveats that we said for the sexes apply here when we look at general statin data the large data sets not restricting to this age we don&#x27;t really see this there&#x27;s a large meta analysis looking at 26 randomized control trials and they found the benefit of statins reducing cardiovascular events like heart attacks in both men and women it was actually a little stronger than men it was like 30 something percent reduction in men and 27 percent in women but significant in both and also for all blood pressure and all BMI ranges they see a significant benefit so interesting observation here with this older population to keep in mind TBD to some extent this makes sense if your blood pressure is great and you&#x27;re a healthy body weight your overall risk cardiovascular and risk of disease in general is lower so there&#x27;s less to prevent all good things to bring up in your conversations with your doctor what if you want to shrink your plaque just by playing with your foods not using any medication is that possible we went over exactly how to do that in this previous video watch that next</p></details>
+  <a class="cardbtn" href="boards.html#01-carvalho">Storyboard →</a>
   <div class="metric">Most viral post: “Statins after 60?” — <b>1.54M views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=kRR-AGI8_zY</span>
 </article>
 
-<article class="card" data-tier="evidence" data-order="2" data-views="1300000" data-viral="1">
+<article id="card-02" class="card" data-tier="evidence" data-order="2" data-views="1300000" data-viral="1">
   <div class="meta"><span class="rank">02</span><span class="platform">Facebook</span></div>
   <div class="name">Food Science Babe</div>
   <div class="title">Shredded-cheese additives</div>
   <video controls playsinline preload="none" poster="posters/02.jpg" src="videos/02.mp4"></video>
       <details class="tx" data-tx="02"><summary>Transcript</summary><p>Shredded cheese here. Pre-shredded. This is filtered water. And let&#x27;s pour some water over the pre-shredded cheese. Do you see that water? It was completely clear. Now, look at the water. This is what all the anti-caking agents... Oh no, search makes water cloudy! Ah, but did you know that there&#x27;s also natamycin added to shredded cheese, which is an anti-fungal medication that isn&#x27;t indicated for oral use and it can also be utilized as a pesticide in the agricultural industry that&#x27;s directly added to your cheese? Ah, maybe we shouldn&#x27;t shame people for their valid concerns about food additives. Ah, okay, so natamycin is an anti-fungal, which is why it can be used as a medication, and it can also be used in food to prevent mold growth. So one, dose matters. Yes, the medication that is supposed to be used in your eyes is not indicated for oral consumption because the dose in that medication is a lot larger than the dose in food. Of course, the medication that is supposed to be used in your eyes is not supposed to be ingested. As you can see here, it&#x27;s a proof for use on cheese on amounts not to exceed 20 parts per million. The dose prescribed for a fungal eye medication is about 40 milligrams per day. An acceptable daily intake was also established by the World Health Organization of 0 to 0.3 milligrams per kilogram of body weight. According to a World Health Organization report, if you were to assume that all of the cheese that somebody were to consume contained natamycin, which isn&#x27;t the case, but if you were to assume that it did, somebody who consumes a lot of cheese would be exposed to about 0 .02 milligrams per kilogram of body weight per day, which amounts to about 1.4 milligrams per day for somebody weighing about 150 pounds. Again, the dose in the eye medication is about 40 milligrams per day, which is why you should not consume the eye medication. This is actually a very timely topic, considering Jack Fah&#x27;s recent safety evaluation of certain food additives, which includes natamycin. This was published November 4th, 2024, so very recently. So in this report, they have estimates of dietary exposure to natamycin. In estimates range up to 0.12 milligrams per kilogram of body weight per day for children and 0.09 milligrams per kilogram of body weight per day for adults. Estimates of high dietary exposure, so assuming that all of those foods that could contain natamycin were at the highest levels, that would end up being 0.25 milligrams per kilogram of body weight per day for children and up to 0.18 milligrams per kilogram of body weight per day for adults. So even at that highest estimate, it&#x27;s still below the 0.3 milligrams per kilogram of body weight per day, ADI established by the World Health Organization. I reaffirmed that ADI of 0.2.3 milligrams per kilogram of body weight per day. And concluded that dietary exposure to natamycin was of no toxicological concern. And the fact that it can be used as a pesticide in agriculture, again at much higher doses than we consume in foods, of course, yes, because pesticide is an umbrella term that includes things like fungicides. It is an antifungal, and so it can be used as a pesticide or fungicide. So really, this just comes down to dose. The dose in the eye medication is of course much higher than the dose that you would consume in foods. And also just because something can be used as a pesticide, that doesn&#x27;t mean that it&#x27;s unsafe to consume either. I mean, things like vinegar can be used to kill weeds that would be considered a pesticide, but obviously vinegar can be consumed safely as well. So yeah, no shaming here, just a science-based explanation about why you don&#x27;t need to be afraid of this ingredient in your food. And of course, it is on the label, so if you do want to avoid it for some reason, it&#x27;s on the label, and you don&#x27;t need to buy shredded cheese with that ingredient in it. However, scaring people about perfectly safe additives like the starch in that video that was stitched, as well as this ingredient, a mold inhibitor, really isn&#x27;t helpful and just adds to unnecessary</p></details>
+  <a class="cardbtn" href="boards.html#02-foodsciencebabe">Storyboard →</a>
   <div class="metric">Most viral post: “Pickle canning call-out” — <b>1.3M+ views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>foodsciencebabe/<wbr>videos/<wbr>477198438723920/<wbr></span>
 </article>
 
-<article class="card" data-tier="evidence" data-order="3">
+<article id="card-03" class="card" data-tier="evidence" data-order="3">
   <div class="meta"><span class="rank">03</span><span class="platform">Web</span></div>
   <div class="name">Compound Interest / Andy Brunning</div>
   <div class="title">The Chemistry of Garlic</div>
@@ -150,93 +169,102 @@
   <span class="src">https:/<wbr>/<wbr>www.compoundchem.com/<wbr>2014/<wbr>05/<wbr>05/<wbr>what-compounds-cause-garlic-breath-the-chemistry-of-garlic/<wbr></span>
 </article>
 
-<article class="card" data-tier="evidence" data-order="4" data-views="0" data-viral="1">
+<article id="card-04" class="card" data-tier="evidence" data-order="4" data-views="0" data-viral="1">
   <div class="meta"><span class="rank">04</span><span class="platform">Instagram</span></div>
   <div class="name">Tardibabe / Museum of Science</div>
   <div class="title">Tears under a microscope</div>
   <video controls playsinline preload="none" poster="posters/04.jpg" src="videos/04.mp4"></video>
       <details class="tx" data-tx="04"><summary>Transcript</summary><p>No speech in this video — music and ambient sound only. Verified by transcription, Dec 6, 2026.</p></details>
+  <a class="cardbtn" href="boards.html#04-tardibabe">Storyboard →</a>
   <div class="metric">Most viral post: “Tears under a microscope” — <b>240K likes</b>, no view count published · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>reel/<wbr>DHRDIVdOxzP/<wbr></span>
 </article>
 
-<article class="card" data-tier="evidence" data-order="5">
+<article id="card-05" class="card" data-tier="evidence" data-order="5">
   <div class="meta"><span class="rank">05</span><span class="platform">TikTok</span></div>
   <div class="name">MassSpecEverything</div>
   <div class="title">Taco Bell — What's in the Meat?!</div>
   <video controls playsinline preload="none" poster="posters/05.jpg" src="videos/05.mp4"></video>
       <details class="tx" data-tx="05"><summary>Transcript</summary><p>what is in the meat, with some meat in it, add one mil of water, going to sonicate the mixture. The fatty layer going to the top, let&#x27;s spin this out. Spin this guy out, analyze the murky layer in the middle. Alright so there&#x27;s the layer separated and it&#x27;s into the end. Small molecules on the big boy, the Xevo. Feets off, like this, quick preview how we&#x27;re doing things, no exclusion list, ramp on the collision energy, but look at the gradient. The emz mine and looks like this and then you can probably feel identified. We have a carnicine, feel bromine, a carnitin, it&#x27;s</p></details>
+  <a class="cardbtn" href="boards.html#05-massspec">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@massspec_everything/<wbr>video/<wbr>7511774582471167262</span>
 </article>
 
-<article class="card" data-tier="evidence" data-order="6">
+<article id="card-06" class="card" data-tier="evidence" data-order="6">
   <div class="meta"><span class="rank">06</span><span class="platform">Facebook</span></div>
   <div class="name">A Little Bit Yummy</div>
   <div class="title">Replacing Onion and Garlic on the Low FODMAP Diet</div>
   <video controls playsinline preload="none" poster="posters/06.jpg" src="videos/06.mp4"></video>
       <details class="tx" data-tx="06"><summary>Transcript</summary><p>Going without onion and garlic is a huge pain point on the low FODMAP diet. These ingredients are in so many dishes and a lot of people feel like their food is just going to be bland and boring without them. But there are some really good news. There are some easy ways you can bring that flavour back into your dishes while you settle your symptoms on the low FODMAP diet. Today I&#x27;m talking to Chloe Valentine. She is a research dietitian from the Monash University dietitian team. She&#x27;s here to talk to us about onion and garlic infused oil and how they can be included during the first phase. Hi Chloe. Hi Alana. Now Chloe, just before we get started let&#x27;s talk about onion and garlic no-gos on the diet. What should we be avoiding in the first phase? Sure. I think everyone starting the FODMAP diet, I feel like the first thing they always know is that onion and garlic are those really concentrated source of FODMAPs. But some of them we often get asked about and I&#x27;m sure you do as well, is powdered or dried onion and garlic. Now these are actually really even more concentrated versions of onion and garlic because the water is removed and we&#x27;ve actually got a lot of FODMAPs in there. So no fresh onion and garlic, no dried or powdered onion and garlic either. Okay. So there&#x27;s your baseline. We are removing those. So how do we get that flavour back in our diet? Why onion and garlic infused oils considered low FODMAP? So this is what we get into a bit of a science, I guess, the nitty gritty of the FODMAPs and the carbohydrates. So the FODMAPs that we find in onion and garlic, so this is usually fructans, they&#x27;re what&#x27;s called water soluble carbohydrates. So that means when it comes into water, they can actually leech out of the food itself and go into the water. However, when these water soluble carbohydrates come in contact with oil, they don&#x27;t leech out. So what that means is with the garlic infused oils and onion infused oils is that if you put your garlic and onion in oil, the flavour from the garlic and onion can infuse into the oil, but the FODMAPs themselves aren&#x27;t transferred into that oil. So you can either do that through just cooking the oil with garlic and onion, remove it, or there&#x27;s the commercial infused oils as well. Absolutely. That&#x27;s such a good way to get that base flavour back in. Now Chloe, do you want me to talk about how we use those in our test kitchen over on a little bit yummy? Please. Your meals look so nice. Tell me what you do. Okay. So the first thing to understand about these infused oils, we tend to use the commercial ones in our kitchen. It&#x27;s less messing round at the start of a recipe. And one bottle will last you like a good month or so when you buy it. So even though it feels like it&#x27;s a bit of an embarrassment, these products do last in your kitchen. Now if you are using garlic infused oil or even onion infused oil and you&#x27;re using it in say like spaghetti bolognese that you&#x27;re making, we would start by going one tablespoon to four serves and we&#x27;d just swap out your regular olive oil with that. Now if you&#x27;re doing like a, I don&#x27;t know, a low form of aioli, so you&#x27;re trying to make something that&#x27;s suitable, you don&#x27;t want to add a tablespoon of that. It&#x27;s going to be way too much. It&#x27;s going to be super overpowering and it&#x27;ll taste really weird. So if you&#x27;re doing something like an infused mayonnaise or a salad dressing, we&#x27;d suggest you start with a few drops or like quarter of a teaspoon and then you build up the flavor from there. That way you&#x27;ve got a lot more control. And if you really love onion or garlic and those flavors, you can always add an extra drizzle of the garlic infused oils to your meals at the end of cooking and it will just boost the flavor right back up again. So that&#x27;s how we use them. Yeah, super easy, very simple, definitely a staple here for us. Now Chloe, some people are going to say, but I don&#x27;t have access to the onion or garlic infused oils. What do I do now? And there are some other low format options. Could you talk to us about those? Sure. So looking at other things that are sort of in that onion and garlic family. So you&#x27;ve got things like chives, garlic chives, asin chives, even things like leeks. So we want to be evolving the bulb that looks a bit like an onion, but using the leaves, it can still have that sort of flavor. Same with spring onions using the green leaves. They&#x27;re really handy. And a really interesting one that&#x27;s sort of popping up a lot more in the format community is it&#x27;s called asafoetida powder. So it&#x27;s often quite often used in Indian cooking, but just a little note on that one is it&#x27;s quite pungent. So you actually only need Yeah, yeah. But it feels like there&#x27;s onion and meal. So there&#x27;s some options. What do you guys use for replacements? Yeah, so we love chives and fresh herbs and bringing in some other most dried herbs and spices have a low fob map serving size. So you can definitely use those just to bring lots of flavor into your meal. The asafoetida powder, you never know if I&#x27;m saying that correctly, but powder double bag it if it&#x27;s going into your pantry because it will make everything smell. And it&#x27;s really important that if you&#x27;re using that, you add it to oil. The flavors need to bloom. So you would add a small pinch to oil. You&#x27;ll you&#x27;ll smell it change and then continue cooking other ingredients. Definitely don&#x27;t throw that in at the end of cooking because it&#x27;s not it might not end well for you in terms of the flavor profile. So yeah, so we love we love leek leaves as well with leek leaves and make sure you top them finally just like an onion and then fry them off at the start of your meal and then continue adding the rest of your ingredients. So you&#x27;re greatly on track with exactly how we like to use them. Awesome. Now that&#x27;s a little segment on onion and garlic today. Chloe, thank you for sharing your knowledge with us. If you are looking for more tips on low FODMAP ways to recapture flavor, then please go and check out the Monash University FODMAP blog. That&#x27;s MonashFODMAP.com or www.ElizabethYummy.com for more information. Thanks Chloe.</p></details>
+  <a class="cardbtn" href="boards.html#06-alittlebityummy">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1333649408694814/<wbr></span>
 </article>
 
 <div class="tier" data-tier="non-english">Non-English</div>
 
-<article class="card" data-tier="non-english" data-order="7" data-views="1400000" data-viral="1">
+<article id="card-07" class="card" data-tier="non-english" data-order="7" data-views="1400000" data-viral="1">
   <div class="meta"><span class="rank">07</span><span class="platform">TikTok</span></div>
   <div class="name">María &amp; Vicente Pérez Colmenero</div>
   <div class="title">Elige bien el suplemento de melatonina</div>
   <video controls playsinline preload="none" poster="posters/07.jpg" src="videos/07.mp4"></video>
       <details class="tx" data-tx="07"><summary>Transcript (Spanish)</summary><p>melatonina para dormir, cuál es la mejor según tu problema de sueño. El efecto de la melatonina dura apenas una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la vía sublingual y va directamente al cerebro y así te dormirás más rápido. Si lo que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberación prolongada que se va liberando poco a poco en el estómago y el efecto sostenido durante la noche y si lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberación diferida, es decir que se empiece a liberar en las últimas horas de sueño. Para dormir mejor no solo existe la melatonina también hay otras alternativas como por ejemplo el magnesio. Próximamente te</p></details>
+  <a class="cardbtn" href="boards.html#07-perez">Storyboard →</a>
   <div class="metric">Most viral post: “Melatonin supplement guide” — <b>1.4M plays</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@perez.farmaceuticos/<wbr>video/<wbr>7337773497491541280</span>
 </article>
 
-<article class="card" data-tier="non-english" data-order="8" data-views="194300" data-viral="1">
+<article id="card-08" class="card" data-tier="non-english" data-order="8" data-views="194300" data-viral="1">
   <div class="meta"><span class="rank">08</span><span class="platform">TikTok</span></div>
   <div class="name">Inside Human Lab</div>
   <div class="title">Natural Ways to Clean Arteries</div>
   <video controls playsinline preload="none" poster="posters/08.jpg" src="videos/08.mp4"></video>
       <details class="tx" data-tx="08"><summary>Transcript</summary><p>Here&#x27;s one natural remedy that may help clear atherosclerosis. Atherosclerosis is a condition where fat and cholesterol build up in the arteries, making it harder for blood to flow. Garlic is known to reduce bad cholesterol, lower blood pressure, and slow plaque build up. You can eat it raw, cooked, or as a supplement, but always check with your doctor first. Adding garlic to your daily routine may support cleaner</p></details>
+  <a class="cardbtn" href="boards.html#08-ihl">Storyboard →</a>
   <div class="metric">Most viral post: “Natural Ways to Clean Arteries” — <b>194K plays</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidehumanlab/<wbr>video/<wbr>7528480891484638486</span>
 </article>
 
 <div class="tier" data-tier="transparent-ai">Transparent AI</div>
 
-<article class="card" data-tier="transparent-ai" data-order="9">
+<article id="card-09" class="card" data-tier="transparent-ai" data-order="9">
   <div class="meta"><span class="rank">09</span><span class="platform">YouTube</span></div>
   <div class="name">FoodActions</div>
   <div class="title">What Actually Happens Inside Your Body When You Eat Garlic?</div>
   <video controls playsinline preload="none" poster="posters/09.jpg" src="videos/09.mp4"></video>
       <details class="tx" data-tx="09"><summary>Transcript</summary><p>One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if you swallow a whole clove of garlic, you won&#x27;t get any of those benefits. A completely intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant&#x27;s internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are forced to relax and widen. Within 15 minutes of eating that crushed clove, you have physically expanded your body&#x27;s internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process. They bind to the ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds actively intercept your organ&#x27;s natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a</p></details>
+  <a class="cardbtn" href="boards.html#09-foodactions">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=jpStoAoSS3E</span>
 </article>
 
-<article class="card" data-tier="transparent-ai" data-order="10">
+<article id="card-10" class="card" data-tier="transparent-ai" data-order="10">
   <div class="meta"><span class="rank">10</span><span class="platform">Instagram</span></div>
   <div class="name">Smart Food Speaks AI</div>
   <div class="title">Food Heroes vs Villains</div>
   <video controls playsinline preload="none" poster="posters/10.jpg" src="videos/10.mp4"></video>
       <details class="tx" data-tx="10"><summary>Transcript</summary><p>Knock knock it&#x27;s Doc Brock a dark forces gathering the villains are rising inside the body The body belongs to sweetness Tonight we take control Tonight we strike. I&#x27;ll overload their energy. I&#x27;ll crush their defenses. I&#x27;ll break their minds We attack the heart first then the brain follows sugar surge detected for Collapse the villains are ready And next episode the battle</p></details>
+  <a class="cardbtn" href="boards.html#10-smartfood">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>reel/<wbr>DXEnUt7gSuJ/<wbr></span>
 </article>
 
-<article class="card" data-tier="transparent-ai" data-order="11">
+<article id="card-11" class="card" data-tier="transparent-ai" data-order="11">
   <div class="meta"><span class="rank">11</span><span class="platform">Facebook</span></div>
   <div class="name">Foodie Fun</div>
   <div class="title">Kitchen hacks</div>
   <video controls playsinline preload="none" poster="posters/11.jpg" src="videos/11.mp4"></video>
       <details class="tx" data-tx="11"><summary>Transcript</summary><p>Stop struggling to squeeze cold stubborn citrus. Microwave me for just 10 seconds, then roll me firmly on the counter. The heat weakens my cell walls giving you way more juice with half the effort. Stop throwing me in the trash. Toss me into your stew pot with those cheap chewy cuts. My natural enzymes break down stubborn fibers, turning tough meat into melt-in-your-mouth perfection. Stop waiting weeks for a good crunch. Pour equal parts boiling water and white vinegar over me with a dash of salt. In just minutes, I magically become a crunchy tangy pickle ready for your sandwiches. Want to cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your</p></details>
+  <a class="cardbtn" href="boards.html#11-foodiefun">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>691987350676192/<wbr></span>
 </article>
 
 <div class="tier" data-tier="craft">Craft</div>
 
-<article class="card" data-tier="craft" data-order="12" data-views="255867365" data-viral="1">
+<article id="card-12" class="card" data-tier="craft" data-order="12" data-views="255867365" data-viral="1">
   <div class="meta"><span class="rank">12</span><span class="platform">Facebook</span></div>
   <div class="name">Zack D. Films</div>
   <div class="title">One Chip Challenge</div>
   <video controls playsinline preload="none" poster="posters/12.jpg" src="videos/12.mp4"></video>
       <details class="tx" data-tx="12"><summary>Transcript</summary><p>He ate one spicy chip and fainted. You see, this challenge dared people to eat a chip coated in two of the world&#x27;s hottest peppers and see how long they could wait before drinking. He woke up but passed out again a few hours later and ended up dying in the hospital. You see, he had a condition where one of his heart&#x27;s main arteries ran through the muscle instead of on top of it. So when the extreme spice of the chip made his heart beat extra hard, it squeezed that artery shut and stopped his heart from beating,</p></details>
+  <a class="cardbtn" href="boards.html#12-zack">Storyboard →</a>
   <div class="metric">Most viral post: “How Stitches Work” — <b>255.9M views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1326164462769402/<wbr></span>
   <div class="vlabel">Most viral</div>
@@ -245,12 +273,13 @@
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=ttuKeS5k4Uo</span>
 </article>
 
-<article class="card" data-tier="craft" data-order="13" data-views="85128283" data-viral="1">
+<article id="card-13" class="card" data-tier="craft" data-order="13" data-views="85128283" data-viral="1">
   <div class="meta"><span class="rank">13</span><span class="platform">Facebook</span></div>
   <div class="name">Dr. Michael Gartner</div>
   <div class="title">Surgeon reacts: how strong is stomach acid?</div>
   <video controls playsinline preload="none" poster="posters/13.jpg" src="videos/13.mp4"></video>
       <details class="tx" data-tx="13"><summary>Transcript</summary><p>If you took your stomach acid, poured it into a cup, and then dropped one of your teeth inside, the acid would immediately begin breaking them down. Yeah, stomach acid is really strong. The tooth&#x27;s enamel would start to dissolve, and depending on the material, the cup itself would begin to deteriorate. Absolutely, maybe even quicker than that. So if stomach acid is this strong, why doesn&#x27;t it eat through the walls of your stomach? Well, it&#x27;s because they&#x27;re coated in a thick layer of mucus. They&#x27;re the cells who produce these mucus that protect the lining of the stomach from this. And when this breaks down, that&#x27;s how you have ulcers. Many common it&#x27;s done by a bacteria called H pylori, which reduces certain areas of the stomach to produce mucus causing ulcers. And ulcers, then, are a big problem as the acid goes in there. And sometimes you can have a perforated ulcer, which means the acid drills a hole right through the stomach. And this is usually a surgical emergency. This mucus protects the stomach lining by creating a barrier that shields against the stomach acid. Without the mucus, your stomach would literally eat itself. Yes,</p></details>
+  <a class="cardbtn" href="boards.html#13-gartner">Storyboard →</a>
   <div class="metric">Most viral post: “How Skin Grafts Work — Surgeon Reacts” — <b>85.1M views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1785530109472898/<wbr></span>
   <div class="vlabel">Most viral</div>
@@ -259,83 +288,91 @@
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=RVSMBpySCek</span>
 </article>
 
-<article class="card" data-tier="craft" data-order="14" data-views="7900000" data-viral="1">
+<article id="card-14" class="card" data-tier="craft" data-order="14" data-views="7900000" data-viral="1">
   <div class="meta"><span class="rank">14</span><span class="platform">TikTok</span></div>
   <div class="name">InsideBody Lab 1</div>
   <div class="title">What Happens Inside Your Body When You Eat Green Chili?</div>
   <video controls playsinline preload="none" poster="posters/14.jpg" src="videos/14.mp4"></video>
       <details class="tx" data-tx="14"><summary>Transcript</summary><p>No speech in this video — music and ambient sound only. Verified by transcription, Dec 6, 2026.</p></details>
+  <a class="cardbtn" href="boards.html#14-insidebody">Storyboard →</a>
   <div class="metric">Most viral post: “When You Eat Green Chili” — <b>7.9M plays</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidebodylab12/<wbr>video/<wbr>7696423521139903775</span>
 </article>
 
 <div class="tier" data-tier="scanner">Scanner</div>
 
-<article class="card" data-tier="scanner" data-order="15" data-views="2000000" data-viral="1">
+<article id="card-15" class="card" data-tier="scanner" data-order="15" data-views="2000000" data-viral="1">
   <div class="meta"><span class="rank">15</span><span class="platform">Facebook</span></div>
   <div class="name">Yuka USA</div>
   <div class="title">Additive Alert</div>
   <video controls playsinline preload="none" poster="posters/15.jpg" src="videos/15.mp4"></video>
       <details class="tx" data-tx="15"><summary>Transcript</summary><p>No speech in this video — music and ambient sound only. Verified by transcription, Dec 6, 2026.</p></details>
+  <a class="cardbtn" href="boards.html#15-yuka">Storyboard →</a>
   <div class="metric">Most viral post: “The Dangers of Aspartame” — <b>2M views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>836124242297342/<wbr></span>
 </article>
 
-<article class="card" data-tier="scanner" data-order="16" data-views="2089503200" data-viral="1">
+<article id="card-16" class="card" data-tier="scanner" data-order="16" data-views="2089503200" data-viral="1">
   <div class="meta"><span class="rank">16</span><span class="platform">YouTube</span></div>
   <div class="name">Bobby Parrish / FlavCity</div>
   <div class="title">Rose Makes Brownies</div>
   <video controls playsinline preload="none" poster="posters/16.jpg" src="videos/16.mp4"></video>
       <details class="tx" data-tx="16"><summary>Transcript</summary><p>two hands oh dirty oh dirty whoa easy girl</p></details>
+  <a class="cardbtn" href="boards.html#16-parrish">Storyboard →</a>
   <div class="metric">Most viral post: “Rose Makes Brownies” — <b>2.09B views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>qeGTXIFn3gQ</span>
 </article>
 
 <div class="tier" data-tier="persona">Persona</div>
 
-<article class="card" data-tier="persona" data-order="17" data-views="14200000" data-viral="1">
+<article id="card-17" class="card" data-tier="persona" data-order="17" data-views="14200000" data-viral="1">
   <div class="meta"><span class="rank">17</span><span class="platform">TikTok</span></div>
   <div class="name">Dr. Janine Bowring</div>
   <div class="title">What Does THIS Poop Mean?</div>
   <video controls playsinline preload="none" poster="posters/17.jpg" src="videos/17.mp4"></video>
       <details class="tx" data-tx="17"><summary>Transcript</summary><p>What does this poop mean? If you have this type of poop, you may just be the healthiest person on the planet. And it is the ghost poop, the poop that you look in the toilet, you&#x27;re like, I&#x27;m sure I pooped, but it&#x27;s gone. Well, it&#x27;s gone. Why? Because you probably have enough fiber. You even wipe and you&#x27;re like, I thought I pooped. I don&#x27;t see anything. It&#x27;s because you&#x27;ve got that fiber. You&#x27;ve got enough of those essential fatty acids. Your circadian rhythms are in tune with nature with the light and dark cycle of the day. And you&#x27;ve got that ghost poop.</p></details>
+  <a class="cardbtn" href="boards.html#17-bowring">Storyboard →</a>
   <div class="metric">Most viral post: “What Does This Poop Mean?” — <b>14.2M plays</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@j9naturally/<wbr>video/<wbr>7244553800336493829</span>
 </article>
 
 <div class="tier" data-tier="swarm">Swarm</div>
 
-<article class="card" data-tier="swarm" data-order="18">
+<article id="card-18" class="card" data-tier="swarm" data-order="18">
   <div class="meta"><span class="rank">18</span><span class="platform">Facebook</span></div>
   <div class="name">Inside Your Body Daily</div>
   <div class="title">Garlic goes to work inside you</div>
   <video controls playsinline preload="none" poster="posters/18.jpg" src="videos/18.mp4"></video>
       <details class="tx" data-tx="18"><summary>Transcript</summary><p>You crushed garlic into dinner last night, so where is it right now? Not in your stomach anymore. Chewing breaks the cloves open and an enzyme wakes up a sulfur compound called allicin. Your stomach acid takes the garlic apart, freeing those compounds into your gut. From the gut, they slip into your bloodstream, riding the blood like tiny messengers, heading straight for your blood vessels. Inside the vessel walls, research suggests those compounds help the vessels relax and widen a little, so blood flows more freely. That is real biology, not a miracle cure, just chemistry doing its quiet work.</p></details>
+  <a class="cardbtn" href="boards.html#18-iybdaily">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>2458649587877774/<wbr></span>
 </article>
 
-<article class="card" data-tier="swarm" data-order="19" data-views="1184321" data-viral="1">
+<article id="card-19" class="card" data-tier="swarm" data-order="19" data-views="1184321" data-viral="1">
   <div class="meta"><span class="rank">19</span><span class="platform">YouTube</span></div>
   <div class="name">Inside Your Body</div>
   <div class="title">What Happens Inside Your Body If You Swallow a Raw Egg?</div>
   <video controls playsinline preload="none" poster="posters/19.jpg" src="videos/19.mp4"></video>
       <details class="tx" data-tx="19"><summary>Transcript</summary><p>Most people think eating raw eggs gives you more protein. But what actually happens inside your body when you swallow one? The moment you drink it, the raw egg slides smoothly down your esophagus and drops straight into your stomach. But here&#x27;s what most people don&#x27;t realize. Your body treats it very differently than a cooked egg. Your stomach acid immediately attacks it, unfolding the egg&#x27;s proteins and starting to break its structure apart. Then, digestive enzymes step in like tiny scissors, cutting those long proteins into smaller pieces called peptides. But at the same time, there&#x27;s a hidden risk. Bacteria like salmonella can survive and move into your intestines. As the mixture moves into your small intestine, those peptides are broken down even further into amino acids. Tiny finger-like structures called villi absorb these amino acids, pulling them into your bloodstream. From there, your body delivers them to your muscles, helping repair and rebuild microscopic damage from daily movement or exercise. But here&#x27;s the catch. With a raw egg, your body absorbs only about half the protein, meaning more effort, less</p></details>
+  <a class="cardbtn" href="boards.html#19-insideyourbody">Storyboard →</a>
   <div class="metric">Most viral post: “Swallow a Raw Egg?” — <b>1.18M views</b> · checked Dec 5, 2026</div>
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>C53s6AjMi2s</span>
 </article>
 
-<article class="card" data-tier="swarm" data-order="20">
+<article id="card-20" class="card" data-tier="swarm" data-order="20">
   <div class="meta"><span class="rank">20</span><span class="platform">YouTube</span></div>
   <div class="name">AnatomyBite</div>
   <div class="title">What Happens When You Eat Garlic? One Clove, Your Whole Body</div>
   <video controls playsinline preload="none" poster="posters/20.jpg" src="videos/20.mp4"></video>
       <details class="tx" data-tx="20"><summary>Transcript</summary><p>No speech in this video — music and ambient sound only. Verified by transcription, Dec 6, 2026.</p></details>
+  <a class="cardbtn" href="boards.html#20-anatomybite">Storyboard →</a>
   <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>0R4CQNnNqs8</span>
 </article>
 
 </div>
 <section id="more" class="hidden">
-  <div class="tier mhead" data-mcat="a">More — A · Person-on-camera authority</div>
+  <div class="catchips"><a class="navbtn" href="#mcat-a">A · Authority</a><a class="navbtn" href="#mcat-b">B · Point of purchase</a><a class="navbtn" href="#mcat-c">C · Visualisation</a><a class="navbtn" href="#mcat-d">D · AI illustration</a><a class="navbtn" href="#mcat-e">E · Counter-voices</a><a class="navbtn" href="#mcat-f">F · Communities</a></div>
+  <div class="tier mhead" id="mcat-a" data-mcat="a">More — A · Person-on-camera authority</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="a">
       <div class="meta"><span class="rank">A1 licensed clinician</span><span class="platform">YouTube</span></div>
@@ -491,7 +528,7 @@
     <div class="mrow" data-cat="a"><span class="mr-name">Institute of Food Technologists</span> <span class="mr-h">@iftfoodscience</span> <span class="mr-p">Instagram</span> <span class="mr-s">Institution</span><div class="mr-d">The professional body for food science; Journal of Food Science publisher.</div><div class="mr-f">Followers: 20,039 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>iftfoodscience/<wbr></span></div>
     <div class="mrow" data-cat="a"><span class="mr-name">Journal of Agricultural and Food Chemistry</span> <span class="mr-h">@JAgFoodChem</span> <span class="mr-p">X</span> <span class="mr-s">Institution</span><div class="mr-d">ACS journal account posting new food-chemistry papers — the primary-literature firehose.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>x.com/<wbr>JAgFoodChem</span></div>
     <div class="mrow" data-cat="a"><span class="mr-name">FAO Knowledge</span> <span class="mr-h">@FAOKnowledge</span> <span class="mr-p">X</span> <span class="mr-s">Institution</span><div class="mr-d">UN Food and Agriculture Organization knowledge account; food security and nutrition data.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>x.com/<wbr>FAOKnowledge</span></div>
-  <div class="tier mhead" data-mcat="b">More — B · Point-of-purchase — labels, aisles, scanner apps</div>
+  <div class="tier mhead" id="mcat-b" data-mcat="b">More — B · Point-of-purchase — labels, aisles, scanner apps</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="b">
       <div class="meta"><span class="rank">Scanner / aisle</span><span class="platform">YouTube</span></div>
@@ -541,16 +578,16 @@
     <div class="mrow" data-cat="b"><span class="mr-name">Foodvisor</span> <span class="mr-h">@foodvisor</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">French photo-based nutrition coach; snap a meal, get its breakdown.</div><div class="mr-f">Followers: 507,944 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>foodvisor/<wbr></span></div>
     <div class="mrow" data-cat="b"><span class="mr-name">MyFitnessPal</span> <span class="mr-h">@myfitnesspal</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">The largest food-logging app; barcode database of packaged foods worldwide.</div><div class="mr-f">Followers: 431,141 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>myfitnesspal/<wbr></span></div>
     <div class="mrow" data-cat="b"><span class="mr-name">Spoonful</span> <span class="mr-h">@spoonfulapp</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">Small scanner app for low-FODMAP, gluten-free and allergy-driven shoppers.</div><div class="mr-f">Followers: 2,025 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>spoonfulapp/<wbr></span></div>
-  <div class="tier mhead" data-mcat="c">More — C · No-face visualisation</div>
+  <div class="tier mhead" id="mcat-c" data-mcat="c">More — C · No-face visualisation</div>
     <div class="mrow" data-cat="c"><span class="mr-name">BodyBitesAI</span> <span class="mr-h">@BodyBitesAI</span> <span class="mr-p">YouTube</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">AI-generated &#x27;what this food does inside you&#x27; Shorts — ice cream, broccoli, strawberries.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>ioUzLdnW5Ug</span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Skeleton Lab</span> <span class="mr-h">Skeleton Lab</span> <span class="mr-p">Facebook</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">CGI skeleton presenter tracing foods — chia above all — through a transparent body.</div><div class="mr-f">Followers: 11K (Facebook, 2026)</div><span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1731842798061100/<wbr></span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Mr. Health Doctor</span> <span class="mr-h">@mr.healthdoctorofficial</span> <span class="mr-p">Instagram</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">Animated doctor character explaining body processes and food effects.</div><div class="mr-f">Followers: 48,291 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>mr.healthdoctorofficial/<wbr></span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">NutriCoach Maria / Maria Video Lab</span> <span class="mr-h">@nutricoachmaria</span> <span class="mr-p">Instagram</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">Animated artery and organ characters acting out what food does inside the body.</div><div class="mr-f">Followers: 701,978 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>nutricoachmaria/<wbr></span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Lance Creato</span> <span class="mr-h">@lancecreato2026</span> <span class="mr-p">Snapchat</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">Snapchat-first AI anatomy creator; transparent-body food journeys in vertical video.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>www.snapchat.com/<wbr>@lancecreato2026</span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Abgrat AI</span> <span class="mr-h">@abgrat.ai</span> <span class="mr-p">Snapchat</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">Snapchat AI body-visualisation account; food and drink effects rendered inside the body.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>www.snapchat.com/<wbr>@abgrat.ai</span></div>
-  <div class="tier mhead" data-mcat="d">More — D · AI / digital illustration</div>
+  <div class="tier mhead" id="mcat-d" data-mcat="d">More — D · AI / digital illustration</div>
     <div class="mrow" data-cat="d"><span class="mr-name">AI Century Studios</span> <span class="mr-h">@aicenturystudios</span> <span class="mr-p">Instagram</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI film studio (Quincy Baal &amp; Virgil) producing synthetic presenters and explainer worlds.</div><div class="mr-f">Followers: 185,171 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>aicenturystudios/<wbr></span></div>
-  <div class="tier mhead" data-mcat="e">More — E · Counter-voices</div>
+  <div class="tier mhead" id="mcat-e" data-mcat="e">More — E · Counter-voices</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="e">
       <div class="meta"><span class="rank">E debunker</span><span class="platform">TikTok</span></div>
@@ -565,7 +602,7 @@
     <div class="mrow" data-cat="e"><span class="mr-name">Abbey Sharp</span> <span class="mr-h">@abbeyskitchen</span> <span class="mr-p">Instagram</span> <span class="mr-s">E debunker</span><div class="mr-d">Registered dietitian reviewing and debunking influencer &#x27;what I eat&#x27; videos.</div><div class="mr-f">Followers: 438,778 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>abbeyskitchen/<wbr></span></div>
     <div class="mrow" data-cat="e"><span class="mr-name">Layne Norton</span> <span class="mr-h">@biolayne</span> <span class="mr-p">Instagram</span> <span class="mr-s">E debunker</span><div class="mr-d">PhD nutrition scientist rebutting diet gurus with the primary literature.</div><div class="mr-f">Followers: 1,206,957 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>biolayne/<wbr></span></div>
     <div class="mrow" data-cat="e"><span class="mr-name">Vani Hari / Food Babe</span> <span class="mr-h">@thefoodbabe</span> <span class="mr-p">Instagram</span> <span class="mr-s">E investigator</span><div class="mr-d">Ingredient investigator campaigning brands to drop additives; the counter-voice that started the genre.</div><div class="mr-f">Followers: 2,273,352 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>thefoodbabe/<wbr></span></div>
-  <div class="tier mhead" data-mcat="f">More — F · Identity communities</div>
+  <div class="tier mhead" id="mcat-f" data-mcat="f">More — F · Identity communities</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="f">
       <div class="meta"><span class="rank">Persona-led</span><span class="platform">TikTok</span></div>
@@ -771,7 +808,7 @@
   var moreSec = document.getElementById('more');
   var tableWrap = document.getElementById('tablewrap');
   function setView(view) {
-    btns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-view') === view); });
+    btns.forEach(function(b){ var on = b.getAttribute('data-view') === view; b.classList.toggle('active', on); if (on) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current'); });
     lb.classList.toggle('show', view === 'viral');
     board.classList.toggle('hidden', view === 'more' || view === 'table');
     moreSec.classList.toggle('hidden', view !== 'more');
@@ -817,7 +854,12 @@
     document.querySelectorAll('#board .tier, #more .mhead').forEach(function(t){ t.classList.add('hidden'); });
   });
   var h = location.hash.replace('#', '');
-  if (h.indexOf('q=') === 0) { searchBox.value = decodeURIComponent(h.slice(2)); searchBox.dispatchEvent(new Event('input')); }
+  if (h.indexOf('card-') === 0) {
+    setView('all');
+    var cel = document.getElementById(h);
+    if (cel) { setTimeout(function(){ cel.scrollIntoView({ block: 'center' }); cel.classList.add('flash'); setTimeout(function(){ cel.classList.remove('flash'); }, 2600); }, 60); }
+  }
+  else if (h.indexOf('q=') === 0) { searchBox.value = decodeURIComponent(h.slice(2)); searchBox.dispatchEvent(new Event('input')); }
   else if (['more', 'table', 'viral', 'all'].indexOf(h) >= 0) { setView(h); }
   document.querySelectorAll('table#accounts th').forEach(function(th, ci){
     th.addEventListener('click', function(){
@@ -839,6 +881,12 @@
       document.querySelectorAll('video').forEach(function(o){ if (o !== v) o.pause(); });
     });
   });
+</script>
+<button id="totop" type="button" aria-label="Back to top">↑</button>
+<script>
+  var tt = document.getElementById('totop');
+  addEventListener('scroll', function(){ tt.classList.toggle('show', scrollY > 600); }, { passive: true });
+  tt.addEventListener('click', function(){ scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 </script>
 </body>
 </html>
