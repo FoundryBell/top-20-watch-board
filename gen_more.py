@@ -106,7 +106,7 @@ for name, plat, catl, foll, num, disp in rows:
 table_html = f'''<div id="tablewrap" class="hidden">
     <h2>All accounts — {len(rows)}</h2>
     <table id="accounts">
-      <thead><tr><th>Account</th><th>Platform</th><th>Category</th><th>Followers (as documented)</th><th>Most-viral post</th></tr></thead>
+      <thead><tr><th>Account</th><th>Platform (of most-viral post)</th><th>Category</th><th>Followers (as documented)</th><th>Most-viral post</th></tr></thead>
       <tbody>
 {chr(10).join(trs)}
       </tbody>
