@@ -340,10 +340,44 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       3-comments baseline carried with the contrast, no effect claimed.
       boards.json signature.claims + signature.cta; tiers.json CTA
       field-coded; boards.html Claims & CTA line rendered.
-- [ ] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
+- [x] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
       hand drift log; comparability fields (dates, followers-at-posting, account
       median + breakout multiple, metric-definition per platform, associational only;
       recipe elements tiered observed/replicated/tested)
+      — DONE 2026-12-07 05:06 run: script ~/workspace/tools/v4_12_14_provenance_drift_comparability.py;
+      public dataset provenance-drift-comparability.json; full report
+      reports/deconstruction-v4-12-v4-14-provenance-drift-comparability-2026-12-07.md.
+      C2PA as manifest STATES (spec 1.3): byte scan of all 46 board-copy files found
+      0 JUMBF / 0 urn:c2pa / 0 Content Credentials (sole raw 'c2pa' substring in
+      20.mp4 is inside compressed video data); embedded = not found in copy on 19/19,
+      external/redacted/ingredient = n/d (originals not inspectable; copies are Lavf
+      re-encodes — absence is no-evidence, never a finding). Disclosure channel n/d
+      ×19 (not in board record). IPTC Digital Source Type verified first-hand at
+      cv.iptc.org (20 terms) and analyst-assigned from coded provenance class
+      (labelled a coding, not file metadata): digitalCapture ×9,
+      trainedAlgorithmicMedia ×6, compositeSynthetic ×2, algorithmicMedia ×1 (Zack),
+      screenCapture ×1 (Yuka). DRIFT: 1 fps consecutive-frame SSIM dips on the 9 AI
+      boards (deepest: IHL −0.209 @25.5s, Gartner −0.203 @12.5s, Zack 0.592 @3.5s —
+      dips locate candidate seams or adjudicated cuts, not proof of drift); VBench
+      NOT used and the saturation claim NOT cited (its second source 2602.04939 is
+      SynthForensics, retired at R0). Hand drift log: 0 codable entries from boarded
+      panel records (all change-language hits are narrative) — object drift stays
+      n/d; corpus entry one is Nico Reeves' 11-stripe flag (AI-card post, NOT
+      boarded; Upworthy via ai-viral-accounts report, second-hand labelled).
+      COMPARABILITY: metric definition per board by platform (YouTube Shorts
+      2025-03-31 change carried; TikTok plays / IG likes are different objects);
+      numeric views parsed only where the string counts views/plays — 9/19 boards
+      (Parrish 2.09B … IHL 194,300; TardiBabe likes-only, never converted);
+      post date / followers-at-posting / account median / breakout multiple all
+      n/d with reasons (n=1 boarded post per account). Documented breakouts filed
+      as non-boarded: Ken Remedie 52× (Klint); WhisperMaddie 22.8M vs ≈18.9K
+      average (AIPopDB) — the ≈1,200× is a ratio of recorded numbers, not a
+      median multiple. Recipe tiering: AI Anatomy Template elements replicated
+      (6 swarm boards); all other elements observed (n=1); none tested.
+      boards.json signature.provenance_v4 + signature.comparability ×19,
+      signature.drift_v4 ×9; boards.html render line + standard paragraph;
+      live dataset verified served + page screenshot this run.
+- [ ] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
 - [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
 - QUADRUPLE-CHECK (2026-12-07 00:48): all fifteen re-read line by line — none missing.
       Corrections filed in the plan's quadruple-check addendum: (a) P17 loop-all-46 in
@@ -391,11 +425,18 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
 - [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
       scope; n=19 supports mechanism description only (Estonian-study humility clause,
       from the first-hand read).
-- [ ] METRIC REGIME field: each outcome number carries its metric definition + whether
+- [x] METRIC REGIME field: each outcome number carries its metric definition + whether
       it predates/postdates the 2025-03-31 YouTube change; breakout multiples computed
       only within one regime.
-- [ ] R0 CITATION FIX: V4-13's second link (arXiv 2602.04939) is SynthForensics, not
+      — DONE 2026-12-07 05:06 run with V4-14: signature.comparability carries the
+      metric definition per board; regime per Shorts post is n/d because post date
+      is n/d (stated per board); no breakout multiple is computed for any boarded
+      post, so no cross-regime multiple exists.
+- [x] R0 CITATION FIX: V4-13's second link (arXiv 2602.04939) is SynthForensics, not
       VBench — re-verify the saturation claim against 2411.13503 before citing.
+      — DONE at R0 (2026-12-07 01:40) and honoured in V4-13 (05:06 run): the
+      saturation claim rests on zero verified sources, is retired, and VBench
+      metrics were not used as the drift detector.
 
 ## Honest limits (recorded at opening)
 - Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
