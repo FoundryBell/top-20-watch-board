@@ -1,0 +1,803 @@
+{
+ "instrument": "P22/P26 (2026-12-07): hook survival read = descriptive join of V4-15 hook stack (first adjudicated boundary, tier items starting 0-3s, speech 0-3s) + V4-9 first gap outcome + Phase 1 interrupt metrics; retention n/d (no instrument). P26: platform comment-readability test by text fetch without login, 2026-12-07, one source page per platform family (16-parrish YouTube Short, 17-bowring TikTok, 04-tardibabe Instagram Reel, 18-iybdaily Facebook Reel) \u2014 zero verbatim comment texts returned on all four; sentiment n/d on all 19.",
+ "platform_comment_test_2026_12_07": {
+  "YouTube": "tested via 16-parrish (YouTube Short) source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+  "YouTube Short": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+  "TikTok": "tested via 17-bowring source page, text fetch without login 2026-12-07: comment count only (9,127, dated snapshot), zero comment texts returned",
+  "Instagram Reel": "tested via 04-tardibabe source page, text fetch without login 2026-12-07: crawler summary paraphrase + comment count (1,609), zero verbatim comment texts returned \u2014 a paraphrase is not codable comment text",
+  "Facebook": "tested via 18-iybdaily (Facebook Reel) source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+  "Facebook Reel": "tested via 18-iybdaily source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned"
+ },
+ "totals": {
+  "boards": 19,
+  "hook_window_boundary_classes": {
+   "interrupted-within-hook-window": 6,
+   "no-boundary-found": 3,
+   "held-uncut-through-hook-window": 10
+  },
+  "boards_with_speech_in_hook_window": 15,
+  "comment_texts_sampled_corpus": 0,
+  "comment_sentiment_nd_boards": 19
+ },
+ "boards": {
+  "16-parrish": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 1.001,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 2,
+     "SPEECH": 1,
+     "TEXT": 0,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Oh, two hands, oh!",
+    "first_interrupt_phase1_s": 11.68,
+    "interrupt_density_per_10s": 2.71,
+    "first_gap": {
+     "gap": "(no gap)",
+     "form": "none",
+     "opened_at_s": null,
+     "outcome": "none",
+     "evidence": "No question, promise or withheld item in the record; charm video \u2014 gap ledger entry exists to state the absence.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "12-zack": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": null,
+    "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 0,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "When you get stitches, a doctor threads a",
+    "first_interrupt_phase1_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "first_gap": {
+     "gap": "What happens as stitches heal, week by week?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "No spoken question; the wound-close premise is paid off stage by stage to full healing. Recipe claim corrected: gaps here are IMPLIED, zero explicit interrogatives in the transcript.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "13-gartner": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 10.9333,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "If you get a really bad burn, a doctor will scrape",
+    "first_interrupt_phase1_s": 10.93,
+    "interrupt_density_per_10s": 2.11,
+    "first_gap": {
+     "gap": "How is a bad burn actually treated?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Procedure narrated, then corrected against the source film (\"That's not how it's done\") \u2014 payoff includes a correction of the shown video.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "17-bowring": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 3.9373,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "What does this poop mean? If you have this type of poop, you may",
+    "first_interrupt_phase1_s": 8.74,
+    "interrupt_density_per_10s": 1.72,
+    "first_gap": {
+     "gap": "What does this poop mean? / ghost poop explained",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Answer delivered in the same speech: ghost poop = fibre + fatty acids + circadian alignment; the opening question is answered by ~25s.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 17-bowring source page, text fetch without login 2026-12-07: comment count only (9,127, dated snapshot), zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "14-insidebody": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 2.7667,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 2,
+     "SPEECH": 0,
+     "TEXT": 0,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 3,
+    "speech_in_hook_window": false,
+    "speech_0_3s": "",
+    "first_interrupt_phase1_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "first_gap": {
+     "gap": "What happens when the chili enters the body?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "open-at-end",
+     "evidence": "No speech, no text; the journey premise is visual only and no verbal payoff is codable from the record \u2014 outcome n/d beyond open-at-end.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 17-bowring source page, text fetch without login 2026-12-07: comment count only (9,127, dated snapshot), zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "07-perez": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": null,
+    "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "melatonina para dormir, cu\u00e1l es la mejor seg\u00fan tu",
+    "first_interrupt_phase1_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "first_gap": {
+     "gap": "Which melatonin is best for your sleep problem?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Two-branch answer: buccal spray for sleep onset, prolonged-release for night waking \u2014 both branches closed in the speech.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 17-bowring source page, text fetch without login 2026-12-07: comment count only (9,127, dated snapshot), zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "08-ihl": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 4.3,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Here's one natural remedy that may help clear atherosclerosis.",
+    "first_interrupt_phase1_s": 4.3,
+    "interrupt_density_per_10s": 1.29,
+    "first_gap": {
+     "gap": "One natural remedy that may help clear atherosclerosis (unnamed at open)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "The remedy is withheld for one beat then named: garlic. Hedge \"may help\" carried in the opening line itself.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 17-bowring source page, text fetch without login 2026-12-07: comment count only (9,127, dated snapshot), zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "01-carvalho": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 4.8048,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 1,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 6,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "you're over 60, your doctor wants you to start a statin,",
+    "first_interrupt_phase1_s": 4.8,
+    "interrupt_density_per_10s": 1.27,
+    "first_gap": {
+     "gap": "Does a statin help prevent heart attacks/strokes over 60/70?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "Posed explicitly in speech (\"So does a statin help you prevent those or not?\") and taken up as the lecture's organising question across the 873s file.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish (YouTube Short) source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "04-tardibabe": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 4.8667,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 0,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": false,
+    "speech_0_3s": "",
+    "first_interrupt_phase1_s": 4.87,
+    "interrupt_density_per_10s": 1.25,
+    "first_gap": {
+     "gap": "What do tears look like under the microscope?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "On-screen text question (no speech in 0-3s); the microscopy sequence is the payoff. Form coded explicit via TEXT channel, spoken-form test n/a \u2014 labelled as such.",
+     "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 04-tardibabe source page, text fetch without login 2026-12-07: crawler summary paraphrase + comment count (1,609), zero verbatim comment texts returned \u2014 a paraphrase is not codable comment text",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "19-insideyourbody": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 7.7667,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Most people think eating raw eggs gives you more protein,",
+    "first_interrupt_phase1_s": 7.77,
+    "interrupt_density_per_10s": 0.66,
+    "first_gap": {
+     "gap": "What actually happens inside your body when you swallow a raw egg?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "Step-by-step digestion trace follows the question; the \"hidden\" difference from cooked egg is the carried sub-gap, answered in the body of the speech.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "05-massspec": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 5.038,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "What is in",
+    "first_interrupt_phase1_s": 5.04,
+    "interrupt_density_per_10s": 1.33,
+    "first_gap": {
+     "gap": "What is in the meat / seasoning?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "outcome": "deflates",
+     "evidence": "Question is procedural (\"what is in the meat, with some meat in it\") and the read-out trails into partial identifications (\"we have a carnicine...\") \u2014 no clean named answer lands in the transcript.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "09-foodactions": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 16.0,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 1,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 6,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "One in three adults lives with hypertension.",
+    "first_interrupt_phase1_s": 39.5,
+    "interrupt_density_per_10s": 0.6,
+    "first_gap": {
+     "gap": "Why does swallowing a whole garlic clove give no benefit?",
+     "form": "implied",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "Implied by \"a completely intact clove contains zero active medicine... relies on a dormant biological defense\" \u2014 the mechanism (crushing activates) is the payoff the format is built on.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish (YouTube Short) source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "18-iybdaily": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 6.7913,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 0,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "You crushed garlic into dinner last night, so where",
+    "first_interrupt_phase1_s": 6.79,
+    "interrupt_density_per_10s": 0.64,
+    "first_gap": {
+     "gap": "Where is last night's garlic right now?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Journey traced stomach->gut->bloodstream->vessel walls; closes with a deflating qualifier (see second gap).",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 18-iybdaily source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "20-anatomybite": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 1.3997,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 2,
+     "SPEECH": 0,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": false,
+    "speech_0_3s": "",
+    "first_interrupt_phase1_s": 1.4,
+    "interrupt_density_per_10s": 2.12,
+    "first_gap": {
+     "gap": "What happens when you eat garlic?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "On-screen text question; the body-journey animation is the payoff. TEXT-channel explicit, no speech.",
+     "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 16-parrish source page, text fetch without login 2026-12-07: description/keywords only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "02-foodsciencebabe": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 32.9047,
+    "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Shredded cheese here, pre -shredded. This is filtered water and",
+    "first_interrupt_phase1_s": 32.9,
+    "interrupt_density_per_10s": 0.32,
+    "first_gap": {
+     "gap": "Did you know shredded cheese also contains natamycin?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "reopens",
+     "evidence": "The water-clouding demonstration pays off the anti-caking gap, then the natamycin reveal opens a larger one mid-video \u2014 a reopen, not a close.",
+     "explicit_test": "spoken interrogative form in aligned speech"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 18-iybdaily (Facebook Reel) source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "06-alittlebityummy": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": null,
+    "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 1,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "going without onion and garlic is a huge",
+    "first_interrupt_phase1_s": 366.7,
+    "interrupt_density_per_10s": 0.03,
+    "first_gap": {
+     "gap": "How do you get onion/garlic flavour back on low-FODMAP?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Promised in the opening (\"easy ways you can bring that flavour back\") and delivered via the infused-oil interview.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 18-iybdaily (Facebook Reel) source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "10-smartfood": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 0.1663,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 3,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Knock knock! It's Doc Brock! A dark force",
+    "first_interrupt_phase1_s": 0.17,
+    "interrupt_density_per_10s": 1.11,
+    "first_gap": {
+     "gap": "Will the villains take the body tonight? (serial premise)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "reopens",
+     "evidence": "Ends on \"next episode the battle\" \u2014 the gap is deliberately carried to the next post; open by design.",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 04-tardibabe source page, text fetch without login 2026-12-07: crawler summary paraphrase + comment count (1,609), zero verbatim comment texts returned \u2014 a paraphrase is not codable comment text",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "11-foodiefun": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 0.133,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 2,
+     "SPEECH": 1,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 5,
+    "speech_in_hook_window": true,
+    "speech_0_3s": "Stop struggling to squeeze cold stubborn citrus. Microwave",
+    "first_interrupt_phase1_s": 0.13,
+    "interrupt_density_per_10s": 1.05,
+    "first_gap": {
+     "gap": "Want an easier citrus / pickle / stew hack? (imperative series)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "outcome": "pays-off",
+     "evidence": "Each imperative beat pays off inside its own beat (microwave 10s -> more juice; vinegar -> pickle in minutes).",
+     "explicit_test": "n/a"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 18-iybdaily source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  },
+  "15-yuka": {
+   "hook_survival_read": {
+    "viewer_retention_or_survival_pct": "n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the same reason); no survival percentage is inferred from views, likes or cuts",
+    "hook_window_s": [
+     0,
+     3
+    ],
+    "first_adjudicated_boundary_s": 2.4333,
+    "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+    "channels_active_0_3s": {
+     "SHOT": 1,
+     "BEAT": 2,
+     "SPEECH": 0,
+     "TEXT": 1,
+     "MUSIC-SFX": 1,
+     "INSET-GRAPHIC": 0,
+     "CTA": 0
+    },
+    "n_channels_active_0_3s": 4,
+    "speech_in_hook_window": false,
+    "speech_0_3s": "",
+    "first_interrupt_phase1_s": 5.1,
+    "interrupt_density_per_10s": 1.2,
+    "first_gap": {
+     "gap": "What's really in your energy bar?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "outcome": "pays-off",
+     "evidence": "On-screen text question; the scan/verdict sequence pays it off product by product. TEXT-channel explicit, no speech.",
+     "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+    },
+    "reading": "descriptive join of V4-2/V4-8/V4-9 instruments \u2014 a statement about the file (whether the opening shot is cut inside the hook window and whether its gap is later paid off), NOT a statement about viewers; causal/predicted-effect language is hypothesis-only with corpus scope n=19 (CAUSAL-LAYER SCOPE RULE)"
+   },
+   "audience_p26": {
+    "comment_sentiment": "n/d \u2014 comment texts are not publicly readable without login on the tested route (see platform test); sentiment is never coded from counts, likes or a crawler paraphrase",
+    "comment_texts_sampled": 0,
+    "platform_test": "tested via 18-iybdaily source page, text fetch without login 2026-12-07: engagement counts only, zero comment texts returned",
+    "comment_derived_format_signal": "n/d \u2014 sequel / tutorial / rebuttal asks (P24/P26) require readable comment texts; none available (above)",
+    "controls_note": "even with texts, P26 is uninterpretable without V4-14 controls; comparability fields (post date / followers-at-posting / account median) are n/d on all 19 boards (V4-14), so no sentiment-to-outcome reading would be licensed"
+   }
+  }
+ }
+}

@@ -151,8 +151,27 @@ every live change screenshot-verified by Muse personally before it is reported.
       a music source, no detector passed R0). boards.json
       signature.accessibility_p20 x19 + signature.synthetic_inventory x9 +
       boards.html line rendered, screenshot-verified.
-- [ ] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
+- [x] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
       ONLY where comments are publicly readable without login; otherwise n/d, stated
+      — DONE 2026-12-07 08:06 run: script ~/workspace/tools/p22_p26_hook_audience.py;
+      public dataset hooks-audience.json; full report
+      reports/deconstruction-p22-p26-hooks-audience-2026-12-07.md. Hook survival
+      read = descriptive join of measured instruments (NOT viewer retention —
+      retention/survival % n/d on all 19, no instrument, P10 same): hook-window
+      0-3s boundary class from V4-2 first adjudicated boundary — held-uncut ×10,
+      interrupted-within-window ×6 (earliest FoodieFun 0.133s, Smart Food 0.166s),
+      no-boundary-found ×3 (Zack/Perez/ALBY); speech in window 15/19; first-gap
+      outcomes pays-off ×14 / reopens ×2 / deflates ×1 / open-at-end ×1 / none ×1.
+      P26 TESTED 2026-12-07 by text fetch without login, one source page per
+      platform family (Parrish YouTube Short, Bowring TikTok, TardiBabe Instagram
+      Reel, IYB Daily Facebook Reel): ZERO verbatim comment texts returned on any
+      (TikTok count-only 9,127; Instagram crawler paraphrase + count 1,609 — a
+      paraphrase is not codable text; Facebook counts only; YouTube description
+      only). Comment sentiment n/d ×19 and comment-derived format signal
+      (sequel/tutorial/rebuttal asks) n/d ×19, reasons stated; even with texts,
+      V4-14 controls are n/d ×19 so no outcome reading would be licensed.
+      boards.json signature.hook_audience ×19 + boards.html line rendered,
+      screenshot-verified.
 
 ## Phase 4 — structural + outcome layer (scheduled runs)
 - [ ] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
