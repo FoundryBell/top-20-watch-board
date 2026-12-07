@@ -39,7 +39,7 @@
  },
  "speech_level": "word (V4-6 faster-whisper word alignment, word-align.json); segment list retained per board",
  "text_timing": "panel-timed with V4-7 measured speech-overlap class per item (text-tier.json); OCR timing n/d (no engine passed R0 feasibility)",
- "cta_status": "candidates only, keyword scan as stated; field coding is V4-11",
+ "cta_status": "field-coded in V4-11 (claims-cta.json): 1 of 19 boards carries a CTA",
  "boards": {
   "16-parrish": {
    "file": "videos/16.mp4",
@@ -68,7 +68,7 @@
       "end_s": 27.0,
       "name": "shot-03",
       "scale": "MS",
-      "action": "She adds dry ingredients from a small bowl and a bag of baking mix; the batter thickens. Spill beat — she bends down and wipes up.",
+      "action": "She adds dry ingredients from a small bowl and a bag of baking mix; the batter thickens. Spill beat \u2014 she bends down and wipes up.",
       "join_mechanism_out": "jump cut"
      },
      {
@@ -92,7 +92,7 @@
       "end_s": 59.0,
       "name": "shot-06",
       "scale": "CU",
-      "action": "Finished brownies in the pan. She plates a square, adds a dusting from a jar, beams — final close-up laugh.",
+      "action": "Finished brownies in the pan. She plates a square, adds a dusting from a jar, beams \u2014 final close-up laugh.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -563,15 +563,15 @@
       "name": "shot-01",
       "scale": "MS",
       "action": "CGI leg with an open vertical wound on the shin. A suture thread enters frame and begins a continuous spiral weave down the wound. Blocking: wound centered, thread enters from frame left.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "shot-02",
       "scale": "CU",
-      "action": "The weave completes; the thread pulls the wound edges together and the final knot/tail is trimmed. Wound closed — a neat stitch line.",
-      "join_mechanism_out": "no join — continuous take"
+      "action": "The weave completes; the thread pulls the wound edges together and the final knot/tail is trimmed. Wound closed \u2014 a neat stitch line.",
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 12.0,
@@ -579,7 +579,7 @@
       "name": "shot-03",
       "scale": "CU",
       "action": "Time-lapse healing: tissue around the stitches reddens and swells (inflammation), then begins to knit.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 20.0,
@@ -587,14 +587,14 @@
       "name": "shot-04",
       "scale": "ECU",
       "action": "Macro cross-section under the stitch line: tissue layers and vessel-like structures reconnect and reorganize in bright red/orange; the stitches sit on top like scaffolding.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 26.0,
       "end_s": 31.0,
       "name": "shot-05",
       "scale": "FS",
-      "action": "Stitches dissolved; the scar fades to a faint line. Pull-back to the full leg — the character walks off frame in shorts and sneakers.",
+      "action": "Stitches dissolved; the scar fades to a faint line. Pull-back to the full leg \u2014 the character walks off frame in shorts and sneakers.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -621,35 +621,35 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 12.0,
       "end_s": 20.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 20.0,
       "end_s": 26.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 26.0,
       "end_s": 31.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -1161,7 +1161,7 @@
       "end_s": 24.0,
       "name": "shot-03",
       "scale": "MS",
-      "action": "Split screen — Gartner talking (top), animation below. Insert: a photo of an actual dermatome device, labeled. Diagram card: “Split thickness — PARTIAL” skin-layer cross-section.",
+      "action": "Split screen \u2014 Gartner talking (top), animation below. Insert: a photo of an actual dermatome device, labeled. Diagram card: \u201cSplit thickness \u2014 PARTIAL\u201d skin-layer cross-section.",
       "join_mechanism_out": "cut"
      },
      {
@@ -1266,35 +1266,35 @@
       "start_s": 0.0,
       "end_s": 10.0,
       "name": "text-shot-01",
-      "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
+      "text": "\u201cget a really bad burn\u201d \u00b7 \u201cwill scrape off\u201d \u00b7 \u201cdamaged skin\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 10.0,
       "end_s": 16.0,
       "name": "text-shot-02",
-      "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
+      "text": "\u201cthey will cut off \u2026 of healthy skin\u201d \u00b7 \u201cTHEY MIX\u2026\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 16.0,
       "end_s": 24.0,
       "name": "text-shot-03",
-      "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
+      "text": "\u201cDONE ACTUALLY\u201d \u00b7 \u201cSKIN REMOVAL\u201d \u00b7 \u201cDermatome / DERMATOME\u201d \u00b7 \u201cSplit thickness \u2014 PARTIAL\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 24.0,
       "end_s": 32.0,
       "name": "text-shot-04",
-      "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
+      "text": "\u201cSO THEN THAT \u2026 IS PLACED \u2026 the burned area\u201d \u00b7 \u201cTHAT'S REMOVE\u2026\u201d \u00b7 \u201cSO THIS\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 32.0,
       "end_s": 38.0,
       "name": "text-shot-05",
-      "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
+      "text": "\u201cepithelialization\u201d \u00b7 \u201cTHICKNESS GRAFT\u201d \u00b7 \u201cDEEPER\u201d",
       "timing": "panel interval"
      }
     ],
@@ -1303,35 +1303,35 @@
       "start_s": 0.0,
       "end_s": 10.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 10.0,
       "end_s": 16.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 16.0,
       "end_s": 24.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 24.0,
       "end_s": 32.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 32.0,
       "end_s": 38.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -1341,14 +1341,14 @@
       "end_s": 24.0,
       "name": "inset-shot-03",
       "matched_term": "split screen",
-      "evidence_field_text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”"
+      "evidence_field_text": "\u201cDONE ACTUALLY\u201d \u00b7 \u201cSKIN REMOVAL\u201d \u00b7 \u201cDermatome / DERMATOME\u201d \u00b7 \u201cSplit thickness \u2014 PARTIAL\u201d"
      },
      {
       "start_s": 24.0,
       "end_s": 32.0,
       "name": "inset-shot-04",
       "matched_term": "split screen",
-      "evidence_field_text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”"
+      "evidence_field_text": "\u201cSO THEN THAT \u2026 IS PLACED \u2026 the burned area\u201d \u00b7 \u201cTHAT'S REMOVE\u2026\u201d \u00b7 \u201cSO THIS\u201d"
      }
     ],
     "CTA": []
@@ -2126,7 +2126,7 @@
       "end_s": 6.0,
       "name": "shot-02",
       "scale": "CU",
-      "action": "Cutaway insert: a woman grimacing and recoiling — the “patient reaction” beat.",
+      "action": "Cutaway insert: a woman grimacing and recoiling \u2014 the \u201cpatient reaction\u201d beat.",
       "join_mechanism_out": "cut"
      },
      {
@@ -2134,7 +2134,7 @@
       "end_s": 12.0,
       "name": "shot-03",
       "scale": "MCU",
-      "action": "Bowring to camera, wide-eyed, hands spread flat on the desk — the disappearing / “ghost” stool idea delivered as a reveal.",
+      "action": "Bowring to camera, wide-eyed, hands spread flat on the desk \u2014 the disappearing / \u201cghost\u201d stool idea delivered as a reveal.",
       "join_mechanism_out": "cut"
      },
      {
@@ -2142,7 +2142,7 @@
       "end_s": 15.0,
       "name": "shot-04",
       "scale": "FS",
-      "action": "Full-screen flat-lay of fiber foods — vegetables, legumes, seeds, avocado.",
+      "action": "Full-screen flat-lay of fiber foods \u2014 vegetables, legumes, seeds, avocado.",
       "join_mechanism_out": "cut"
      },
      {
@@ -2150,7 +2150,7 @@
       "end_s": 21.0,
       "name": "shot-05",
       "scale": "MCU",
-      "action": "Back to Bowring at the desk, concerned expression — the not-enough-fiber diagnosis.",
+      "action": "Back to Bowring at the desk, concerned expression \u2014 the not-enough-fiber diagnosis.",
       "join_mechanism_out": "cut"
      },
      {
@@ -2158,7 +2158,7 @@
       "end_s": 27.0,
       "name": "shot-06",
       "scale": "FS",
-      "action": "Graphic card: “Your CIRCADIAN RHYTHMS” clock/head diagram; then a sunrise-over-mountains stock shot.",
+      "action": "Graphic card: \u201cYour CIRCADIAN RHYTHMS\u201d clock/head diagram; then a sunrise-over-mountains stock shot.",
       "join_mechanism_out": "cut"
      },
      {
@@ -2166,7 +2166,7 @@
       "end_s": 29.0,
       "name": "shot-07",
       "scale": "MCU",
-      "action": "Bowring closing beat at the desk; a “Following” button graphic sits on screen.",
+      "action": "Bowring closing beat at the desk; a \u201cFollowing\u201d button graphic sits on screen.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -2242,7 +2242,7 @@
       "start_s": 0.0,
       "end_s": 3.0,
       "name": "text-shot-01",
-      "text": "“POOP — mean if…”",
+      "text": "\u201cPOOP \u2014 mean if\u2026\u201d",
       "timing": "panel interval"
      },
      {
@@ -2256,35 +2256,35 @@
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "text-shot-03",
-      "text": "“The poop… but it's gone…”",
+      "text": "\u201cThe poop\u2026 but it's gone\u2026\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 12.0,
       "end_s": 15.0,
       "name": "text-shot-04",
-      "text": "“FIBER”",
+      "text": "\u201cFIBER\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 15.0,
       "end_s": 21.0,
       "name": "text-shot-05",
-      "text": "“I don't… got enough…”",
+      "text": "\u201cI don't\u2026 got enough\u2026\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 21.0,
       "end_s": 27.0,
       "name": "text-shot-06",
-      "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
+      "text": "\u201cYour CIRCADIAN RHYTHMS\u201d \u00b7 \u201cthe day\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 27.0,
       "end_s": 29.0,
       "name": "text-shot-07",
-      "text": "“natural” · “Following” (UI graphic)",
+      "text": "\u201cnatural\u201d \u00b7 \u201cFollowing\u201d (UI graphic)",
       "timing": "panel interval"
      }
     ],
@@ -2293,49 +2293,49 @@
       "start_s": 0.0,
       "end_s": 3.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 3.0,
       "end_s": 6.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 12.0,
       "end_s": 15.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 15.0,
       "end_s": 21.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 21.0,
       "end_s": 27.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 27.0,
       "end_s": 29.0,
       "name": "sound-shot-07",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -2345,21 +2345,21 @@
       "end_s": 15.0,
       "name": "inset-shot-04",
       "matched_term": "graphic",
-      "evidence_field_text": "“FIBER”"
+      "evidence_field_text": "\u201cFIBER\u201d"
      },
      {
       "start_s": 21.0,
       "end_s": 27.0,
       "name": "inset-shot-06",
       "matched_term": "graphic",
-      "evidence_field_text": "“Your CIRCADIAN RHYTHMS” · “the day”"
+      "evidence_field_text": "\u201cYour CIRCADIAN RHYTHMS\u201d \u00b7 \u201cthe day\u201d"
      },
      {
       "start_s": 27.0,
       "end_s": 29.0,
       "name": "inset-shot-07",
       "matched_term": "graphic",
-      "evidence_field_text": "“natural” · “Following” (UI graphic)"
+      "evidence_field_text": "\u201cnatural\u201d \u00b7 \u201cFollowing\u201d (UI graphic)"
      }
     ],
     "CTA": []
@@ -3063,16 +3063,16 @@
       "end_s": 3.0,
       "name": "shot-01",
       "scale": "MS",
-      "action": "Transparent anatomical figure against a green background bites a whole green chili. Blocking: figure centered, head at top of frame — the start of the descent path.",
-      "join_mechanism_out": "no join — continuous take"
+      "action": "Transparent anatomical figure against a green background bites a whole green chili. Blocking: figure centered, head at top of frame \u2014 the start of the descent path.",
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 3.0,
       "end_s": 6.0,
       "name": "shot-02",
       "scale": "ECU",
-      "action": "Extreme close-up of the mouth chewing; glowing orange spark particles read as capsaicin “heat”.",
-      "join_mechanism_out": "no join — continuous take"
+      "action": "Extreme close-up of the mouth chewing; glowing orange spark particles read as capsaicin \u201cheat\u201d.",
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 6.0,
@@ -3080,7 +3080,7 @@
       "name": "shot-03",
       "scale": "CU",
       "action": "The chili travels down the esophagus into the stomach; a second chili follows. Stomach contents begin to sparkle and break apart.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 12.0,
@@ -3088,7 +3088,7 @@
       "name": "shot-04",
       "scale": "CU",
       "action": "Chopped chili pieces move through the coils of the small intestine.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 18.0,
@@ -3096,15 +3096,15 @@
       "name": "shot-05",
       "scale": "ECU",
       "action": "Villus cross-section: glowing particles are absorbed through the intestinal wall into the capillaries.",
-      "join_mechanism_out": "no join — continuous take"
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 24.0,
       "end_s": 27.0,
       "name": "shot-06",
       "scale": "CU",
-      "action": "Heart cross-section — particles arrive and glow inside the chambers.",
-      "join_mechanism_out": "no join — continuous take"
+      "action": "Heart cross-section \u2014 particles arrive and glow inside the chambers.",
+      "join_mechanism_out": "no join \u2014 continuous take"
      },
      {
       "start_s": 27.0,
@@ -3212,7 +3212,7 @@
    "otio": "otio/14-insidebody.otio",
    "words": [
     {
-     "w": "�",
+     "w": "\ufffd",
      "start_s": 30.0,
      "end_s": 30.02,
      "prob": 0.171
@@ -3231,16 +3231,16 @@
       "end_s": 6.0,
       "name": "shot-01",
       "scale": "MCU",
-      "action": "María in a white pharmacist coat in front of pharmacy shelving, to camera. Hook overlay sets the premise. Blocking: presenter centered, shelving as credential backdrop.",
-      "join_mechanism_out": "no join — overlay beat on a continuous take"
+      "action": "Mar\u00eda in a white pharmacist coat in front of pharmacy shelving, to camera. Hook overlay sets the premise. Blocking: presenter centered, shelving as credential backdrop.",
+      "join_mechanism_out": "no join \u2014 overlay beat on a continuous take"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "shot-02",
       "scale": "MCU",
-      "action": "Same framing. Key-fact overlay lands — the one fact the whole decision tree hangs on.",
-      "join_mechanism_out": "no join — overlay beat on a continuous take"
+      "action": "Same framing. Key-fact overlay lands \u2014 the one fact the whole decision tree hangs on.",
+      "join_mechanism_out": "no join \u2014 overlay beat on a continuous take"
      },
      {
       "start_s": 12.0,
@@ -3248,7 +3248,7 @@
       "name": "shot-03",
       "scale": "MCU",
       "action": "Problem card 1 appears beside her: instant-release product box (Chronobiane) plus a release-curve graphic peaking at ~2h.",
-      "join_mechanism_out": "no join — overlay beat on a continuous take"
+      "join_mechanism_out": "no join \u2014 overlay beat on a continuous take"
      },
      {
       "start_s": 24.0,
@@ -3256,7 +3256,7 @@
       "name": "shot-04",
       "scale": "MCU",
       "action": "Problem card 2: prolonged-release box plus a flatter, longer curve graphic.",
-      "join_mechanism_out": "no join — overlay beat on a continuous take"
+      "join_mechanism_out": "no join \u2014 overlay beat on a continuous take"
      },
      {
       "start_s": 36.0,
@@ -3264,14 +3264,14 @@
       "name": "shot-05",
       "scale": "MCU",
       "action": "Problem card 3: delayed-release (diferida) box plus a late-rising curve.",
-      "join_mechanism_out": "no join — overlay beat on a continuous take"
+      "join_mechanism_out": "no join \u2014 overlay beat on a continuous take"
      },
      {
       "start_s": 48.0,
       "end_s": 56.0,
       "name": "shot-06",
       "scale": "MCU",
-      "action": "Twist closer — she smiles; end. The category, not the product, is the punchline.",
+      "action": "Twist closer \u2014 she smiles; end. The category, not the product, is the punchline.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -3287,7 +3287,7 @@
       "start_s": 0.0,
       "end_s": 29.38,
       "name": "speech-001",
-      "text": "melatonina para dormir, cuál es la mejor según tu problema de sueño. El efecto de la melatonina dura apenas una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la vía sublingual y va directamente al cerebro y así te dormirás más rápido. Si lo que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberación",
+      "text": "melatonina para dormir, cu\u00e1l es la mejor seg\u00fan tu problema de sue\u00f1o. El efecto de la melatonina dura apenas una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la v\u00eda sublingual y va directamente al cerebro y as\u00ed te dormir\u00e1s m\u00e1s r\u00e1pido. Si lo que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberaci\u00f3n",
       "level": "segment",
       "lang": "Spanish"
      },
@@ -3295,7 +3295,7 @@
       "start_s": 29.38,
       "end_s": 55.8,
       "name": "speech-002",
-      "text": "prolongada que se va liberando poco a poco en el estómago y el efecto sostenido durante la noche y si lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberación diferida, es decir que se empiece a liberar en las últimas horas de sueño. Para dormir mejor no solo existe la melatonina también hay otras alternativas como por ejemplo el magnesio. Próximamente te",
+      "text": "prolongada que se va liberando poco a poco en el est\u00f3mago y el efecto sostenido durante la noche y si lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberaci\u00f3n diferida, es decir que se empiece a liberar en las \u00faltimas horas de sue\u00f1o. Para dormir mejor no solo existe la melatonina tambi\u00e9n hay otras alternativas como por ejemplo el magnesio. Pr\u00f3ximamente te",
       "level": "segment",
       "lang": "Spanish"
      }
@@ -3305,42 +3305,42 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "text-shot-01",
-      "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
+      "text": "\u201cMELATONINA \ud83d\ude34 \u2014 Cu\u00e1l es la mejor seg\u00fan tu problema de sue\u00f1o\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "text-shot-02",
-      "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
+      "text": "\u201cEl efecto de la melatonina dura menos de 1:30h desde que se libera\u201d \u00b7 \u201cEl suplemento adecuado depende de tu problema de sue\u00f1o\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 12.0,
       "end_s": 24.0,
       "name": "text-shot-03",
-      "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
+      "text": "\u201cNo me duermo cuando voy a la cama \ud83d\udecf\u201d + Chronobiane (instant) box + curve peaking ~2h",
       "timing": "panel interval"
      },
      {
       "start_s": 24.0,
       "end_s": 36.0,
       "name": "text-shot-04",
-      "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
+      "text": "\u201cMe despierto varias veces por la noche\u201d + prolonged-release box + flatter curve",
       "timing": "panel interval"
      },
      {
       "start_s": 36.0,
       "end_s": 48.0,
       "name": "text-shot-05",
-      "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
+      "text": "\u201cMe despierto muy pronto \ud83e\udd71\u201d + delayed-release (diferida) box + late curve",
       "timing": "panel interval"
      },
      {
       "start_s": 48.0,
       "end_s": 56.0,
       "name": "text-shot-06",
-      "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
+      "text": "\u201cPara dormir, \u00a1No todo es Melatonina! \u2014 MAGNESIO\u201d",
       "timing": "panel interval"
      }
     ],
@@ -3349,42 +3349,42 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 12.0,
       "end_s": 24.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 24.0,
       "end_s": 36.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 36.0,
       "end_s": 48.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 48.0,
       "end_s": 56.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -3394,21 +3394,21 @@
       "end_s": 24.0,
       "name": "inset-shot-03",
       "matched_term": "graphic",
-      "evidence_field_text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h"
+      "evidence_field_text": "\u201cNo me duermo cuando voy a la cama \ud83d\udecf\u201d + Chronobiane (instant) box + curve peaking ~2h"
      },
      {
       "start_s": 24.0,
       "end_s": 36.0,
       "name": "inset-shot-04",
       "matched_term": "graphic",
-      "evidence_field_text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve"
+      "evidence_field_text": "\u201cMe despierto varias veces por la noche\u201d + prolonged-release box + flatter curve"
      },
      {
       "start_s": 36.0,
       "end_s": 48.0,
       "name": "inset-shot-05",
       "matched_term": "graphic",
-      "evidence_field_text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve"
+      "evidence_field_text": "\u201cMe despierto muy pronto \ud83e\udd71\u201d + delayed-release (diferida) box + late curve"
      }
     ],
     "CTA": []
@@ -3470,7 +3470,7 @@
      "prob": 0.998
     },
     {
-     "w": "cuál",
+     "w": "cu\u00e1l",
      "start_s": 1.42,
      "end_s": 1.72,
      "prob": 0.664
@@ -3494,7 +3494,7 @@
      "prob": 0.997
     },
     {
-     "w": "según",
+     "w": "seg\u00fan",
      "start_s": 2.34,
      "end_s": 2.74,
      "prob": 0.73
@@ -3518,7 +3518,7 @@
      "prob": 0.982
     },
     {
-     "w": "sueño.",
+     "w": "sue\u00f1o.",
      "start_s": 3.56,
      "end_s": 4.38,
      "prob": 0.999
@@ -3830,7 +3830,7 @@
      "prob": 0.996
     },
     {
-     "w": "vía",
+     "w": "v\u00eda",
      "start_s": 19.58,
      "end_s": 19.76,
      "prob": 0.969
@@ -3878,7 +3878,7 @@
      "prob": 0.859
     },
     {
-     "w": "así",
+     "w": "as\u00ed",
      "start_s": 22.38,
      "end_s": 22.62,
      "prob": 0.993
@@ -3890,19 +3890,19 @@
      "prob": 0.993
     },
     {
-     "w": "dormirás",
+     "w": "dormir\u00e1s",
      "start_s": 22.82,
      "end_s": 23.3,
      "prob": 0.981
     },
     {
-     "w": "más",
+     "w": "m\u00e1s",
      "start_s": 23.3,
      "end_s": 23.6,
      "prob": 0.989
     },
     {
-     "w": "rápido.",
+     "w": "r\u00e1pido.",
      "start_s": 23.6,
      "end_s": 23.98,
      "prob": 0.999
@@ -4016,7 +4016,7 @@
      "prob": 0.199
     },
     {
-     "w": "liberación",
+     "w": "liberaci\u00f3n",
      "start_s": 28.96,
      "end_s": 29.38,
      "prob": 0.888
@@ -4082,7 +4082,7 @@
      "prob": 0.997
     },
     {
-     "w": "estómago",
+     "w": "est\u00f3mago",
      "start_s": 32.12,
      "end_s": 32.6,
      "prob": 0.913
@@ -4250,7 +4250,7 @@
      "prob": 0.957
     },
     {
-     "w": "liberación",
+     "w": "liberaci\u00f3n",
      "start_s": 40.82,
      "end_s": 41.32,
      "prob": 0.994
@@ -4316,7 +4316,7 @@
      "prob": 0.998
     },
     {
-     "w": "últimas",
+     "w": "\u00faltimas",
      "start_s": 44.22,
      "end_s": 44.7,
      "prob": 0.998
@@ -4334,7 +4334,7 @@
      "prob": 0.986
     },
     {
-     "w": "sueño.",
+     "w": "sue\u00f1o.",
      "start_s": 45.14,
      "end_s": 45.56,
      "prob": 0.998
@@ -4388,7 +4388,7 @@
      "prob": 0.998
     },
     {
-     "w": "también",
+     "w": "tambi\u00e9n",
      "start_s": 48.66,
      "end_s": 49.3,
      "prob": 0.545
@@ -4442,7 +4442,7 @@
      "prob": 0.989
     },
     {
-     "w": "Próximamente",
+     "w": "Pr\u00f3ximamente",
      "start_s": 52.96,
      "end_s": 53.56,
      "prob": 0.984
@@ -4460,7 +4460,7 @@
      "prob": 0.995
     },
     {
-     "w": "más",
+     "w": "m\u00e1s",
      "start_s": 54.18,
      "end_s": 54.56,
      "prob": 0.989
@@ -4501,7 +4501,7 @@
       "end_s": 18.0,
       "name": "shot-03",
       "scale": "CU",
-      "action": "Still photos of garlic bulbs fill the frame — the remedy, presented as a product shot.",
+      "action": "Still photos of garlic bulbs fill the frame \u2014 the remedy, presented as a product shot.",
       "join_mechanism_out": "cut"
      },
      {
@@ -4509,7 +4509,7 @@
       "end_s": 24.0,
       "name": "shot-04",
       "scale": "CU",
-      "action": "Garlic and chili frying in a pan; then a cut to a stock photo of a doctor at a desk — the disclaimer beat, staged as a person.",
+      "action": "Garlic and chili frying in a pan; then a cut to a stock photo of a doctor at a desk \u2014 the disclaimer beat, staged as a person.",
       "join_mechanism_out": "cut"
      },
      {
@@ -4517,7 +4517,7 @@
       "end_s": 31.0,
       "name": "shot-05",
       "scale": "CU",
-      "action": "Garlic bulb close-ups hold to the end — the remedy gets the final frame.",
+      "action": "Garlic bulb close-ups hold to the end \u2014 the remedy gets the final frame.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -4584,35 +4584,35 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "text-shot-01",
-      "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
+      "text": "\u201cREMEDY THAT MAY\u2026\u201d (keyword highlighted yellow)",
       "timing": "panel interval"
      },
      {
       "start_s": 6.0,
       "end_s": 12.0,
       "name": "text-shot-02",
-      "text": "“WHERE FAT AND… MAKING IT HARDER”",
+      "text": "\u201cWHERE FAT AND\u2026 MAKING IT HARDER\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 12.0,
       "end_s": 18.0,
       "name": "text-shot-03",
-      "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
+      "text": "\u201cGARLIC IS KNOWN\u2026 LOWER BLOOD PRESSURE\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 18.0,
       "end_s": 24.0,
       "name": "text-shot-04",
-      "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
+      "text": "\u201cYOU CAN EAT\u201d \u00b7 \u201cBUT ALWAYS CHECK\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 24.0,
       "end_s": 31.0,
       "name": "text-shot-05",
-      "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
+      "text": "\u201cADDING GARLIC TO\u2026 MAY SUPPORT CLEANER\u2026\u201d",
       "timing": "panel interval"
      }
     ],
@@ -5133,7 +5133,7 @@
       "end_s": 90.0,
       "name": "shot-01",
       "scale": "MS",
-      "action": "Carvalho at his studio desk (bookshelves, broadcast mic) opens the question; hexagon icons beside him name the fears the lecture will examine — muscle, brain, dementia.",
+      "action": "Carvalho at his studio desk (bookshelves, broadcast mic) opens the question; hexagon icons beside him name the fears the lecture will examine \u2014 muscle, brain, dementia.",
       "join_mechanism_out": "cut"
      },
      {
@@ -5141,7 +5141,7 @@
       "end_s": 180.0,
       "name": "shot-02",
       "scale": "FS",
-      "action": "Full-screen data graphics on a deep-blue field, Carvalho reduced to a circular picture-in-picture: an Ezetimibe bottle beside a 100-person pictogram array; LDL figures — baseline ~120 mg/dL, then 69.5 vs 42.5. A 'Coming up' card bridges inside the movement.",
+      "action": "Full-screen data graphics on a deep-blue field, Carvalho reduced to a circular picture-in-picture: an Ezetimibe bottle beside a 100-person pictogram array; LDL figures \u2014 baseline ~120 mg/dL, then 69.5 vs 42.5. A 'Coming up' card bridges inside the movement.",
       "join_mechanism_out": "cut"
      },
      {
@@ -5157,7 +5157,7 @@
       "end_s": 360.0,
       "name": "shot-04",
       "scale": "FS",
-      "action": "More outcome rows resolve (21.1%; then 20% / 41.7% / 28.2%); back to full-frame Carvalho with heart and brain graphics — the no-heart-disease, no-dementia readings.",
+      "action": "More outcome rows resolve (21.1%; then 20% / 41.7% / 28.2%); back to full-frame Carvalho with heart and brain graphics \u2014 the no-heart-disease, no-dementia readings.",
       "join_mechanism_out": "cut"
      },
      {
@@ -5173,7 +5173,7 @@
       "end_s": 540.0,
       "name": "shot-06",
       "scale": "FS",
-      "action": "Head-to-head block: statin vs placebo — LDL reduction 48 vs 16 mg/dL, cardiovascular events 6.0% vs 8.3%. A heart-illustration card bridges: 'Coming up: Side effects'.",
+      "action": "Head-to-head block: statin vs placebo \u2014 LDL reduction 48 vs 16 mg/dL, cardiovascular events 6.0% vs 8.3%. A heart-illustration card bridges: 'Coming up: Side effects'.",
       "join_mechanism_out": "cut"
      },
      {
@@ -5181,7 +5181,7 @@
       "end_s": 660.0,
       "name": "shot-07",
       "scale": "FS",
-      "action": "The evidence movement: the actual trial paper is shown on screen; side-effect tables resolve — dementia and disability 'No significant difference', muscle/bone/joint complaints 29.4%, serious events 0.2%, and a blood-sugar row.",
+      "action": "The evidence movement: the actual trial paper is shown on screen; side-effect tables resolve \u2014 dementia and disability 'No significant difference', muscle/bone/joint complaints 29.4%, serious events 0.2%, and a blood-sugar row.",
       "join_mechanism_out": "cut"
      },
      {
@@ -5189,7 +5189,7 @@
       "end_s": 750.0,
       "name": "shot-08",
       "scale": "MS",
-      "action": "Carvalho full-frame, then stock footage: a doctor consulting an older woman — the decision staged as a clinical conversation.",
+      "action": "Carvalho full-frame, then stock footage: a doctor consulting an older woman \u2014 the decision staged as a clinical conversation.",
       "join_mechanism_out": "cut"
      },
      {
@@ -6157,63 +6157,63 @@
       "start_s": 0.0,
       "end_s": 90.0,
       "name": "text-shot-01",
-      "text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)",
+      "text": "Hexagon icons: \u201cBRAIN EFFECTS?\u201d (muscle and dementia icons in the same row)",
       "timing": "panel interval"
      },
      {
       "start_s": 90.0,
       "end_s": 180.0,
       "name": "text-shot-02",
-      "text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
+      "text": "\u201cEzetimibe Tablets USP 10 mg\u201d \u00b7 \u201cBASELINE LDL: ~120 mg/dL\u201d \u00b7 69.5 / 42.5 \u00b7 \u201cComing up: Surprising plaque effects\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 180.0,
       "end_s": 270.0,
       "name": "text-shot-03",
-      "text": "38% / 65% · 13.6% (outcome rows as displayed)",
+      "text": "38% / 65% \u00b7 13.6% (outcome rows as displayed)",
       "timing": "panel interval"
      },
      {
       "start_s": 270.0,
       "end_s": 360.0,
       "name": "text-shot-04",
-      "text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)",
+      "text": "21.1% \u00b7 20% / 41.7% / 28.2% (outcome rows as displayed)",
       "timing": "panel interval"
      },
      {
       "start_s": 360.0,
       "end_s": 450.0,
       "name": "text-shot-05",
-      "text": "“LDL REDUCTION” (pictogram arrays as displayed)",
+      "text": "\u201cLDL REDUCTION\u201d (pictogram arrays as displayed)",
       "timing": "panel interval"
      },
      {
       "start_s": 450.0,
       "end_s": 540.0,
       "name": "text-shot-06",
-      "text": "“STATIN” / “PLACEBO” · “LDL REDUCTION ↓48 mg/dL” / “↓16 mg/dL” · “Coming up: Side effects”",
+      "text": "\u201cSTATIN\u201d / \u201cPLACEBO\u201d \u00b7 \u201cLDL REDUCTION \u219348 mg/dL\u201d / \u201c\u219316 mg/dL\u201d \u00b7 \u201cComing up: Side effects\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 540.0,
       "end_s": 660.0,
       "name": "text-shot-07",
-      "text": "“Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults” (paper as shown) · “PLACEBO” / “STATIN” · “DEMENTIA — No significant difference” · “MUSCLE, BONE & JOINT COMPLAINTS 29.4%” · “SERIOUS 0.2%”",
+      "text": "\u201cAtorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults\u201d (paper as shown) \u00b7 \u201cPLACEBO\u201d / \u201cSTATIN\u201d \u00b7 \u201cDEMENTIA \u2014 No significant difference\u201d \u00b7 \u201cMUSCLE, BONE & JOINT COMPLAINTS 29.4%\u201d \u00b7 \u201cSERIOUS 0.2%\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 750.0,
       "end_s": 840.0,
       "name": "text-shot-09",
-      "text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”",
+      "text": "\u201cSystolic BP > 128 mmHg \u2192 Statin Benefit\u201d \u00b7 \u201cSystolic BP < 128 mmHg \u2192 No Significant Benefit\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 840.0,
       "end_s": 873.0,
       "name": "text-shot-10",
-      "text": "“LOWER RISK”",
+      "text": "\u201cLOWER RISK\u201d",
       "timing": "panel interval"
      }
     ],
@@ -6222,70 +6222,70 @@
       "start_s": 0.0,
       "end_s": 90.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 90.0,
       "end_s": 180.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 180.0,
       "end_s": 270.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 270.0,
       "end_s": 360.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 360.0,
       "end_s": 450.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 450.0,
       "end_s": 540.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 540.0,
       "end_s": 660.0,
       "name": "sound-shot-07",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 660.0,
       "end_s": 750.0,
       "name": "sound-shot-08",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 750.0,
       "end_s": 840.0,
       "name": "sound-shot-09",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 840.0,
       "end_s": 873.0,
       "name": "sound-shot-10",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -6295,35 +6295,35 @@
       "end_s": 90.0,
       "name": "inset-shot-01",
       "matched_term": "icon",
-      "evidence_field_text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)"
+      "evidence_field_text": "Hexagon icons: \u201cBRAIN EFFECTS?\u201d (muscle and dementia icons in the same row)"
      },
      {
       "start_s": 90.0,
       "end_s": 180.0,
       "name": "inset-shot-02",
       "matched_term": "graphic",
-      "evidence_field_text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”"
+      "evidence_field_text": "\u201cEzetimibe Tablets USP 10 mg\u201d \u00b7 \u201cBASELINE LDL: ~120 mg/dL\u201d \u00b7 69.5 / 42.5 \u00b7 \u201cComing up: Surprising plaque effects\u201d"
      },
      {
       "start_s": 270.0,
       "end_s": 360.0,
       "name": "inset-shot-04",
       "matched_term": "graphic",
-      "evidence_field_text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)"
+      "evidence_field_text": "21.1% \u00b7 20% / 41.7% / 28.2% (outcome rows as displayed)"
      },
      {
       "start_s": 360.0,
       "end_s": 450.0,
       "name": "inset-shot-05",
       "matched_term": "icon",
-      "evidence_field_text": "“LDL REDUCTION” (pictogram arrays as displayed)"
+      "evidence_field_text": "\u201cLDL REDUCTION\u201d (pictogram arrays as displayed)"
      },
      {
       "start_s": 750.0,
       "end_s": 840.0,
       "name": "inset-shot-09",
       "matched_term": "graphic",
-      "evidence_field_text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”"
+      "evidence_field_text": "\u201cSystolic BP > 128 mmHg \u2192 Statin Benefit\u201d \u00b7 \u201cSystolic BP < 128 mmHg \u2192 No Significant Benefit\u201d"
      }
     ],
     "CTA": []
@@ -22188,7 +22188,7 @@
       "end_s": 22.0,
       "name": "shot-03",
       "scale": "ECU",
-      "action": "Pure microscopy: dried-tear crystallization ('ferning') — fern and fractal crystal structures fill the frame, teal-green fields first.",
+      "action": "Pure microscopy: dried-tear crystallization ('ferning') \u2014 fern and fractal crystal structures fill the frame, teal-green fields first.",
       "join_mechanism_out": "cut"
      },
      {
@@ -22329,14 +22329,14 @@
       "start_s": 0.0,
       "end_s": 4.0,
       "name": "text-shot-01",
-      "text": "“What do tears look like under the microscope?”",
+      "text": "\u201cWhat do tears look like under the microscope?\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 52.0,
       "end_s": 56.0,
       "name": "text-shot-06",
-      "text": "“@tardibabe”",
+      "text": "\u201c@tardibabe\u201d",
       "timing": "panel interval"
      }
     ],
@@ -22397,7 +22397,7 @@
       "end_s": 56.0,
       "name": "inset-shot-06",
       "matched_term": "logo",
-      "evidence_field_text": "“@tardibabe”"
+      "evidence_field_text": "\u201c@tardibabe\u201d"
      }
     ],
     "CTA": []
@@ -22869,42 +22869,42 @@
       "start_s": 0.0,
       "end_s": 8.0,
       "name": "text-shot-01",
-      "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
+      "text": "\u201cRAW EGGS\u201d \u00b7 \u201cINSIDE YOUR BODY\u201d \u00b7 \u201cBUT WHAT ACTUALLY HAPPENS\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 8.0,
       "end_s": 20.0,
       "name": "text-shot-02",
-      "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
+      "text": "\u201cTHE RAW EGG SLIDES\u2026\u201d \u00b7 \u201cYOUR STOMACH\u2026\u201d \u00b7 \u201cYOUR BODY TREATS IT\u2026\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 20.0,
       "end_s": 36.0,
       "name": "text-shot-03",
-      "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
+      "text": "\u201cYOUR STOMACH ACID IMMEDIATELY\u2026\u201d \u00b7 \u201cAND STARTING TO BREAK\u2026\u201d \u00b7 \u201cTHEN DIGESTIVE ENZYMES STEP\u2026\u201d \u00b7 \u201cINTO SMALLER PIECES\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 36.0,
       "end_s": 44.0,
       "name": "text-shot-04",
-      "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
+      "text": "\u201cTIME THERE'S A HIDDEN RISK\u2026\u201d \u00b7 \u201cCAN SURVIVE AND MOVE\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 44.0,
       "end_s": 60.0,
       "name": "text-shot-05",
-      "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
+      "text": "\u201cINTO YOUR SMALL INTESTINE\u2026\u201d \u00b7 \u201cINTO AMINO ACIDS\u2026\u201d \u00b7 \u201cCALLED VILLI\u2026\u201d \u00b7 \u201cPULLING THEM INTO YOUR BLOODSTREAM\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 60.0,
       "end_s": 76.0,
       "name": "text-shot-06",
-      "text": "“BUT HERE'S THE CATCH” · “DELIVERS THEM TO YOUR MUSCLES…” · “FROM DAILY MOVEMENT OR EXERCISE” · “YOUR BODY ABSORBS ONLY…” · “MEANING MORE EFFORT LESS BENEFIT”",
+      "text": "\u201cBUT HERE'S THE CATCH\u201d \u00b7 \u201cDELIVERS THEM TO YOUR MUSCLES\u2026\u201d \u00b7 \u201cFROM DAILY MOVEMENT OR EXERCISE\u201d \u00b7 \u201cYOUR BODY ABSORBS ONLY\u2026\u201d \u00b7 \u201cMEANING MORE EFFORT LESS BENEFIT\u201d",
       "timing": "panel interval"
      }
     ],
@@ -22913,42 +22913,42 @@
       "start_s": 0.0,
       "end_s": 8.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 8.0,
       "end_s": 20.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 20.0,
       "end_s": 36.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 36.0,
       "end_s": 44.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 44.0,
       "end_s": 60.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 60.0,
       "end_s": 76.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -24271,14 +24271,14 @@
       "start_s": 0.0,
       "end_s": 16.0,
       "name": "text-shot-01",
-      "text": "“Part 3 Finale — Small molecules 'Seasoning'” (header, throughout)",
+      "text": "\u201cPart 3 Finale \u2014 Small molecules 'Seasoning'\u201d (header, throughout)",
       "timing": "panel interval"
      },
      {
       "start_s": 16.0,
       "end_s": 28.0,
       "name": "text-shot-02",
-      "text": "Header continues: “Part 3 Finale — Small molecules 'Seasoning'”",
+      "text": "Header continues: \u201cPart 3 Finale \u2014 Small molecules 'Seasoning'\u201d",
       "timing": "panel interval"
      },
      {
@@ -24292,7 +24292,7 @@
       "start_s": 44.0,
       "end_s": 60.0,
       "name": "text-shot-04",
-      "text": "“Carnosine 🥩, Theobromine 🍫, Carnitine 🥩, Cholesterol 🧈, Citric acid 🍋, Putrescine 🤢”",
+      "text": "\u201cCarnosine \ud83e\udd69, Theobromine \ud83c\udf6b, Carnitine \ud83e\udd69, Cholesterol \ud83e\uddc8, Citric acid \ud83c\udf4b, Putrescine \ud83e\udd22\u201d",
       "timing": "panel interval"
      }
     ],
@@ -24301,28 +24301,28 @@
       "start_s": 0.0,
       "end_s": 16.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 16.0,
       "end_s": 28.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 28.0,
       "end_s": 44.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 44.0,
       "end_s": 60.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -24986,7 +24986,7 @@
       "end_s": 24.0,
       "name": "shot-01",
       "scale": "MS",
-      "action": "Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling capsules, a mortar and pestle, then history — a sepia pyramid photograph (garlic in ancient Egypt).",
+      "action": "Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling capsules, a mortar and pestle, then history \u2014 a sepia pyramid photograph (garlic in ancient Egypt).",
       "join_mechanism_out": "cut"
      },
      {
@@ -24994,7 +24994,7 @@
       "end_s": 48.0,
       "name": "shot-02",
       "scale": "CU",
-      "action": "A clean 3D garlic clove on a plate; a honeycomb structure; a knife slices the clove; a cell shatters into fragments around a sphere — crushing as molecular release, visualized.",
+      "action": "A clean 3D garlic clove on a plate; a honeycomb structure; a knife slices the clove; a cell shatters into fragments around a sphere \u2014 crushing as molecular release, visualized.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25018,7 +25018,7 @@
       "end_s": 120.0,
       "name": "shot-05",
       "scale": "CU",
-      "action": "Gas labels appear — H₂S, NO — then a brick-pattern vessel-wall diagram: the mechanism drawn as masonry.",
+      "action": "Gas labels appear \u2014 H\u2082S, NO \u2014 then a brick-pattern vessel-wall diagram: the mechanism drawn as masonry.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25026,7 +25026,7 @@
       "end_s": 150.0,
       "name": "shot-06",
       "scale": "CU",
-      "action": "Artery cross-sections with cells flowing through; a kidney illustration; vessel interiors; a molecule cluster — the system tour completes.",
+      "action": "Artery cross-sections with cells flowing through; a kidney illustration; vessel interiors; a molecule cluster \u2014 the system tour completes.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25034,7 +25034,7 @@
       "end_s": 180.0,
       "name": "shot-07",
       "scale": "MS",
-      "action": "The evidence card: a bar chart of the clinical trial — systolic blood pressure, baseline vs post-trial, a drop of 11.2 mmHg as drawn; then a garlic clove and a capsule converge by arrows on the same vessel cross-section.",
+      "action": "The evidence card: a bar chart of the clinical trial \u2014 systolic blood pressure, baseline vs post-trial, a drop of 11.2 mmHg as drawn; then a garlic clove and a capsule converge by arrows on the same vessel cross-section.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25042,7 +25042,7 @@
       "end_s": 204.0,
       "name": "shot-08",
       "scale": "CU",
-      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass — time and preparation as the conditions.",
+      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass \u2014 time and preparation as the conditions.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25050,7 +25050,7 @@
       "end_s": 228.0,
       "name": "shot-09",
       "scale": "CU",
-      "action": "Still lifes alternate the two forms — garlic measured out, peeled cloves, capsules in a tray and spilling from a bottle — and a vintage market photograph grounds the ingredient in ordinary food history.",
+      "action": "Still lifes alternate the two forms \u2014 garlic measured out, peeled cloves, capsules in a tray and spilling from a bottle \u2014 and a vintage market photograph grounds the ingredient in ordinary food history.",
       "join_mechanism_out": "cut"
      },
      {
@@ -25058,7 +25058,7 @@
       "end_s": 251.0,
       "name": "shot-10",
       "scale": "MS",
-      "action": "Final beats: a board with garlic; a lifestyle triptych — trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
+      "action": "Final beats: a board with garlic; a lifestyle triptych \u2014 trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -25326,35 +25326,35 @@
       "start_s": 0.0,
       "end_s": 24.0,
       "name": "text-shot-01",
-      "text": "“Mechanical Strain” (vessel diagram)",
+      "text": "\u201cMechanical Strain\u201d (vessel diagram)",
       "timing": "panel interval"
      },
      {
       "start_s": 48.0,
       "end_s": 72.0,
       "name": "text-shot-03",
-      "text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”",
+      "text": "\u201cAlliin (Amino Acid)\u201d \u00b7 \u201cAlliinase (Enzyme)\u201d \u00b7 \u201cAllicin\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 96.0,
       "end_s": 120.0,
       "name": "text-shot-05",
-      "text": "“H₂S” · “NO”",
+      "text": "\u201cH\u2082S\u201d \u00b7 \u201cNO\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 150.0,
       "end_s": 180.0,
       "name": "text-shot-07",
-      "text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)",
+      "text": "\u201cClinical Trial: Systolic Blood Pressure \u2014 Baseline vs Post-Trial\u201d (\u221211.2 mmHg as drawn)",
       "timing": "panel interval"
      },
      {
       "start_s": 180.0,
       "end_s": 204.0,
       "name": "text-shot-08",
-      "text": "“TEMP” · “Alliin (Precursor)”",
+      "text": "\u201cTEMP\u201d \u00b7 \u201cAlliin (Precursor)\u201d",
       "timing": "panel interval"
      }
     ],
@@ -25363,70 +25363,70 @@
       "start_s": 0.0,
       "end_s": 24.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 24.0,
       "end_s": 48.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 48.0,
       "end_s": 72.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 72.0,
       "end_s": 96.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 96.0,
       "end_s": 120.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 120.0,
       "end_s": 150.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 150.0,
       "end_s": 180.0,
       "name": "sound-shot-07",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 180.0,
       "end_s": 204.0,
       "name": "sound-shot-08",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 204.0,
       "end_s": 228.0,
       "name": "sound-shot-09",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 228.0,
       "end_s": 251.0,
       "name": "sound-shot-10",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -25436,21 +25436,21 @@
       "end_s": 24.0,
       "name": "inset-shot-01",
       "matched_term": "diagram",
-      "evidence_field_text": "“Mechanical Strain” (vessel diagram)"
+      "evidence_field_text": "\u201cMechanical Strain\u201d (vessel diagram)"
      },
      {
       "start_s": 48.0,
       "end_s": 72.0,
       "name": "inset-shot-03",
       "matched_term": "equation",
-      "evidence_field_text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”"
+      "evidence_field_text": "\u201cAlliin (Amino Acid)\u201d \u00b7 \u201cAlliinase (Enzyme)\u201d \u00b7 \u201cAllicin\u201d"
      },
      {
       "start_s": 96.0,
       "end_s": 120.0,
       "name": "inset-shot-05",
       "matched_term": "diagram",
-      "evidence_field_text": "“H₂S” · “NO”"
+      "evidence_field_text": "\u201cH\u2082S\u201d \u00b7 \u201cNO\u201d"
      },
      {
       "start_s": 120.0,
@@ -25464,14 +25464,14 @@
       "end_s": 180.0,
       "name": "inset-shot-07",
       "matched_term": "chart",
-      "evidence_field_text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)"
+      "evidence_field_text": "\u201cClinical Trial: Systolic Blood Pressure \u2014 Baseline vs Post-Trial\u201d (\u221211.2 mmHg as drawn)"
      },
      {
       "start_s": 180.0,
       "end_s": 204.0,
       "name": "inset-shot-08",
       "matched_term": "diagram",
-      "evidence_field_text": "“TEMP” · “Alliin (Precursor)”"
+      "evidence_field_text": "\u201cTEMP\u201d \u00b7 \u201cAlliin (Precursor)\u201d"
      }
     ],
     "CTA": []
@@ -29459,7 +29459,7 @@
       "start_s": 44.0,
       "end_s": 47.0,
       "name": "text-shot-04",
-      "text": "“Inside Your Body — Daily”",
+      "text": "\u201cInside Your Body \u2014 Daily\u201d",
       "timing": "panel interval"
      }
     ],
@@ -29468,21 +29468,21 @@
       "start_s": 0.0,
       "end_s": 12.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 12.0,
       "end_s": 28.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 28.0,
       "end_s": 44.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
@@ -30129,7 +30129,7 @@
       "end_s": 5.0,
       "name": "shot-01",
       "scale": "CU",
-      "action": "A man's profile with anatomy exposed — lungs, heart, vessels visible under the skin.",
+      "action": "A man's profile with anatomy exposed \u2014 lungs, heart, vessels visible under the skin.",
       "join_mechanism_out": "cut"
      },
      {
@@ -30223,35 +30223,35 @@
       "start_s": 0.0,
       "end_s": 5.0,
       "name": "text-shot-01",
-      "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
+      "text": "\u201cWHAT HAPPENS WHEN YOU EAT GARLIC?\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 5.0,
       "end_s": 10.0,
       "name": "text-shot-02",
-      "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
+      "text": "\u201cCRUSHING GARLIC RELEASES ALLICIN\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 10.0,
       "end_s": 18.0,
       "name": "text-shot-03",
-      "text": "“IT REACHES YOUR GUT”",
+      "text": "\u201cIT REACHES YOUR GUT\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 18.0,
       "end_s": 24.0,
       "name": "text-shot-04",
-      "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
+      "text": "\u201cIT ENTERS YOUR BLOOD\u201d \u00b7 \u201cYOUR IMMUNE CELLS WAKE UP\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 24.0,
       "end_s": 33.0,
       "name": "text-shot-05",
-      "text": "“ONE CLOVE, YOUR WHOLE BODY”",
+      "text": "\u201cONE CLOVE, YOUR WHOLE BODY\u201d",
       "timing": "panel interval"
      }
     ],
@@ -30329,7 +30329,7 @@
       "end_s": 70.0,
       "name": "shot-02",
       "scale": "MCU",
-      "action": "Full-frame to camera at home (green fleece): the pivot from mockery to dose — natamycin the medication vs natamycin in food.",
+      "action": "Full-frame to camera at home (green fleece): the pivot from mockery to dose \u2014 natamycin the medication vs natamycin in food.",
       "join_mechanism_out": "cut"
      },
      {
@@ -30345,7 +30345,7 @@
       "end_s": 216.0,
       "name": "shot-04",
       "scale": "MCU",
-      "action": "Close: natamycin is an antifungal, also used as a pesticide/fungicide — and the conclusion is addressed to the fear itself.",
+      "action": "Close: natamycin is an antifungal, also used as a pesticide/fungicide \u2014 and the conclusion is addressed to the fear itself.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -30537,7 +30537,7 @@
       "start_s": 70.0,
       "end_s": 160.0,
       "name": "text-shot-03",
-      "text": "CFR text: “approved for use on cheese” · JECFA document (as displayed): “3.3 Estimates of dietary exposure to natamycin” · “mean estimates range up to 0.12”",
+      "text": "CFR text: \u201capproved for use on cheese\u201d \u00b7 JECFA document (as displayed): \u201c3.3 Estimates of dietary exposure to natamycin\u201d \u00b7 \u201cmean estimates range up to 0.12\u201d",
       "timing": "panel interval"
      },
      {
@@ -30553,28 +30553,28 @@
       "start_s": 0.0,
       "end_s": 33.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 33.0,
       "end_s": 70.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 70.0,
       "end_s": 160.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 160.0,
       "end_s": 216.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -35055,23 +35055,23 @@
       "name": "shot-01",
       "scale": "MCU",
       "action": "Introductions, and the problem named: onion and garlic are in everything, and people feel their loss.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 46.0,
       "end_s": 92.0,
       "name": "shot-02",
       "scale": "MCU",
-      "action": "The elimination phase: what to avoid — no fresh onion and garlic.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "action": "The elimination phase: what to avoid \u2014 no fresh onion and garlic.",
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 92.0,
       "end_s": 138.0,
       "name": "shot-03",
       "scale": "MCU",
-      "action": "Why infused oils are low FODMAP: the fructans are water-soluble — the water is removed, the FODMAPs go with it, and they don't leach into oil.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "action": "Why infused oils are low FODMAP: the fructans are water-soluble \u2014 the water is removed, the FODMAPs go with it, and they don't leach into oil.",
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 138.0,
@@ -35079,31 +35079,31 @@
       "name": "shot-04",
       "scale": "MCU",
       "action": "How to make or buy infused oil; the bought products are 'a bit of an investment' that pays off.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 184.0,
       "end_s": 230.0,
       "name": "shot-05",
       "scale": "MCU",
-      "action": "Dosing: start with a few drops — about a quarter teaspoon — added at the end of cooking; the control is the point.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "action": "Dosing: start with a few drops \u2014 about a quarter teaspoon \u2014 added at the end of cooking; the control is the point.",
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 230.0,
       "end_s": 276.0,
       "name": "shot-06",
       "scale": "MCU",
-      "action": "Leek leaves chopped finely as an onion stand-in — the bulb itself avoided; a tiny amount carries the impression of onion.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "action": "Leek leaves chopped finely as an onion stand-in \u2014 the bulb itself avoided; a tiny amount carries the impression of onion.",
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 276.0,
       "end_s": 322.0,
       "name": "shot-07",
       "scale": "MCU",
-      "action": "Dried herbs and spices blooming in oil — flavour rebuilt from the pantry.",
-      "join_mechanism_out": "no join — section beat on a continuous take"
+      "action": "Dried herbs and spices blooming in oil \u2014 flavour rebuilt from the pantry.",
+      "join_mechanism_out": "no join \u2014 section beat on a continuous take"
      },
      {
       "start_s": 322.0,
@@ -35288,42 +35288,42 @@
       "start_s": 0.0,
       "end_s": 46.0,
       "name": "text-shot-01",
-      "text": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
+      "text": "Title card (persistent): \u201cReplacing Onion & Garlic \u2014 Low FODMAP Diet Tips\u201d \u00b7 Caption: \u201cToday I'm talking to Chloe Valentine\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 46.0,
       "end_s": 92.0,
       "name": "text-shot-02",
-      "text": "Caption: “So no fresh onion and garlic”",
+      "text": "Caption: \u201cSo no fresh onion and garlic\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 92.0,
       "end_s": 138.0,
       "name": "text-shot-03",
-      "text": "Caption: “…if you put your garlic and onion in oil the flavour from the…” (as displayed)",
+      "text": "Caption: \u201c\u2026if you put your garlic and onion in oil the flavour from the\u2026\u201d (as displayed)",
       "timing": "panel interval"
      },
      {
       "start_s": 138.0,
       "end_s": 184.0,
       "name": "text-shot-04",
-      "text": "Caption: “So even though it feels like it's a bit of an investment these products do…” (as displayed)",
+      "text": "Caption: \u201cSo even though it feels like it's a bit of an investment these products do\u2026\u201d (as displayed)",
       "timing": "panel interval"
      },
      {
       "start_s": 184.0,
       "end_s": 230.0,
       "name": "text-shot-05",
-      "text": "Caption: “That way you've got a lot more control”",
+      "text": "Caption: \u201cThat way you've got a lot more control\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 230.0,
       "end_s": 276.0,
       "name": "text-shot-06",
-      "text": "Caption: “…we want to be avoiding the bulb that looks you know a bit like an onion” (as displayed)",
+      "text": "Caption: \u201c\u2026we want to be avoiding the bulb that looks you know a bit like an onion\u201d (as displayed)",
       "timing": "panel interval"
      },
      {
@@ -35337,7 +35337,7 @@
       "start_s": 322.0,
       "end_s": 367.0,
       "name": "text-shot-08",
-      "text": "Caption: “Awesome” (closing beat)",
+      "text": "Caption: \u201cAwesome\u201d (closing beat)",
       "timing": "panel interval"
      }
     ],
@@ -35346,56 +35346,56 @@
       "start_s": 0.0,
       "end_s": 46.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 46.0,
       "end_s": 92.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 92.0,
       "end_s": 138.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 138.0,
       "end_s": 184.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 184.0,
       "end_s": 230.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 230.0,
       "end_s": 276.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 276.0,
       "end_s": 322.0,
       "name": "sound-shot-07",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 322.0,
       "end_s": 367.0,
       "name": "sound-shot-08",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -35405,14 +35405,14 @@
       "end_s": 92.0,
       "name": "inset-shot-02",
       "matched_term": "split-screen",
-      "evidence_field_text": "Caption: “So no fresh onion and garlic”"
+      "evidence_field_text": "Caption: \u201cSo no fresh onion and garlic\u201d"
      },
      {
       "start_s": 322.0,
       "end_s": 367.0,
       "name": "inset-shot-08",
       "matched_term": "graphic",
-      "evidence_field_text": "Caption: “Awesome” (closing beat)"
+      "evidence_field_text": "Caption: \u201cAwesome\u201d (closing beat)"
      }
     ],
     "CTA": []
@@ -42424,7 +42424,7 @@
       "end_s": 15.0,
       "name": "shot-02",
       "scale": "MS",
-      "action": "The Sugar King — a crystal-armored figure on a throne, glowing pink skull emblem — delivers his threat.",
+      "action": "The Sugar King \u2014 a crystal-armored figure on a throne, glowing pink skull emblem \u2014 delivers his threat.",
       "join_mechanism_out": "cut"
      },
      {
@@ -42456,7 +42456,7 @@
       "end_s": 45.0,
       "name": "shot-06",
       "scale": "CU",
-      "action": "Doc Broc's closing beat in the control room — the episode fragment ends on the hero, mid-crisis: a cliffhanger.",
+      "action": "Doc Broc's closing beat in the control room \u2014 the episode fragment ends on the hero, mid-crisis: a cliffhanger.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -42579,21 +42579,21 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "text-shot-01",
-      "text": "Screens: “CRITICAL GLUCOSE LEVELS” · “ON AIR” · captions: “KNOCK… IT'S… RISING”",
+      "text": "Screens: \u201cCRITICAL GLUCOSE LEVELS\u201d \u00b7 \u201cON AIR\u201d \u00b7 captions: \u201cKNOCK\u2026 IT'S\u2026 RISING\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 6.0,
       "end_s": 15.0,
       "name": "text-shot-02",
-      "text": "Captions: “TONIGHT… BELONGS… WE…” (threat, word-by-word)",
+      "text": "Captions: \u201cTONIGHT\u2026 BELONGS\u2026 WE\u2026\u201d (threat, word-by-word)",
       "timing": "panel interval"
      },
      {
       "start_s": 15.0,
       "end_s": 21.0,
       "name": "text-shot-03",
-      "text": "Captions: “…CRUSH”",
+      "text": "Captions: \u201c\u2026CRUSH\u201d",
       "timing": "panel interval"
      },
      {
@@ -42607,14 +42607,14 @@
       "start_s": 27.0,
       "end_s": 36.0,
       "name": "text-shot-05",
-      "text": "Screen: “ALERT: SUGAR KING INFILTRATION” · captions: “DETECTED… COLLAPSE… TOMORROW”",
+      "text": "Screen: \u201cALERT: SUGAR KING INFILTRATION\u201d \u00b7 captions: \u201cDETECTED\u2026 COLLAPSE\u2026 TOMORROW\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 36.0,
       "end_s": 45.0,
       "name": "text-shot-06",
-      "text": "Captions: “READY” · “EPISODE” (fragment)",
+      "text": "Captions: \u201cREADY\u201d \u00b7 \u201cEPISODE\u201d (fragment)",
       "timing": "panel interval"
      }
     ],
@@ -42623,42 +42623,42 @@
       "start_s": 0.0,
       "end_s": 6.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 6.0,
       "end_s": 15.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 15.0,
       "end_s": 21.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 21.0,
       "end_s": 27.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 27.0,
       "end_s": 36.0,
       "name": "sound-shot-05",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 36.0,
       "end_s": 45.0,
       "name": "sound-shot-06",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -43052,7 +43052,7 @@
       "end_s": 9.0,
       "name": "shot-01",
       "scale": "MS",
-      "action": "Lemmy, a lemon character, on the counter by the microwave — the first hack beat plays out around the appliance.",
+      "action": "Lemmy, a lemon character, on the counter by the microwave \u2014 the first hack beat plays out around the appliance.",
       "join_mechanism_out": "cut"
      },
      {
@@ -43076,7 +43076,7 @@
       "end_s": 38.0,
       "name": "shot-04",
       "scale": "MS",
-      "action": "Closing on a lemon-girl chef character — apron, glasses, spoon and whisk — with a FOLLOW button graphic.",
+      "action": "Closing on a lemon-girl chef character \u2014 apron, glasses, spoon and whisk \u2014 with a FOLLOW button graphic.",
       "join_mechanism_out": "end (no join)"
      }
     ],
@@ -43130,28 +43130,28 @@
       "start_s": 0.0,
       "end_s": 9.0,
       "name": "text-shot-01",
-      "text": "Captions: “STUBBORN… COUNTER” (fragments, word-by-word)",
+      "text": "Captions: \u201cSTUBBORN\u2026 COUNTER\u201d (fragments, word-by-word)",
       "timing": "panel interval"
      },
      {
       "start_s": 9.0,
       "end_s": 21.0,
       "name": "text-shot-02",
-      "text": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
+      "text": "Captions: \u201cSTOP\u2026 CUTS\u2026 INTO\u201d \u00b7 \u201cNATURAL\u201d (fragments)",
       "timing": "panel interval"
      },
      {
       "start_s": 21.0,
       "end_s": 29.0,
       "name": "text-shot-03",
-      "text": "Captions: “EQUAL… IN” (fragments)",
+      "text": "Captions: \u201cEQUAL\u2026 IN\u201d (fragments)",
       "timing": "panel interval"
      },
      {
       "start_s": 29.0,
       "end_s": 38.0,
       "name": "text-shot-04",
-      "text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)",
+      "text": "Captions: \u201cCOOK\u2026 KITCHEN\u2026 THAT\u201d (fragments) \u00b7 \u201cFOLLOW\u201d (button graphic)",
       "timing": "panel interval"
      }
     ],
@@ -43160,28 +43160,28 @@
       "start_s": 0.0,
       "end_s": 9.0,
       "name": "sound-shot-01",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 9.0,
       "end_s": 21.0,
       "name": "sound-shot-02",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 21.0,
       "end_s": 29.0,
       "name": "sound-shot-03",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      },
      {
       "start_s": 29.0,
       "end_s": 38.0,
       "name": "sound-shot-04",
-      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "sound_raw": "Speech \u2014 see Dialogue. Music: n/d.",
       "music": "n/d (panel logs no identified music)"
      }
     ],
@@ -43191,7 +43191,7 @@
       "end_s": 38.0,
       "name": "inset-shot-04",
       "matched_term": "graphic",
-      "evidence_field_text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)"
+      "evidence_field_text": "Captions: \u201cCOOK\u2026 KITCHEN\u2026 THAT\u201d (fragments) \u00b7 \u201cFOLLOW\u201d (button graphic)"
      }
     ],
     "CTA": [
@@ -43201,7 +43201,12 @@
       "name": "cta-cand-01",
       "source": "transcript segment",
       "text": "cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your",
-      "status": "candidate-pending-V4-11"
+      "status": "field-coded-V4-11",
+      "type": "follow",
+      "keyword": null,
+      "delivery": "platform-native follow button (spoken instruction)",
+      "offer": "cook smarter, eat safer, save time in the kitchen (channel promise, no product)",
+      "timestamp_s": 29.92
      }
     ]
    },
@@ -44124,35 +44129,35 @@
       "start_s": 0.0,
       "end_s": 3.0,
       "name": "text-shot-01",
-      "text": "“ADDITIVE ALERT! What's really in your energy bar?”",
+      "text": "\u201cADDITIVE ALERT! What's really in your energy bar?\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 3.0,
       "end_s": 9.0,
       "name": "text-shot-02",
-      "text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky additives”",
+      "text": "FITCRUNCH: \u201cSilicon dioxide \u00b7 Propylene glycol esters \u00b7 Mono- & diglycerides \u00b7 Sucralose \u00b7 Acetylated monoglycerides \u00b7 Potassium sorbate\u201d \u00b7 KIND: \u201cNo risky additives\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 9.0,
       "end_s": 15.0,
       "name": "text-shot-03",
-      "text": "Nutri-Grain: “Mono- & diglycerides · Calcium phosphate · Carrageenan · Cellulose” · Made Good: “No risky additives” · David: “Sucralose · Acesulfame K”",
+      "text": "Nutri-Grain: \u201cMono- & diglycerides \u00b7 Calcium phosphate \u00b7 Carrageenan \u00b7 Cellulose\u201d \u00b7 Made Good: \u201cNo risky additives\u201d \u00b7 David: \u201cSucralose \u00b7 Acesulfame K\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 15.0,
       "end_s": 21.0,
       "name": "text-shot-04",
-      "text": "RXBAR: “No risky additives” · Barebells: “Sucralose” · GoMacro: “No risky additives”",
+      "text": "RXBAR: \u201cNo risky additives\u201d \u00b7 Barebells: \u201cSucralose\u201d \u00b7 GoMacro: \u201cNo risky additives\u201d",
       "timing": "panel interval"
      },
      {
       "start_s": 21.0,
       "end_s": 25.0,
       "name": "text-shot-05",
-      "text": "ALOHA: “No risky additives”",
+      "text": "ALOHA: \u201cNo risky additives\u201d",
       "timing": "panel interval"
      }
     ],
@@ -44199,7 +44204,7 @@
       "end_s": 9.0,
       "name": "inset-shot-02",
       "matched_term": "icon",
-      "evidence_field_text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky addi"
+      "evidence_field_text": "FITCRUNCH: \u201cSilicon dioxide \u00b7 Propylene glycol esters \u00b7 Mono- & diglycerides \u00b7 Sucralose \u00b7 Acetylated monoglycerides \u00b7 Potassium sorbate\u201d \u00b7 KIND: \u201cNo risky addi"
      }
     ],
     "CTA": []

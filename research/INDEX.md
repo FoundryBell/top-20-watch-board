@@ -111,7 +111,7 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
 - The 12-hour deconstruction programme (every ~30 min to ~10:30 CT
   2026-12-07) commits each run's reports to the private archive's
   main; the mirror is re-synced as they land (last sync 2026-12-07
-  03:06 CT: V4-4 report + updated ledger mirrored; 03:36 CT: V4-6/V4-7 report + updated ledger mirrored).
+  03:06 CT: V4-4 report + updated ledger mirrored; 03:36 CT: V4-6/V4-7 report + updated ledger mirrored; 04:06 CT: V4-8/V4-9 report mirrored; 04:36 CT: V4-10/V4-11 report + updated ledger mirrored).
 - All archive PRs from this work (#1–#5) are merged or closed as
   superseded; no finished report sits branch-only.
 - The food/product UPC database and the ingredient-lookup app stay in

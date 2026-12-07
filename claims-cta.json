@@ -1,0 +1,628 @@
+{
+ "instrument": "V4-10/V4-11: mDISCERN (5 binary items), GQS (1-5), JAMA benchmarks (4 binary: authorship/attribution/disclosure/currency), PEMAT-A/V (adapted item subset) on the garlic set; CTA as fields on all 19 boards. Item wordings verified first-hand 2026-12-07 from published scoring tables (PMC13593152 glioma study tables; PMC13600497 table). Instruments measure presentation quality, not scientific correctness.",
+ "garlic_set": [
+  "08-ihl",
+  "09-foodactions",
+  "18-iybdaily",
+  "20-anatomybite"
+ ],
+ "raters": {
+  "A": "strict \u2014 a source counts only if named/cited in the copy",
+  "B": "lenient \u2014 a generic research/trial mention counts as a source mention"
+ },
+ "krippendorff_alpha_nominal_all_items": 0.843,
+ "alpha_scope": "69 paired two-rater item judgements across the 4 garlic boards (mDISCERN 20, JAMA 16, GQS 4, PEMAT-U applicable 29); PEMAT-A was consensus-coded in one pass and is excluded from alpha",
+ "boards": {
+  "08-ihl": {
+   "account": "Inside Human Lab",
+   "title": "Natural Ways to Clean Arteries",
+   "mdiscern": {
+    "items": {
+     "clear_concise_understandable": [
+      1,
+      1
+     ],
+     "valid_sources_cited": [
+      0,
+      0
+     ],
+     "balanced_unbiased": [
+      0,
+      1
+     ],
+     "additional_sources_listed": [
+      0,
+      0
+     ],
+     "uncertainty_mentioned": [
+      1,
+      1
+     ]
+    },
+    "rater_a_total": 2,
+    "rater_b_total": 3,
+    "scale": "0-5"
+   },
+   "gqs": {
+    "rater_a": 2,
+    "rater_b": 3,
+    "scale": "1-5"
+   },
+   "jama": {
+    "items": {
+     "authorship": 0,
+     "attribution": 0,
+     "disclosure": 0,
+     "currency": 0
+    },
+    "total": 0,
+    "scale": "0-4",
+    "note": "scored on the board copy (video itself): no credentials, references, disclosure or date appear in any of the four copies; post-date/platform metadata is V4-14's field, not counted here"
+   },
+   "pemat_av_adapted": {
+    "understandability_items": {
+     "purpose_evident": [
+      1,
+      1
+     ],
+     "everyday_language": [
+      1,
+      1
+     ],
+     "medical_terms_defined": [
+      1,
+      1
+     ],
+     "numbers_clear": [
+      null,
+      null
+     ],
+     "chunking_headers": [
+      1,
+      1
+     ],
+     "summary": [
+      0,
+      0
+     ],
+     "visual_aids_reinforce": [
+      1,
+      1
+     ],
+     "logical_sequence": [
+      1,
+      1
+     ]
+    },
+    "understandability_pct": {
+     "rater_a": 85.7,
+     "rater_b": 85.7
+    },
+    "actionability_items": {
+     "identifies_action": 1,
+     "steps_explicit": 0,
+     "tangible_tool": 0,
+     "visual_aid_for_action": 0
+    },
+    "actionability_pct": 25.0,
+    "adaptation_note": "PEMAT-A/V item subset as published in PEMAT-A/V scoring summaries; percentages over applicable items (numbers_clear n/a where a post states no numbers)"
+   },
+   "claim_type": "therapeutic-benefit (cholesterol, blood pressure, plaque slowing) + mechanism",
+   "hedge_phrases": [
+    "may help",
+    "may support",
+    "is known to (unhedged assertion in same script)"
+   ],
+   "unhedged_assertions": [
+    "Garlic is known to reduce bad cholesterol, lower blood pressure, and slow plaque build up (stated without hedge)"
+   ],
+   "risk_disclosure": "doctor-check present ('always check with your doctor first'); garlic-specific risks (bleeding, GI) NOT mentioned",
+   "source_shown_on_screen": "none \u2014 no named source, citation or reference on screen or in speech",
+   "coding_notes": "Board-copy transcript truncates mid-sentence at 'may support cleaner' (30.667 s file); coding is of the board copy.",
+   "label": "interpretive presentation-quality coding (two raters), NOT a judgement of scientific correctness; health claims reported, never endorsed"
+  },
+  "09-foodactions": {
+   "account": "FoodActions",
+   "title": "What Actually Happens Inside Your Body When You Eat Garlic?",
+   "mdiscern": {
+    "items": {
+     "clear_concise_understandable": [
+      1,
+      1
+     ],
+     "valid_sources_cited": [
+      0,
+      1
+     ],
+     "balanced_unbiased": [
+      1,
+      1
+     ],
+     "additional_sources_listed": [
+      0,
+      0
+     ],
+     "uncertainty_mentioned": [
+      1,
+      1
+     ]
+    },
+    "rater_a_total": 3,
+    "rater_b_total": 4,
+    "scale": "0-5"
+   },
+   "gqs": {
+    "rater_a": 3,
+    "rater_b": 4,
+    "scale": "1-5"
+   },
+   "jama": {
+    "items": {
+     "authorship": 0,
+     "attribution": 0,
+     "disclosure": 0,
+     "currency": 0
+    },
+    "total": 0,
+    "scale": "0-4",
+    "note": "scored on the board copy (video itself): no credentials, references, disclosure or date appear in any of the four copies; post-date/platform metadata is V4-14's field, not counted here"
+   },
+   "pemat_av_adapted": {
+    "understandability_items": {
+     "purpose_evident": [
+      1,
+      1
+     ],
+     "everyday_language": [
+      0,
+      0
+     ],
+     "medical_terms_defined": [
+      0,
+      1
+     ],
+     "numbers_clear": [
+      1,
+      1
+     ],
+     "chunking_headers": [
+      1,
+      1
+     ],
+     "summary": [
+      0,
+      0
+     ],
+     "visual_aids_reinforce": [
+      1,
+      1
+     ],
+     "logical_sequence": [
+      1,
+      1
+     ]
+    },
+    "understandability_pct": {
+     "rater_a": 62.5,
+     "rater_b": 75.0
+    },
+    "actionability_items": {
+     "identifies_action": 1,
+     "steps_explicit": 1,
+     "tangible_tool": 0,
+     "visual_aid_for_action": 1
+    },
+    "actionability_pct": 75.0,
+    "adaptation_note": "PEMAT-A/V item subset as published in PEMAT-A/V scoring summaries; percentages over applicable items (numbers_clear n/a where a post states no numbers)"
+   },
+   "claim_type": "mechanistic (alliin/alliinase->allicin, H2S/NO, ACE interference) + quantitative clinical (systolic BP 'up to 11.2 mmHg' 'in some clinical trials') + drug-analogy (same pathway as ACE inhibitors)",
+   "hedge_phrases": [
+    "in some clinical trials",
+    "up to 11.2 mmHg",
+    "safe for most people"
+   ],
+   "unhedged_assertions": [
+    "a completely intact clove contains zero active medicine",
+    "instant heat permanently destroys the enzyme",
+    "yielding zero cardiovascular benefit"
+   ],
+   "risk_disclosure": "present \u2014 concentrated doses/extracts: blood-thinning/bleeding risk with anticoagulants, aggravation of acid reflux and stomach conditions (board-copy wording 'irritable gall syndrome' as transcribed)",
+   "source_shown_on_screen": "one evidence card on screen: bar chart 'Clinical Trial: Systolic Blood Pressure \u2014 Baseline vs Post-Trial' (-11.2 mmHg as drawn); no named trial, author, journal or reference list anywhere in the copy",
+   "coding_notes": "Transcript at source carries the V4-6 normalisation note (alliin/alliinase). Board-copy transcript ends mid-sentence ('Cardiologists calculate hypertension control as a'); closing section not in the copy, coded as absent.",
+   "label": "interpretive presentation-quality coding (two raters), NOT a judgement of scientific correctness; health claims reported, never endorsed"
+  },
+  "18-iybdaily": {
+   "account": "Inside Your Body Daily",
+   "title": "Garlic goes to work inside you",
+   "mdiscern": {
+    "items": {
+     "clear_concise_understandable": [
+      1,
+      1
+     ],
+     "valid_sources_cited": [
+      0,
+      0
+     ],
+     "balanced_unbiased": [
+      1,
+      1
+     ],
+     "additional_sources_listed": [
+      0,
+      0
+     ],
+     "uncertainty_mentioned": [
+      1,
+      1
+     ]
+    },
+    "rater_a_total": 3,
+    "rater_b_total": 3,
+    "scale": "0-5"
+   },
+   "gqs": {
+    "rater_a": 3,
+    "rater_b": 3,
+    "scale": "1-5"
+   },
+   "jama": {
+    "items": {
+     "authorship": 0,
+     "attribution": 0,
+     "disclosure": 0,
+     "currency": 0
+    },
+    "total": 0,
+    "scale": "0-4",
+    "note": "scored on the board copy (video itself): no credentials, references, disclosure or date appear in any of the four copies; post-date/platform metadata is V4-14's field, not counted here"
+   },
+   "pemat_av_adapted": {
+    "understandability_items": {
+     "purpose_evident": [
+      1,
+      1
+     ],
+     "everyday_language": [
+      1,
+      1
+     ],
+     "medical_terms_defined": [
+      1,
+      1
+     ],
+     "numbers_clear": [
+      null,
+      null
+     ],
+     "chunking_headers": [
+      0,
+      0
+     ],
+     "summary": [
+      0,
+      0
+     ],
+     "visual_aids_reinforce": [
+      1,
+      1
+     ],
+     "logical_sequence": [
+      1,
+      1
+     ]
+    },
+    "understandability_pct": {
+     "rater_a": 71.4,
+     "rater_b": 71.4
+    },
+    "actionability_items": {
+     "identifies_action": 0,
+     "steps_explicit": 0,
+     "tangible_tool": 0,
+     "visual_aid_for_action": 0
+    },
+    "actionability_pct": 0.0,
+    "adaptation_note": "PEMAT-A/V item subset as published in PEMAT-A/V scoring summaries; percentages over applicable items (numbers_clear n/a where a post states no numbers)"
+   },
+   "claim_type": "mechanistic (allicin, vessel relaxation) with magnitude qualifier ('a little')",
+   "hedge_phrases": [
+    "research suggests",
+    "relax and widen a little",
+    "not a miracle cure, just chemistry (explicit anti-overclaim disclaimer)"
+   ],
+   "unhedged_assertions": [],
+   "risk_disclosure": "none \u2014 no risks, no doctor-check; an anti-overclaim disclaimer IS present (coded separately from risk disclosure)",
+   "source_shown_on_screen": "none \u2014 'research suggests' with no named source on screen or in speech",
+   "coding_notes": "Gap ledger (V4-9) coded this board closed-but-disappointing on the maker's own 'not a miracle cure' line; consistent with the balanced/unbiased point here.",
+   "label": "interpretive presentation-quality coding (two raters), NOT a judgement of scientific correctness; health claims reported, never endorsed"
+  },
+  "20-anatomybite": {
+   "account": "AnatomyBite",
+   "title": "What Happens When You Eat Garlic? One Clove, Your Whole Body",
+   "mdiscern": {
+    "items": {
+     "clear_concise_understandable": [
+      1,
+      1
+     ],
+     "valid_sources_cited": [
+      0,
+      0
+     ],
+     "balanced_unbiased": [
+      0,
+      0
+     ],
+     "additional_sources_listed": [
+      0,
+      0
+     ],
+     "uncertainty_mentioned": [
+      0,
+      0
+     ]
+    },
+    "rater_a_total": 1,
+    "rater_b_total": 1,
+    "scale": "0-5"
+   },
+   "gqs": {
+    "rater_a": 2,
+    "rater_b": 2,
+    "scale": "1-5"
+   },
+   "jama": {
+    "items": {
+     "authorship": 0,
+     "attribution": 0,
+     "disclosure": 0,
+     "currency": 0
+    },
+    "total": 0,
+    "scale": "0-4",
+    "note": "scored on the board copy (video itself): no credentials, references, disclosure or date appear in any of the four copies; post-date/platform metadata is V4-14's field, not counted here"
+   },
+   "pemat_av_adapted": {
+    "understandability_items": {
+     "purpose_evident": [
+      1,
+      1
+     ],
+     "everyday_language": [
+      1,
+      1
+     ],
+     "medical_terms_defined": [
+      0,
+      0
+     ],
+     "numbers_clear": [
+      null,
+      null
+     ],
+     "chunking_headers": [
+      1,
+      1
+     ],
+     "summary": [
+      0,
+      1
+     ],
+     "visual_aids_reinforce": [
+      1,
+      1
+     ],
+     "logical_sequence": [
+      1,
+      1
+     ]
+    },
+    "understandability_pct": {
+     "rater_a": 71.4,
+     "rater_b": 85.7
+    },
+    "actionability_items": {
+     "identifies_action": 0,
+     "steps_explicit": 0,
+     "tangible_tool": 0,
+     "visual_aid_for_action": 0
+    },
+    "actionability_pct": 0.0,
+    "adaptation_note": "PEMAT-A/V item subset as published in PEMAT-A/V scoring summaries; percentages over applicable items (numbers_clear n/a where a post states no numbers)"
+   },
+   "claim_type": "text-only benefit chain (allicin release -> gut -> blood -> 'immune cells wake up' -> whole body)",
+   "hedge_phrases": [],
+   "unhedged_assertions": [
+    "IT ENTERS YOUR BLOOD",
+    "YOUR IMMUNE CELLS WAKE UP",
+    "ONE CLOVE, YOUR WHOLE BODY (all text claims unhedged)"
+   ],
+   "risk_disclosure": "none \u2014 no risks, no disclaimer, no speech (text-only post)",
+   "source_shown_on_screen": "none",
+   "coding_notes": "No speech (transcription-verified in V4-4/V4-6); all claims are on-screen text + visuals. PEMAT summary item is the A/B disagreement: A codes the closing card as a claim, not a summary; B codes it as a summary of the chain.",
+   "label": "interpretive presentation-quality coding (two raters), NOT a judgement of scientific correctness; health claims reported, never endorsed"
+  }
+ },
+ "engagement_correlation": "n/d \u2014 cannot be computed on this set: views are recorded for 1 of 4 garlic boards (08-ihl: 194,300 plays; the other three are n/d in boards.json) and comment counts are recorded for 0 of 19 boards. The proposals cite two literature correlations for claim-quality vs engagement (none, and r=0.732 in a different corpus); both are recorded here as cited context, neither is assumed for this corpus.",
+ "cta": {
+  "boards": {
+   "16-parrish": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "12-zack": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "13-gartner": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "17-bowring": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['Follow'])"
+   },
+   "14-insidebody": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "07-perez": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "08-ihl": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "01-carvalho": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['follow', 'follow', 'follow', 'follow'])"
+   },
+   "04-tardibabe": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "19-insideyourbody": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "05-massspec": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "09-foodactions": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "18-iybdaily": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "20-anatomybite": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "02-foodsciencebabe": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "06-alittlebityummy": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   },
+   "10-smartfood": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['follow', 'follow'])"
+   },
+   "11-foodiefun": {
+    "present": true,
+    "type": "follow",
+    "keyword": null,
+    "delivery": "platform-native follow button (spoken instruction)",
+    "offer": "cook smarter, eat safer, save time in the kitchen (channel promise, no product)",
+    "timestamp_s": 29.92,
+    "verbatim": "Smash that follow button on FoodieFun right now",
+    "source": "V4-4 CTA candidate, field-coded here; word timing from tiers.json"
+   },
+   "15-yuka": {
+    "present": false,
+    "type": null,
+    "keyword": null,
+    "delivery": null,
+    "offer": null,
+    "timestamp_s": null,
+    "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+   }
+  },
+  "corpus_baseline": "median 3 comments per post (proposal-supplied corpus baseline, carried per the quadruple-check: CTA contrasts are always cited with this baseline). Comment counts per boarded post are n/d in the local files, so no per-board CTA-vs-comments contrast can be computed; the single coded CTA is reported with the baseline, not against a measured effect.",
+  "keyword_funnels": "n/d for the boarded set \u2014 the plan's keyword-funnel examples (Yang Mun / Ken Remedie / Mother Satori) are AI-card posts outside the 19 boarded posts; no keyword/DM/bio-link CTA exists in any boarded transcript or panel record (scan above).",
+  "present_count": 1,
+  "boards_total": 19
+ }
+}

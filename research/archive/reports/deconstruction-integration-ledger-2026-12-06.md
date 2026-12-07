@@ -300,10 +300,46 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       restart killed the first alignment attempt pre-write; rebuilt
       resume-safe (per-board files), no partial values published.
       boards.html Sound & text tiers line rendered, live-verified.
-- [ ] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +
+- [x] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +
       curiosity gap ledger (opened/closed/payoff; spoken-form test for "explicit")
-- [ ] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
+      — DONE 2026-12-07 04:06 run: script ~/workspace/tools/v4_8_9_hooks_gaps.py;
+      public dataset hooks-gaps.json; full report
+      reports/deconstruction-v4-8-v4-9-hooks-gaps-2026-12-07.md. 10-type codebook,
+      two passes (A panel record; B aligned words/text/action rules): agreement
+      verbal 17/19 α 0.854, visual 15/19 α 0.694, text 18/19 α 0.908
+      (Krippendorff nominal); both passes ship per board, labels marked
+      interpretive; old hook_trigger retained with a reliability note and the
+      render labels it interpretive (P22 RELIABILITY LABEL closed with this run).
+      Gap ledger: 21 gaps on 19 boards — pays-off 15, reopens 2 (FSB natamycin;
+      Smart Food serial), closed-but-disappointing 1 (IYB Daily, maker's own
+      "not a miracle cure" — GAP LEDGER payoff amendment closed with this run),
+      deflates 1 (MassSpec), open-at-end 1 (InsideBody), none 1 (Parrish,
+      stated). Explicit = spoken interrogative form only; 3 boards explicit via
+      TEXT channel, labelled. Zack confirmed: zero explicit interrogatives —
+      gaps implied (recipe rewording stays in RECIPE HONESTY). boards.html
+      Hook & gaps line rendered.
+- [x] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
       two raters) + CTA as fields (type/keyword/delivery/offer/timestamp)
+      — DONE 2026-12-07 04:36 run: script ~/workspace/tools/v4_10_11_claims_cta.py;
+      public dataset claims-cta.json; full report
+      reports/deconstruction-v4-10-v4-11-claims-cta-2026-12-07.md. Instruments
+      verified first-hand this run from published scoring tables (PMC13593152,
+      PMC13600497); PEMAT-A/V applied as a labelled adapted item subset.
+      Two raters (A strict / B lenient): Krippendorff α 0.843 over 69 paired
+      items (PEMAT-A consensus-coded, excluded). Scores: IHL mDISCERN 2/3,
+      GQS 2/3, PEMAT-U 85.7%, PEMAT-A 25%; FoodActions 3/4, 3/4, 62.5/75.0%,
+      75%; IYB Daily 3/3, 3/3, 71.4%, 0%; AnatomyBite 1/1, 2/2, 71.4/85.7%, 0%.
+      JAMA 0/4 on all four copies (no credentials/references/disclosure/date
+      in any copy). No garlic board names a source; FoodActions' unnamed
+      "Clinical Trial" chart (−11.2 mmHg as drawn) is the only evidence
+      artefact. Engagement correlation n/d (views 1/4 boards, comments 0/19);
+      the proposals' cited values (none; r=0.732 elsewhere) recorded as
+      context only. CTA: 1 of 19 present (FoodieFun follow, 29.92 s,
+      platform-native, channel-promise offer, no keyword); keyword funnels
+      n/d for the boarded set (plan examples are AI-card posts); median
+      3-comments baseline carried with the contrast, no effect claimed.
+      boards.json signature.claims + signature.cta; tiers.json CTA
+      field-coded; boards.html Claims & CTA line rendered.
 - [ ] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
       hand drift log; comparability fields (dates, followers-at-posting, account
       median + breakout multiple, metric-definition per platform, associational only;
@@ -333,8 +369,11 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       (observed n=1 / replicated >=3 / tested) on all nine recipes; Zack recipe reworded
       (scale oscillation within stages; gaps implied, per the gap ledger); Murch reframed
       as ordinal; metric-definition field per boarded post (V4-14).
-- [ ] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
+- [x] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
       codebook pass lands; align classes with the Estonian-study types where they map.
+      — DONE 2026-12-07 04:06 run with V4-8: boards.html now labels hook_trigger
+      "single-coder label, interpretive" and renders the two-pass codebook coding
+      above it; boards.json carries hook_trigger_reliability per board.
 
 
 ## Reference-audit amendments (2026-12-07 01:05, from reports/reference-audit-2026-12-07.md)
@@ -344,8 +383,11 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       — DONE 2026-12-07 02:36 run with V4-5: per-shot camera_structured (movement /
       mechanism / salt_counts_as_movement) on all 113 panels; corpus 18/113 count,
       95 excluded; every size_structured carries the relative-to-copy qualifier.
-- [ ] GAP LEDGER payoff field: every gap coded pays-off / deflates / reopens
+- [x] GAP LEDGER payoff field: every gap coded pays-off / deflates / reopens
       (Loewenstein disappointment clause), alongside explicit/implied + open/close times.
+      — DONE 2026-12-07 04:06 run with V4-9: payoff set pays-off / deflates /
+      reopens / closed-but-disappointing / open-at-end coded on all 21 gaps
+      (counts in the V4-8/V4-9 check-off above).
 - [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
       scope; n=19 supports mechanism description only (Estonian-study humility clause,
       from the first-hand read).
