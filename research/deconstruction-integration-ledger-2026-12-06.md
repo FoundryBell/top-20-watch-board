@@ -221,6 +221,19 @@ every live change screenshot-verified by Muse personally before it is reported.
 - [ ] Final audit: every signature field on every board traced to an instrument or a stated
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
+      — TRACE DONE 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md; script
+      ~/workspace/tools/final_audit.py): 70 distinct signature keys / 1,268
+      board×key instances, 0 untraced, 0 missing public datasets; 441
+      instances carry n/d markers; scope absences explained (drift/color/
+      synthetic on 9 AI boards only, claims on 4 garlic boards only).
+      Recipes 9 × 17 sections, mc_gate ×9. Live boards.json SHA == local;
+      boards.html screenshot read personally. Block stays OPEN on the
+      standing integration work only: URL repair queue items (a) field-guide
+      (CSV 28 rows / 19 URLs; 9 accounts URL-less) and (b) bare domains, and
+      GitHub-side PR listing (gh CLI unauthenticated in shell). Queue item
+      (d) apps-index STARTED this run (url columns; 4 opened official
+      pages). Job NOT removed.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
@@ -290,12 +303,19 @@ now every 30 minutes (Yogi's order, same message).
       or sound-page record names a track), cross-domain spread (no sound identity;
       single-domain corpus). Speech provenance carried from V4-6. boards.json
       signature.sound_structure_p14b x19 + boards.html line rendered.
-- [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+- [x] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
       PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
       all 46 videos in loop-metrics.json; predicted replay multiplier remains
       n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
       (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
       on the multiplier half only.
+      — CLOSED 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md): loop_length_s
+      verified present on 46/46 (= PTS duration, re-derived at V4-1);
+      predicted_replay_multiplier ships as n/d-with-reason on 46/46. No
+      conversion instrument exists in the local files or verified sources;
+      assigning 1x/2x/3x+ would fabricate data. Closed under the programme's
+      n/d discipline, not as a measurement.
 - [x] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
       action carry the SAME proposition (three-channel), plus working-memory load = count
       of concurrent channels carrying novel information — Phase 3 annotation.

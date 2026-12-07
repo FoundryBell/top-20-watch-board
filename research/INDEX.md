@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (65 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (66 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -65,6 +65,7 @@ are reported, never endorsed.
 | [deconstruction-v5-4-cuts-sound-text-2026-12-07.md](archive/reports/deconstruction-v5-4-cuts-sound-text-2026-12-07.md) | Phase V5-4 cuts, sound & text (JC-01…03, SD-01…04, TX-01…04) — jump-cut joins 1/19 boards (Parrish 9); dBTP measured 19/19 (−8.09…+1.86, 11/19 over −1.0); SD-02 discrepancy filed; TX-01: 1 text shot over 20 CPS; JC/SD/TX-04 sources VERIFIED, TX-01/02/03 UNVERIFIED as filed (2026-12-07) | 4 KB |
 | [deconstruction-v5-5-narrative-motion-2026-12-07.md](archive/reports/deconstruction-v5-5-narrative-motion-2026-12-07.md) | Phase V5-5 narrative & motion (NS-01…05, MF-01…03) — E/I/P/R full arc 2/19, Linker 1/19, NS-03 alpha 0.471, NS-04 deadline evaluable 4/21, MF-01/MF-02 source URLs 404 (2026-12-07) | 5 KB |
 | [deconstruction-v5-6-remix-search-friction-2026-12-07.md](archive/reports/deconstruction-v5-6-remix-search-friction-2026-12-07.md) | Phase V5-6 remix/search/friction/provenance/accessibility (RM/SE/FR/PV/AC) + MC gate on all 9 recipes — SE-01/AC-01/AC-02/PV-02 verified first-hand; six supplied URLs 404; FR-02 pattern 0/19; AC Tier 2 x0 (2026-12-07) | 5 KB |
+| [deconstruction-final-audit-2026-12-07.md](archive/reports/deconstruction-final-audit-2026-12-07.md) | Final audit — signature trace PASS (70 keys / 1,268 instances, 0 untraced, 0 missing datasets); P17 closed (multiplier n/d 46/46, no instrument); live boards.json SHA == local; open items = URL queue + PR listing (2026-12-07) | 4 KB |
 | [deconstruction-v5-2-attention-2026-12-07.md](archive/reports/deconstruction-v5-2-attention-2026-12-07.md) | Phase V5-2 attention & first frame (AT-01…05) — frame 0 measured on all 46 files (edge density median 2.475%); gaze-at-lens stated on 3/19; face ratio n/d x46 (no detector passed R0); AT-05 complexity high 10 / low 9, double-valence on 2/19 (Bowring, Yuka); AT-02 + AT-05 sources UNVERIFIED (2026-12-07) | 4 KB |
 | [deconstruction-v5-1-cognitive-load-2026-12-07.md](archive/reports/deconstruction-v5-1-cognitive-load-2026-12-07.md) | Phase V5-1 cognitive load (CL-01…05) — 11/113 shots over the ≤3 novel-channel cap; CL-05 two-channel conflict 0.84/min corpus, 6/19 boards over the ≤3/min cap, three-channel n/d with reason; CL-02 WMC declarations per recipe; CL-02/CL-03 verified first-hand, CL-01/CL-04 URLs + CL-05 source UNVERIFIED (2026-12-07) | 4 KB |
 | [deconstruction-recipe-honesty-p16-2026-12-07.md](archive/reports/deconstruction-recipe-honesty-p16-2026-12-07.md) | Recipe honesty + P16 method — per-element tiering ×9 recipes (20 elements: observed ×12, replicated ×3, n/d ×5, tested ×0); P16 survival verdict negative and stated; Murch reframed ordinally (2026-12-07) | 5 KB |
