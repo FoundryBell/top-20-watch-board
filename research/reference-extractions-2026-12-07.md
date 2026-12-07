@@ -265,3 +265,85 @@ citation nonexistent**, and no board line, recipe or claim may cite
 it until a real, opened source replaces it. The PACIS health-video
 studies found nearby (instructor movement, emotional/rational
 appeals) are different papers and were NOT substituted.
+
+---
+
+# Part 3 — the methodical pass continues (2026-12-07, 01:54 CT order)
+
+## EX-14 — Pinelli & Cojean (2025) → CL-02 ⚠ one word corrected
+Abstract read (ERIC/HAL records). N=47 children, WMC test, 7-minute
+instructional video, imposed pauses vs none. Result: pauses improved
+learning for **low-WMC** children and had **no effect** on high-WMC
+children. The database's "may even be detrimental" is the *literature's
+hypothesis* the paper set out to test — in this experiment the
+high-WMC effect was null, not negative. CL-02 stands with that one
+word corrected: declare the WMC band; expect benefit at the low end,
+no measured harm at the high end from this source.
+
+## EX-15 — Haavisto, Lepola & Jaakkola (2025) + the 2026 follow-up → CL-03
+Abstracts read (university research portals). N=109, grades 5–6,
+within-subjects: video beat illustrated text on **delayed retention**
+and **cognitive load**, **no difference in transfer**; the video
+advantage was **larger for weaker readers**. A critical blog reading
+notes the effect sizes are small (R²mar ≈ .016 for retention) — the
+direction is solid, the magnitude modest; file both.
+The follow-up (Haavisto & Jaakkola, Instructional Science 2026,
+N=97 screen recordings) is the creator-relevant one: children studied
+video **faster**, almost never used navigation, and watched
+**linearly at the designed rate** — pacing is author-controlled, and
+slower readers benefit most. For short-form: the viewer will not
+scrub to fix your pacing; the designed rate *is* the experience.
+
+## EX-16 — The CL-04 caveat, resolved to a real boundary paper
+Carranza & Geller (2026) could not be located through search today —
+it stays "cited, not verified". The verified boundary evidence is
+**Désiron, Endres & Schneider (2026, Frontiers in Psychology)**:
+in a software tutorial, *increasing* spatially-integrated visual
+signalling (a form of redundancy) **raised retention and transfer
+and lowered extraneous load**. So the redundancy rule's real shape:
+verbatim *duplication* of narration as prose text hurts; *integrated
+signalling* that points at the thing being explained helps. CL-04's
+adjudication (EX-6 in the integration map: labels/numbers/contrast
+are a different proposition) is exactly this boundary — now with a
+peer-reviewed carrier.
+
+## EX-17 — Li (2026), one-line vs two-line subtitles → TX-02
+Paper verified (Applied Cognitive Psychology, July 2026; read via
+the journal-linked summary + study report). N=211 (155 analysed),
+front-camera eye-tracking on phones, one 73 s TikTok, same text as
+66 one-line vs 33 two-line subtitles. Per subtitle: dwell **357 ms
+vs 733 ms**; skipped without a look **34.8% vs 11.5%**. The decisive
+detail: **37 of 66 one-line subtitles were on screen under 1 second
+("ghost subtitles") vs 2 of 33 two-line** — and once character count
+is controlled, only the longer dwell survives. Creator rule: the
+enemy is the sub-second caption, not the line count; two lines buy
+dwell and readability at the cost of picture attention.
+
+## EX-18 — CHI 2026 friction papers → FR-01/02
+Both located and read at abstract level. **Alin, Eck & Suoranta,
+"Effects of Adding Friction to Attention-Capture Patterns in
+TikTok" (CHI '26, DOI 10.1145/3772318.3791716), N=48 with
+eye-tracking:** disabling autoplay and adding scroll friction
+reduced compulsive engagement but *worsened* user experience with
+limited or negative effect on agency; obstructing social
+investments did almost nothing. **Kim et al. (CHI EA '26), N=84:**
+self-related cues (live camera, selfie, name, black screen)
+interrupt mindless scrolling — and the black-screen control was the
+most preferred cue. Creator inversion, stated as ours not theirs:
+hooks and pattern interrupts work by the same mechanism these
+papers measure — a cue that breaks the scroll trance. Friction
+itself is a consumption-side intervention; nothing here licenses
+adding friction to content.
+
+## EX-19 — Georgakopoulou (2025), formatted authenticity → NS-03
+Article verified (Narrative Works 13(2):11–34) and read at abstract
++ response level. TikTok storytelling runs on **formatted
+authenticity**: conventionalised, replicable tale formats (her case:
+the "when your/my mum…" caption series) where the value moved from
+teller-based truth to **tale-based relatability**. A published
+response sharpens it: TikTok's primary product is now *shareable
+story templates* with replicable plots, characters and moral
+positioning. Creator rule for the board's story coding: code the
+**template** a post instantiates (and its variation), not just the
+teller's authenticity performance — templates are the unit that
+travels.
