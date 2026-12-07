@@ -31,6 +31,8 @@ The pages are built from these files. None of them needs opening by hand — thi
 | `loop-metrics.json` | How each post loops (end-to-start fit) and its measured loop stats. |
 | `sound-tier.json` · `text-tier.json` · `typography.json` | Sound layer · on-screen text layer · caption/typography analysis, per post. |
 | `claims-cta.json` | The health claim and the call-to-action in each post, extracted. |
+| `predicted-effects.json` | Per-board predicted effects: 117 rule-derived hypothesis lines drawn from the measured signature fields, scope-labelled. |
+| `seo-cultural-lifecycle.json` | Counted SEO keyword inventories, cultural coding and lifecycle fields per board (P16/P18/P21/P24/P25/P27). |
 | `provenance-drift-comparability.json` | Where each measurement came from and whether posts can be fairly compared. |
 | `synthetic-inventory.json` | Inventory of the synthetic/AI accounts and posts on the board. |
 | `shot-analysis-remaining.json` | Shot analysis for the posts not covered by the first passes. |

@@ -71,10 +71,10 @@
   @media (max-width: 339px) { #board { grid-template-columns: 1fr; } }
   .tier { grid-column: 1 / -1; font-size: 15px; font-weight: 700; color: #f2f2f2; text-transform: uppercase; letter-spacing: .12em; margin: 14px 0 0; }
   .tier:first-child { margin-top: 0; }
-  .card { background: #171717; border: 1px solid #262626; border-radius: 12px; padding: 11px; overflow: hidden; }
+  .card { display:flex; flex-direction:column;  background: #171717; border: 1px solid #262626; border-radius: 12px; padding: 11px; overflow: hidden; }
   .meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
   .rank { color: #c9c9c9; font-size: 13px; font-weight: 600; }
-  .platform { color: #c9c9c9; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; }
+  .platform { color: #c9c9c9; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; }
   .name { font-size: 16px; font-weight: 600; margin-bottom: 2px; line-height: 1.25; }
   .title { color: #e6e6e6; font-size: 13.5px; margin-bottom: 8px; line-height: 1.3; }
   .tx { margin-top: 8px; }
@@ -82,10 +82,10 @@
   .tx p { color: #d8d8d8; font-size: 13.5px; line-height: 1.55; margin: 6px 0 2px; }
   .metric { color: #b5b5b5; font-size: 12.5px; line-height: 1.4; margin-top: 8px; }
   .metric b { color: #d8d8d8; font-weight: 600; }
-  .src { display: block; color: #c9c9c9; font-size: 12.5px; word-break: break-word; overflow-wrap: break-word; margin-top: 8px; line-height: 1.45; }
+  .src { display: block; color: #c9c9c9; font-size: 12.5px; word-break: break-word; overflow-wrap: break-word; margin-top: auto; padding-top: 8px; line-height: 1.45; }
   video { width: 100%; border-radius: 8px; display: block; background: #000; }
   .card img.full { width: 100%; border-radius: 8px; display: block; }
-  .vlabel { color: #c9c9c9; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; margin: 12px 0 5px; }
+  .vlabel { color: #c9c9c9; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; margin: 12px 0 5px; }
   .hidden { display: none !important; }
   #leaderboard { display: none; background: #141414; border: 1px solid #262626; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
   #leaderboard.show { display: block; }
@@ -125,7 +125,7 @@
   .aichip { font-size:12.5px; color:#e6e6e6; padding:5px 9px; border:1px solid #2c2c2c; border-radius:999px; color:#cfcfcf; text-decoration:none; background:#141414; }
   .aichip b { color:#e8b23a; font-weight:600; }
   .bk p { margin:7px 0 2px; }
-  .lab { display:block; font-size:11.5px; letter-spacing:.14em; color:#e8b23a; margin-bottom:1px; }
+  .lab { display:block; font-size:12.5px; letter-spacing:.14em; color:#e8b23a; margin-bottom:1px; }
   .backidx { display:inline-block; margin-top:8px; font-size:12.5px; color:#c9c9c9; text-decoration:none; }
 
   .lb-thumb{width:44px;height:44px;object-fit:cover;border-radius:8px;flex:0 0 auto;align-self:center}
@@ -201,7 +201,7 @@
     <span class="stat"><b>46 / 46</b>transcribed, word for word</span>
     <span class="stat"><b>19</b>professional storyboards</span>
     <span class="stat"><b>✓</b>every post verified</span>
-    <span class="stat"><b>8</b>AI personas added Dec 6, top posts broken down</span>
+    <a class="stat" href="#ai-index" style="color:inherit;text-decoration:none"><b>8</b> AI personas, top posts broken down ↓</a>
   </div>
 </section>
 
@@ -275,6 +275,7 @@
   <video controls playsinline preload="none" poster="posters/05.jpg" src="videos/05.mp4"></video>
       <details class="tx" data-tx="05"><summary>Transcript</summary><p>what is in the meat, with some meat in it, add one mil of water, going to sonicate the mixture. The fatty layer going to the top, let&#x27;s spin this out. Spin this guy out, analyze the murky layer in the middle. Alright so there&#x27;s the layer separated and it&#x27;s into the end. Small molecules on the big boy, the Xevo. Feets off, like this, quick preview how we&#x27;re doing things, no exclusion list, ramp on the collision energy, but look at the gradient. The emz mine and looks like this and then you can probably feel identified. We have a carnicine, feel bromine, a carnitin, it&#x27;s</p></details>
   <a class="cardbtn" href="boards.html#05-massspec">Storyboard →</a>
+  <div class="metric">Most viral post: “Taco Bell — What’s in the Meat?!” — views n/d, no count published</div>
   <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@massspec_everything/<wbr>video/<wbr>7511774582471167262</span>
 </article>
 
@@ -282,9 +283,10 @@
   <div class="meta"><span class="rank">06</span><span class="platform">Facebook</span></div>
   <div class="name">A Little Bit Yummy</div>
   <div class="title">Replacing Onion and Garlic on the Low FODMAP Diet</div>
-  <video controls playsinline preload="none" poster="posters/06.jpg" src="videos/06.mp4"></video>
+  <video controls playsinline preload="none" poster="icons/ic-b-06.jpg" src="videos/06.mp4"></video>
       <details class="tx" data-tx="06"><summary>Transcript</summary><p>Going without onion and garlic is a huge pain point on the low FODMAP diet. These ingredients are in so many dishes and a lot of people feel like their food is just going to be bland and boring without them. But there are some really good news. There are some easy ways you can bring that flavour back into your dishes while you settle your symptoms on the low FODMAP diet. Today I&#x27;m talking to Chloe Valentine. She is a research dietitian from the Monash University dietitian team. She&#x27;s here to talk to us about onion and garlic infused oil and how they can be included during the first phase. Hi Chloe. Hi Alana. Now Chloe, just before we get started let&#x27;s talk about onion and garlic no-gos on the diet. What should we be avoiding in the first phase? Sure. I think everyone starting the FODMAP diet, I feel like the first thing they always know is that onion and garlic are those really concentrated source of FODMAPs. But some of them we often get asked about and I&#x27;m sure you do as well, is powdered or dried onion and garlic. Now these are actually really even more concentrated versions of onion and garlic because the water is removed and we&#x27;ve actually got a lot of FODMAPs in there. So no fresh onion and garlic, no dried or powdered onion and garlic either. Okay. So there&#x27;s your baseline. We are removing those. So how do we get that flavour back in our diet? Why onion and garlic infused oils considered low FODMAP? So this is what we get into a bit of a science, I guess, the nitty gritty of the FODMAPs and the carbohydrates. So the FODMAPs that we find in onion and garlic, so this is usually fructans, they&#x27;re what&#x27;s called water soluble carbohydrates. So that means when it comes into water, they can actually leech out of the food itself and go into the water. However, when these water soluble carbohydrates come in contact with oil, they don&#x27;t leech out. So what that means is with the garlic infused oils and onion infused oils is that if you put your garlic and onion in oil, the flavour from the garlic and onion can infuse into the oil, but the FODMAPs themselves aren&#x27;t transferred into that oil. So you can either do that through just cooking the oil with garlic and onion, remove it, or there&#x27;s the commercial infused oils as well. Absolutely. That&#x27;s such a good way to get that base flavour back in. Now Chloe, do you want me to talk about how we use those in our test kitchen over on a little bit yummy? Please. Your meals look so nice. Tell me what you do. Okay. So the first thing to understand about these infused oils, we tend to use the commercial ones in our kitchen. It&#x27;s less messing round at the start of a recipe. And one bottle will last you like a good month or so when you buy it. So even though it feels like it&#x27;s a bit of an embarrassment, these products do last in your kitchen. Now if you are using garlic infused oil or even onion infused oil and you&#x27;re using it in say like spaghetti bolognese that you&#x27;re making, we would start by going one tablespoon to four serves and we&#x27;d just swap out your regular olive oil with that. Now if you&#x27;re doing like a, I don&#x27;t know, a low form of aioli, so you&#x27;re trying to make something that&#x27;s suitable, you don&#x27;t want to add a tablespoon of that. It&#x27;s going to be way too much. It&#x27;s going to be super overpowering and it&#x27;ll taste really weird. So if you&#x27;re doing something like an infused mayonnaise or a salad dressing, we&#x27;d suggest you start with a few drops or like quarter of a teaspoon and then you build up the flavor from there. That way you&#x27;ve got a lot more control. And if you really love onion or garlic and those flavors, you can always add an extra drizzle of the garlic infused oils to your meals at the end of cooking and it will just boost the flavor right back up again. So that&#x27;s how we use them. Yeah, super easy, very simple, definitely a staple here for us. Now Chloe, some people are going to say, but I don&#x27;t have access to the onion or garlic infused oils. What do I do now? And there are some other low format options. Could you talk to us about those? Sure. So looking at other things that are sort of in that onion and garlic family. So you&#x27;ve got things like chives, garlic chives, asin chives, even things like leeks. So we want to be evolving the bulb that looks a bit like an onion, but using the leaves, it can still have that sort of flavor. Same with spring onions using the green leaves. They&#x27;re really handy. And a really interesting one that&#x27;s sort of popping up a lot more in the format community is it&#x27;s called asafoetida powder. So it&#x27;s often quite often used in Indian cooking, but just a little note on that one is it&#x27;s quite pungent. So you actually only need Yeah, yeah. But it feels like there&#x27;s onion and meal. So there&#x27;s some options. What do you guys use for replacements? Yeah, so we love chives and fresh herbs and bringing in some other most dried herbs and spices have a low fob map serving size. So you can definitely use those just to bring lots of flavor into your meal. The asafoetida powder, you never know if I&#x27;m saying that correctly, but powder double bag it if it&#x27;s going into your pantry because it will make everything smell. And it&#x27;s really important that if you&#x27;re using that, you add it to oil. The flavors need to bloom. So you would add a small pinch to oil. You&#x27;ll you&#x27;ll smell it change and then continue cooking other ingredients. Definitely don&#x27;t throw that in at the end of cooking because it&#x27;s not it might not end well for you in terms of the flavor profile. So yeah, so we love we love leek leaves as well with leek leaves and make sure you top them finally just like an onion and then fry them off at the start of your meal and then continue adding the rest of your ingredients. So you&#x27;re greatly on track with exactly how we like to use them. Awesome. Now that&#x27;s a little segment on onion and garlic today. Chloe, thank you for sharing your knowledge with us. If you are looking for more tips on low FODMAP ways to recapture flavor, then please go and check out the Monash University FODMAP blog. That&#x27;s MonashFODMAP.com or www.ElizabethYummy.com for more information. Thanks Chloe.</p></details>
   <a class="cardbtn" href="boards.html#06-alittlebityummy">Storyboard →</a>
+  <div class="metric">Most viral post: “Replacing Onion and Garlic on the Low FODMAP Diet” — views n/d, no count published</div>
   <span class="src">https:/<wbr>/<wbr>www.facebook.com/<wbr>reel/<wbr>1333649408694814/<wbr></span>
 </article>
 

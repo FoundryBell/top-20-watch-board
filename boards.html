@@ -36,7 +36,7 @@
   .bicon .bnum{position:absolute;top:80px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 11.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
   .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
-  .bname{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em;font-size:12px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:anywhere;word-break:normal}
+  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.75em;font-size:12px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:#c9c9c9;font-weight:600;white-space:nowrap}
@@ -61,24 +61,24 @@
   .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
   .prow b{color:var(--ink)}
   .an{margin-top:8px;border-top:1px solid var(--line);padding-top:7px}
-  .an .k{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
+  .an .k{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
   .pal{display:flex;height:14px;border-radius:3px;overflow:hidden;margin:2px 0 7px}
   .pal span{display:block;height:100%}
   .chiprow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
-  .chip{font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
-  .tag{font-size:11.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
+  .chip{font-size:12.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
+  .tag{font-size:12.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
   .tag b{color:var(--txt);font-weight:600}
   .gapline{font-size:12px;color:#e3c565;margin-top:4px}
   .mrow{margin:6px 0;font-size:12.5px;color:#d8d8d8}
   .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:3px}
-  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:11.5px}
+  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:12.5px}
   .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
   .mfill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:#8a8a8a}
   .tick{position:absolute;top:-2px;width:1px;height:10px;background:#e3c565}
   .bmark{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#f2f2f2}
   .mrow .mv{color:var(--txt);white-space:nowrap}
   .f{margin:5px 0}
-  .f .k{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
+  .f .k{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
   .err{color:#ff7b72;padding:20px 0}
   footer{color:#c9c9c9;font-size:13px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
   #recipes p, #recipes li { color: #d8d8d8; font-size: 15px; line-height: 1.55; }
@@ -94,6 +94,12 @@
 <style>@media (max-width:560px){header.top{flex-wrap:wrap}}</style>
 <p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:13.5px;color:#c9c9c9"></span></p>
 <main>
+
+
+
+
+
+<div id="boards"><p class="note">Loading boards…</p></div>
 <details class="std" id="standard"><summary>The standard — v2.0 <span>framework · fields · vocabulary · sources</span></summary>
   <h2>The standard — v2.0</h2>
   <p>These boards document finished posts the way studios document planned ones. Four professional traditions are combined: the <b>storyboard</b> (one panel per shot, fields under each frame), <b>layout &amp; staging</b> practice from animation (blocking, key poses, levels), the <b>exposure sheet</b> (timing in frames, holds named as holds), and the <b>edit decision list</b> (numbered events, timecodes, transition codes). Version 2.0 rebuilds the analysis on the professional literature below: every board now carries a named <b>Technique</b> and a <b>Continuity</b> read, and the flagship boards log continuity shot by shot. The full standard — field-by-field rationale, the traditions compared, the practice-to-source mapping — is filed in the private archive as <i>reports/storyboard-standard-v2-2026-12-06.md</i>.</p>
@@ -187,8 +193,6 @@
   <p><b>Documentation format.</b> The professional forms to converge on: the two-column AV script (picture | sound) for script-and-shot documentation, and the shot-list field set (number, size, angle, movement, lens, description, sound, duration, transition) — our board fields already map onto most of it; sound, lens and true shot number are the missing columns.</p>
   <p class="note">Sources for this pass: Barry Salt, statistical style analysis &amp; Cinemetrics (shot scale, ASL, camera-movement tabulation); David Bordwell on intensified continuity and the four editing relations; James Cutting's ASL samples; HSM University FILM-101/220 (continuity editing; rhythm &amp; ASL measurement); Tools for Film, shot-list field conventions; short-form retention-editing guides (Komet Media; Lynx Media Group; HyperFrames research notes) on hook frames, visual-change cadence and pattern interrupts. Full research note filed in the private archive: reports/film-language-patterns-2026-12-06.md.</p>
 </details>
-
-
 <details id="recipes" style="margin-top:26px;scroll-margin-top:66px"><summary style="font-size:19px;font-weight:700;cursor:pointer;padding:6px 0">Make them exactly — the format recipes <span style="font-size:13.5px;color:#c9c9c9;font-weight:400">9 formats · tap to open</span></summary>
   <p style="color:#d8d8d8;font-size:15px;max-width:72ch">Deconstructed from the boards above using Barry Salt's statistical style analysis (the method of his <i>Exact Remake</i> studies) and the FRAPA format-bible discipline: every format documented as a how-to manual — its repeatable mechanics, its numbers, and its non-negotiables, the elements that cannot change without breaking it.</p>
   <div class="vgrid" style="margin-top:14px">
@@ -239,7 +243,6 @@
   <div class="fld"><b>Make it.</b> You can't — exactly. The honest recipe is the precondition, not the post: years of consistent niche content build the channel; then ordinary family life, posted without optimization, occasionally detonates. Documented here so the other eight recipes are never mistaken for the whole game.</div></div><div class="fld"><b>17-section schema (P30).</b> 17 of 17 present; §10 counted inventory, §16 fielded n/d (2026-12-07). Full section values: recipes-17.json on this site.</div></article>
   </div>
 </details>
-<div id="boards"><p class="note">Loading boards…</p></div>
 <footer>Boards v2.0 · 2026-12-06 · Standard: storyboard-standard-v2-2026-12-06.md · Dialogue transcribed 2026-12-06 (Whisper small, local) · Data: boards.json — new videos slot in as data, no restructuring.</footer>
 </main>
 <script>
@@ -266,6 +269,7 @@ function anBlock(s){
 fetch('boards.json').then(r=>r.json()).then(d=>{
   const host=document.getElementById('boards'); host.innerHTML='';
   const nav=document.getElementById('boardgrid');
+  const fmtViews=t=>{const m=/^([\d,]+) views$/.exec(t||'');if(!m)return t;const n=+m[1].replace(/,/g,'');return n>=1e6?(n/1e6).toFixed(2).replace(/0$/,'')+'M views':n>=1e3?Math.round(n/1e3)+'K views':t};
   const fidOf=v=>v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0');
   nav.innerHTML=[...d.videos].sort((a,b)=>a.board-b.board).map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span><span class="bname">${v.account}</span></a>`).join('');
   const markCur=()=>{ const h=location.hash.slice(1); nav.querySelectorAll('.bicon').forEach(a=>a.classList.toggle('cur', a.getAttribute('data-bid')===h)); };
@@ -275,15 +279,15 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
   sorted.forEach(v=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
-      <div class="meta">Board card ${String(v.board).padStart(2,'0')} · ${v.platform} · ${v.duration} · ${v.views} · ${v.shots.length} shots</div>
+      <div class="meta">Card ${String(v.board).padStart(2,'0')} on the watch board · ${v.platform} · ${v.duration} · ${fmtViews(v.views)} · ${v.shots.length} shots</div>
       <p class="form">${v.form}</p>
       <p class="form"><b>Technique.</b> ${v.technique}</p>
       <p class="form"><b>Continuity.</b> ${v.continuity}</p>
-      <p class="form"><a class="navbtn" href="index.html#card-${String(v.board).padStart(2,'0')}">Watch the post</a></p>
+      <p class="form"><a class="navbtn" href="index.html#card-${String(v.board).padStart(2,'0')}">See card ${String(v.board).padStart(2,'0')} on the watch board</a></p>
       <video controls preload="none" playsinline src="videos/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.mp4" poster="posters/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.jpg"></video>
       <p class="hint">Tap any panel to play the video from that shot.</p>
       ${v.source ? `<p class="form"><b>Original post:</b> <a href="${v.source}">${new URL(v.source).hostname.replace(/^www\./,'')} ↗</a></p>` : ''}
-      ${v.fingerprint ? `<p class="form"><b>Production fingerprint</b> (Salt statistical style analysis). ASL ${v.fingerprint.asl_logged_s}s logged · ${v.fingerprint.asl_detected_s}s detected · median shot ${v.fingerprint.msl_s}s · scale mix ${Object.entries(v.fingerprint.scale_mix_pct).map(([k,pc])=>k+' '+pc+'%').join(', ')} · camera moving ${v.fingerprint.camera_moving_pct}% of shots · speech ${v.fingerprint.speech_rate_wps} words/s${v.fingerprint.speech_words ? ' ('+v.fingerprint.speech_words+' words)' : ''}.</p>` : ''}
+      ${v.fingerprint ? `<p class="form"><b>Production fingerprint</b> (measured shot statistics). Average shot length ${v.fingerprint.asl_logged_s}s logged by hand · ${v.fingerprint.asl_detected_s}s detected by software · median shot ${v.fingerprint.msl_s}s · shot sizes ${Object.entries(v.fingerprint.scale_mix_pct).map(([k,pc])=>k+' '+pc+'%').join(', ')} · camera moving ${v.fingerprint.camera_moving_pct}% of shots · speech ${v.fingerprint.speech_rate_wps} words/s${v.fingerprint.speech_words ? ' ('+v.fingerprint.speech_words+' words)' : ''}. Shot sizes: ECU extreme close-up · CU close-up · MS medium shot · FS full shot · WS wide shot.</p>` : ''}
       ${v.signature ? `<details class="tx"><summary><b>Full signature — 30-proposal deconstruction framework.</b></summary><p>
 <b>Exact time (V4-1).</b> ${v.exact_time.file} · ${v.exact_time.avg_frame_rate} fps (${v.exact_time.fps_exact}) · ${v.exact_time.frame_count_pts} frames by PTS · duration ${v.exact_time.duration_pts_s}s (PTS-built) · ${v.exact_time.vfr?'VFR (vfrdet '+v.exact_time.vfrdet_ratio+')':'CFR (vfrdet 0 + constant PTS intervals)'}<br>
 <b>Temporal shape.</b> CV ${v.signature.temporal.cv} · lognormal σ ${v.signature.temporal.lognormal_sigma} · first-sixth cut share ${v.signature.temporal.first_sixth_cut_share_pct}${v.signature.temporal.first_sixth_cut_share_pct==='n/d'?'':'%'} (detected cuts)<br>
