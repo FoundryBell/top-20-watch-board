@@ -48,7 +48,7 @@
   #theater video { width: 100%; max-height: 62vh; border-radius: 12px; background: #000; }
   .th-tx { border-top: 1px solid #262626; margin-top: 6px; padding-top: 10px; }
   .th-tx h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: #9a9a9a; margin-bottom: 8px; }
-  .seg { display: flex; gap: 10px; padding: 5px 8px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; color: #c9c9c9; }
+  .seg { display: flex; gap: 10px; padding: 5px 8px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; color: #c9c9c9; background: none; border: none; width: 100%; text-align: left; font-family: inherit; touch-action: manipulation; }
   .seg:hover { background: #1b1b1b; }
   .seg.now { background: #262626; color: #f2f2f2; }
   .seg .ts { color: #8a8a8a; font: 11.5px ui-monospace, Menlo, monospace; padding-top: 3px; flex: 0 0 auto; min-width: 34px; }
@@ -121,7 +121,7 @@
   <div class="nav-in">
     <div class="navrow top">
       <h1 class="brand">Top 20</h1>
-      <input id="search" type="search" aria-label="Search accounts, foods, platforms" placeholder="Search accounts, foods, platforms…" autocomplete="off">
+      <input id="search" type="search" aria-label="Search accounts, foods, spoken words" placeholder="Search accounts, foods, spoken words…" autocomplete="off">
     </div>
     <div class="navrow views">
       <button class="navbtn active" data-view="all">All</button>
@@ -948,16 +948,17 @@
     document.getElementById('th-txh').textContent = d && d.segments.length ? ('Transcript (' + d.lang + ') — tap a line to jump there') : 'Transcript';
     if (d && d.segments.length) {
       d.segments.forEach(function(sg){
-        var row = document.createElement('div'); row.className = 'seg'; row.setAttribute('data-s', sg.s);
+        var row = document.createElement('button'); row.type = 'button'; row.className = 'seg'; row.setAttribute('data-s', sg.s);
         row.innerHTML = '<span class="ts"></span><span></span>';
         row.children[0].textContent = fmtT(sg.s); row.children[1].textContent = sg.t;
         row.addEventListener('click', function(){ v.currentTime = sg.s; v.play(); });
         box.appendChild(row);
       });
     } else {
-      box.innerHTML = '<div class="seg"><span></span></div>';
+      box.innerHTML = '<div class="seg" style="cursor:default"><span></span></div>';
       box.firstChild.firstChild.textContent = 'No speech in this video — music and ambient sound only. Verified by transcription.';
     }
+    document.querySelectorAll('#board video, #more video').forEach(function(o){ o.pause(); });
     document.getElementById('theater').classList.add('open');
     document.body.style.overflow = 'hidden';
     v.play();
@@ -1005,6 +1006,8 @@
       vd.insertAdjacentElement('afterend', btn);
     });
   });
+  function thPreload(){ if (!TH.data) fetch('transcripts.json').then(function(r){ return r.json(); }).then(function(j){ TH.data = j; }); }
+  if (window.requestIdleCallback) requestIdleCallback(thPreload, { timeout: 2500 }); else addEventListener('load', thPreload);
   var wh = location.hash.match(/^#watch-(.+)$/);
   if (wh) {
     var target = TH.list.findIndex(function(x){ return x.fid === wh[1]; });
