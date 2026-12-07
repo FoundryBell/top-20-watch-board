@@ -191,6 +191,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.77,
+     "lognormal_sigma": 0.69,
+     "first_sixth_cut_share_pct": 0
     }
    }
   },
@@ -368,6 +374,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": "n/d (fewer than 3 detected shots)",
+     "lognormal_sigma": "n/d",
+     "first_sixth_cut_share_pct": "n/d"
     }
    }
   },
@@ -545,6 +557,12 @@
     "remix_class": "reaction (source inset, picture-in-picture)",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.75,
+     "lognormal_sigma": 0.77,
+     "first_sixth_cut_share_pct": 0
     }
    }
   },
@@ -758,6 +776,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.83,
+     "lognormal_sigma": 2.6,
+     "first_sixth_cut_share_pct": 0
     }
    }
   },
@@ -971,6 +995,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": "n/d (fewer than 3 detected shots)",
+     "lognormal_sigma": "n/d",
+     "first_sixth_cut_share_pct": "n/d"
     }
    }
   },
@@ -1159,6 +1189,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "Spanish"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": "n/d (fewer than 3 detected shots)",
+     "lognormal_sigma": "n/d",
+     "first_sixth_cut_share_pct": "n/d"
     }
    }
   },
@@ -1333,6 +1369,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 1.11,
+     "lognormal_sigma": 1.26,
+     "first_sixth_cut_share_pct": 25
     }
    }
   },
@@ -1585,6 +1627,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 1.23,
+     "lognormal_sigma": 0.95,
+     "first_sixth_cut_share_pct": 22
     }
    }
   },
@@ -1775,6 +1823,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.54,
+     "lognormal_sigma": 0.59,
+     "first_sixth_cut_share_pct": 29
     }
    }
   },
@@ -1965,6 +2019,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.3,
+     "lognormal_sigma": 0.34,
+     "first_sixth_cut_share_pct": 20
     }
    }
   },
@@ -2115,6 +2175,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 1.09,
+     "lognormal_sigma": 0.77,
+     "first_sixth_cut_share_pct": 12
     }
    }
   },
@@ -2367,6 +2433,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.76,
+     "lognormal_sigma": 0.76,
+     "first_sixth_cut_share_pct": 7
     }
    }
   },
@@ -2523,6 +2595,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.58,
+     "lognormal_sigma": 0.51,
+     "first_sixth_cut_share_pct": 33
     }
    }
   },
@@ -2695,6 +2773,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.44,
+     "lognormal_sigma": 0.54,
+     "first_sixth_cut_share_pct": 14
     }
    }
   },
@@ -2845,6 +2929,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.69,
+     "lognormal_sigma": 1.48,
+     "first_sixth_cut_share_pct": 14
     }
    }
   },
@@ -3059,6 +3149,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": "n/d (fewer than 3 detected shots)",
+     "lognormal_sigma": "n/d",
+     "first_sixth_cut_share_pct": "n/d"
     }
    }
   },
@@ -3247,6 +3343,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 1.36,
+     "lognormal_sigma": 1.77,
+     "first_sixth_cut_share_pct": 80
     }
    }
   },
@@ -3401,6 +3503,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 0.56,
+     "lognormal_sigma": 1.91,
+     "first_sixth_cut_share_pct": 25
     }
    }
   },
@@ -3570,6 +3678,12 @@
     "remix_class": "original",
     "cultural": {
      "language": "English"
+    },
+    "temporal": {
+     "basis": "detected cuts",
+     "cv": 1.23,
+     "lognormal_sigma": 2.39,
+     "first_sixth_cut_share_pct": 0
     }
    }
   }
