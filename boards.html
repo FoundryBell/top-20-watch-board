@@ -285,12 +285,12 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
       <div class="meta">Card ${String(v.board).padStart(2,'0')} on the watch board · ${v.platform} · ${v.duration} · ${fmtViews(v.views)} · ${v.shots.length} shots</div>
       <p class="form">${topfh}</p>
+      <video controls preload="none" playsinline src="videos/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.mp4" poster="posters/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.jpg"></video>
+      <p class="hint">Tap any panel to play the video from that shot.</p>
       <p class="form">${v.form}</p>
       <p class="form"><b>Technique.</b> ${v.technique}</p>
       <p class="form"><b>Continuity.</b> ${v.continuity}</p>
       <p class="form"><a class="navbtn" href="index.html#card-${String(v.board).padStart(2,'0')}">See card ${String(v.board).padStart(2,'0')} on the watch board</a></p>
-      <video controls preload="none" playsinline src="videos/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.mp4" poster="posters/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.jpg"></video>
-      <p class="hint">Tap any panel to play the video from that shot.</p>
       ${v.source ? `<p class="form"><b>Original post:</b> <a href="${v.source}">${new URL(v.source).hostname.replace(/^www\./,'')} ↗</a></p>` : ''}
       ${v.fingerprint ? `<p class="form"><b>Production fingerprint</b> (measured shot statistics). Average shot length ${v.fingerprint.asl_logged_s}s logged by hand · ${v.fingerprint.asl_detected_s}s detected by software · median shot ${v.fingerprint.msl_s}s · shot sizes ${Object.entries(v.fingerprint.scale_mix_pct).map(([k,pc])=>k+' '+pc+'%').join(', ')} · camera moving ${v.fingerprint.camera_moving_pct}% of shots · speech ${v.fingerprint.speech_rate_wps} words/s${v.fingerprint.speech_words ? ' ('+v.fingerprint.speech_words+' words)' : ''}. Shot sizes: ECU extreme close-up · CU close-up · MS medium shot · FS full shot · WS wide shot.</p>` : ''}
       ${v.signature ? `<details class="tx"><summary><b>Full signature — all measurements for this post.</b></summary><p>

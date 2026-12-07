@@ -42,6 +42,7 @@
   .hero .stats { display: flex; gap: 4px 14px; flex-wrap: wrap; margin-top: 10px; }
   .hero .stat { font-size: 13px; color: #c9c9c9; padding: 2px 10px 2px 0; }
   .hero .stat b { display: inline; color: #f2f2f2; font-size: 14px; margin-right: 5px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; margin-top: 9px; } .actions .watchbtn, .actions .tx, .actions .cardbtn { margin-top: 0; } .actions .tx[open] { flex-basis: 100%; }
   .jumprow { margin-top: 10px; font-size: 13.5px; color: #c9c9c9; } .jumprow a { color: #f2f2f2; }
   .watchbtn { display: inline-flex; align-items: center; min-height: 38px; margin-top: 9px; margin-right: 6px; background: #f2f2f2; color: #111; border: 1px solid #f2f2f2; border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 600; cursor: pointer; touch-action: manipulation; font-family: inherit; }
   .watchbtn:hover { background: #d8d8d8; }
@@ -204,22 +205,6 @@
     <span class="stat"><b>✓</b>every post verified</span>
     <a class="stat" href="#ai-index" style="color:inherit;text-decoration:none"><b>8</b> AI personas, top posts broken down ↓</a>
   </div>
-</section>
-
-<div id="leaderboard">
-  <h2>Most Viral — by each account's biggest post</h2>
-  <div class="lb-row" data-goto="16"><img class="lb-thumb" loading="lazy" src="posters/16.jpg" alt=""><span class="lb-rank">1</span><span class="lb-name">Bobby Parrish / FlavCity</span><span class="lb-title">“Rose Makes Brownies”</span><span class="lb-views">2.09B views</span></div>
-  <div class="lb-row" data-goto="12"><img class="lb-thumb" loading="lazy" src="posters/12.jpg" alt=""><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
-  <div class="lb-row" data-goto="13"><img class="lb-thumb" loading="lazy" src="posters/13.jpg" alt=""><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
-  <div class="lb-row" data-goto="22"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
-  <div class="lb-row" data-goto="23"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
-  <div class="lb-row" data-goto="17"><img class="lb-thumb" loading="lazy" src="posters/17.jpg" alt=""><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
-  <div class="lb-row" data-goto="21"><img class="lb-thumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
-  <div class="lb-row" data-goto="14"><img class="lb-thumb" loading="lazy" src="posters/14.jpg" alt=""><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
-  <div class="lb-row" data-goto="26"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">9</span><span class="lb-name">Emilio Vega (AI)</span><span class="lb-title">“Unblock your ears in five minutes”</span><span class="lb-views">6.5M+ views</span></div>
-  <div class="lb-row" data-goto="24"><img class="lb-thumb" loading="lazy" src="ai-posters/ken.jpg" alt=""><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
-  <div class="lb-row" data-goto="15"><img class="lb-thumb" loading="lazy" src="posters/15.jpg" alt=""><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
-  <div class="lb-row" data-goto="1"><img class="lb-thumb" loading="lazy" src="posters/01.jpg" alt=""><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
 <p class="jumprow">On this page: <a href="#board">Top cards</a> · <a href="#ai-index">AI personas</a> · <a href="#tablewrap">All accounts table</a> · <a href="#more">More accounts</a> · <a href="boards.html">Storyboards</a> · <a href="megapicture.html">Megapicture</a></p></div>
 
 <div id="board">
@@ -479,6 +464,22 @@
   <div class="aistills"><figure><img loading="lazy" src="ai-posters/yangmun.jpg" alt="Yang Mun seated in a temple doorway, saffron robe, Buddha painting behind"><figcaption>Still — the documented setup: one static shot, temple doorway, Buddha image behind, candle at frame edge. Photo via AIPopDB.</figcaption></figure><figure><img loading="lazy" src="ai-posters/yangmun2.jpg" alt="Yang Mun in blue robe meditating in a temple hall, Buddha statue behind"><figcaption>Still — the temple-hall variant: blue robe, Buddha statue behind the low table. Photo via AIPopDB.</figcaption></figure></div>
   <details class="tx bk"><summary>Deep breakdown — script, shots, funnel</summary>
   <p><span class="lab">The post</span>“You’re Drinking Water the WRONG Way”, 12,561,496 views on YouTube (Anicca read, Oct 21, 2026); 96 seconds. The same script runs on Instagram (posted Nov 1, 2025: 1.1M likes, 98K comments) and Facebook (Nov 3, 2025: 280K likes, 54K comments).</p>
+</section>
+
+<div id="leaderboard">
+  <h2>Most Viral — by each account's biggest post</h2>
+  <div class="lb-row" data-goto="16"><img class="lb-thumb" loading="lazy" src="posters/16.jpg" alt=""><span class="lb-rank">1</span><span class="lb-name">Bobby Parrish / FlavCity</span><span class="lb-title">“Rose Makes Brownies”</span><span class="lb-views">2.09B views</span></div>
+  <div class="lb-row" data-goto="12"><img class="lb-thumb" loading="lazy" src="posters/12.jpg" alt=""><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
+  <div class="lb-row" data-goto="13"><img class="lb-thumb" loading="lazy" src="posters/13.jpg" alt=""><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
+  <div class="lb-row" data-goto="22"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
+  <div class="lb-row" data-goto="23"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
+  <div class="lb-row" data-goto="17"><img class="lb-thumb" loading="lazy" src="posters/17.jpg" alt=""><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
+  <div class="lb-row" data-goto="21"><img class="lb-thumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
+  <div class="lb-row" data-goto="14"><img class="lb-thumb" loading="lazy" src="posters/14.jpg" alt=""><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
+  <div class="lb-row" data-goto="26"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">9</span><span class="lb-name">Emilio Vega (AI)</span><span class="lb-title">“Unblock your ears in five minutes”</span><span class="lb-views">6.5M+ views</span></div>
+  <div class="lb-row" data-goto="24"><img class="lb-thumb" loading="lazy" src="ai-posters/ken.jpg" alt=""><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
+  <div class="lb-row" data-goto="15"><img class="lb-thumb" loading="lazy" src="posters/15.jpg" alt=""><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
+  <div class="lb-row" data-goto="1"><img class="lb-thumb" loading="lazy" src="posters/01.jpg" alt=""><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
   <p><span class="lab">Shots</span>One continuous static shot, no cuts. An elderly bald monk in layered robes (grey inner, mustard-yellow outer) sits at a low wooden table — temple hall version: large Buddha statue behind him; courtyard version: mountains behind. An open aged book and a lit candle sit on the table in every version. On-screen text reinforces each numbered point as he says it.</p>
   <p><span class="lab">Script</span>Opens: you drink water the wrong way, and it harms your body without you knowing. Authority is borrowed from his late teacher — named “Doctor Lee Jeong Sheng” in one version, “Li Zhongsheng” / “Lee Jong Sheng” in others — who “lived to 102”. Five mistakes: <b>1)</b> cold water “shocks the stomach” — drink warm instead. <b>2)</b> drinking too fast — sip slowly, “like watering a plant”. <b>3)</b> drinking during meals “dilutes the digestive fire” — drink before or after. <b>4)</b> no water before bed — one small cup helps cleanse the blood / “wash away toxins” and aids nightly repair. <b>5)</b> the wrong amount — too little dries the body, too much burdens the kidneys; balance is key. Close: water gives life “only when you drink it the right way” — comment “yes” if you learned something, follow for more “ancient health wisdom”, ebook in bio.</p>
   <p><span class="lab">Why it travels</span>Everyone drank water today, so everyone is implicated in the first three seconds. A numbered list promises completeness; a 102-year-old teacher supplies the proof.</p>
@@ -1372,6 +1373,15 @@ document.querySelectorAll('.card').forEach(function(c){
   if(q && (t.textContent.includes(q[1]) || q[1].includes(t.textContent.trim()))) {
     mt.innerHTML=mt.innerHTML.replace(/\u201c[^\u201d]+\u201d\s*\u2014\s*/,'');
   }
+});
+</script>
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+  var w=c.querySelector('.watchbtn'), t=c.querySelector('.tx'), b=c.querySelector('a.cardbtn');
+  if(!w) return;
+  var d=document.createElement('div'); d.className='actions';
+  w.parentNode.insertBefore(d,w);
+  d.appendChild(w); if(t) d.appendChild(t); if(b) d.appendChild(b);
 });
 </script>
 </body>
