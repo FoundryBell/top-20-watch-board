@@ -1,4 +1,4 @@
-# Top 20 Food Health Posts — Watch Board
+# Watch Board — food & health posts (149 accounts)
 
 **Start here: the live board → https://foundrybell.github.io/top-20-watch-board/**
 
@@ -26,6 +26,8 @@ The pages are built from these files. None of them needs opening by hand — thi
 | `cinemetrics.json` | Salt-style measurements per post (shot lengths, scales, camera). |
 | `cut-scores.json` · `motion-jumpcut.json` · `exact-time.json` | Cut detection scores · motion/jump-cut analysis · frame-exact timing checks. |
 | `hooks-gaps.json` | Hook analysis: what the first seconds do, and where the gaps are. |
+| `hooks-audience.json` | Hook survival read + audience/comment-readability test per post (P22/P26). |
+| `recipes-17.json` | The 9 format recipes, each carrying all 17 schema sections (P30). |
 | `loop-metrics.json` | How each post loops (end-to-start fit) and its measured loop stats. |
 | `sound-tier.json` · `text-tier.json` · `typography.json` | Sound layer · on-screen text layer · caption/typography analysis, per post. |
 | `claims-cta.json` | The health claim and the call-to-action in each post, extracted. |

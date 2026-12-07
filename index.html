@@ -49,11 +49,11 @@
   .th-in { max-width: 880px; margin: 0 auto; }
   .th-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
   .th-head .who { font-size: 19px; font-weight: 700; }
-  .th-head .what { color: #9a9a9a; font-size: 13.5px; }
+  .th-head .what { color: #d8d8d8; font-size: 13.5px; }
   .th-bar { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
   #theater video { width: 100%; max-height: 62vh; border-radius: 12px; background: #000; }
   .th-tx { border-top: 1px solid #262626; margin-top: 6px; padding-top: 10px; }
-  .th-tx h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: #9a9a9a; margin-bottom: 8px; }
+  .th-tx h3 { font-size: 12.5px; text-transform: uppercase; letter-spacing: .12em; color: #c9c9c9; margin-bottom: 8px; }
   .seg { display: flex; gap: 10px; padding: 5px 8px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; color: #c9c9c9; background: none; border: none; width: 100%; text-align: left; font-family: inherit; touch-action: manipulation; }
   .seg:hover { background: #1b1b1b; }
   .seg.now { background: #262626; color: #f2f2f2; }
@@ -111,7 +111,7 @@
   #tablewrap h2 { font-size: 15px; font-weight: 700; color: #f2f2f2; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
   table#accounts { border-collapse: collapse; width: 100%; font-size: 13.5px; }
   table#accounts th, table#accounts td { text-align: left; padding: 5px 8px; border-top: 1px solid #222; vertical-align: top; }
-  table#accounts th { color: #9a9a9a; cursor: pointer; white-space: nowrap; border-top: none; }
+  table#accounts th { color: #c9c9c9; cursor: pointer; white-space: nowrap; border-top: none; }
   table#accounts td:first-child { font-weight: 600; }
   .tnote { color: #b5b5b5; font-size: 12.5px; margin-top: 10px; line-height: 1.45; }
   .lb-row { display: flex; gap: 10px; align-items: baseline; padding: 5px 0; border-top: 1px solid #222; cursor: pointer; font-size: 13px; }
@@ -161,6 +161,10 @@
     .hero .stat{font-size:12.5px;padding:1px 0}
   }
 @media (max-width:560px){ .name{ -webkit-line-clamp:3; font-size:15px; } .views{ gap:5px; } }
+  .card .tx{display:inline-block;vertical-align:top} .card .tx[open]{display:block}
+  footer.sitefoot{max-width:1240px;margin:0 auto;padding:18px 16px 34px;border-top:1px solid #262626;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13.5px;color:#c9c9c9}
+  footer.sitefoot a{color:#e6e6e6}
+  @media (max-width:560px){ .card .title{ -webkit-line-clamp:3; min-height:3.9em; } .icobtn span{font-size:11px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em} }
 </style>
 </head>
 <body>
@@ -207,7 +211,7 @@
   <div class="lb-row" data-goto="12"><img class="lb-thumb" loading="lazy" src="posters/12.jpg" alt=""><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
   <div class="lb-row" data-goto="13"><img class="lb-thumb" loading="lazy" src="posters/13.jpg" alt=""><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
   <div class="lb-row" data-goto="22"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
-  <div class="lb-row" data-goto="23"><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
+  <div class="lb-row" data-goto="23"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
   <div class="lb-row" data-goto="17"><img class="lb-thumb" loading="lazy" src="posters/17.jpg" alt=""><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
   <div class="lb-row" data-goto="21"><img class="lb-thumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
   <div class="lb-row" data-goto="14"><img class="lb-thumb" loading="lazy" src="posters/14.jpg" alt=""><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
@@ -606,7 +610,7 @@
   <p><span class="lab">Claim risk</span>High — an undisclosed synthetic endorser selling an untested supplement to 389.7K followers.</p>
   </details>
   <div class="metric">Followers: <b>389.7K</b> Instagram; single-post count n/d · deep pass Dec 6, 2026</div>
-  <span class="src">Evidence: https:/<wbr>/<wbr>aipopdb.com/<wbr>people/<wbr>melanskia · NYT via https:/<wbr>/<wbr>edition.pagesuite.com/<wbr>tribune/<wbr>article_popover.aspx?guid=c19e7b45-1522-4988-b2ea-b54e7599f89e</span>
+  <span class="src">Evidence: <a href="https://aipopdb.com/people/melanskia" target="_blank" rel="noopener">aipopdb.com ↗</a> · <a href="https://edition.pagesuite.com/tribune/article_popover.aspx?guid=c19e7b45-1522-4988-b2ea-b54e7599f89e" target="_blank" rel="noopener">NYT via pagesuite.com ↗</a></span>
   <a class="backidx" href="#ai-index">↑ AI index</a>
 </article>
 
@@ -1116,6 +1120,7 @@
   
     <div class="mrow" data-cat="f"><span class="mr-name">Eating Healthy Today</span> <span class="mr-h">@eatinghealthytoday</span> <span class="mr-p">Instagram</span> <span class="mr-s">Community — recipes</span><div class="mr-d">Faceless healthy-recipe and food-tips page; the largest account in this wave.</div><div class="mr-f">Followers: 9.7M (ViralSpot audit, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>eatinghealthytoday</span></div></div>
 </main>
+<footer class="sitefoot"><span>Watch Board — 149 accounts, 46 videos, 19 storyboards.</span><a href="boards.html">Boards →</a><a href="megapicture.html">Megapicture →</a><a href="https://github.com/FoundryBell/top-20-watch-board">Code &amp; research on GitHub ↗</a></footer>
 <script>
   var board = document.getElementById('board');
   var items = Array.prototype.slice.call(board.children);
