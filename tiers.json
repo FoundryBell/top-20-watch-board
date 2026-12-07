@@ -25252,7 +25252,7 @@
       "start_s": 29.54,
       "end_s": 57.66,
       "name": "speech-002",
-      "text": "intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active",
+      "text": "intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called alliin and an enzyme called alliinase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active",
       "level": "segment",
       "lang": "English"
      },
@@ -25260,7 +25260,7 @@
       "start_s": 57.66,
       "end_s": 87.52,
       "name": "speech-003",
-      "text": "compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds",
+      "text": "compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfides that cross directly into your bloodstream. As these sulfur-rich compounds",
       "level": "segment",
       "lang": "English"
      },
@@ -25300,7 +25300,7 @@
       "start_s": 177.84,
       "end_s": 207.84,
       "name": "speech-008",
-      "text": "actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden",
+      "text": "actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alliinase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden",
       "level": "segment",
       "lang": "English"
      },
@@ -25308,7 +25308,7 @@
       "start_s": 207.84,
       "end_s": 237.8,
       "name": "speech-009",
-      "text": "rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant",
+      "text": "rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding danger for individuals already taking anticoagulant",
       "level": "segment",
       "lang": "English"
      },
@@ -25316,7 +25316,7 @@
       "start_s": 237.8,
       "end_s": 251.067,
       "name": "speech-010",
-      "text": "medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a",
+      "text": "medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable bowel syndrome. Cardiologists calculate hypertension control as a",
       "level": "segment",
       "lang": "English"
      }
@@ -26359,7 +26359,7 @@
      "prob": 0.996
     },
     {
-     "w": "alliumase,",
+     "w": "alliinase,",
      "start_s": 50.6,
      "end_s": 51.22,
      "prob": 0.671
@@ -28645,7 +28645,7 @@
      "prob": 0.999
     },
     {
-     "w": "alienase",
+     "w": "alliinase",
      "start_s": 197.04,
      "end_s": 197.6,
      "prob": 0.602

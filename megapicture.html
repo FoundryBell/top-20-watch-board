@@ -10,6 +10,14 @@ nav[aria-label="Jump to a post"] a{display:inline-block;border:1px solid #2c2c2c
 .seclink{margin:2px 0 8px;font-size:14px} .seclink a{color:#f2f2f2}
 nav[aria-label="Jump to a post"]{flex-wrap:nowrap !important;overflow-x:auto;white-space:nowrap;padding-bottom:6px} nav[aria-label="Jump to a post"]{-webkit-mask-image:linear-gradient(to right,#000 94%,transparent);mask-image:linear-gradient(to right,#000 94%,transparent)} nav[aria-label="Jump to a post"] a{flex:0 0 auto}
 .swipehint{display:none} a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #f2f2f2;outline-offset:2px} #mfilter::placeholder{color:#b5b5b5} @media (max-width:699px){h1{font-size:26px;line-height:1.2} .swipehint{display:block;font-size:14px;color:#c9c9c9;margin:4px 0 8px}}
+
+/* R12: tap targets, anchor offset, table link targets */
+.topnav a{min-height:44px;display:inline-flex;align-items:center}
+nav[aria-label="Jump to a post"] a{min-height:44px;display:inline-flex;align-items:center}
+section{scroll-margin-top:70px}
+#hooktable td a{display:inline-block;padding:8px 0}
+#mtotop{opacity:0;pointer-events:none;transition:opacity .2s}
+#mtotop.show{opacity:.92;pointer-events:auto}
 </style></head><body>
 <a class="skip" href="#hooktable">Skip to the hook table</a>
 <div class="topnav"><b><a href="index.html" style="background:none;border:none;color:inherit;padding:0">Megapicture</a></b><a href="index.html">Watch board</a><a href="boards.html">Boards</a></div>
@@ -85,6 +93,14 @@ nav[aria-label="Jump to a post"]{flex-wrap:nowrap !important;overflow-x:auto;whi
 <footer style="border-top:1px solid #262626;margin-top:34px;padding-top:14px;font-size:14px;color:#c9c9c9;line-height:1.6">Megapicture — all 19 storyboarded posts, side by side. <a href="index.html">Watch board →</a> · <a href="boards.html">Boards →</a> · <a href="https://github.com/FoundryBell/top-20-watch-board">Code &amp; research on GitHub ↗</a></footer>
 <script>
 (function(){var secs=[].slice.call(document.querySelectorAll('section[id]'));secs.forEach(function(sec,i){var name=sec.querySelector('h2').textContent.split(' (')[0];var p=document.createElement('p');p.className='seclink';var h='';if(i>0){var pv=secs[i-1];h+='<a href="#'+pv.id+'">← '+pv.querySelector('h2').textContent.split(' (')[0]+'</a> · ';}if(i<secs.length-1){var nx=secs[i+1];h+='<a href="#'+nx.id+'">'+nx.querySelector('h2').textContent.split(' (')[0]+' →</a>';}p.innerHTML=h;var sl=sec.querySelector('.seclink');if(sl)sl.after(p);});})();
+</script>
+
+<script>
+(function(){
+  var t = document.getElementById('mtotop'); if(!t) return;
+  function f(){ t.classList.toggle('show', window.scrollY > 600); }
+  window.addEventListener('scroll', f, {passive:true}); f();
+})();
 </script>
 </body></html>
 <a href="#top" id="mtotop" style="position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:#f2f2f2;color:#111;display:flex;align-items:center;justify-content:center;font-size:19px;text-decoration:none;z-index:9" aria-label="Back to top">↑</a>
