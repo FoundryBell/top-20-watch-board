@@ -141,6 +141,57 @@
     "camera_moving_pct": 100,
     "speech_words": 9,
     "speech_rate_wps": 0.15
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 9.6,
+     "CU": 11.0
+    },
+    "scale_transitions_top": {
+     "MS>MS": 4,
+     "MS>CU": 1
+    },
+    "transition_mix": {
+     "JUMP CUT": 5,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 5,
+     "low": 0
+    },
+    "transition_functions": {
+     "fluency/reset": 5,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -19.25,
+    "loudness_lra_lu": 16.6,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "none (ambient family audio)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.271,
+     "first_last_deltaE2000": 23.43
+    },
+    "hook_trigger": "anomaly (child in a health format)",
+    "time_to_first_interrupt_s": 11.68,
+    "interrupt_density_per_10s": 2.71,
+    "info_density_proxy": 0.42,
+    "text_events": 0,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 45.1,
+    "poster_edge_density": 2.82,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "1 (speech, sparse captions)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -265,6 +316,59 @@
     "camera_moving_pct": 100,
     "speech_words": 73,
     "speech_rate_wps": 2.35
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 6.67,
+     "ECU": 6.0,
+     "FS": 5.0
+    },
+    "scale_transitions_top": {
+     "CU>CU": 2,
+     "CU>ECU": 1,
+     "ECU>FS": 1
+    },
+    "transition_mix": {
+     "CONT": 4,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 4,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 4,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -12.07,
+    "loudness_lra_lu": 2.0,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human (creator narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.552,
+     "first_last_deltaE2000": 18.24
+    },
+    "hook_trigger": "motion (process already moving)",
+    "time_to_first_interrupt_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "info_density_proxy": 2.35,
+    "text_events": 0,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 70.8,
+    "poster_edge_density": 0.99,
+    "provenance_class": "AI-assisted 3D (human-authored CGI)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "1 (speech, sparse captions)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -389,6 +493,59 @@
     "camera_moving_pct": 0,
     "speech_words": 118,
     "speech_rate_wps": 3.11
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 8.0,
+     "MS": 7.0,
+     "FS": 8.0
+    },
+    "scale_transitions_top": {
+     "CU>MS": 1,
+     "MS>MS": 1,
+     "MS>FS": 1
+    },
+    "transition_mix": {
+     "CUT": 4,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 4,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 4,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -20.06,
+    "loudness_lra_lu": 1.3,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.173,
+     "first_last_deltaE2000": 30.99
+    },
+    "hook_trigger": "face + anomaly (source film inset)",
+    "time_to_first_interrupt_s": 10.93,
+    "interrupt_density_per_10s": 2.11,
+    "info_density_proxy": 3.45,
+    "text_events": 5,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 77.1,
+    "poster_edge_density": 1.91,
+    "provenance_class": "hybrid (human reaction + CGI source)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "full-watch design",
+    "remix_class": "reaction (source inset, picture-in-picture)",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -548,6 +705,60 @@
     "camera_moving_pct": 0,
     "speech_words": 106,
     "speech_rate_wps": 3.66
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 3.0,
+     "CU": 3.0,
+     "MCU": 4.67,
+     "FS": 4.5
+    },
+    "scale_transitions_top": {
+     "MCU>FS": 2,
+     "FS>MCU": 2,
+     "MS>CU": 1
+    },
+    "transition_mix": {
+     "CUT": 6,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 6,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 6,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -17.28,
+    "loudness_lra_lu": 7.0,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": -0.155,
+     "first_last_deltaE2000": 32.49
+    },
+    "hook_trigger": "anomaly (prop tray) + face",
+    "time_to_first_interrupt_s": 8.74,
+    "interrupt_density_per_10s": 1.72,
+    "info_density_proxy": 4.07,
+    "text_events": 7,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "overload-prone",
+    "poster_colorfulness": 43.8,
+    "poster_edge_density": 3.46,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "TikTok",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -707,6 +918,60 @@
     "camera_moving_pct": 100,
     "speech_words": 0,
     "speech_rate_wps": 0
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 3.0,
+     "ECU": 4.5,
+     "CU": 5.0,
+     "FS": 3.0
+    },
+    "scale_transitions_top": {
+     "ECU>CU": 2,
+     "MS>ECU": 1,
+     "CU>CU": 1
+    },
+    "transition_mix": {
+     "CONT": 6,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 6,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 6,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -22.36,
+    "loudness_lra_lu": 13.4,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "none (music only)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.637,
+     "first_last_deltaE2000": 13.57
+    },
+    "hook_trigger": "motion (ingredient entering body)",
+    "time_to_first_interrupt_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "info_density_proxy": 0.0,
+    "text_events": 0,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 55.9,
+    "poster_edge_density": 3.38,
+    "provenance_class": "AI-generated",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "n/a (no speech)",
+    "platform_tag": "TikTok",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -846,6 +1111,55 @@
     "camera_moving_pct": 0,
     "speech_words": 167,
     "speech_rate_wps": 2.98
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MCU": 9.33
+    },
+    "scale_transitions_top": {
+     "MCU>MCU": 5
+    },
+    "transition_mix": {
+     "CONT": 5,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 5,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 5,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -25.95,
+    "loudness_lra_lu": 3.1,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "seamless candidate (measured)",
+     "first_last_ssim": 0.943,
+     "first_last_deltaE2000": 5.11
+    },
+    "hook_trigger": "face + text (symptom question)",
+    "time_to_first_interrupt_s": null,
+    "interrupt_density_per_10s": 0.0,
+    "info_density_proxy": 3.09,
+    "text_events": 6,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": true,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 33.2,
+    "poster_edge_density": 3.79,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "TikTok",
+    "completion_design": "replay design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "Spanish"
+    }
    }
   },
   {
@@ -969,6 +1283,57 @@
     "camera_moving_pct": 0,
     "speech_words": 70,
     "speech_rate_wps": 2.26
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "ECU": 6.0,
+     "CU": 6.25
+    },
+    "scale_transitions_top": {
+     "CU>CU": 3,
+     "ECU>CU": 1
+    },
+    "transition_mix": {
+     "CUT": 4,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 4,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 4,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -19.1,
+    "loudness_lra_lu": 2.1,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "TTS (synthetic narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.0,
+     "first_last_deltaE2000": 47.56
+    },
+    "hook_trigger": "motion (artery graphic)",
+    "time_to_first_interrupt_s": 4.3,
+    "interrupt_density_per_10s": 1.29,
+    "info_density_proxy": 2.55,
+    "text_events": 5,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 104.7,
+    "poster_edge_density": 2.96,
+    "provenance_class": "AI-generated (stock + animation)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "TikTok",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1168,6 +1533,59 @@
     "camera_moving_pct": 0,
     "speech_words": 2535,
     "speech_rate_wps": 2.9
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 78.6,
+     "FS": 97.5,
+     "ECU": 90.0
+    },
+    "scale_transitions_top": {
+     "MS>FS": 2,
+     "FS>FS": 2,
+     "MS>MS": 2
+    },
+    "transition_mix": {
+     "CUT": 9,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 9,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 9,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -23.56,
+    "loudness_lra_lu": 4.2,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": -0.15,
+     "first_last_deltaE2000": 41.67
+    },
+    "hook_trigger": "face + question",
+    "time_to_first_interrupt_s": 4.8,
+    "interrupt_density_per_10s": 1.27,
+    "info_density_proxy": 3.04,
+    "text_events": 9,
+    "dual_channel_share_pct": 90,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 127.3,
+    "poster_edge_density": 3.72,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "YouTube",
+    "completion_design": "long-form tolerant",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1304,6 +1722,60 @@
     "camera_moving_pct": 33,
     "speech_words": 0,
     "speech_rate_wps": 0
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 4.0,
+     "MS": 4.0,
+     "ECU": 14.67,
+     "FS": 4.0
+    },
+    "scale_transitions_top": {
+     "ECU>ECU": 2,
+     "CU>MS": 1,
+     "MS>ECU": 1
+    },
+    "transition_mix": {
+     "CUT": 5,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 5,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 5,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -14.33,
+    "loudness_lra_lu": 6.5,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "none (music only)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.039,
+     "first_last_deltaE2000": 30.3
+    },
+    "hook_trigger": "contrast (microscopy beauty)",
+    "time_to_first_interrupt_s": 4.87,
+    "interrupt_density_per_10s": 1.25,
+    "info_density_proxy": 0.16,
+    "text_events": 2,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 44.7,
+    "poster_edge_density": 4.4,
+    "provenance_class": "human-captured (microscopy)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "n/a (no speech)",
+    "platform_tag": "Instagram Reel",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1440,6 +1912,60 @@
     "camera_moving_pct": 83,
     "speech_words": 183,
     "speech_rate_wps": 2.41
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 8.0,
+     "CU": 12.0,
+     "ECU": 13.33,
+     "FS": 16.0
+    },
+    "scale_transitions_top": {
+     "ECU>ECU": 2,
+     "MS>CU": 1,
+     "CU>ECU": 1
+    },
+    "transition_mix": {
+     "CUT": 5,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 5,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 5,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -18.53,
+    "loudness_lra_lu": 3.0,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "TTS (synthetic narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.029,
+     "first_last_deltaE2000": 22.95
+    },
+    "hook_trigger": "anomaly (raw egg) + text",
+    "time_to_first_interrupt_s": 7.77,
+    "interrupt_density_per_10s": 0.66,
+    "info_density_proxy": 2.55,
+    "text_events": 6,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 34.1,
+    "poster_edge_density": 4.29,
+    "provenance_class": "AI-generated",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1541,6 +2067,55 @@
     "camera_moving_pct": 50,
     "speech_words": 107,
     "speech_rate_wps": 1.78
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 15.0
+    },
+    "scale_transitions_top": {
+     "CU>CU": 3
+    },
+    "transition_mix": {
+     "CUT": 3,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 3,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 3,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -20.61,
+    "loudness_lra_lu": 9.3,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.428,
+     "first_last_deltaE2000": 19.3
+    },
+    "hook_trigger": "face + question",
+    "time_to_first_interrupt_s": 5.04,
+    "interrupt_density_per_10s": 1.33,
+    "info_density_proxy": 1.98,
+    "text_events": 4,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 26.9,
+    "poster_edge_density": 10.58,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1740,6 +2315,59 @@
     "camera_moving_pct": 0,
     "speech_words": 632,
     "speech_rate_wps": 2.52
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 25.67,
+     "CU": 24.0,
+     "ECU": 27.0
+    },
+    "scale_transitions_top": {
+     "MS>CU": 2,
+     "CU>CU": 2,
+     "CU>ECU": 2
+    },
+    "transition_mix": {
+     "CUT": 9,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 9,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 9,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -17.66,
+    "loudness_lra_lu": 3.6,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "TTS (synthetic narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.014,
+     "first_last_deltaE2000": 11.83
+    },
+    "hook_trigger": "text (ingredient name) + motion",
+    "time_to_first_interrupt_s": 39.5,
+    "interrupt_density_per_10s": 0.6,
+    "info_density_proxy": 2.6,
+    "text_events": 5,
+    "dual_channel_share_pct": 50,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 17.7,
+    "poster_edge_density": 1.14,
+    "provenance_class": "AI-generated (3D)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "YouTube",
+    "completion_design": "long-form tolerant",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1843,6 +2471,59 @@
     "camera_moving_pct": 75,
     "speech_words": 101,
     "speech_rate_wps": 2.15
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 14.0,
+     "ECU": 16.0,
+     "FS": 3.0
+    },
+    "scale_transitions_top": {
+     "CU>ECU": 1,
+     "ECU>CU": 1,
+     "CU>FS": 1
+    },
+    "transition_mix": {
+     "DISS": 3,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 0,
+     "low": 3
+    },
+    "transition_functions": {
+     "elision": 3,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -24.69,
+    "loudness_lra_lu": 4.6,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "TTS (synthetic narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.092,
+     "first_last_deltaE2000": 57.83
+    },
+    "hook_trigger": "text + motion",
+    "time_to_first_interrupt_s": 6.79,
+    "interrupt_density_per_10s": 0.64,
+    "info_density_proxy": 2.24,
+    "text_events": 1,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 85.4,
+    "poster_edge_density": 2.43,
+    "provenance_class": "AI-generated",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "1 (speech, sparse captions)",
+    "platform_tag": "Facebook Reel",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -1962,6 +2643,59 @@
     "camera_moving_pct": 60,
     "speech_words": 0,
     "speech_rate_wps": 0
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "CU": 6.5,
+     "MS": 5.0,
+     "ECU": 7.5
+    },
+    "scale_transitions_top": {
+     "CU>MS": 1,
+     "MS>CU": 1,
+     "CU>ECU": 1
+    },
+    "transition_mix": {
+     "CUT": 4,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 4,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 4,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -13.85,
+    "loudness_lra_lu": 2.2,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "none (music only)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.085,
+     "first_last_deltaE2000": 33.86
+    },
+    "hook_trigger": "motion (body journey)",
+    "time_to_first_interrupt_s": 1.4,
+    "interrupt_density_per_10s": 2.12,
+    "info_density_proxy": 0.36,
+    "text_events": 5,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 70.8,
+    "poster_edge_density": 6.59,
+    "provenance_class": "AI-generated",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "n/a (no speech)",
+    "platform_tag": "YouTube Short",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -2063,6 +2797,55 @@
     "camera_moving_pct": 0,
     "speech_words": 717,
     "speech_rate_wps": 3.32
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MCU": 54.0
+    },
+    "scale_transitions_top": {
+     "MCU>MCU": 3
+    },
+    "transition_mix": {
+     "CUT": 3,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 3,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 3,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -25.04,
+    "loudness_lra_lu": 5.8,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.183,
+     "first_last_deltaE2000": 31.48
+    },
+    "hook_trigger": "face + text (claim under test)",
+    "time_to_first_interrupt_s": 32.9,
+    "interrupt_density_per_10s": 0.32,
+    "info_density_proxy": 3.37,
+    "text_events": 4,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "overload-prone",
+    "poster_colorfulness": 58.3,
+    "poster_edge_density": 4.15,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "Facebook",
+    "completion_design": "long-form tolerant",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -2228,6 +3011,55 @@
     "camera_moving_pct": 0,
     "speech_words": 1153,
     "speech_rate_wps": 3.14
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MCU": 45.88
+    },
+    "scale_transitions_top": {
+     "MCU>MCU": 7
+    },
+    "transition_mix": {
+     "CONT": 7,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 7,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 7,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -21.69,
+    "loudness_lra_lu": 11.2,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human (interview)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.881,
+     "first_last_deltaE2000": 5.03
+    },
+    "hook_trigger": "face (two-shot interview)",
+    "time_to_first_interrupt_s": 366.7,
+    "interrupt_density_per_10s": 0.03,
+    "info_density_proxy": 3.16,
+    "text_events": 8,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 30.8,
+    "poster_edge_density": 1.76,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "Facebook",
+    "completion_design": "long-form tolerant",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -2363,6 +3195,59 @@
     "camera_moving_pct": 17,
     "speech_words": 63,
     "speech_rate_wps": 1.4
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 6.0,
+     "CU": 9.0,
+     "ECU": 9.0
+    },
+    "scale_transitions_top": {
+     "MS>CU": 1,
+     "CU>MS": 1,
+     "MS>MS": 1
+    },
+    "transition_mix": {
+     "CUT": 5,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 5,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 5,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -14.11,
+    "loudness_lra_lu": 3.2,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "TTS (character voices)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.153,
+     "first_last_deltaE2000": 28.96
+    },
+    "hook_trigger": "anomaly (character battle)",
+    "time_to_first_interrupt_s": 0.17,
+    "interrupt_density_per_10s": 1.11,
+    "info_density_proxy": 1.64,
+    "text_events": 6,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 68.6,
+    "poster_edge_density": 7.16,
+    "provenance_class": "AI-generated",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "Instagram Reel",
+    "completion_design": "partial-tolerant (hook-front-loaded)",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -2465,6 +3350,58 @@
     "camera_moving_pct": 0,
     "speech_words": 127,
     "speech_rate_wps": 3.34
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "MS": 10.0,
+     "CU": 8.0
+    },
+    "scale_transitions_top": {
+     "MS>MS": 1,
+     "MS>CU": 1,
+     "CU>MS": 1
+    },
+    "transition_mix": {
+     "CUT": 3,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 3,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 3,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -16.39,
+    "loudness_lra_lu": 3.8,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "human (music-bed narration)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.21,
+     "first_last_deltaE2000": 25.53
+    },
+    "hook_trigger": "motion (hack in progress)",
+    "time_to_first_interrupt_s": 0.13,
+    "interrupt_density_per_10s": 1.05,
+    "info_density_proxy": 3.55,
+    "text_events": 4,
+    "dual_channel_share_pct": 100,
+    "channel_conflict": false,
+    "dual_pathway": "overload-prone",
+    "poster_colorfulness": 62.5,
+    "poster_edge_density": 2.73,
+    "provenance_class": "human-captured",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "2 (open captions in the post)",
+    "platform_tag": "Facebook Reel",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   },
   {
@@ -2583,6 +3520,57 @@
     "camera_moving_pct": 100,
     "speech_words": 0,
     "speech_rate_wps": 0
+   },
+   "signature": {
+    "scale_weighted_asl_s": {
+     "WS": 3.0,
+     "CU": 5.5
+    },
+    "scale_transitions_top": {
+     "CU>CU": 3,
+     "WS>CU": 1
+    },
+    "transition_mix": {
+     "CUT": 4,
+     "END": 1
+    },
+    "transition_correspondence": {
+     "high": 4,
+     "low": 0
+    },
+    "transition_functions": {
+     "continuity": 4,
+     "terminal": 1
+    },
+    "loudness_lufs_i": -13.35,
+    "loudness_lra_lu": 2.2,
+    "bpm": "pending (Phase 2, librosa)",
+    "voice_provenance": "none (UI only)",
+    "voice_engine": "n/d",
+    "loop": {
+     "type": "no visual loop (measured)",
+     "first_last_ssim": 0.105,
+     "first_last_deltaE2000": 31.07
+    },
+    "hook_trigger": "text (product lineup) + motion (hand scan)",
+    "time_to_first_interrupt_s": 5.1,
+    "interrupt_density_per_10s": 1.2,
+    "info_density_proxy": 0.32,
+    "text_events": 5,
+    "dual_channel_share_pct": 0,
+    "channel_conflict": false,
+    "dual_pathway": "fluency-optimised",
+    "poster_colorfulness": 73.8,
+    "poster_edge_density": 7.47,
+    "provenance_class": "human-captured (screen recording)",
+    "c2pa_in_board_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)",
+    "accessibility_tier": "n/a (no speech)",
+    "platform_tag": "Facebook Reel",
+    "completion_design": "full-watch design",
+    "remix_class": "original",
+    "cultural": {
+     "language": "English"
+    }
    }
   }
  ],
