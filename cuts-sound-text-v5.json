@@ -1,0 +1,1504 @@
+{
+ "instrument": "Fielding pass over existing instruments (V4-2 adjudicated cuts, P2/P3 jump-cut pass, Phase 1 loudnorm LUFS-I, V4-6 sound tier, P13 typography dwell bounds) + one new measurement this run: true peak (dBTP) per board copy via ffmpeg loudnorm analysis.",
+ "source_verification_2026_12_07": {
+  "JC-01_02_03": "VERIFIED first-hand 2026-12-07: Dost & Huang PDF opened in full - abstract, definitions (seamless = removing silence while preserving continuity; overlapping = slight audio overlaps creating track disruptions), field bands (mean 0.37 cuts/s; low/median/high 0.189/0.331/0.517), N=242, 2x3+control, seamless->liking, overlapping->sustained (attenuating with frequency), managerial rules as the database states.",
+  "SD-01_SD-02": "VERIFIED first-hand 2026-12-07: OpenMontage sound-design.md at the supplied commit opened in full - TARGET LUFS -14 (YouTube/TikTok/IG), TikTok true peak -1 dBTP, duck 6-12 dB (up to 22 dB complex educational). DISCREPANCY FILED: its level table (dialogue -6..-12 peak; music -18..-20 during speech) differs from the database SD-02 text (narration -14..-12; music -24..-20, duck -6..-8) - the database figures are not the card's figures; both recorded.",
+  "SD-03": "VERIFIED first-hand 2026-12-07: RouteNote tempo page opened - 90-110 BPM Natural/Conversational (tutorials/run-throughs, \"feels human at walking pace\"), 120-140 Energetic (short-form). OpenMontage short-form.md itself not re-opened this run; BPM bands rest on RouteNote + the verified sound-design card BPM table (Standard 90-110 / Upbeat 120-140).",
+  "SD-04": "VERIFIED first-hand 2026-12-07: CreatorBlade page opened - cross-niche spread passage verbatim (\"only used in one niche usually peaks fast and fades... crossing niches has a much longer runway... 2-3 more days of distribution boost\"). PG.",
+  "TX-01": "PARTIAL: supplied npm URL 403 on text fetch 2026-12-07 (UNVERIFIED as a page); Netflix 20 CPS adult / 17 children / 42 chars / 2 lines corroborated via search-surfaced summaries of the Netflix Timed Text Style Guide. The TX-01 eye-tracking evidence URL is a literal XXXX placeholder - UNVERIFIED.",
+  "TX-02": "UNVERIFIED: Wiley DOI page returned 403 on 2026-12-07. Two-line finding carried as database text only.",
+  "TX-03": "UNVERIFIED: ACM page not opened (ACM 403 is a standing corpus pattern). Carried as database text only.",
+  "TX-04": "VERIFIED first-hand 2026-12-07: developeron29/vertical-safe-zones README opened in full - per-platform bands and the all-three conservative band exactly as the database states; the repo itself notes apps do not publish exact numbers for regular posts and the figures come from ad/creative templates (PG, template-derived)."
+ },
+ "adjudication_B": "SD-01 maker target (-14 LUFS-I / -1.0 dBTP) and the index platform figures (~-16 LUFS) are both recorded per board; each file's actual LUFS-I and dBTP are measured and reported; no platform target is claimed that the platform has not published.",
+ "adjudication_C": "SD and TX-04 rules are PG: they appear as rule applications / apparent practice, never as measured effects.",
+ "boards": {
+  "16-parrish": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 24,
+    "adjudicated_jump_cuts": 4,
+    "jump_cut_joins_total_panel_plus_adjudicated": 9,
+    "jump_cuts_per_10s": 1.518,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.472,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -19.25,
+    "true_peak_dbtp_measured_this_run": -0.57,
+    "delta_to_database_maker_target_minus14_lufs": 5.25,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": 0.91,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 89.1,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 89.1 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 182.9,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "12-zack": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -12.07,
+    "true_peak_dbtp_measured_this_run": 1.59,
+    "delta_to_database_maker_target_minus14_lufs": -1.93,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -1.0,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 112.3,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 112.3 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": null,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "13-gartner": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 11,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.29,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -20.06,
+    "true_peak_dbtp_measured_this_run": -5.74,
+    "delta_to_database_maker_target_minus14_lufs": 6.06,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.03,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 95.7,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 186.1,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 48,
+      "dwell_upper_bound_s": 10.0,
+      "cps_minimum": 4.8,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 44,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 7.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 71,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 8.88,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 63,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 7.88,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 38,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 6.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "17-bowring": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 10,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.341,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -17.28,
+    "true_peak_dbtp_measured_this_run": -4.0,
+    "delta_to_database_maker_target_minus14_lufs": 3.28,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.44,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 107.7,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 139.9,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 15,
+      "dwell_upper_bound_s": 3.003,
+      "cps_minimum": 5.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 24,
+      "dwell_upper_bound_s": 6.006,
+      "cps_minimum": 4.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 5,
+      "dwell_upper_bound_s": 3.003,
+      "cps_minimum": 1.67,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 20,
+      "dwell_upper_bound_s": 6.006,
+      "cps_minimum": 3.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 29,
+      "dwell_upper_bound_s": 6.006,
+      "cps_minimum": 4.83,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 7,
+      "chars": 16,
+      "dwell_upper_bound_s": 2.002,
+      "cps_minimum": 7.99,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "14-insidebody": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 4,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.133,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -22.36,
+    "true_peak_dbtp_measured_this_run": -0.41,
+    "delta_to_database_maker_target_minus14_lufs": 8.36,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": "n/d (no speech/non-speech interval pair exists on this board for the V4-6 full-mix contrast)",
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 107.7,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 59.0,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "07-perez": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -25.95,
+    "true_peak_dbtp_measured_this_run": -8.09,
+    "delta_to_database_maker_target_minus14_lufs": 11.95,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": 0.75,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 136.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": null,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 58,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 9.67,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 120,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 20.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 35,
+      "dwell_upper_bound_s": 12.0,
+      "cps_minimum": 2.92,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 38,
+      "dwell_upper_bound_s": 12.0,
+      "cps_minimum": 3.17,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 25,
+      "dwell_upper_bound_s": 12.0,
+      "cps_minimum": 2.08,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 47,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 5.88,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "08-ihl": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 5,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.163,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -19.1,
+    "true_peak_dbtp_measured_this_run": -6.04,
+    "delta_to_database_maker_target_minus14_lufs": 5.1,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.13,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 184.6,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 184.6 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 10.9,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 16,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 2.67,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 31,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 5.17,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 37,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 6.17,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 27,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 4.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 38,
+      "dwell_upper_bound_s": 7.0,
+      "cps_minimum": 5.43,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "01-carvalho": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 126,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.144,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -23.56,
+    "true_peak_dbtp_measured_this_run": -3.09,
+    "delta_to_database_maker_target_minus14_lufs": 9.56,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -1.13,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 103.4,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 88.8,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 14,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.16,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 87,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.97,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 17,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.19,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 27,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.3,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 13,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.14,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 68,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.76,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 7,
+      "chars": 179,
+      "dwell_upper_bound_s": 119.987,
+      "cps_minimum": 1.49,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 9,
+      "chars": 86,
+      "dwell_upper_bound_s": 89.99,
+      "cps_minimum": 0.96,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 10,
+      "chars": 10,
+      "dwell_upper_bound_s": 33.0,
+      "cps_minimum": 0.3,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "04-tardibabe": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 20,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.354,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -14.33,
+    "true_peak_dbtp_measured_this_run": -0.18,
+    "delta_to_database_maker_target_minus14_lufs": 0.33,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -1.57,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 99.4,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 87.4,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 45,
+      "dwell_upper_bound_s": 4.0,
+      "cps_minimum": 11.25,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 10,
+      "dwell_upper_bound_s": 4.0,
+      "cps_minimum": 2.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "19-insideyourbody": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 7,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.093,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -18.53,
+    "true_peak_dbtp_measured_this_run": -0.22,
+    "delta_to_database_maker_target_minus14_lufs": 4.53,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.15,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 123.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 183.5,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 49,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 6.12,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 52,
+      "dwell_upper_bound_s": 12.0,
+      "cps_minimum": 4.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 99,
+      "dwell_upper_bound_s": 16.0,
+      "cps_minimum": 6.19,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 47,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 5.88,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 90,
+      "dwell_upper_bound_s": 16.0,
+      "cps_minimum": 5.62,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 136,
+      "dwell_upper_bound_s": 16.0,
+      "cps_minimum": 8.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "05-massspec": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 15,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.25,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -20.61,
+    "true_peak_dbtp_measured_this_run": 0.66,
+    "delta_to_database_maker_target_minus14_lufs": 6.61,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": 1.06,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 112.3,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 112.3 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 146.0,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 43,
+      "dwell_upper_bound_s": 16.016,
+      "cps_minimum": 2.68,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 43,
+      "dwell_upper_bound_s": 12.012,
+      "cps_minimum": 3.58,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 70,
+      "dwell_upper_bound_s": 16.016,
+      "cps_minimum": 4.37,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 83,
+      "dwell_upper_bound_s": 16.016,
+      "cps_minimum": 5.18,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "09-foodactions": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 34,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.135,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -17.66,
+    "true_peak_dbtp_measured_this_run": -0.12,
+    "delta_to_database_maker_target_minus14_lufs": 3.66,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.51,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 117.5,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 117.5 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 111.6,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 17,
+      "dwell_upper_bound_s": 24.0,
+      "cps_minimum": 0.71,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 44,
+      "dwell_upper_bound_s": 24.0,
+      "cps_minimum": 1.83,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 5,
+      "dwell_upper_bound_s": 24.0,
+      "cps_minimum": 0.21,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 7,
+      "chars": 64,
+      "dwell_upper_bound_s": 30.0,
+      "cps_minimum": 2.13,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 8,
+      "chars": 22,
+      "dwell_upper_bound_s": 24.0,
+      "cps_minimum": 0.92,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "18-iybdaily": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 7,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.15,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -24.69,
+    "true_peak_dbtp_measured_this_run": -7.15,
+    "delta_to_database_maker_target_minus14_lufs": 10.69,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -2.11,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 112.3,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 112.3 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 125.0,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 4,
+      "chars": 24,
+      "dwell_upper_bound_s": 3.0,
+      "cps_minimum": 8.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "20-anatomybite": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 9,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.272,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -13.85,
+    "true_peak_dbtp_measured_this_run": 0.74,
+    "delta_to_database_maker_target_minus14_lufs": -0.15,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": "n/d (no speech/non-speech interval pair exists on this board for the V4-6 full-mix contrast)",
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 112.3,
+    "sd03_band_application": "outside both SD-03 bands (90-110 explainer / 120-140 energetic) at 112.3 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 104.7,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 33,
+      "dwell_upper_bound_s": 5.0,
+      "cps_minimum": 6.6,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 32,
+      "dwell_upper_bound_s": 5.0,
+      "cps_minimum": 6.4,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 19,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 2.38,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 45,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 7.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 26,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 2.89,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "02-foodsciencebabe": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 16,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.074,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -25.04,
+    "true_peak_dbtp_measured_this_run": -5.76,
+    "delta_to_database_maker_target_minus14_lufs": 11.04,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.38,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 123.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 73.8,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 3,
+      "chars": 103,
+      "dwell_upper_bound_s": 90.014,
+      "cps_minimum": 1.14,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "06-alittlebityummy": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -21.69,
+    "true_peak_dbtp_measured_this_run": -0.34,
+    "delta_to_database_maker_target_minus14_lufs": 7.69,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.87,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 136.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": null,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 83,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 1.8,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 28,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 0.61,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 62,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 1.35,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 75,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 1.63,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 38,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 0.83,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 72,
+      "dwell_upper_bound_s": 46.0,
+      "cps_minimum": 1.57,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 8,
+      "chars": 7,
+      "dwell_upper_bound_s": 45.0,
+      "cps_minimum": 0.16,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "10-smartfood": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 13,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.292,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -14.11,
+    "true_peak_dbtp_measured_this_run": -2.3,
+    "delta_to_database_maker_target_minus14_lufs": 0.11,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": false
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.74,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 136.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 125.7,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 48,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 8.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 21,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 2.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 6,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 1.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 58,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 6.44,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 6,
+      "chars": 12,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 1.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "11-foodiefun": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 4,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.105,
+    "dost_huang_field_band": "low",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -16.39,
+    "true_peak_dbtp_measured_this_run": 1.29,
+    "delta_to_database_maker_target_minus14_lufs": 2.39,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.4,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 103.4,
+    "sd03_band_application": "inside the SD-03 explainer band 90-110 BPM (PG rule application on a librosa default-prior estimate, octave-ambiguous per R0)",
+    "cut_to_beat_median_abs_ms_stored": 226.1,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 17,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 1.89,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 23,
+      "dwell_upper_bound_s": 12.0,
+      "cps_minimum": 1.92,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 3,
+      "chars": 9,
+      "dwell_upper_bound_s": 8.0,
+      "cps_minimum": 1.12,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 25,
+      "dwell_upper_bound_s": 9.0,
+      "cps_minimum": 2.78,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 0
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  },
+  "15-yuka": {
+   "jc01_join_axis": {
+    "adjudicated_cuts": 9,
+    "adjudicated_jump_cuts": 0,
+    "jump_cut_joins_total_panel_plus_adjudicated": 0,
+    "jump_cuts_per_10s": 0.0,
+    "seamless_jump_cuts": "n/d (no join in this corpus is coded seamless: P2/P3 found none seamless-like - Parrish aligned-speech gaps at its joins are 0.8-6.8 s, not pause-removal continuity)",
+    "overlapping_jump_cuts": "n/d (the ASR word stream cannot represent audio overlap; overlapping subtype is uncodable from the local records on every join)",
+    "jc01_effect_claims": "NOT carried as findings: Dost & Huang (2026, verified first-hand 2026-12-07) found seamless cuts raised liking and overlapping cuts raised sustained engagement in their N=242 experiment; that is their experiment, not an effect measured on this corpus"
+   },
+   "jc02_frequency": {
+    "cuts_per_s": 0.355,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "overlapping_frequency_vs_1_per_10s_cap": "n/d (overlapping joins uncodable - see jc01; the JC-02 cap cannot be evaluated)"
+   },
+   "jc03_operational_definitions": "carried as definitions only (seamless = pause removed, room tone + posture preserved; overlapping = next-sentence audio over previous tail) - neither is coded on this corpus, per jc01",
+   "sd01_loudness": {
+    "lufs_i_measured": -13.35,
+    "true_peak_dbtp_measured_this_run": 1.86,
+    "delta_to_database_maker_target_minus14_lufs": -0.65,
+    "maker_target_database": "-14 LUFS-I / -1.0 dBTP (SD-01, PG - OpenMontage card verified first-hand 2026-12-07: it states -14 LUFS for YouTube/TikTok/IG and true peak -1.0 dBTP for TikTok, -1.5 for YouTube/IG; the database text says TikTok publishes no official spec)",
+    "platform_figures_in_index": "index #95-99 report platforms normalising toward approx -16 LUFS (adjudication B: both recorded; no platform target is claimed that the platform has not published)",
+    "over_minus1_dbtp": true
+   },
+   "sd02_ducking": {
+    "full_mix_shortterm_contrast_db": -0.91,
+    "database_architecture": "PG: narration -14 to -12 dB peak, music -24 to -20 ducked -6 to -8 dB under narration (database text). NOTE: the OpenMontage card verified first-hand states different figures (dialogue -6 to -12 dB peak; music -18 to -20 dB during speech, 18-20 dB below dialogue; duck 6-12 dB, up to 22 dB for complex educational topics) - both are recorded, neither is silently preferred",
+    "stem_level_ducking": "n/d (full-mix proxy only; no stems in the local files) - the proxy range corpus-wide is -2.11 to +1.06 dB, which does not reach either source's ducking depth, and a full-mix contrast cannot prove or disprove stem ducking"
+   },
+   "sd03_bpm_to_cut": {
+    "bpm_librosa_default_prior": 136.0,
+    "sd03_band_application": "inside the SD-03 energetic band 120-140 BPM (PG rule application, same caveat)",
+    "cut_to_beat_median_abs_ms_stored": 144.1,
+    "beat_grid_status": "QUARANTINED (2026-12-07 audit): cut-to-beat figures derive from a speech-contaminated librosa grid (full mix, not a music stem) with a ~23 ms hop floor and an octave-ambiguous tempo prior (R0) - stored in sound-tier.json, not cited as findings here"
+   },
+   "sd04_cross_domain_spread": "n/d (no sound identity exists in any local record - panel sound log names music on 0/113 shots, ffprobe tags name no track, decoded-audio streamhashes are all unique; a sound with no identity has no codable category spread. PG rule carried as a durability heuristic only)",
+   "tx01_cps": {
+    "cap": "20 CPS (Netflix adult profile; BBC states 160-180 wpm instead - TX-01 evidence line: supplied npm URL returned 403 on 2026-12-07; the 20 CPS / 42 chars / 2 lines Netflix figures are corroborated via search-surfaced standard summaries, the supplied page itself UNVERIFIED; the eye-tracking citation in TX-01 is a literal XXXX placeholder URL - UNVERIFIED, never guessed)",
+    "method": "per text shot: verbatim char count / shot dwell upper bound (P13) = minimum CPS; a shot over 20 on this bound is over the cap on any shorter true display",
+    "text_shots": [
+     {
+      "shot": 1,
+      "chars": 49,
+      "dwell_upper_bound_s": 3.0,
+      "cps_minimum": 16.33,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 2,
+      "chars": 142,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 23.67,
+      "over_20cps_cap_on_any_shorter_dwell": true
+     },
+     {
+      "shot": 3,
+      "chars": 108,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 18.0,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 4,
+      "chars": 45,
+      "dwell_upper_bound_s": 6.0,
+      "cps_minimum": 7.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     },
+     {
+      "shot": 5,
+      "chars": 18,
+      "dwell_upper_bound_s": 4.0,
+      "cps_minimum": 4.5,
+      "over_20cps_cap_on_any_shorter_dwell": false
+     }
+    ],
+    "shots_over_cap": 1
+   },
+   "tx02_line_count": "n/d (panel record does not log line breaks; a text segment is not a line - P13. TX-02 two-line finding: Wiley page returned 403 on 2026-12-07, UNVERIFIED first-hand; carried as database text only)",
+   "tx03_syntactic_font_sizing": "n/d (no font-size or bolding record exists in the panel record or any local dataset; the Dynamik source is an ACM page, not opened - ACM returns 403 on this corpus pattern - UNVERIFIED first-hand)",
+   "tx04_safe_zone": {
+    "conservative_all_three_band_1080x1920": "top 288 / bottom 672 / left 120 / right 300 px (VERIFIED first-hand 2026-12-07 at developeron29/vertical-safe-zones: TikTok 240/660/120/300-beside-buttons, Reels 270/670/65/65, Shorts 288/672/48/192, all-three 288/672/120/300; safe area 660x960 = 30.6% of frame)",
+    "per_item_violation": "n/d (text position per item is not in the panel record - P11C/P13; the two coded text positions corpus-wide are MassSpec header shots, upper zone, intersecting the smaller P11C top band as coded there)"
+   }
+  }
+ },
+ "counts": {
+  "boards": 19,
+  "true_peaks_measured": 19,
+  "boards_with_adjudicated_jump_cuts": 1,
+  "jump_cut_joins_total": 9,
+  "text_shots_over_20cps_minimum": 1,
+  "boards_over_minus1_dbtp": 11
+ }
+}
