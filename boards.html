@@ -13,7 +13,7 @@
   header.top{position:sticky;top:0;background:rgba(14,14,14,.96);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:6px;align-items:center;z-index:5}
   header.top .ttl{font-size:17px;margin:0 12px 0 0}
   header.top b{font-size:17px;font-weight:600;letter-spacing:.02em;margin-right:12px}
-  .navbtn{background:#1b1b1b;color:#e6e6e6;border:1px solid #2c2c2c;border-radius:999px;padding:7px 13px;font-size:13.5px;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
+  .navbtn{background:#1b1b1b;color:#e6e6e6;border:1px solid #2c2c2c;border-radius:999px;padding:7px 13px;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
   .navbtn.active{background:#f2f2f2;color:#111;border-color:#f2f2f2;font-weight:600}
   .navbtn{min-height:38px;display:inline-flex;align-items:center;touch-action:manipulation}
   .navbtn:hover{background:#262626;color:#f2f2f2}
@@ -34,15 +34,15 @@
   @media (min-width:1100px){#boardgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr))} #boardgrid .bicon{width:auto;min-width:0} #boardgrid .bicon img{width:100%;height:auto;aspect-ratio:1}}
   .bicon{position:relative;width:132px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
   .bicon img{width:132px;height:132px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
-  .bicon .bnum{position:absolute;top:106px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 13.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
+  .bicon .bnum{position:absolute;top:106px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 14px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
   .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
-  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em;font-size:13.5px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
-  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
+  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em;font-size:14px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:#c9c9c9;font-weight:600;white-space:nowrap}
   td code{font:13px ui-monospace,Menlo,monospace}
-  .note{font-size:13.5px;color:#c9c9c9}
+  .note{font-size:14px;color:#c9c9c9}
   section.vid{margin-top:34px;scroll-margin-top:66px}
   .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
   .vhead h2{margin:0;font-size:20px}
@@ -50,41 +50,41 @@
   .vhead .form{margin-top:8px;max-width:85ch;color:#d8d8d8}
   .vhead details.tx{margin-top:8px;max-width:85ch}
   .vhead details.tx summary{cursor:pointer;color:#d8d8d8;font-size:14px}
-  .vhead details.tx p{color:#d8d8d8;font-size:13.5px;line-height:1.6;margin:6px 0 2px}
+  .vhead details.tx p{color:#d8d8d8;font-size:14px;line-height:1.6;margin:6px 0 2px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
   .vhead video{width:100%;max-width:720px;border-radius:10px;display:block;background:#000;margin-top:10px}
-  .vhead .hint{color:#d8d8d8;font-size:13.5px;margin-top:6px}
+  .vhead .hint{color:#d8d8d8;font-size:14px;margin-top:6px}
   .panel{position:relative;cursor:pointer}
-  .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:13.5px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
+  .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:14px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
   .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
-  .pbody{padding:8px 10px 10px;font-size:13.5px;line-height:1.45}
-  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:13.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
+  .pbody{padding:8px 10px 10px;font-size:14px;line-height:1.45}
+  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:14px ui-monospace,Menlo,monospace;color:#e6e6e6}
   .prow b{color:var(--ink)}
   .an{margin-top:8px;border-top:1px solid var(--line);padding-top:7px}
-  .an .k{display:block;font-size:13.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
+  .an .k{display:block;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
   .pal{display:flex;height:14px;border-radius:3px;overflow:hidden;margin:2px 0 7px}
   .pal span{display:block;height:100%}
   .chiprow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
-  .chip{font-size:13.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
-  .tag{font-size:13.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
+  .chip{font-size:14px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
+  .tag{font-size:14px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
   .tag b{color:var(--txt);font-weight:600}
-  .gapline{font-size:13.5px;color:#e3c565;margin-top:4px}
-  .mrow{margin:6px 0;font-size:13.5px;color:#d8d8d8}
+  .gapline{font-size:14px;color:#e3c565;margin-top:4px}
+  .mrow{margin:6px 0;font-size:14px;color:#d8d8d8}
   .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:3px}
-  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:13.5px}
+  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:14px}
   .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
   .mfill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:#8a8a8a}
   .tick{position:absolute;top:-2px;width:1px;height:10px;background:#e3c565}
   .bmark{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#f2f2f2}
   .mrow .mv{color:var(--txt);white-space:nowrap}
   .f{margin:5px 0}
-  .f .k{display:block;font-size:13.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
+  .f .k{display:block;font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
   .err{color:#ff7b72;padding:20px 0}
-  footer{color:#c9c9c9;font-size:13.5px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
+  footer{color:#c9c9c9;font-size:14px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
   #recipes p, #recipes li { color: #d8d8d8; font-size: 15px; line-height: 1.55; }
   .std p { font-size: 15px; }
-@media (min-width:1100px){.bname{font-size:12.5px;letter-spacing:-.3px}}
+@media (min-width:1100px){.bname{font-size:13.5px;letter-spacing:-.3px}}
 @media (max-width:560px){#boardgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px} #boardgrid .bicon{width:auto;min-width:0} #boardgrid .bicon img{width:100%;height:auto;aspect-ratio:1} #boardgrid .bname{font-size:12.5px;min-height:3.9em} #boardgrid .bnum{top:52px}}
 </style>
 </head>
@@ -96,7 +96,7 @@
 <div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
 <p class="note" style="margin:2px 0 0">Boards are numbered by their watch-board card. There is no Board 3 — card 03 is a web infographic, which has no storyboard.</p>
 <style>@media (max-width:560px){header.top{flex-wrap:wrap}}</style>
-<p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:13.5px;color:#c9c9c9"></span> <button id="bclear" type="button" class="navbtn" style="display:none">Clear filter ✕</button></p>
+<p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:14px;color:#c9c9c9"></span> <button id="bclear" type="button" class="navbtn" style="display:none">Clear filter ✕</button></p>
 <main>
 
 
@@ -197,7 +197,7 @@
   <p><b>Documentation format.</b> The professional forms to converge on: the two-column AV script (picture | sound) for script-and-shot documentation, and the shot-list field set (number, size, angle, movement, lens, description, sound, duration, transition) — our board fields already map onto most of it; sound, lens and true shot number are the missing columns.</p>
   <p class="note">Sources for this pass: Barry Salt, statistical style analysis &amp; Cinemetrics (shot scale, ASL, camera-movement tabulation); David Bordwell on intensified continuity and the four editing relations; James Cutting's ASL samples; HSM University FILM-101/220 (continuity editing; rhythm &amp; ASL measurement); Tools for Film, shot-list field conventions; short-form retention-editing guides (Komet Media; Lynx Media Group; HyperFrames research notes) on hook frames, visual-change cadence and pattern interrupts. Full research note filed in the private archive: reports/film-language-patterns-2026-12-06.md.</p>
 </details>
-<details id="recipes" style="margin-top:26px;scroll-margin-top:66px"><summary style="font-size:19px;font-weight:700;cursor:pointer;padding:6px 0">Make them exactly — the format recipes <span style="font-size:13.5px;color:#c9c9c9;font-weight:400">9 formats · tap to open</span></summary>
+<details id="recipes" style="margin-top:26px;scroll-margin-top:66px"><summary style="font-size:19px;font-weight:700;cursor:pointer;padding:6px 0">Make them exactly — the format recipes <span style="font-size:14px;color:#c9c9c9;font-weight:400">9 formats · tap to open</span></summary>
   <p style="color:#d8d8d8;font-size:15px;max-width:72ch">Deconstructed from the boards above using Barry Salt's statistical style analysis (the method of his <i>Exact Remake</i> studies) and the FRAPA format-bible discipline: every format documented as a how-to manual — its repeatable mechanics, its numbers, and its non-negotiables, the elements that cannot change without breaking it.</p>
   <div class="vgrid" style="margin-top:14px">
   <article class="panel"><div class="pbody"><div class="fld"><b>1 · The Process Film</b> — Zack D. Films, “How Stitches Work” (255.9M)</div>
@@ -275,7 +275,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
   const nav=document.getElementById('boardgrid');
   const fmtViews=t=>{const m=/^([\d,]+) views$/.exec(t||'');if(!m)return t;const n=+m[1].replace(/,/g,'');return n>=1e6?(n/1e6).toFixed(2).replace(/0$/,'')+'M views':n>=1e3?Math.round(n/1e3)+'K views':t};
   const fidOf=v=>v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0');
-  nav.innerHTML=[...d.videos].sort((a,b)=>a.board-b.board).map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span><span class="bname">${v.account}</span></a>`).join('');
+  nav.innerHTML=[...d.videos].sort((a,b)=>a.board-b.board).map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span><span class="bname">${v.account.replace('MassSpecEverything','MassSpec\u00ADEverything')}</span></a>`).join('');
   const markCur=()=>{ const h=location.hash.slice(1); nav.querySelectorAll('.bicon').forEach(a=>a.classList.toggle('cur', a.getAttribute('data-bid')===h)); };
   nav.addEventListener('click',()=>setTimeout(markCur,0));
   markCur();

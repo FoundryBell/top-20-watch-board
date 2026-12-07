@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (62 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (64 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -156,3 +156,4 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
    record of that sync, kept as written).
 
 *Addendum (2026-12-07, nav-UX round 9): Layer 3 now lists 62 files + the v4-2-data folder — the P14B and P15 reports, mirrored earlier, were missing from the table and are now listed; the header count is corrected to match.*
+*Addendum (2026-12-07, nav-UX round 10): Layer 3 now lists 64 files + the v4-2-data folder — the P23-upgrade and P29 cover reports, mirrored after round 9, were already listed as rows but the header count was stale; the header is corrected to match the table.*
