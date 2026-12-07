@@ -38,7 +38,7 @@
   #totop.show { display: block; }
   .hero { padding: 14px 4px 12px; border-bottom: 1px solid #1e1e1e; margin-bottom: 18px; }
   .hero h2 { font-size: 21px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
-  .hero h2 b { color: #8f8f8f; font-weight: 700; }
+  .hero h2 b { color: #d8d8d8; font-weight: 700; }
   .hero .stats { display: flex; gap: 4px 14px; flex-wrap: wrap; margin-top: 10px; }
   .hero .stat { font-size: 13px; color: #c9c9c9; padding: 2px 10px 2px 0; }
   .hero .stat b { display: inline; color: #f2f2f2; font-size: 14px; margin-right: 5px; }
@@ -148,6 +148,18 @@
   #scount { font-size: 13px; color: #c9c9c9; white-space: nowrap; }
   #sclear { display: none; }
   #sclear.show { display: inline-flex; }
+
+  .lb-nostill{display:inline-flex;align-items:center;justify-content:center;background:#1b1b1b;border:1px solid #2c2c2c;color:#b5b5b5;font-size:10.5px;text-align:center;line-height:1.2}
+  #snores{max-width:1240px;margin:14px auto 0;padding:12px 16px;background:#1b1b1b;border:1px solid #2c2c2c;border-radius:12px;font-size:14.5px;color:#e6e6e6}
+  #snores button{margin-left:10px}
+  @media (max-width: 560px){
+    .navrow.top{flex-wrap:wrap}
+    .navrow.top #search{flex:1 1 100%;order:3;max-width:none}
+    .hero{padding:10px 4px 10px;margin-bottom:12px}
+    .hero h2{font-size:18px}
+    .hero .stats{gap:2px 10px;margin-top:7px}
+    .hero .stat{font-size:12.5px;padding:1px 0}
+  }
 </style>
 </head>
 <body>
@@ -175,6 +187,7 @@
     </div>
   </div>
 </nav>
+<p id="snores" hidden>No matches on the board — try an account name, a food, or a word they say.<button class="navbtn" id="snores-clear" type="button">Clear search</button></p>
 <main>
 <section class="hero">
   <h2>149 food &amp; health accounts, watched closely. <b>The biggest post is a toddler baking brownies — 2.09 billion views.</b></h2>
@@ -192,12 +205,12 @@
   <div class="lb-row" data-goto="16"><img class="lb-thumb" loading="lazy" src="posters/16.jpg" alt=""><span class="lb-rank">1</span><span class="lb-name">Bobby Parrish / FlavCity</span><span class="lb-title">“Rose Makes Brownies”</span><span class="lb-views">2.09B views</span></div>
   <div class="lb-row" data-goto="12"><img class="lb-thumb" loading="lazy" src="posters/12.jpg" alt=""><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
   <div class="lb-row" data-goto="13"><img class="lb-thumb" loading="lazy" src="posters/13.jpg" alt=""><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
-  <div class="lb-row" data-goto="22"><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
+  <div class="lb-row" data-goto="22"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
   <div class="lb-row" data-goto="23"><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
   <div class="lb-row" data-goto="17"><img class="lb-thumb" loading="lazy" src="posters/17.jpg" alt=""><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
   <div class="lb-row" data-goto="21"><img class="lb-thumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
   <div class="lb-row" data-goto="14"><img class="lb-thumb" loading="lazy" src="posters/14.jpg" alt=""><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
-  <div class="lb-row" data-goto="26"><span class="lb-rank">9</span><span class="lb-name">Emilio Vega (AI)</span><span class="lb-title">“Unblock your ears in five minutes”</span><span class="lb-views">6.5M+ views</span></div>
+  <div class="lb-row" data-goto="26"><span class="lb-thumb lb-nostill">No still</span><span class="lb-rank">9</span><span class="lb-name">Emilio Vega (AI)</span><span class="lb-title">“Unblock your ears in five minutes”</span><span class="lb-views">6.5M+ views</span></div>
   <div class="lb-row" data-goto="24"><img class="lb-thumb" loading="lazy" src="ai-posters/ken.jpg" alt=""><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
   <div class="lb-row" data-goto="15"><img class="lb-thumb" loading="lazy" src="posters/15.jpg" alt=""><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
   <div class="lb-row" data-goto="1"><img class="lb-thumb" loading="lazy" src="posters/01.jpg" alt=""><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
@@ -234,6 +247,8 @@
   <div class="name">Compound Interest / Andy Brunning</div>
   <div class="title">The Chemistry of Garlic</div>
   <img class="full" src="garlic-chemistry.png" alt="The Chemistry of Garlic — Compound Interest">
+  <div class="metric">Web infographic — no video, no storyboard; the poster itself is the post.</div>
+  <a class="cardbtn" href="https://www.compoundchem.com/2014/05/05/what-compounds-cause-garlic-breath-the-chemistry-of-garlic/" target="_blank" rel="noopener">View the full infographic ↗</a>
   <span class="src">https:/<wbr>/<wbr>www.compoundchem.com/<wbr>2014/<wbr>05/<wbr>05/<wbr>what-compounds-cause-garlic-breath-the-chemistry-of-garlic/<wbr></span>
 </article>
 
@@ -1315,6 +1330,28 @@
       out.textContent = n + (n === 1 ? ' match' : ' matches');
     });
     clr.addEventListener('click', function(){ box.value=''; box.dispatchEvent(new Event('input')); box.focus(); });
+  })();
+</script>
+
+<script>
+  // Round 2: section headers carry their account counts
+  document.querySelectorAll('#board .tier').forEach(function(t){
+    var n = 0, el = t.nextElementSibling;
+    while (el && !el.classList.contains('tier')) { if (el.classList.contains('card')) n++; el = el.nextElementSibling; }
+    if (n) t.textContent = t.textContent.replace(/\s*·\s*\d+ accounts$/, '') + ' · ' + n + ' accounts';
+  });
+  // Round 2: a real no-results state for search
+  (function(){
+    var box = document.getElementById('search'), hint = document.getElementById('snores');
+    if (!box || !hint) return;
+    box.addEventListener('input', function(){
+      var q = box.value.trim(), n = 0;
+      document.querySelectorAll('#board .card:not(.hidden), #more .mrow:not(.hidden), #more .mcard:not(.hidden)').forEach(function(){ n++; });
+      hint.hidden = !(q && n === 0);
+    });
+    document.getElementById('snores-clear').addEventListener('click', function(){
+      box.value = ''; box.dispatchEvent(new Event('input')); box.focus();
+    });
   })();
 </script>
 </body>
