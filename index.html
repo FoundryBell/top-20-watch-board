@@ -109,6 +109,8 @@
   .mnote { color: #c9c9c9; font-size: 14px; padding: 4px 0 8px; }
   #more, #tablewrap { scroll-margin-top: 148px; }
   @media (max-width: 699px) { #more, #tablewrap { scroll-margin-top: 282px; } }
+  #tablewrap thead th { position: sticky; top: 148px; background: #141414; z-index: 2; }
+  @media (max-width: 699px) { #tablewrap thead th { top: 282px; } }
   #tablewrap { background: #141414; border: 1px solid #262626; border-radius: 12px; padding: 14px 16px; overflow-x: auto; }
   #tablewrap h2 { font-size: 15px; font-weight: 700; color: #f2f2f2; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
   table#accounts { border-collapse: collapse; width: 100%; font-size: 14px; }
@@ -169,7 +171,7 @@
   .card .tx{display:inline-block;vertical-align:top} .card .tx[open]{display:block}
   footer.sitefoot{max-width:1240px;margin:0 auto;padding:18px 16px 34px;border-top:1px solid #262626;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:#c9c9c9}
   footer.sitefoot a{color:#e6e6e6}
-  @media (max-width:560px){ .actions{flex-wrap:wrap;gap:4px} .actions .watchbtn{flex:1 1 42%;min-height:32px;padding:4px 10px} .actions details{flex:1 1 42%} .actions .tx summary{padding:4px 10px} .actions .cardbtn{flex:1 1 100%;text-align:center;min-height:32px;padding:4px 10px} .card .title{ -webkit-line-clamp:3; min-height:3.9em; } .icobtn span{font-size:13px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em} }
+  @media (max-width:560px){ .actions{flex-wrap:wrap;gap:4px} .actions .watchbtn{flex:1 1 42%;min-height:32px;padding:4px 10px} .actions details{flex:1 1 42%} .actions .tx summary{padding:4px 10px} .actions .cardbtn{flex:1 1 100%;text-align:center;min-height:32px;padding:4px 10px} .card .title{ -webkit-line-clamp:3; min-height:3.9em; } .icobtn span{font-size:12px;letter-spacing:-.2px;padding:0 2px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em} }
   .src a { white-space: nowrap; }
 </style>
 </head>
@@ -178,7 +180,7 @@
 <nav>
   <div class="nav-in">
     <div class="navrow top">
-      <h1 class="brand">Watch Board</h1>
+      <h1 class="brand"><a href="./" style="color:inherit;text-decoration:none">Watch Board</a></h1>
       <input id="search" type="search" aria-label="Search accounts, foods, spoken words" placeholder="Search accounts, foods, spoken words…" autocomplete="off">
       <button id="sclear" class="navbtn" type="button">Clear ✕</button><span id="scount" aria-live="polite"></span>
     </div>
@@ -194,7 +196,7 @@
       <button class="navbtn icobtn" data-view="swarm" type="button"><img src="icons/ic-swarm.jpg" alt=""><span>Swarm</span></button>
       <button class="navbtn icobtn" data-view="more" type="button"><img src="icons/ic-more.jpg" alt=""><span>More</span></button>
       <button class="navbtn icobtn" data-view="table" type="button"><img src="icons/ic-table.jpg" alt=""><span>Table</span></button>
-      <a class="navbtn icobtn" href="boards.html"><img src="icons/ic-boards.jpg" alt=""><span>Boards</span></a>
+      <a class="navbtn icobtn" href="boards.html"><img src="icons/ic-boards.jpg" alt=""><span>Boards ↗</span></a>
     </div>
   </div>
 </nav>
@@ -207,7 +209,7 @@
     <span class="stat"><b>46 / 46</b>transcribed, word for word</span>
     <span class="stat"><b>19</b>professional storyboards</span>
     <span class="stat"><b>✓</b>every post verified</span>
-    <a class="stat" href="#ai-index" style="color:inherit;text-decoration:none"><b>8</b> AI personas, top posts broken down ↓</a>
+    <a class="stat" href="#ai-index" style="color:inherit;text-decoration:underline;text-underline-offset:3px"><b>8</b> AI personas, top posts broken down ↓</a>
   </div>
 <p class="jumprow">On this page: <a href="#board">Top cards</a> · <a href="#ai-index">AI personas</a> · <a href="#tablewrap">All accounts table</a> · <a href="#more">More accounts</a> · <a href="boards.html">Storyboards</a> · <a href="megapicture.html">Megapicture</a></p></div>
 

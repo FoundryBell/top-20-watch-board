@@ -17,7 +17,8 @@
   .navbtn.active{background:#f2f2f2;color:#111;border-color:#f2f2f2;font-weight:600}
   .navbtn{min-height:38px;display:inline-flex;align-items:center;touch-action:manipulation}
   .navbtn:hover{background:#262626;color:#f2f2f2}
-  a:focus-visible, button:focus-visible, summary:focus-visible{outline:2px solid #f2f2f2;outline-offset:2px}
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible{outline:2px solid #f2f2f2;outline-offset:2px}
+  #bfilter::placeholder{color:#b5b5b5}
   .skip{position:absolute;left:-999px;top:0;background:#f2f2f2;color:#111;padding:10px 16px;z-index:50;font-size:14px}
   .skip:focus{left:8px;top:8px}
   .boardfoot{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
@@ -90,9 +91,9 @@
 </head>
 <body>
 <a class="skip" href="#boards">Skip to boards</a>
-<header class="top"><h1 class="ttl">Boards</h1><a class="navbtn" href="index.html">Watch board</a>
+<header class="top"><h1 class="ttl"><a href="index.html" style="color:inherit;text-decoration:none">Boards</a></h1><a class="navbtn" href="index.html">Watch board</a>
   <a class="navbtn" href="#recipes">Recipes</a><a class="navbtn" href="megapicture.html">Megapicture</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
-<p style="font-size:14.5px;color:#d8d8d8;margin:10px 2px 2px">19 storyboards, one per post — 113 panels in all. Tap a board to jump straight to it.</p>
+<p style="font-size:14.5px;color:#d8d8d8;margin:10px 2px 2px">19 storyboards, one per post — 113 panels in all. Tap a board to jump straight to it. <a class="navbtn" href="#01-carvalho" style="margin-left:8px">↓ Jump to Board 1</a></p>
 <div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
 <p class="note" style="margin:2px 0 0">Boards are numbered by their watch-board card. There is no Board 3 — card 03 is a web infographic, which has no storyboard.</p>
 <style>@media (max-width:560px){header.top{flex-wrap:wrap}}</style>
@@ -280,12 +281,15 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
   nav.addEventListener('click',()=>setTimeout(markCur,0));
   markCur();
   const sorted=[...d.videos].sort((a,b)=>a.board-b.board);
+  const SIZEMAP={ECU:'Extreme close-up',CU:'Close-up',MCU:'Medium close-up',MS:'Medium shot',MLS:'Medium-long shot',FS:'Full shot',WS:'Wide shot',EWS:'Extreme wide shot'};
+  const expandSize=t=>String(t).replace(/\b(ECU|MCU|MLS|EWS|CU|MS|FS|WS)\b/g,m=>SIZEMAP[m]||m);
   sorted.forEach(v=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     const bidx=sorted.indexOf(v);
     let topfh='';
     if(bidx>0) topfh+=`<a class="navbtn" href="#${sorted[bidx-1].id}">← Board ${sorted[bidx-1].board} · ${sorted[bidx-1].account.split(' /')[0]}</a> `;
     if(bidx<sorted.length-1) topfh+=`<a class="navbtn" href="#${sorted[bidx+1].id}">Board ${sorted[bidx+1].board} · ${sorted[bidx+1].account.split(' /')[0]} →</a>`;
+    topfh+=`<a class="navbtn" href="index.html#card-${String(v.board).padStart(2,'0')}">See card ${String(v.board).padStart(2,'0')} on the watch board</a>`;
     sec.innerHTML=`<div class="vhead"><h2>Board ${v.board} · ${v.account} — ${v.title}</h2>
       <div class="meta">Card ${String(v.board).padStart(2,'0')} on the watch board · ${v.platform} · ${v.duration} · ${fmtViews(v.views)} · ${v.shots.length} shots</div>
       <p class="form">${topfh}</p>
@@ -332,8 +336,8 @@ ${v.signature.color_drift ? `<b>Colour drift (P8, AI boards).</b> Panel-mean ΔE
     v.shots.forEach(s=>{
       const p=document.createElement('article'); p.className='panel';
       let h=`<button type="button" class="seek" aria-label="Play from ${s.tc_in}">▶ ${s.tc_in}</button><img loading="lazy" src="panels/${v.id}/shot-${String(s.n).padStart(2,'0')}.jpg" alt="${v.account} shot ${s.n}">
-      <div class="pbody"><div class="prow"><span><b>SC 1 · SH ${String(s.n).padStart(2,'0')}</b></span><span>TC ${s.tc_in}–${s.tc_out}</span><span>${s.dur} · ${s.frames.replace(/(\d+)f$/, (m, n) => Number(n).toLocaleString('en-US') + ' frames')}</span><span>${s.transition.toUpperCase()}</span></div>
-      <div class="f"><span class="k">Size · Angle · Camera</span>${s.size} · ${s.angle} · ${s.camera}</div>`;
+      <div class="pbody"><div class="prow"><span><b>Shot ${String(s.n).padStart(2,'0')}</b></span><span>${s.tc_in}–${s.tc_out}</span><span>${s.dur} · ${s.frames.replace(/(\d+)f$/, (m, n) => Number(n).toLocaleString('en-US') + ' frames')}</span><span>${s.transition.charAt(0).toUpperCase()+s.transition.slice(1).toLowerCase()}</span></div>
+      <div class="f"><span class="k">Size · Angle · Camera</span>${expandSize(s.size)} · ${s.angle} · ${s.camera}</div>`;
       F.forEach(([k,label])=>{ if(s[k]!==undefined){ h+=`<div class="f"><span class="k">${label}</span>${s[k]}</div>`; } });
       h+=anBlock(s);
       p.innerHTML=h+'</div>';
