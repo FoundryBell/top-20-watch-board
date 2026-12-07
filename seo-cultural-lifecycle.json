@@ -1,0 +1,2536 @@
+{
+ "generated": "2026-12-07",
+ "block": "Phase 4 P16/P18/P21/P24/P25/P27",
+ "boards": [
+  {
+   "slug": "16-parrish",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "dirty",
+      "count": 2
+     },
+     {
+      "term": "hands",
+      "count": 1
+     },
+     {
+      "term": "whoa",
+      "count": 1
+     },
+     {
+      "term": "easy",
+      "count": 1
+     },
+     {
+      "term": "girl",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [],
+    "title_keywords": [
+     "rose",
+     "makes",
+     "brownies",
+     "shorts"
+    ],
+    "spoken_tokens_content": 6,
+    "spoken_types_content": 5,
+    "semantic_density_types_per_token": 0.833,
+    "on_screen_tokens_content": 0,
+    "hashtag_inventory_in_record": [
+     "#shorts"
+    ],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries #shorts",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "12-zack",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "wound",
+      "count": 3
+     },
+     {
+      "term": "stitches",
+      "count": 2
+     },
+     {
+      "term": "skin",
+      "count": 2
+     },
+     {
+      "term": "together",
+      "count": 2
+     },
+     {
+      "term": "tissues",
+      "count": 2
+     },
+     {
+      "term": "get",
+      "count": 1
+     },
+     {
+      "term": "doctor",
+      "count": 1
+     },
+     {
+      "term": "threads",
+      "count": 1
+     },
+     {
+      "term": "needle",
+      "count": 1
+     },
+     {
+      "term": "through",
+      "count": 1
+     },
+     {
+      "term": "pulls",
+      "count": 1
+     },
+     {
+      "term": "tight",
+      "count": 1
+     },
+     {
+      "term": "close",
+      "count": 1
+     },
+     {
+      "term": "hold",
+      "count": 1
+     },
+     {
+      "term": "edges",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [],
+    "title_keywords": [
+     "stitches",
+     "work"
+    ],
+    "spoken_tokens_content": 43,
+    "spoken_types_content": 37,
+    "semantic_density_types_per_token": 0.86,
+    "on_screen_tokens_content": 0,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "13-gartner",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "skin",
+      "count": 7
+     },
+     {
+      "term": "thickness",
+      "count": 4
+     },
+     {
+      "term": "off",
+      "count": 3
+     },
+     {
+      "term": "that's",
+      "count": 3
+     },
+     {
+      "term": "partial",
+      "count": 3
+     },
+     {
+      "term": "graft",
+      "count": 3
+     },
+     {
+      "term": "get",
+      "count": 2
+     },
+     {
+      "term": "scrape",
+      "count": 2
+     },
+     {
+      "term": "video",
+      "count": 2
+     },
+     {
+      "term": "actually",
+      "count": 2
+     },
+     {
+      "term": "really",
+      "count": 1
+     },
+     {
+      "term": "bad",
+      "count": 1
+     },
+     {
+      "term": "burn",
+      "count": 1
+     },
+     {
+      "term": "doctor",
+      "count": 1
+     },
+     {
+      "term": "dead",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "skin",
+      "count": 3
+     },
+     {
+      "term": "off",
+      "count": 2
+     },
+     {
+      "term": "dermatome",
+      "count": 2
+     },
+     {
+      "term": "thickness",
+      "count": 2
+     },
+     {
+      "term": "get",
+      "count": 1
+     },
+     {
+      "term": "really",
+      "count": 1
+     },
+     {
+      "term": "bad",
+      "count": 1
+     },
+     {
+      "term": "burn",
+      "count": 1
+     },
+     {
+      "term": "scrape",
+      "count": 1
+     },
+     {
+      "term": "damaged",
+      "count": 1
+     },
+     {
+      "term": "cut",
+      "count": 1
+     },
+     {
+      "term": "healthy",
+      "count": 1
+     },
+     {
+      "term": "mix",
+      "count": 1
+     },
+     {
+      "term": "done",
+      "count": 1
+     },
+     {
+      "term": "actually",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "skin",
+     "grafts",
+     "work",
+     "surgeon",
+     "reacts"
+    ],
+    "spoken_tokens_content": 67,
+    "spoken_types_content": 46,
+    "semantic_density_types_per_token": 0.687,
+    "on_screen_tokens_content": 31,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "17-bowring",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "poop",
+      "count": 5
+     },
+     {
+      "term": "it's",
+      "count": 3
+     },
+     {
+      "term": "you've",
+      "count": 3
+     },
+     {
+      "term": "got",
+      "count": 3
+     },
+     {
+      "term": "ghost",
+      "count": 2
+     },
+     {
+      "term": "you're",
+      "count": 2
+     },
+     {
+      "term": "like",
+      "count": 2
+     },
+     {
+      "term": "pooped",
+      "count": 2
+     },
+     {
+      "term": "gone",
+      "count": 2
+     },
+     {
+      "term": "because",
+      "count": 2
+     },
+     {
+      "term": "enough",
+      "count": 2
+     },
+     {
+      "term": "fiber",
+      "count": 2
+     },
+     {
+      "term": "mean",
+      "count": 1
+     },
+     {
+      "term": "type",
+      "count": 1
+     },
+     {
+      "term": "may",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "poop",
+      "count": 2
+     },
+     {
+      "term": "mean",
+      "count": 1
+     },
+     {
+      "term": "it's",
+      "count": 1
+     },
+     {
+      "term": "gone",
+      "count": 1
+     },
+     {
+      "term": "fiber",
+      "count": 1
+     },
+     {
+      "term": "don't",
+      "count": 1
+     },
+     {
+      "term": "got",
+      "count": 1
+     },
+     {
+      "term": "enough",
+      "count": 1
+     },
+     {
+      "term": "circadian",
+      "count": 1
+     },
+     {
+      "term": "rhythms",
+      "count": 1
+     },
+     {
+      "term": "day",
+      "count": 1
+     },
+     {
+      "term": "natural",
+      "count": 1
+     },
+     {
+      "term": "following",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "poop",
+     "mean"
+    ],
+    "spoken_tokens_content": 60,
+    "spoken_types_content": 42,
+    "semantic_density_types_per_token": 0.7,
+    "on_screen_tokens_content": 14,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "14-insidebody",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [],
+    "on_screen_keyword_inventory_top15": [],
+    "title_keywords": [
+     "happens",
+     "inside",
+     "body",
+     "eat",
+     "green",
+     "chili"
+    ],
+    "spoken_tokens_content": 0,
+    "spoken_types_content": 0,
+    "semantic_density_types_per_token": "n/d — no transcript tokens (no speech in copy)",
+    "on_screen_tokens_content": 0,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "07-perez",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "melatonina",
+      "count": 7
+     },
+     {
+      "term": "dormir",
+      "count": 2
+     },
+     {
+      "term": "mejor",
+      "count": 2
+     },
+     {
+      "term": "sueño",
+      "count": 2
+     },
+     {
+      "term": "efecto",
+      "count": 2
+     },
+     {
+      "term": "pasa",
+      "count": 2
+     },
+     {
+      "term": "despiertas",
+      "count": 2
+     },
+     {
+      "term": "noche",
+      "count": 2
+     },
+     {
+      "term": "liberación",
+      "count": 2
+     },
+     {
+      "term": "poco",
+      "count": 2
+     },
+     {
+      "term": "cuál",
+      "count": 1
+     },
+     {
+      "term": "según",
+      "count": 1
+     },
+     {
+      "term": "problema",
+      "count": 1
+     },
+     {
+      "term": "dura",
+      "count": 1
+     },
+     {
+      "term": "apenas",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "melatonina",
+      "count": 3
+     },
+     {
+      "term": "problema",
+      "count": 2
+     },
+     {
+      "term": "sueño",
+      "count": 2
+     },
+     {
+      "term": "despierto",
+      "count": 2
+     },
+     {
+      "term": "cuál",
+      "count": 1
+     },
+     {
+      "term": "mejor",
+      "count": 1
+     },
+     {
+      "term": "según",
+      "count": 1
+     },
+     {
+      "term": "efecto",
+      "count": 1
+     },
+     {
+      "term": "dura",
+      "count": 1
+     },
+     {
+      "term": "menos",
+      "count": 1
+     },
+     {
+      "term": "desde",
+      "count": 1
+     },
+     {
+      "term": "libera",
+      "count": 1
+     },
+     {
+      "term": "suplemento",
+      "count": 1
+     },
+     {
+      "term": "adecuado",
+      "count": 1
+     },
+     {
+      "term": "depende",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "elige",
+     "bien",
+     "suplemento",
+     "melatonina"
+    ],
+    "spoken_tokens_content": 83,
+    "spoken_types_content": 68,
+    "semantic_density_types_per_token": 0.819,
+    "on_screen_tokens_content": 32,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "Spanish",
+    "format_localisation": "Spanish-language instance of a format family boarded in English elsewhere (glocalised instance, coded from the record's language field)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "08-ihl",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "may",
+      "count": 2
+     },
+     {
+      "term": "atherosclerosis",
+      "count": 2
+     },
+     {
+      "term": "cholesterol",
+      "count": 2
+     },
+     {
+      "term": "build",
+      "count": 2
+     },
+     {
+      "term": "blood",
+      "count": 2
+     },
+     {
+      "term": "garlic",
+      "count": 2
+     },
+     {
+      "term": "here's",
+      "count": 1
+     },
+     {
+      "term": "natural",
+      "count": 1
+     },
+     {
+      "term": "remedy",
+      "count": 1
+     },
+     {
+      "term": "help",
+      "count": 1
+     },
+     {
+      "term": "clear",
+      "count": 1
+     },
+     {
+      "term": "condition",
+      "count": 1
+     },
+     {
+      "term": "where",
+      "count": 1
+     },
+     {
+      "term": "fat",
+      "count": 1
+     },
+     {
+      "term": "arteries",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "may",
+      "count": 2
+     },
+     {
+      "term": "garlic",
+      "count": 2
+     },
+     {
+      "term": "remedy",
+      "count": 1
+     },
+     {
+      "term": "where",
+      "count": 1
+     },
+     {
+      "term": "fat",
+      "count": 1
+     },
+     {
+      "term": "making",
+      "count": 1
+     },
+     {
+      "term": "harder",
+      "count": 1
+     },
+     {
+      "term": "known",
+      "count": 1
+     },
+     {
+      "term": "lower",
+      "count": 1
+     },
+     {
+      "term": "blood",
+      "count": 1
+     },
+     {
+      "term": "pressure",
+      "count": 1
+     },
+     {
+      "term": "eat",
+      "count": 1
+     },
+     {
+      "term": "always",
+      "count": 1
+     },
+     {
+      "term": "check",
+      "count": 1
+     },
+     {
+      "term": "adding",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "natural",
+     "ways",
+     "clean",
+     "arteries"
+    ],
+    "spoken_tokens_content": 44,
+    "spoken_types_content": 38,
+    "semantic_density_types_per_token": 0.864,
+    "on_screen_tokens_content": 19,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "01-carvalho",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "plaque",
+      "count": 31
+     },
+     {
+      "term": "statin",
+      "count": 27
+     },
+     {
+      "term": "heart",
+      "count": 23
+     },
+     {
+      "term": "also",
+      "count": 17
+     },
+     {
+      "term": "that's",
+      "count": 16
+     },
+     {
+      "term": "about",
+      "count": 14
+     },
+     {
+      "term": "attacks",
+      "count": 14
+     },
+     {
+      "term": "blood",
+      "count": 14
+     },
+     {
+      "term": "statins",
+      "count": 14
+     },
+     {
+      "term": "intense",
+      "count": 13
+     },
+     {
+      "term": "treatment",
+      "count": 13
+     },
+     {
+      "term": "just",
+      "count": 12
+     },
+     {
+      "term": "people",
+      "count": 12
+     },
+     {
+      "term": "didn't",
+      "count": 11
+     },
+     {
+      "term": "looked",
+      "count": 11
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "effects",
+      "count": 3
+     },
+     {
+      "term": "ldl",
+      "count": 3
+     },
+     {
+      "term": "statin",
+      "count": 3
+     },
+     {
+      "term": "coming",
+      "count": 2
+     },
+     {
+      "term": "reduction",
+      "count": 2
+     },
+     {
+      "term": "placebo",
+      "count": 2
+     },
+     {
+      "term": "significant",
+      "count": 2
+     },
+     {
+      "term": "systolic",
+      "count": 2
+     },
+     {
+      "term": "mmhg",
+      "count": 2
+     },
+     {
+      "term": "benefit",
+      "count": 2
+     },
+     {
+      "term": "brain",
+      "count": 1
+     },
+     {
+      "term": "ezetimibe",
+      "count": 1
+     },
+     {
+      "term": "tablets",
+      "count": 1
+     },
+     {
+      "term": "usp",
+      "count": 1
+     },
+     {
+      "term": "baseline",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "statins",
+     "after"
+    ],
+    "spoken_tokens_content": 1327,
+    "spoken_types_content": 514,
+    "semantic_density_types_per_token": 0.387,
+    "on_screen_tokens_content": 47,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "04-tardibabe",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "tears",
+      "count": 1
+     },
+     {
+      "term": "look",
+      "count": 1
+     },
+     {
+      "term": "like",
+      "count": 1
+     },
+     {
+      "term": "microscope",
+      "count": 1
+     },
+     {
+      "term": "tardibabe",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "tears",
+     "drying",
+     "microscope"
+    ],
+    "spoken_tokens_content": 0,
+    "spoken_types_content": 0,
+    "semantic_density_types_per_token": "n/d — no transcript tokens (no speech in copy)",
+    "on_screen_tokens_content": 5,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "19-insideyourbody",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "body",
+      "count": 4
+     },
+     {
+      "term": "raw",
+      "count": 3
+     },
+     {
+      "term": "egg",
+      "count": 3
+     },
+     {
+      "term": "people",
+      "count": 2
+     },
+     {
+      "term": "protein",
+      "count": 2
+     },
+     {
+      "term": "down",
+      "count": 2
+     },
+     {
+      "term": "stomach",
+      "count": 2
+     },
+     {
+      "term": "here's",
+      "count": 2
+     },
+     {
+      "term": "proteins",
+      "count": 2
+     },
+     {
+      "term": "like",
+      "count": 2
+     },
+     {
+      "term": "tiny",
+      "count": 2
+     },
+     {
+      "term": "called",
+      "count": 2
+     },
+     {
+      "term": "peptides",
+      "count": 2
+     },
+     {
+      "term": "amino",
+      "count": 2
+     },
+     {
+      "term": "acids",
+      "count": 2
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "body",
+      "count": 3
+     },
+     {
+      "term": "raw",
+      "count": 2
+     },
+     {
+      "term": "stomach",
+      "count": 2
+     },
+     {
+      "term": "eggs",
+      "count": 1
+     },
+     {
+      "term": "inside",
+      "count": 1
+     },
+     {
+      "term": "actually",
+      "count": 1
+     },
+     {
+      "term": "happens",
+      "count": 1
+     },
+     {
+      "term": "egg",
+      "count": 1
+     },
+     {
+      "term": "slides",
+      "count": 1
+     },
+     {
+      "term": "treats",
+      "count": 1
+     },
+     {
+      "term": "acid",
+      "count": 1
+     },
+     {
+      "term": "immediately",
+      "count": 1
+     },
+     {
+      "term": "starting",
+      "count": 1
+     },
+     {
+      "term": "break",
+      "count": 1
+     },
+     {
+      "term": "digestive",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "happens",
+     "drink",
+     "raw",
+     "eggs"
+    ],
+    "spoken_tokens_content": 113,
+    "spoken_types_content": 94,
+    "semantic_density_types_per_token": 0.832,
+    "on_screen_tokens_content": 50,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "05-massspec",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "layer",
+      "count": 3
+     },
+     {
+      "term": "meat",
+      "count": 2
+     },
+     {
+      "term": "going",
+      "count": 2
+     },
+     {
+      "term": "spin",
+      "count": 2
+     },
+     {
+      "term": "out",
+      "count": 2
+     },
+     {
+      "term": "it's",
+      "count": 2
+     },
+     {
+      "term": "like",
+      "count": 2
+     },
+     {
+      "term": "feel",
+      "count": 2
+     },
+     {
+      "term": "add",
+      "count": 1
+     },
+     {
+      "term": "mil",
+      "count": 1
+     },
+     {
+      "term": "water",
+      "count": 1
+     },
+     {
+      "term": "sonicate",
+      "count": 1
+     },
+     {
+      "term": "mixture",
+      "count": 1
+     },
+     {
+      "term": "fatty",
+      "count": 1
+     },
+     {
+      "term": "top",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "part",
+      "count": 2
+     },
+     {
+      "term": "finale",
+      "count": 2
+     },
+     {
+      "term": "small",
+      "count": 2
+     },
+     {
+      "term": "molecules",
+      "count": 2
+     },
+     {
+      "term": "seasoning",
+      "count": 2
+     },
+     {
+      "term": "instrument",
+      "count": 1
+     },
+     {
+      "term": "software",
+      "count": 1
+     },
+     {
+      "term": "method",
+      "count": 1
+     },
+     {
+      "term": "settings",
+      "count": 1
+     },
+     {
+      "term": "chromatogram",
+      "count": 1
+     },
+     {
+      "term": "compound",
+      "count": 1
+     },
+     {
+      "term": "tables",
+      "count": 1
+     },
+     {
+      "term": "carnosine",
+      "count": 1
+     },
+     {
+      "term": "theobromine",
+      "count": 1
+     },
+     {
+      "term": "carnitine",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "taco",
+     "bell",
+     "series",
+     "part",
+     "finale",
+     "small",
+     "molecules",
+     "seasoning"
+    ],
+    "spoken_tokens_content": 60,
+    "spoken_types_content": 51,
+    "semantic_density_types_per_token": 0.85,
+    "on_screen_tokens_content": 24,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "09-foodactions",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "garlic",
+      "count": 9
+     },
+     {
+      "term": "blood",
+      "count": 7
+     },
+     {
+      "term": "enzyme",
+      "count": 6
+     },
+     {
+      "term": "clove",
+      "count": 5
+     },
+     {
+      "term": "physically",
+      "count": 5
+     },
+     {
+      "term": "cells",
+      "count": 5
+     },
+     {
+      "term": "system",
+      "count": 4
+     },
+     {
+      "term": "pressure",
+      "count": 4
+     },
+     {
+      "term": "inside",
+      "count": 4
+     },
+     {
+      "term": "biological",
+      "count": 4
+     },
+     {
+      "term": "cardiovascular",
+      "count": 3
+     },
+     {
+      "term": "medications",
+      "count": 3
+     },
+     {
+      "term": "highly",
+      "count": 3
+     },
+     {
+      "term": "completely",
+      "count": 3
+     },
+     {
+      "term": "synthesize",
+      "count": 3
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "alliin",
+      "count": 2
+     },
+     {
+      "term": "mechanical",
+      "count": 1
+     },
+     {
+      "term": "strain",
+      "count": 1
+     },
+     {
+      "term": "amino",
+      "count": 1
+     },
+     {
+      "term": "acid",
+      "count": 1
+     },
+     {
+      "term": "alliinase",
+      "count": 1
+     },
+     {
+      "term": "enzyme",
+      "count": 1
+     },
+     {
+      "term": "allicin",
+      "count": 1
+     },
+     {
+      "term": "clinical",
+      "count": 1
+     },
+     {
+      "term": "trial",
+      "count": 1
+     },
+     {
+      "term": "systolic",
+      "count": 1
+     },
+     {
+      "term": "blood",
+      "count": 1
+     },
+     {
+      "term": "pressure",
+      "count": 1
+     },
+     {
+      "term": "baseline",
+      "count": 1
+     },
+     {
+      "term": "post-trial",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "actually",
+     "happens",
+     "inside",
+     "body",
+     "eat",
+     "garlic"
+    ],
+    "spoken_tokens_content": 409,
+    "spoken_types_content": 298,
+    "semantic_density_types_per_token": 0.729,
+    "on_screen_tokens_content": 18,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "18-iybdaily",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "blood",
+      "count": 3
+     },
+     {
+      "term": "garlic",
+      "count": 2
+     },
+     {
+      "term": "stomach",
+      "count": 2
+     },
+     {
+      "term": "compounds",
+      "count": 2
+     },
+     {
+      "term": "gut",
+      "count": 2
+     },
+     {
+      "term": "vessels",
+      "count": 2
+     },
+     {
+      "term": "crushed",
+      "count": 1
+     },
+     {
+      "term": "dinner",
+      "count": 1
+     },
+     {
+      "term": "last",
+      "count": 1
+     },
+     {
+      "term": "night",
+      "count": 1
+     },
+     {
+      "term": "where",
+      "count": 1
+     },
+     {
+      "term": "right",
+      "count": 1
+     },
+     {
+      "term": "now",
+      "count": 1
+     },
+     {
+      "term": "anymore",
+      "count": 1
+     },
+     {
+      "term": "chewing",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "inside",
+      "count": 1
+     },
+     {
+      "term": "body",
+      "count": 1
+     },
+     {
+      "term": "daily",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "garlic",
+     "goes",
+     "work",
+     "inside"
+    ],
+    "spoken_tokens_content": 63,
+    "spoken_types_content": 56,
+    "semantic_density_types_per_token": 0.889,
+    "on_screen_tokens_content": 3,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "20-anatomybite",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "garlic",
+      "count": 2
+     },
+     {
+      "term": "happens",
+      "count": 1
+     },
+     {
+      "term": "eat",
+      "count": 1
+     },
+     {
+      "term": "crushing",
+      "count": 1
+     },
+     {
+      "term": "releases",
+      "count": 1
+     },
+     {
+      "term": "allicin",
+      "count": 1
+     },
+     {
+      "term": "reaches",
+      "count": 1
+     },
+     {
+      "term": "gut",
+      "count": 1
+     },
+     {
+      "term": "enters",
+      "count": 1
+     },
+     {
+      "term": "blood",
+      "count": 1
+     },
+     {
+      "term": "immune",
+      "count": 1
+     },
+     {
+      "term": "cells",
+      "count": 1
+     },
+     {
+      "term": "wake",
+      "count": 1
+     },
+     {
+      "term": "clove",
+      "count": 1
+     },
+     {
+      "term": "whole",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "happens",
+     "eat",
+     "garlic",
+     "clove",
+     "whole",
+     "body"
+    ],
+    "spoken_tokens_content": 0,
+    "spoken_types_content": 0,
+    "semantic_density_types_per_token": "n/d — no transcript tokens (no speech in copy)",
+    "on_screen_tokens_content": 17,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "02-foodsciencebabe",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "milligrams",
+      "count": 11
+     },
+     {
+      "term": "day",
+      "count": 10
+     },
+     {
+      "term": "medication",
+      "count": 9
+     },
+     {
+      "term": "cheese",
+      "count": 8
+     },
+     {
+      "term": "about",
+      "count": 8
+     },
+     {
+      "term": "used",
+      "count": 8
+     },
+     {
+      "term": "dose",
+      "count": 8
+     },
+     {
+      "term": "kilogram",
+      "count": 8
+     },
+     {
+      "term": "body",
+      "count": 8
+     },
+     {
+      "term": "weight",
+      "count": 8
+     },
+     {
+      "term": "natamycin",
+      "count": 7
+     },
+     {
+      "term": "pesticide",
+      "count": 6
+     },
+     {
+      "term": "water",
+      "count": 5
+     },
+     {
+      "term": "also",
+      "count": 5
+     },
+     {
+      "term": "food",
+      "count": 5
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "estimates",
+      "count": 2
+     },
+     {
+      "term": "approved",
+      "count": 1
+     },
+     {
+      "term": "use",
+      "count": 1
+     },
+     {
+      "term": "cheese",
+      "count": 1
+     },
+     {
+      "term": "dietary",
+      "count": 1
+     },
+     {
+      "term": "exposure",
+      "count": 1
+     },
+     {
+      "term": "natamycin",
+      "count": 1
+     },
+     {
+      "term": "mean",
+      "count": 1
+     },
+     {
+      "term": "range",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "shredded-cheese",
+     "additives"
+    ],
+    "spoken_tokens_content": 359,
+    "spoken_types_content": 182,
+    "semantic_density_types_per_token": 0.507,
+    "on_screen_tokens_content": 10,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "06-alittlebityummy",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "onion",
+      "count": 22
+     },
+     {
+      "term": "garlic",
+      "count": 21
+     },
+     {
+      "term": "like",
+      "count": 14
+     },
+     {
+      "term": "infused",
+      "count": 11
+     },
+     {
+      "term": "oil",
+      "count": 11
+     },
+     {
+      "term": "it's",
+      "count": 10
+     },
+     {
+      "term": "just",
+      "count": 8
+     },
+     {
+      "term": "really",
+      "count": 8
+     },
+     {
+      "term": "now",
+      "count": 8
+     },
+     {
+      "term": "going",
+      "count": 7
+     },
+     {
+      "term": "low",
+      "count": 7
+     },
+     {
+      "term": "chloe",
+      "count": 7
+     },
+     {
+      "term": "oils",
+      "count": 7
+     },
+     {
+      "term": "you're",
+      "count": 7
+     },
+     {
+      "term": "fodmap",
+      "count": 6
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "onion",
+      "count": 4
+     },
+     {
+      "term": "garlic",
+      "count": 3
+     },
+     {
+      "term": "like",
+      "count": 2
+     },
+     {
+      "term": "bit",
+      "count": 2
+     },
+     {
+      "term": "replacing",
+      "count": 1
+     },
+     {
+      "term": "low",
+      "count": 1
+     },
+     {
+      "term": "fodmap",
+      "count": 1
+     },
+     {
+      "term": "diet",
+      "count": 1
+     },
+     {
+      "term": "tips",
+      "count": 1
+     },
+     {
+      "term": "today",
+      "count": 1
+     },
+     {
+      "term": "i'm",
+      "count": 1
+     },
+     {
+      "term": "talking",
+      "count": 1
+     },
+     {
+      "term": "chloe",
+      "count": 1
+     },
+     {
+      "term": "valentine",
+      "count": 1
+     },
+     {
+      "term": "fresh",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "replacing",
+     "onion",
+     "garlic"
+    ],
+    "spoken_tokens_content": 626,
+    "spoken_types_content": 294,
+    "semantic_density_types_per_token": 0.47,
+    "on_screen_tokens_content": 42,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "10-smartfood",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "i'll",
+      "count": 3
+     },
+     {
+      "term": "knock",
+      "count": 2
+     },
+     {
+      "term": "villains",
+      "count": 2
+     },
+     {
+      "term": "body",
+      "count": 2
+     },
+     {
+      "term": "tonight",
+      "count": 2
+     },
+     {
+      "term": "it's",
+      "count": 1
+     },
+     {
+      "term": "doc",
+      "count": 1
+     },
+     {
+      "term": "brock",
+      "count": 1
+     },
+     {
+      "term": "dark",
+      "count": 1
+     },
+     {
+      "term": "forces",
+      "count": 1
+     },
+     {
+      "term": "gathering",
+      "count": 1
+     },
+     {
+      "term": "rising",
+      "count": 1
+     },
+     {
+      "term": "inside",
+      "count": 1
+     },
+     {
+      "term": "belongs",
+      "count": 1
+     },
+     {
+      "term": "sweetness",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "critical",
+      "count": 1
+     },
+     {
+      "term": "glucose",
+      "count": 1
+     },
+     {
+      "term": "levels",
+      "count": 1
+     },
+     {
+      "term": "air",
+      "count": 1
+     },
+     {
+      "term": "knock",
+      "count": 1
+     },
+     {
+      "term": "it's",
+      "count": 1
+     },
+     {
+      "term": "rising",
+      "count": 1
+     },
+     {
+      "term": "tonight",
+      "count": 1
+     },
+     {
+      "term": "belongs",
+      "count": 1
+     },
+     {
+      "term": "crush",
+      "count": 1
+     },
+     {
+      "term": "alert",
+      "count": 1
+     },
+     {
+      "term": "sugar",
+      "count": 1
+     },
+     {
+      "term": "king",
+      "count": 1
+     },
+     {
+      "term": "infiltration",
+      "count": 1
+     },
+     {
+      "term": "detected",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "food",
+     "heroes",
+     "villains"
+    ],
+    "spoken_tokens_content": 43,
+    "spoken_types_content": 37,
+    "semantic_density_types_per_token": 0.86,
+    "on_screen_tokens_content": 19,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 6,
+    "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+   }
+  },
+  {
+   "slug": "11-foodiefun",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [
+     {
+      "term": "stop",
+      "count": 3
+     },
+     {
+      "term": "stubborn",
+      "count": 2
+     },
+     {
+      "term": "just",
+      "count": 2
+     },
+     {
+      "term": "struggling",
+      "count": 1
+     },
+     {
+      "term": "squeeze",
+      "count": 1
+     },
+     {
+      "term": "cold",
+      "count": 1
+     },
+     {
+      "term": "citrus",
+      "count": 1
+     },
+     {
+      "term": "microwave",
+      "count": 1
+     },
+     {
+      "term": "seconds",
+      "count": 1
+     },
+     {
+      "term": "roll",
+      "count": 1
+     },
+     {
+      "term": "firmly",
+      "count": 1
+     },
+     {
+      "term": "counter",
+      "count": 1
+     },
+     {
+      "term": "heat",
+      "count": 1
+     },
+     {
+      "term": "weakens",
+      "count": 1
+     },
+     {
+      "term": "cell",
+      "count": 1
+     }
+    ],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "stubborn",
+      "count": 1
+     },
+     {
+      "term": "counter",
+      "count": 1
+     },
+     {
+      "term": "stop",
+      "count": 1
+     },
+     {
+      "term": "cuts",
+      "count": 1
+     },
+     {
+      "term": "natural",
+      "count": 1
+     },
+     {
+      "term": "equal",
+      "count": 1
+     },
+     {
+      "term": "cook",
+      "count": 1
+     },
+     {
+      "term": "kitchen",
+      "count": 1
+     },
+     {
+      "term": "follow",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "kitchen",
+     "hacks"
+    ],
+    "spoken_tokens_content": 79,
+    "spoken_types_content": 75,
+    "semantic_density_types_per_token": 0.949,
+    "on_screen_tokens_content": 9,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "descriptive-demonstration (title names the process/subject shown)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  },
+  {
+   "slug": "15-yuka",
+   "seo": {
+    "instrument": "token counts over the board record: transcript (faster-whisper, normalised), P13 verbatim on-screen segments, title; stopwords EN/ES stated in the pass script; terms >=3 chars",
+    "spoken_keyword_inventory_top15": [],
+    "on_screen_keyword_inventory_top15": [
+     {
+      "term": "risky",
+      "count": 5
+     },
+     {
+      "term": "additives",
+      "count": 5
+     },
+     {
+      "term": "sucralose",
+      "count": 3
+     },
+     {
+      "term": "mono",
+      "count": 2
+     },
+     {
+      "term": "diglycerides",
+      "count": 2
+     },
+     {
+      "term": "additive",
+      "count": 1
+     },
+     {
+      "term": "alert",
+      "count": 1
+     },
+     {
+      "term": "what's",
+      "count": 1
+     },
+     {
+      "term": "really",
+      "count": 1
+     },
+     {
+      "term": "energy",
+      "count": 1
+     },
+     {
+      "term": "bar",
+      "count": 1
+     },
+     {
+      "term": "silicon",
+      "count": 1
+     },
+     {
+      "term": "dioxide",
+      "count": 1
+     },
+     {
+      "term": "propylene",
+      "count": 1
+     },
+     {
+      "term": "glycol",
+      "count": 1
+     }
+    ],
+    "title_keywords": [
+     "additive",
+     "alert",
+     "what's",
+     "really",
+     "energy",
+     "bar"
+    ],
+    "spoken_tokens_content": 0,
+    "spoken_types_content": 0,
+    "semantic_density_types_per_token": "n/d — no transcript tokens (no speech in copy)",
+    "on_screen_tokens_content": 37,
+    "hashtag_inventory_in_record": [],
+    "hashtag_tier_mix": "n/d — hashtag tiers (big/mid/niche) are defined by platform-wide tag volumes, which are not in the local files; the board record itself carries no hashtags in any stored field (titles/transcripts/panels scanned)",
+    "search_intent_class_title_rule": "interrogative-informational (title poses a question the post answers)",
+    "search_volume": "n/d — no keyword-volume instrument in the local files",
+    "description_text": "n/d — platform description/caption text is not part of the board record (only the title is stored), so description SEO cannot be inventoried"
+   },
+   "cultural": {
+    "language": "English",
+    "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+    "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+    "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+   },
+   "lifecycle": {
+    "post_date": "n/d — not in the board record (V4-14 comparability)",
+    "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+    "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+    "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+    "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+    "format_replication_count_boarded": 1,
+    "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+   }
+  }
+ ],
+ "cross_platform_split_p21": {
+  "scope": "format families boarded on 2+ platforms: exactly 1 of 9 recipes (AI Anatomy Template). All other recipes have a single boarded post on a single platform, so no split exists to report for them.",
+  "family": "AI Anatomy Template (recipe 6-ai-anatomy)",
+  "by_platform": {
+   "TikTok": {
+    "posts": [
+     "14-insidebody",
+     "08-ihl"
+    ],
+    "durations_s": [
+     30.033,
+     30.667
+    ],
+    "lufs_i": [
+     -22.36,
+     -19.1
+    ],
+    "p20_tiers": [
+     "n/a",
+     1
+    ],
+    "loop_types": [
+     "no visual loop (measured)",
+     "no visual loop (measured)"
+    ],
+    "completion_designs": [
+     "full-watch design",
+     "full-watch design"
+    ]
+   },
+   "YouTube Short": {
+    "posts": [
+     "19-insideyourbody",
+     "20-anatomybite"
+    ],
+    "durations_s": [
+     75.667,
+     33.1
+    ],
+    "lufs_i": [
+     -18.53,
+     -13.85
+    ],
+    "p20_tiers": [
+     1,
+     "n/a"
+    ],
+    "loop_types": [
+     "no visual loop (measured)",
+     "no visual loop (measured)"
+    ],
+    "completion_designs": [
+     "partial-tolerant (hook-front-loaded)",
+     "full-watch design"
+    ]
+   },
+   "Facebook Reel": {
+    "posts": [
+     "18-iybdaily"
+    ],
+    "durations_s": [
+     46.542
+    ],
+    "lufs_i": [
+     -24.69
+    ],
+    "p20_tiers": [
+     0
+    ],
+    "loop_types": [
+     "no visual loop (measured)"
+    ],
+    "completion_designs": [
+     "partial-tolerant (hook-front-loaded)"
+    ]
+   },
+   "Instagram Reel": {
+    "posts": [
+     "10-smartfood"
+    ],
+    "durations_s": [
+     44.467
+    ],
+    "lufs_i": [
+     -14.11
+    ],
+    "p20_tiers": [
+     1
+    ],
+    "loop_types": [
+     "no visual loop (measured)"
+    ],
+    "completion_designs": [
+     "partial-tolerant (hook-front-loaded)"
+    ]
+   }
+  },
+  "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
+ }
+}

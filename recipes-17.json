@@ -95,8 +95,35 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [
+       {
+        "term": "wound",
+        "count": 3
+       },
+       {
+        "term": "stitches",
+        "count": 2
+       },
+       {
+        "term": "skin",
+        "count": 2
+       },
+       {
+        "term": "together",
+        "count": 2
+       },
+       {
+        "term": "tissues",
+        "count": 2
+       }
+      ],
+      "on_screen_top_terms": [],
+      "search_intent": "interrogative-informational (title poses a question the post answers)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -119,9 +146,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -130,8 +159,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -141,6 +178,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "full-watch design",
+    "duration_s": 31.031,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~31.031s with this recipe's gap-payoff structure is designed for full-watch completion",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   },
   {
@@ -235,8 +279,56 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [
+       {
+        "term": "skin",
+        "count": 7
+       },
+       {
+        "term": "thickness",
+        "count": 4
+       },
+       {
+        "term": "off",
+        "count": 3
+       },
+       {
+        "term": "that's",
+        "count": 3
+       },
+       {
+        "term": "partial",
+        "count": 3
+       }
+      ],
+      "on_screen_top_terms": [
+       {
+        "term": "skin",
+        "count": 3
+       },
+       {
+        "term": "off",
+        "count": 2
+       },
+       {
+        "term": "dermatome",
+        "count": 2
+       },
+       {
+        "term": "thickness",
+        "count": 2
+       },
+       {
+        "term": "get",
+        "count": 1
+       }
+      ],
+      "search_intent": "interrogative-informational (title poses a question the post answers)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -259,9 +351,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -270,8 +364,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -281,6 +383,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "full-watch design",
+    "duration_s": 37.9,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~37.9s with this recipe's gap-payoff structure is designed for full-watch completion",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   },
   {
@@ -376,8 +485,56 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [
+       {
+        "term": "poop",
+        "count": 5
+       },
+       {
+        "term": "it's",
+        "count": 3
+       },
+       {
+        "term": "you've",
+        "count": 3
+       },
+       {
+        "term": "got",
+        "count": 3
+       },
+       {
+        "term": "ghost",
+        "count": 2
+       }
+      ],
+      "on_screen_top_terms": [
+       {
+        "term": "poop",
+        "count": 2
+       },
+       {
+        "term": "mean",
+        "count": 1
+       },
+       {
+        "term": "it's",
+        "count": 1
+       },
+       {
+        "term": "gone",
+        "count": 1
+       },
+       {
+        "term": "fiber",
+        "count": 1
+       }
+      ],
+      "search_intent": "interrogative-informational (title poses a question the post answers)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -400,9 +557,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -411,8 +570,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -422,6 +589,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "full-watch design",
+    "duration_s": 29.363,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~29.363s with this recipe's gap-payoff structure is designed for full-watch completion",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   },
   {
@@ -514,8 +688,56 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [
+       {
+        "term": "melatonina",
+        "count": 7
+       },
+       {
+        "term": "dormir",
+        "count": 2
+       },
+       {
+        "term": "mejor",
+        "count": 2
+       },
+       {
+        "term": "sueño",
+        "count": 2
+       },
+       {
+        "term": "efecto",
+        "count": 2
+       }
+      ],
+      "on_screen_top_terms": [
+       {
+        "term": "melatonina",
+        "count": 3
+       },
+       {
+        "term": "problema",
+        "count": 2
+       },
+       {
+        "term": "sueño",
+        "count": 2
+       },
+       {
+        "term": "despierto",
+        "count": 2
+       },
+       {
+        "term": "cuál",
+        "count": 1
+       }
+      ],
+      "search_intent": "descriptive-demonstration (title names the process/subject shown)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -538,9 +760,11 @@
     "14 Cultural": {
      "value": {
       "language": "Spanish",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "Spanish-language instance of a format family boarded in English elsewhere (glocalised instance, coded from the record's language field)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -549,8 +773,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -560,6 +792,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "replay design",
+    "duration_s": 55.8,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'replay design' class at ~55.8s with this recipe's gap-payoff structure is designed for replay (loop return)",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   },
   {
@@ -653,8 +892,35 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [],
+      "on_screen_top_terms": [
+       {
+        "term": "risky",
+        "count": 5
+       },
+       {
+        "term": "additives",
+        "count": 5
+       },
+       {
+        "term": "sucralose",
+        "count": 3
+       },
+       {
+        "term": "mono",
+        "count": 2
+       },
+       {
+        "term": "diglycerides",
+        "count": 2
+       }
+      ],
+      "search_intent": "interrogative-informational (title poses a question the post answers)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -677,9 +943,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -688,8 +956,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -699,6 +975,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "full-watch design",
+    "duration_s": 25.367,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~25.367s with this recipe's gap-payoff structure is designed for full-watch completion",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   },
   {
@@ -792,15 +1075,19 @@
     },
     "9 Platform": {
      "value": {
-      "platform": "TikTok",
-      "completion_design": "full-watch design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.482, \"first_last_deltaE2000\": 14.84, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+      "cross_platform_split": "TikTok 2 posts / YouTube 3 / Facebook 1 / Instagram 1 — durations, LUFS-I, P20 tiers and loop classes per platform in seo-cultural-lifecycle.json (P21)"
      },
-     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+     "basis": "P21 pass 2026-12-07, associational only"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [],
+      "on_screen_top_terms": [],
+      "search_intent": "interrogative-informational (title poses a question the post answers)",
+      "hashtags_in_record": [],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -823,9 +1110,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -834,8 +1123,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 6,
+      "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -845,6 +1142,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "full-watch design",
+    "duration_s": 30.033,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~30.033s with this recipe's gap-payoff structure is designed for full-watch completion",
+    "p16_survival_method_test": "partially runnable: 6 boarded swarm posts, but outcome fields are n/d on 3 of 6 and views use 3 different metric definitions — parameters common to all 6 are listed in the report; survival-across-outcomes cannot be established"
    }
   },
   {
@@ -890,7 +1194,7 @@
     },
     "10 Discoverability": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded — no transcript/title record to inventory (P24 pass 2026-12-07)"
     },
     "11 Provenance": {
      "value": "n/d",
@@ -906,7 +1210,7 @@
     },
     "14 Cultural": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded (P27 pass 2026-12-07)"
     },
     "15 Remix": {
      "value": "n/d",
@@ -914,7 +1218,7 @@
     },
     "16 Lifecycle": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded; lifecycle fields n/d corpus-wide with reasons (P18/P25 pass 2026-12-07)"
     },
     "17 Outcome": {
      "value": "n/d",
@@ -965,7 +1269,7 @@
     },
     "10 Discoverability": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded — no transcript/title record to inventory (P24 pass 2026-12-07)"
     },
     "11 Provenance": {
      "value": "n/d",
@@ -981,7 +1285,7 @@
     },
     "14 Cultural": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded (P27 pass 2026-12-07)"
     },
     "15 Remix": {
      "value": "n/d",
@@ -989,7 +1293,7 @@
     },
     "16 Lifecycle": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "exemplar not boarded; lifecycle fields n/d corpus-wide with reasons (P18/P25 pass 2026-12-07)"
     },
     "17 Outcome": {
      "value": "n/d",
@@ -1088,8 +1392,37 @@
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
     "10 Discoverability": {
-     "value": "n/d",
-     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+     "value": {
+      "spoken_top_terms": [
+       {
+        "term": "dirty",
+        "count": 2
+       },
+       {
+        "term": "hands",
+        "count": 1
+       },
+       {
+        "term": "whoa",
+        "count": 1
+       },
+       {
+        "term": "easy",
+        "count": 1
+       },
+       {
+        "term": "girl",
+        "count": 1
+       }
+      ],
+      "on_screen_top_terms": [],
+      "search_intent": "descriptive-demonstration (title names the process/subject shown)",
+      "hashtags_in_record": [
+       "#shorts"
+      ],
+      "search_volume": "n/d"
+     },
+     "basis": "P24 pass 2026-12-07: inventories counted from transcript + P13 verbatim on-screen segments + title (seo-cultural-lifecycle.json); hashtag tier mix and search volume n/d with reasons"
     },
     "11 Provenance": {
      "value": {
@@ -1112,9 +1445,11 @@
     "14 Cultural": {
      "value": {
       "language": "English",
-      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+      "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
+      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
-     "basis": "board language record; dimension tags not yet coded"
+     "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
     "15 Remix": {
      "value": {
@@ -1123,8 +1458,16 @@
      "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
     },
     "16 Lifecycle": {
-     "value": "n/d",
-     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+     "value": {
+      "post_date": "n/d — not in the board record (V4-14 comparability)",
+      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "format_replication_count_boarded": 1,
+      "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
+     },
+     "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
@@ -1134,6 +1477,13 @@
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
+   },
+   "completion_target_p16": {
+    "design_class": "partial-tolerant (hook-front-loaded)",
+    "duration_s": 59.293,
+    "loop_type": "no visual loop (measured)",
+    "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'partial-tolerant (hook-front-loaded)' class at ~59.293s with this recipe's gap-payoff structure is designed for front-loaded partial watch (value delivered before the drop-off point)",
+    "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
    }
   }
  ]
