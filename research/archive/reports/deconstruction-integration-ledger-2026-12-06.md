@@ -296,9 +296,24 @@ now every 30 minutes (Yogi's order, same message).
       n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
       (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
       on the multiplier half only.
-- [ ] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
+- [x] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
       action carry the SAME proposition (three-channel), plus working-memory load = count
       of concurrent channels carrying novel information — Phase 3 annotation.
+      — DONE 2026-12-07 11:36 run: script ~/workspace/tools/p23_redundancy.py;
+      public dataset redundancy-p23.json; full report
+      reports/deconstruction-p23-redundancy-2026-12-07.md. Pass A measured
+      (V4-7 caption-of-speech candidates 36/113) + Pass B manual visual coding
+      under a stated depiction rule (codebook in the dataset; interpretive,
+      not a measurement): redundant three-channel shots 24/113 = 21.2%
+      (66.7% of candidates) — InsideYourBody 6/6, IHL 5/5, Gartner 3/3,
+      FoodActions 3/3; the 12 non-redundant candidates are presenter-reaction /
+      backdrop / interview frames. Working-memory load (visual 1 + speech +
+      novel text + inset/graphic; caption-of-speech adds 0; V5 CL-04
+      adjudication A noted — accessibility captions are a separate channel):
+      distribution 1 x13 / 2 x54 / 3 x35 / 4 x11, mean 2.39 channels; highest
+      board means Perez 3.33, Carvalho/MassSpec/FoodScienceBabe 3.0.
+      boards.json signature.redundancy_p23 x19 + boards.html line rendered,
+      screenshot-verified locally pre-push.
 - [ ] P29 cover coding: cover type, face presence, text concreteness, cover-text sentiment,
       grid/search safe-zone compliance — Phase 3.
 - [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
