@@ -126,6 +126,18 @@
   .bk p { margin:7px 0 2px; }
   .lab { display:block; font-size:10px; letter-spacing:.14em; color:#e8b23a; margin-bottom:1px; }
   .backidx { display:inline-block; margin-top:8px; font-size:11px; color:#8f8f8f; text-decoration:none; }
+
+  .lb-thumb{width:44px;height:44px;object-fit:cover;border-radius:8px;flex:0 0 auto;align-self:center}
+  .lb-row{align-items:center}
+  .tthumb{width:40px;height:40px;object-fit:cover;border-radius:7px;display:block}
+  td.tcell{width:52px;padding-right:0}
+  .aistills{display:flex;gap:8px;margin:10px 0 4px;flex-wrap:wrap}
+  .aistills figure{margin:0;flex:1 1 140px;max-width:300px}
+  .aistills img{width:100%;height:190px;object-fit:cover;object-position:top;border-radius:10px;display:block}
+  .aistills figcaption{font-size:11.5px;color:#9a9a9a;margin-top:4px;line-height:1.35}
+  .stillnote{border:1px dashed #3a3a3a;border-radius:10px;padding:9px 12px;margin:10px 0 4px;font-size:12.5px;color:#bdbdbd;line-height:1.45}
+  .stillnote b{color:#e6e6e6}
+  .aichip img{width:26px;height:26px;object-fit:cover;border-radius:6px;vertical-align:-7px;margin-right:6px}
 </style>
 </head>
 <body>
@@ -166,30 +178,18 @@
 
 <div id="leaderboard">
   <h2>Most Viral — by each account's biggest post</h2>
-  <div class="lb-row" data-goto="16"><span class="lb-rank">1</span><span class="lb-name">Bobby Parrish / FlavCity</span><span class="lb-title">“Rose Makes Brownies”</span><span class="lb-views">2.09B views</span></div>
-  <div class="lb-row" data-goto="12"><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
-  <div class="lb-row" data-goto="13"><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
+  <div class="lb-row" data-goto="16"><img class="lb-thumb" loading="lazy" src="posters/16.jpg" alt=""><span class="lb-rank">1</span><span class="lb-name">Bobby Parrish / FlavCity</span><span class="lb-title">“Rose Makes Brownies”</span><span class="lb-views">2.09B views</span></div>
+  <div class="lb-row" data-goto="12"><img class="lb-thumb" loading="lazy" src="posters/12.jpg" alt=""><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
+  <div class="lb-row" data-goto="13"><img class="lb-thumb" loading="lazy" src="posters/13.jpg" alt=""><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
   <div class="lb-row" data-goto="22"><span class="lb-rank">4</span><span class="lb-name">WellnessMaddie (AI)</span><span class="lb-title">Fiber-supplement reel</span><span class="lb-views">22.8M views</span></div>
   <div class="lb-row" data-goto="23"><span class="lb-rank">5</span><span class="lb-name">Mother Satori (AI)</span><span class="lb-title">“108 years old” gut-cleanse reel</span><span class="lb-views">16M views</span></div>
-  <div class="lb-row" data-goto="17"><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
-  <div class="lb-row" data-goto="21"><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
-  <div class="lb-row" data-goto="14"><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
+  <div class="lb-row" data-goto="17"><img class="lb-thumb" loading="lazy" src="posters/17.jpg" alt=""><span class="lb-rank">6</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
+  <div class="lb-row" data-goto="21"><img class="lb-thumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""><span class="lb-rank">7</span><span class="lb-name">Yang Mun (AI)</span><span class="lb-title">“You’re Drinking Water the WRONG Way”</span><span class="lb-views">12.6M views</span></div>
+  <div class="lb-row" data-goto="14"><img class="lb-thumb" loading="lazy" src="posters/14.jpg" alt=""><span class="lb-rank">8</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
   <div class="lb-row" data-goto="26"><span class="lb-rank">9</span><span class="lb-name">Emilio Vega (AI)</span><span class="lb-title">“Unblock your ears in five minutes”</span><span class="lb-views">6.5M+ views</span></div>
-  <div class="lb-row" data-goto="24"><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
-  <div class="lb-row" data-goto="15"><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
-  <div class="lb-row" data-goto="1"><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
-</div>
-  <div class="lb-row" data-goto="12"><span class="lb-rank">2</span><span class="lb-name">Zack D. Films</span><span class="lb-title">“How Stitches Work”</span><span class="lb-views">255.9M views</span></div>
-  <div class="lb-row" data-goto="13"><span class="lb-rank">3</span><span class="lb-name">Dr. Michael Gartner</span><span class="lb-title">“How Skin Grafts Work — Surgeon Reacts”</span><span class="lb-views">85.1M views</span></div>
-  <div class="lb-row" data-goto="17"><span class="lb-rank">4</span><span class="lb-name">Dr. Janine Bowring</span><span class="lb-title">“What Does This Poop Mean?”</span><span class="lb-views">14.2M plays</span></div>
-  <div class="lb-row" data-goto="14"><span class="lb-rank">5</span><span class="lb-name">InsideBody Lab 1</span><span class="lb-title">“When You Eat Green Chili”</span><span class="lb-views">7.9M plays</span></div>
-  <div class="lb-row" data-goto="15"><span class="lb-rank">6</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
-  <div class="lb-row" data-goto="1"><span class="lb-rank">7</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
-  <div class="lb-row" data-goto="7"><span class="lb-rank">8</span><span class="lb-name">Pérez Colmenero</span><span class="lb-title">“Melatonin supplement guide”</span><span class="lb-views">1.4M plays</span></div>
-  <div class="lb-row" data-goto="2"><span class="lb-rank">9</span><span class="lb-name">Food Science Babe</span><span class="lb-title">“Pickle canning call-out”</span><span class="lb-views">1.3M+ views</span></div>
-  <div class="lb-row" data-goto="19"><span class="lb-rank">10</span><span class="lb-name">Inside Your Body</span><span class="lb-title">“Swallow a Raw Egg?”</span><span class="lb-views">1.18M views</span></div>
-  <div class="lb-row" data-goto="8"><span class="lb-rank">11</span><span class="lb-name">Inside Human Lab</span><span class="lb-title">“Natural Ways to Clean Arteries”</span><span class="lb-views">194K plays</span></div>
-  <div class="lb-row" data-goto="4"><span class="lb-rank">12</span><span class="lb-name">Tardibabe</span><span class="lb-title">“Tears under a microscope”</span><span class="lb-views">240K likes</span></div>
+  <div class="lb-row" data-goto="24"><img class="lb-thumb" loading="lazy" src="ai-posters/ken.jpg" alt=""><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
+  <div class="lb-row" data-goto="15"><img class="lb-thumb" loading="lazy" src="posters/15.jpg" alt=""><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
+  <div class="lb-row" data-goto="1"><img class="lb-thumb" loading="lazy" src="posters/01.jpg" alt=""><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
 </div>
 
 <div id="board">
@@ -428,20 +428,21 @@
 
 <div class="tier" data-tier="ai-viral" id="ai-index">AI personas — most viral, added Dec 6, 2026 · deep breakdowns: script, shots, funnel</div>
 <div class="ainav">
-<a class="aichip" href="#card-21">21 Yang Mun · <b>12.6M</b></a>
+<a class="aichip" href="#card-21"><img loading="lazy" src="ai-posters/yangmun.jpg" alt="">21 Yang Mun · <b>12.6M</b></a>
 <a class="aichip" href="#card-22">22 WellnessMaddie · <b>22.8M</b></a>
 <a class="aichip" href="#card-23">23 Mother Satori · <b>16M</b></a>
-<a class="aichip" href="#card-24">24 Ken Remedie · <b>4.3M</b></a>
+<a class="aichip" href="#card-24"><img loading="lazy" src="ai-posters/ken.jpg" alt="">24 Ken Remedie · <b>4.3M</b></a>
 <a class="aichip" href="#card-25">25 Vitality Sphere · <b>network</b></a>
 <a class="aichip" href="#card-26">26 Emilio Vega · <b>6.5M+</b></a>
 <a class="aichip" href="#card-27">27 Nico + Marlon · <b>865K+</b></a>
-<a class="aichip" href="#card-28">28 Melanskia · <b>389.7K fol.</b></a>
+<a class="aichip" href="#card-28"><img loading="lazy" src="ai-posters/melanskia.jpg" alt="">28 Melanskia · <b>389.7K fol.</b></a>
 </div>
 
 <article id="card-21" class="card" data-tier="ai-viral" data-order="21" data-views="12561496" data-viral="1">
   <div class="meta"><span class="rank">21</span><span class="platform">Instagram / YouTube / Facebook</span></div>
   <div class="name">Yang Mun @yangmunus</div>
   <div class="title">You’re Drinking Water the WRONG Way — 96 seconds, one shot, five “mistakes”</div>
+  <div class="aistills"><figure><img loading="lazy" src="ai-posters/yangmun.jpg" alt="Yang Mun seated in a temple doorway, saffron robe, Buddha painting behind"><figcaption>Still — the documented setup: one static shot, temple doorway, Buddha image behind, candle at frame edge. Photo via AIPopDB.</figcaption></figure><figure><img loading="lazy" src="ai-posters/yangmun2.jpg" alt="Yang Mun in blue robe meditating in a temple hall, Buddha statue behind"><figcaption>Still — the temple-hall variant: blue robe, Buddha statue behind the low table. Photo via AIPopDB.</figcaption></figure></div>
   <details class="tx bk"><summary>Deep breakdown — script, shots, funnel</summary>
   <p><span class="lab">The post</span>“You’re Drinking Water the WRONG Way”, 12,561,496 views on YouTube (Anicca read, Oct 21, 2026); 96 seconds. The same script runs on Instagram (posted Nov 1, 2025: 1.1M likes, 98K comments) and Facebook (Nov 3, 2025: 280K likes, 54K comments).</p>
   <p><span class="lab">Shots</span>One continuous static shot, no cuts. An elderly bald monk in layered robes (grey inner, mustard-yellow outer) sits at a low wooden table — temple hall version: large Buddha statue behind him; courtyard version: mountains behind. An open aged book and a lit candle sit on the table in every version. On-screen text reinforces each numbered point as he says it.</p>
@@ -460,6 +461,7 @@
   <div class="meta"><span class="rank">22</span><span class="platform">Instagram / TikTok</span></div>
   <div class="name">WellnessMaddie @wellnessmaddie1</div>
   <div class="title">The 22.8M fiber reel (Dec 1, 2024) — an ad built to look like a diary entry</div>
+  <div class="stillnote"><b>No verified still.</b> The documented shot is a single frontal talking head in an ordinary room, ad-style. The only image set a documenting source (AIPopDB) publishes for her was checked frame by frame and is mis-scraped — a blank door and an unrelated car-wash reel — so nothing is shown rather than the wrong post.</div>
   <details class="tx bk"><summary>Deep breakdown — format, production, reality check</summary>
   <p><span class="lab">The post</span>Instagram reel, Dec 1, 2024, reported at 22.8M views (AIPopDB). No verbatim script of this reel is published anywhere — what is documented, by Startup Spells (Dec 2024) and AIPopDB, is the format every one of her reels follows, below.</p>
   <p><span class="lab">Shots</span>Single talking head, ordinary home setting, straight to camera. Nothing in the frame reads as advertising — it is shot and lit like a real user’s testimonial video.</p>
@@ -478,6 +480,7 @@
   <div class="meta"><span class="rank">23</span><span class="platform">Instagram / Facebook</span></div>
   <div class="name">Mother Satori @mother.satori</div>
   <div class="title">“108 years old” — one tea recipe, sold at the end of every video</div>
+  <div class="stillnote"><b>No verified still.</b> The documented shots — the “108 years old” cold open, the intestine model, the tall cylinder of sludge — are described in the breakdown; no documenting source publishes a still of the post, and the post itself has no retrievable copy on this board.</div>
   <details class="tx bk"><summary>Deep breakdown — the full recurring script</summary>
   <p><span class="lab">The post</span>One reel is benchmarked at 16M views, 412K likes, ~40K comments (benchmark-reported; the specific reel is not identified in reporting). Her format is documented shot-for-shot across multiple posts from Nov–Dec 2026, and every viral reel follows the same template:</p>
   <p><span class="lab">Script</span><b>1) The age cold-open</b> — a family exchange: “Wife, that’s my mother.” “How old are you?” “108 years old.” (transcribed in Mark Tilbury’s video on AI influencers). <b>2) Symptom roll-call</b> — sock marks on your ankles, jeans digging into your waist, a sagging chin: all “signs of inflammation in your gut”. <b>3) The prop demo</b> — an anatomical model of the intestines, and a tall clear cylinder of rotting vegetables in dark sludge: “years of backed-up waste” that diet and exercise cannot fix. <b>4) The tea, exact recipe</b> — boiling water with sliced lemon, 1 tsp chia seeds, 1 tsp turmeric, a splash of soursop bitters and black pepper; simmer 10 minutes; strain. It “wakes your entire system up”. <b>5) The pitch</b> — Serene Herbs Exotic Soursop Bitters, “12+ herbs including moringa and black seed”, “the only brand I trust”, on Amazon or via the bio link. <b>6) The CTA</b> — comment “TEA” (or “T”) and follow; templated replies DM the recipe.</p>
@@ -495,6 +498,7 @@
   <div class="meta"><span class="rank">24</span><span class="platform">Instagram</span></div>
   <div class="name">Ken Remedie @ken.remedie</div>
   <div class="title">“Pour boiling water over raw chicken” — full transcript, 37 seconds</div>
+  <div class="aistills"><figure><img loading="lazy" src="ai-posters/ken.jpg" alt="Ken Remedie pouring boiling water from a kettle over raw chicken, caption If thick white"><figcaption>Frame of the documented reel itself, 0:02 beat — kettle over raw chicken as the white clumps form, caption mid-sentence. Thumbnail via CreatorHouse.</figcaption></figure></div>
   <details class="tx bk"><summary>Deep breakdown — full timed transcript</summary>
   <p><span class="lab">The post</span>Instagram reel, published Sep 9, 2026, 0:37 long, upbeat pop music throughout (CreatorHouse transcript &amp; hook breakdown). Caption: “Comment ‘RECIPE’ and I’ll send you the full food-check breakdown straight to your inbox… Make sure you’re following me first so I can send you everything” — hashtags #remedies #healthtips #guthealth #syntheticperformer #unitedstates.</p>
   <p><span class="lab">Script, line by line</span><b>0:00 Hook</b> — “Pour boiling water over raw chicken.” <b>0:02 Test 1, chicken breast</b> — “If thick white clumps and slimy foam come oozing out, that’s what they pumped into it.” <b>0:08 Test 2, ground beef</b> — “If bright pink dye bleeds through, and the meat turns gray underneath, it’s full of artificial coloring.” <b>0:23 Test 3, tea bag in cold water</b> — “If it instantly bleeds dark brown, chemicals were hiding in there the whole time.” <b>0:31 Recap</b> — “We have one of these for everything in this kitchen.” <b>0:34 CTA</b> — “Save this and comment ‘recipe’ for more. Follow us so you don’t miss it.”</p>
@@ -512,6 +516,7 @@
   <div class="meta"><span class="rank">25</span><span class="platform">FB / IG / TikTok / YouTube</span></div>
   <div class="name">Vitality Sphere @vitalitysphere.360</div>
   <div class="title">The shadowboxing broccoli — a cartoon delivers a cancer claim</div>
+  <div class="stillnote"><b>No verified still.</b> The documented shot is the anthropomorphic broccoli shadowboxing while the narrator speaks. The investigation (Indicator/NDR) embeds a compilation video but publishes no still, so nothing is shown rather than a frame from a different video.</div>
   <details class="tx bk"><summary>Deep breakdown — post, network, book funnel</summary>
   <p><span class="lab">The post</span>A short animated video: an anthropomorphic piece of broccoli shadowboxes while a narrator announces, verbatim, “The best vegetable to fight cancer is broccoli”, over claims about the cancer-fighting effects of food (Indicator / NDR investigation, Mar 2026).</p>
   <p><span class="lab">Shots &amp; format</span>No person on camera — a cartoon character does the remembering for you. The series template is one superlative per food (“best vegetable”, “best fruit”…), confident narration, no sources on screen; many videos close with the tagline “If nature didn’t make it, don’t take it.”</p>
@@ -529,6 +534,7 @@
   <div class="meta"><span class="rank">26</span><span class="platform">Instagram</span></div>
   <div class="name">Emilio Vega @vega.naturalmed</div>
   <div class="title">“Unblock your ears in just five minutes” — 6.5M views</div>
+  <div class="stillnote"><b>No verified still.</b> The documented shot — coconut oil and hydrogen peroxide poured into an ear, foaming on camera — is described in the breakdown; Maldita publishes no still of this post.</div>
   <details class="tx bk"><summary>Deep breakdown — script, labels, network context</summary>
   <p><span class="lab">The post</span>Documented in Maldita.es’ 250-account investigation. Emilio, billed as a “content creator specialising in natural medicine”, opens with the question: “Did you know you can ‘unblock’ your ears in just five minutes?”</p>
   <p><span class="lab">Script &amp; shots</span>He pours a mixture of coconut oil and hydrogen peroxide into an ear; on camera it immediately begins to foam and expel debris. The result is shown, not argued — a gross, satisfying payoff inside seconds. Commenters answer “thank you, doctor” and “what a great cleaning method”. The video passed 6.5 million views.</p>
@@ -545,6 +551,7 @@
   <div class="meta"><span class="rank">27</span><span class="platform">Facebook / TikTok</span></div>
   <div class="name">Nico Reeves Health + Marlon Cade Health</div>
   <div class="title">The too-perfect recipe men — tells are in the background, not the face</div>
+  <div class="stillnote"><b>No verified still.</b> The documented shots are in the breakdown — Nico mixing in the kitchen with the 11-stripe flag behind him, cabinets changing colour between videos; Marlon’s shifting sleeve tattoo. Upworthy embeds the videos but publishes no stills.</div>
   <details class="tx bk"><summary>Deep breakdown — posts, shot-level tells, funnel</summary>
   <p><span class="lab">Nico Reeves — the post</span>A Facebook reel (865K+ views) that a reader’s relative forwarded as a recipe that looked “yum”: a strikingly handsome man in a kitchen mixes ingredients, explains the nutritional benefit of each, and produces a finished dish that looks too perfect to be food. The Facebook page has 17K followers and no AI label; the same name’s Instagram has 8 followers and is labelled AI-generated.</p>
   <p><span class="lab">Nico — shot-level tells</span>Upworthy’s frame-by-frame read: an American flag hangs behind him in every video, but the flag in the featured reel has <b>11 stripes instead of 13</b> and the wrong star count; in a couple of videos <b>two flags are stacked</b>, one on top of the other. The kitchen itself won’t sit still — cabinets are green in some videos, white in others, oak in others, and the countertops change too.</p>
@@ -562,6 +569,7 @@
   <div class="meta"><span class="rank">28</span><span class="platform">Instagram</span></div>
   <div class="name">Melanskia (Modern Antidote)</div>
   <div class="title">The AI Amish grandmother — the persona is the argument</div>
+  <div class="aistills"><figure><img loading="lazy" src="ai-posters/melanskia.jpg" alt="Melanskia in Amish dress and white covering behind two torso mannequins in pink sports bras"><figcaption>Still from a Melanskia post — white covering, wire-rim spectacles, torso mannequins as props. Photo via AIPopDB.</figcaption></figure><figure><img loading="lazy" src="ai-posters/melanskia2.jpg" alt="Instagram screen-grab of a Melanskia post: her in a pantry of labelled herb jars, caption it traps those toxins in fat cells, comments beside"><figcaption>Screen-grab of an actual post (via Amish America): pantry of labelled jars, caption “it traps those toxins in fat cells”, and the DM-guide reply working in the comments.</figcaption></figure></div>
   <details class="tx bk"><summary>Deep breakdown — shots, script pattern, the business</summary>
   <p><span class="lab">The account</span>389,700 followers, 198 posts, mostly reels (AIPopDB, Nov 12, 2026). Bio: “Amish healthy hacks + simple wellness tips”. No AI disclosure anywhere on the account (New York Times, Mar 2026).</p>
   <p><span class="lab">Shots</span>A middle-aged Amish woman — white hair-covering, wire-rim spectacles, plain dress — walks the aisles of a fully stocked Costco raising her eyebrows at the seed oils; milks cows; bakes bread; holds up the jar she sells. Her wrinkles look realistic and the shadows fall where they should; Amish America’s readers could only point to minor glitches and a generic American voice. One confused commenter: “I thought Amish weren’t allowed to use electricity.”</p>
@@ -753,16 +761,6 @@
     <div class="mrow" data-cat="a"><span class="mr-name">Institute of Food Technologists</span> <span class="mr-h">@iftfoodscience</span> <span class="mr-p">Instagram</span> <span class="mr-s">Institution</span><div class="mr-d">The professional body for food science; Journal of Food Science publisher.</div><div class="mr-f">Followers: 20,039 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>iftfoodscience/<wbr></span></div>
     <div class="mrow" data-cat="a"><span class="mr-name">Journal of Agricultural and Food Chemistry</span> <span class="mr-h">@JAgFoodChem</span> <span class="mr-p">X</span> <span class="mr-s">Institution</span><div class="mr-d">ACS journal account posting new food-chemistry papers — the primary-literature firehose.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>x.com/<wbr>JAgFoodChem</span></div>
     <div class="mrow" data-cat="a"><span class="mr-name">FAO Knowledge</span> <span class="mr-h">@FAOKnowledge</span> <span class="mr-p">X</span> <span class="mr-s">Institution</span><div class="mr-d">UN Food and Agriculture Organization knowledge account; food security and nutrition data.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>x.com/<wbr>FAOKnowledge</span></div>
-  <div class="mrow" data-cat="a"><span class="mr-name">motivationaldoc</span> <span class="mr-h">@motivationaldoc</span> <span class="mr-p">YouTube</span> <span class="mr-s">A2 licensed, out-of-scope</span><div class="mr-d">Dr. Alan Mandell, chiropractor; short food-tip and corrective-exercise videos, among the largest health channels on YouTube.</div><div class="mr-f">Followers: 10.7M subscribers (YouTube, Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@motivationaldoc</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Doc Willie Ong</span> <span class="mr-h">@DocWillieOng</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Filipino internist and cardiologist; food and health advice in Tagalog.</div><div class="mr-f">Followers: 10.3M subscribers (TrendReport, Dec 1, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@DocWillieOng</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">MetabolismoTV</span> <span class="mr-h">@MetabolismoTV</span> <span class="mr-p">YouTube</span> <span class="mr-s">A5 persona</span><div class="mr-d">Frank Suárez&#x27;s Spanish-language metabolism and food channel; the archive persists after his death in 2021.</div><div class="mr-f">Followers: 11.1M subscribers (ytstats, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@MetabolismoTV</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Daniel Amen</span> <span class="mr-h">@doc_amen</span> <span class="mr-p">Instagram</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Psychiatrist; brain-health food and supplement advice.</div><div class="mr-f">Followers: 4.72M (compilation of public counts, Nov 4, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>doc_amen</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Gary Brecka</span> <span class="mr-h">@garybrecka</span> <span class="mr-p">Instagram</span> <span class="mr-s">A5 persona</span><div class="mr-d">Longevity personality; breathing, cold, light and food routines.</div><div class="mr-f">Followers: 3.1M (Feedspot, Nov 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>garybrecka</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Bryan Johnson</span> <span class="mr-h">@bryanjohnson_</span> <span class="mr-p">Instagram</span> <span class="mr-s">A5 persona</span><div class="mr-d">Blueprint longevity protocol; every meal, food and supplement measured and posted.</div><div class="mr-f">Followers: 2.8M (ViralSpot audit, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>bryanjohnson_</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Emily English</span> <span class="mr-h">@emthenutritionist</span> <span class="mr-p">Instagram</span> <span class="mr-s">A4 credentialed allied</span><div class="mr-d">Nutritionist (BSc); recipe-led food content.</div><div class="mr-f">Followers: 2.3M (outrageous-media, Nov 23, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>emthenutritionist</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Joseph Salhab</span> <span class="mr-h">@TheStomachDoc</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Gastroenterologist; digestion, reflux and gut-food explainers.</div><div class="mr-f">Followers: 1.9M followers (Klint, Oct 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@TheStomachDoc</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Saurabh Sethi</span> <span class="mr-h">@DoctorSethi</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Gastroenterologist; gut and liver health, food-first advice.</div><div class="mr-f">Followers: 856K subscribers (YouTube, Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@DoctorSethi</span></div>
-    <div class="mrow" data-cat="a"><span class="mr-name">Doctor Bayter</span> <span class="mr-h">@doctorbayteroficial</span> <span class="mr-p">TikTok</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Colombian intensivist; &#x27;Dieta Keto Perfecta&#x27; — Spanish-language keto advocacy.</div><div class="mr-f">Followers: 6.6M (Heepsy, Dec 1, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@doctorbayteroficial</span></div>
   <div class="tier mhead" id="mcat-b" data-mcat="b">More — B · Point-of-purchase — labels, aisles, scanner apps</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="b">
@@ -803,16 +801,16 @@
       <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@theplantslant/<wbr>video/<wbr>7713792050272947470</span>
     </div>
   
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    </div>
+    <div class="mrow" data-cat="a"><span class="mr-name">motivationaldoc</span> <span class="mr-h">@motivationaldoc</span> <span class="mr-p">YouTube</span> <span class="mr-s">A2 licensed, out-of-scope</span><div class="mr-d">Dr. Alan Mandell, chiropractor; short food-tip and corrective-exercise videos, among the largest health channels on YouTube.</div><div class="mr-f">Followers: 10.7M subscribers (YouTube, Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@motivationaldoc</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Doc Willie Ong</span> <span class="mr-h">@DocWillieOng</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Filipino internist and cardiologist; food and health advice in Tagalog.</div><div class="mr-f">Followers: 10.3M subscribers (TrendReport, Dec 1, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@DocWillieOng</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">MetabolismoTV</span> <span class="mr-h">@MetabolismoTV</span> <span class="mr-p">YouTube</span> <span class="mr-s">A5 persona</span><div class="mr-d">Frank Suárez&#x27;s Spanish-language metabolism and food channel; the archive persists after his death in 2021.</div><div class="mr-f">Followers: 11.1M subscribers (ytstats, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@MetabolismoTV</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Daniel Amen</span> <span class="mr-h">@doc_amen</span> <span class="mr-p">Instagram</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Psychiatrist; brain-health food and supplement advice.</div><div class="mr-f">Followers: 4.72M (compilation of public counts, Nov 4, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>doc_amen</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Gary Brecka</span> <span class="mr-h">@garybrecka</span> <span class="mr-p">Instagram</span> <span class="mr-s">A5 persona</span><div class="mr-d">Longevity personality; breathing, cold, light and food routines.</div><div class="mr-f">Followers: 3.1M (Feedspot, Nov 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>garybrecka</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Bryan Johnson</span> <span class="mr-h">@bryanjohnson_</span> <span class="mr-p">Instagram</span> <span class="mr-s">A5 persona</span><div class="mr-d">Blueprint longevity protocol; every meal, food and supplement measured and posted.</div><div class="mr-f">Followers: 2.8M (ViralSpot audit, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>bryanjohnson_</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Emily English</span> <span class="mr-h">@emthenutritionist</span> <span class="mr-p">Instagram</span> <span class="mr-s">A4 credentialed allied</span><div class="mr-d">Nutritionist (BSc); recipe-led food content.</div><div class="mr-f">Followers: 2.3M (outrageous-media, Nov 23, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>emthenutritionist</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Joseph Salhab</span> <span class="mr-h">@TheStomachDoc</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Gastroenterologist; digestion, reflux and gut-food explainers.</div><div class="mr-f">Followers: 1.9M followers (Klint, Oct 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@TheStomachDoc</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Dr. Saurabh Sethi</span> <span class="mr-h">@DoctorSethi</span> <span class="mr-p">YouTube</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Gastroenterologist; gut and liver health, food-first advice.</div><div class="mr-f">Followers: 856K subscribers (YouTube, Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@DoctorSethi</span></div>
+    <div class="mrow" data-cat="a"><span class="mr-name">Doctor Bayter</span> <span class="mr-h">@doctorbayteroficial</span> <span class="mr-p">TikTok</span> <span class="mr-s">A1 licensed clinician</span><div class="mr-d">Colombian intensivist; &#x27;Dieta Keto Perfecta&#x27; — Spanish-language keto advocacy.</div><div class="mr-f">Followers: 6.6M (Heepsy, Dec 1, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@doctorbayteroficial</span></div></div>
     <div class="mrow" data-cat="b"><span class="mr-name">Environmental Working Group</span> <span class="mr-h">@environmentalworkinggroup</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">NGO behind the Dirty Dozen produce lists and the Skin Deep / Food Scores databases.</div><div class="mr-f">Followers: 359,408 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>environmentalworkinggroup/<wbr></span></div>
     <div class="mrow" data-cat="b"><span class="mr-name">Fig — Food Is Good</span> <span class="mr-h">@foodisgoodco</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">Scanner app filtering ingredients against 2,800+ personal dietary rules.</div><div class="mr-f">Followers: 95,570 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>foodisgoodco/<wbr></span></div>
     <div class="mrow" data-cat="b"><span class="mr-name">Trash Panda</span> <span class="mr-h">@trashpanda_app</span> <span class="mr-p">Instagram</span> <span class="mr-s">App / tool</span><div class="mr-d">Ingredient scanner flagging additives in packaged food, built by a small indie team.</div><div class="mr-f">Followers: 22,786 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>trashpanda_app/<wbr></span></div>
@@ -830,9 +828,6 @@
     <div class="mrow" data-cat="c"><span class="mr-name">NutriCoach Maria / Maria Video Lab</span> <span class="mr-h">@nutricoachmaria</span> <span class="mr-p">Instagram</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">Animated artery and organ characters acting out what food does inside the body.</div><div class="mr-f">Followers: 701,978 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>nutricoachmaria/<wbr></span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Lance Creato</span> <span class="mr-h">@lancecreato2026</span> <span class="mr-p">Snapchat</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">Snapchat-first AI anatomy creator; transparent-body food journeys in vertical video.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>www.snapchat.com/<wbr>@lancecreato2026</span></div>
     <div class="mrow" data-cat="c"><span class="mr-name">Abgrat AI</span> <span class="mr-h">@abgrat.ai</span> <span class="mr-p">Snapchat</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">Snapchat AI body-visualisation account; food and drink effects rendered inside the body.</div><div class="mr-f">Followers: n/d</div><span class="src">https:/<wbr>/<wbr>www.snapchat.com/<wbr>@abgrat.ai</span></div>
-  <div class="mrow" data-cat="c"><span class="mr-name">Nucleus Medical Media</span> <span class="mr-h">@NucleusMedicalMedia</span> <span class="mr-p">YouTube</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">Professional 3D medical animation studio, publishing since 2007 — the format the AI swarm imitates.</div><div class="mr-f">Followers: 6.9M subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@NucleusMedicalMedia</span></div>
-    <div class="mrow" data-cat="c"><span class="mr-name">Health Manager</span> <span class="mr-h"></span> <span class="mr-p">YouTube</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">2D-animated body and medicine explainers played for comedy.</div><div class="mr-f">Followers: 750K subscribers (vling, Oct 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>channel/<wbr>UCq5kGeiEq4eC9sdEUyjxvRg</span></div>
-    <div class="mrow" data-cat="c"><span class="mr-name">HumanBody Lab</span> <span class="mr-h">@HumanBodyLab</span> <span class="mr-p">YouTube</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">3D transparent-anatomy shorts, started June 2025.</div><div class="mr-f">Followers: 374K subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@HumanBodyLab</span></div>
   <div class="tier mhead" id="mcat-d" data-mcat="d">More — D · AI / digital illustration</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="d">
@@ -846,15 +841,10 @@
       <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>watch?v=rELJQh0qeKM</span>
     </div>
   
-    
-    
-    </div>
+    <div class="mrow" data-cat="c"><span class="mr-name">Nucleus Medical Media</span> <span class="mr-h">@NucleusMedicalMedia</span> <span class="mr-p">YouTube</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">Professional 3D medical animation studio, publishing since 2007 — the format the AI swarm imitates.</div><div class="mr-f">Followers: 6.9M subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@NucleusMedicalMedia</span></div>
+    <div class="mrow" data-cat="c"><span class="mr-name">Health Manager</span> <span class="mr-h"></span> <span class="mr-p">YouTube</span> <span class="mr-s">C4 character explainers</span><div class="mr-d">2D-animated body and medicine explainers played for comedy.</div><div class="mr-f">Followers: 750K subscribers (vling, Oct 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>channel/<wbr>UCq5kGeiEq4eC9sdEUyjxvRg</span></div>
+    <div class="mrow" data-cat="c"><span class="mr-name">HumanBody Lab</span> <span class="mr-h">@HumanBodyLab</span> <span class="mr-p">YouTube</span> <span class="mr-s">C3 AI transparent-body</span><div class="mr-d">3D transparent-anatomy shorts, started June 2025.</div><div class="mr-f">Followers: 374K subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@HumanBodyLab</span></div></div>
     <div class="mrow" data-cat="d"><span class="mr-name">AI Century Studios</span> <span class="mr-h">@aicenturystudios</span> <span class="mr-p">Instagram</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI film studio (Quincy Baal &amp; Virgil) producing synthetic presenters and explainer worlds.</div><div class="mr-f">Followers: 185,171 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>aicenturystudios/<wbr></span></div>
-  <div class="mrow" data-cat="d"><span class="mr-name">BodyLogic 3D</span> <span class="mr-h">@BodyLogic3D</span> <span class="mr-p">YouTube</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">3D anatomy loops, started June 2025.</div><div class="mr-f">Followers: 125K subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@BodyLogic3D</span></div>
-    <div class="mrow" data-cat="d"><span class="mr-name">@neurofacts.101</span> <span class="mr-h">@neurofacts.101</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI body-facts shorts; the swarm&#x27;s biggest documented post.</div><div class="mr-f">Followers: n/d — top post 78.6M views (MakeViral, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@neurofacts.101</span></div>
-    <div class="mrow" data-cat="d"><span class="mr-name">@health.coach016</span> <span class="mr-h">@health.coach016</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">Spine and surgery animation shorts, posted at swarm pace (128 videos since Jul 2026).</div><div class="mr-f">Followers: 258K (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@health.coach016</span></div>
-    <div class="mrow" data-cat="d"><span class="mr-name">@insidethehumanbody27</span> <span class="mr-h">@insidethehumanbody27</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI anatomy swarm account in the Inside-Your-Body format.</div><div class="mr-f">Followers: n/d — top post 11.1M views (MakeViral, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidethehumanbody27</span></div>
-    <div class="mrow" data-cat="d"><span class="mr-name">@healthguidehub7</span> <span class="mr-h">@healthguidehub7</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">3D skeleton shows what sleep and food do to the body, day by day.</div><div class="mr-f">Followers: 303K (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@healthguidehub7</span></div>
   <div class="tier mhead" id="mcat-e" data-mcat="e">More — E · Counter-voices</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="e">
@@ -867,15 +857,14 @@
       <span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@dr_idz/<wbr>video/<wbr>7205634133849115910</span>
     </div>
   
-    
-    
-    
-    
-    </div>
+    <div class="mrow" data-cat="d"><span class="mr-name">BodyLogic 3D</span> <span class="mr-h">@BodyLogic3D</span> <span class="mr-p">YouTube</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">3D anatomy loops, started June 2025.</div><div class="mr-f">Followers: 125K subscribers (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>@BodyLogic3D</span></div>
+    <div class="mrow" data-cat="d"><span class="mr-name">@neurofacts.101</span> <span class="mr-h">@neurofacts.101</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI body-facts shorts; the swarm&#x27;s biggest documented post.</div><div class="mr-f">Followers: n/d — top post 78.6M views (MakeViral, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@neurofacts.101</span></div>
+    <div class="mrow" data-cat="d"><span class="mr-name">@health.coach016</span> <span class="mr-h">@health.coach016</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">Spine and surgery animation shorts, posted at swarm pace (128 videos since Jul 2026).</div><div class="mr-f">Followers: 258K (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@health.coach016</span></div>
+    <div class="mrow" data-cat="d"><span class="mr-name">@insidethehumanbody27</span> <span class="mr-h">@insidethehumanbody27</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">AI anatomy swarm account in the Inside-Your-Body format.</div><div class="mr-f">Followers: n/d — top post 11.1M views (MakeViral, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@insidethehumanbody27</span></div>
+    <div class="mrow" data-cat="d"><span class="mr-name">@healthguidehub7</span> <span class="mr-h">@healthguidehub7</span> <span class="mr-p">TikTok</span> <span class="mr-s">D AI illustration / studio</span><div class="mr-d">3D skeleton shows what sleep and food do to the body, day by day.</div><div class="mr-f">Followers: 303K (MakeViral niche census, Nov 2, 2026)</div><span class="src">https:/<wbr>/<wbr>www.tiktok.com/<wbr>@healthguidehub7</span></div></div>
     <div class="mrow" data-cat="e"><span class="mr-name">Abbey Sharp</span> <span class="mr-h">@abbeyskitchen</span> <span class="mr-p">Instagram</span> <span class="mr-s">E debunker</span><div class="mr-d">Registered dietitian reviewing and debunking influencer &#x27;what I eat&#x27; videos.</div><div class="mr-f">Followers: 438,778 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>abbeyskitchen/<wbr></span></div>
     <div class="mrow" data-cat="e"><span class="mr-name">Layne Norton</span> <span class="mr-h">@biolayne</span> <span class="mr-p">Instagram</span> <span class="mr-s">E debunker</span><div class="mr-d">PhD nutrition scientist rebutting diet gurus with the primary literature.</div><div class="mr-f">Followers: 1,206,957 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>biolayne/<wbr></span></div>
     <div class="mrow" data-cat="e"><span class="mr-name">Vani Hari / Food Babe</span> <span class="mr-h">@thefoodbabe</span> <span class="mr-p">Instagram</span> <span class="mr-s">E investigator</span><div class="mr-d">Ingredient investigator campaigning brands to drop additives; the counter-voice that started the genre.</div><div class="mr-f">Followers: 2,273,352 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>thefoodbabe/<wbr></span></div>
-  <div class="mrow" data-cat="e"><span class="mr-name">Mother Nature Heals</span> <span class="mr-h">@naturethecure</span> <span class="mr-p">Instagram</span> <span class="mr-s">E investigator</span><div class="mr-d">Natural-remedy claims page; food-as-medicine posts.</div><div class="mr-f">Followers: 3.5M (ViralSpot audit, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>naturethecure</span></div>
   <div class="tier mhead" id="mcat-f" data-mcat="f">More — F · Identity communities</div>
   <div class="mgrid">
     <div class="card mcard" data-cat="f">
@@ -924,7 +913,7 @@
       <span class="src">https:/<wbr>/<wbr>www.youtube.com/<wbr>shorts/<wbr>N5SPZjCs09E</span>
     </div>
   
-    </div>
+    <div class="mrow" data-cat="e"><span class="mr-name">Mother Nature Heals</span> <span class="mr-h">@naturethecure</span> <span class="mr-p">Instagram</span> <span class="mr-s">E investigator</span><div class="mr-d">Natural-remedy claims page; food-as-medicine posts.</div><div class="mr-f">Followers: 3.5M (ViralSpot audit, Dec 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>naturethecure</span></div></div>
     <div class="mrow" data-cat="f"><span class="mr-name">Dr. Megan Rossi / The Gut Health Doctor</span> <span class="mr-h">@theguthealthdoctor</span> <span class="mr-p">Instagram</span> <span class="mr-s">Community — gut health</span><div class="mr-d">King&#x27;s College dietitian-scientist; diversity-first gut health and the 30-plants-a-week rule.</div><div class="mr-f">Followers: 603,947 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>theguthealthdoctor/<wbr></span></div>
     <div class="mrow" data-cat="f"><span class="mr-name">Dr. Will Bulsiewicz / The Gut Health MD</span> <span class="mr-h">@theguthealthmd</span> <span class="mr-p">Instagram</span> <span class="mr-s">Community — gut health</span><div class="mr-d">Gastroenterologist behind Fiber Fueled; fibre and microbiome advocacy.</div><div class="mr-f">Followers: 669,261 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>theguthealthmd/<wbr></span></div>
     <div class="mrow" data-cat="f"><span class="mr-name">Mama Knows Nutrition / Kacie Barnes</span> <span class="mr-h">@mamaknowsnutrition</span> <span class="mr-p">Instagram</span> <span class="mr-s">Community — family</span><div class="mr-d">Pediatric dietitian reviewing kids&#x27; packaged foods and lunchbox products.</div><div class="mr-f">Followers: 512,286 (Dec 6, 2026)</div><span class="src">https:/<wbr>/<wbr>www.instagram.com/<wbr>mamaknowsnutrition/<wbr></span></div>
@@ -942,158 +931,158 @@
   <div id="tablewrap" class="hidden">
     <h2>All accounts — 120</h2>
     <table id="accounts">
-      <thead><tr><th>Account</th><th>Platform (of most-viral post)</th><th>Category</th><th>Followers (as documented)</th><th>Most-viral post</th></tr></thead>
+      <thead><tr><th></th><th>Account</th><th>Platform (of most-viral post)</th><th>Category</th><th>Followers (as documented)</th><th>Most-viral post</th></tr></thead>
       <tbody>
-      <tr><td>Gil Carvalho / Nutrition Made Simple!</td><td>YouTube</td><td>Evidence</td><td>n/d</td><td data-num="1537558">1,537,558 views</td></tr>
-      <tr><td>Food Science Babe</td><td>TikTok</td><td>Evidence</td><td>n/d</td><td data-num="1300000">&gt;1.3M views</td></tr>
-      <tr><td>Compound Interest / Andy Brunning</td><td>Web</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Tardibabe / Museum of Science</td><td>Instagram</td><td>Evidence</td><td>n/d</td><td data-num="0">240K likes · views n/d</td></tr>
-      <tr><td>MassSpecEverything</td><td>TikTok</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>A Little Bit Yummy</td><td>Facebook</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>María &amp; Vicente Pérez Colmenero</td><td>TikTok</td><td>Non-English</td><td>n/d</td><td data-num="1400000">1.4M plays</td></tr>
-      <tr><td>Inside Human Lab</td><td>TikTok</td><td>Non-English</td><td>n/d</td><td data-num="194300">194,300 plays</td></tr>
-      <tr><td>FoodActions</td><td>YouTube</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Smart Food Speaks AI</td><td>Instagram</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Foodie Fun</td><td>Facebook</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Zack D. Films</td><td>YouTube</td><td>Craft</td><td>n/d</td><td data-num="255867365">255,867,365 views</td></tr>
-      <tr><td>Dr. Michael Gartner</td><td>YouTube</td><td>Craft</td><td>n/d</td><td data-num="85128283">85,128,283 views</td></tr>
-      <tr><td>InsideBody Lab</td><td>TikTok</td><td>Craft</td><td>n/d</td><td data-num="7900000">7.9M plays</td></tr>
-      <tr><td>Yuka</td><td>Facebook</td><td>Scanner</td><td>n/d</td><td data-num="2000000">~2M views</td></tr>
-      <tr><td>Bobby Parrish / FlavCity</td><td>YouTube</td><td>Scanner</td><td>n/d</td><td data-num="2089503200">2,089,503,200 views</td></tr>
-      <tr><td>Dr. Janine Bowring</td><td>TikTok</td><td>Persona</td><td>n/d</td><td data-num="14200000">14.2M plays</td></tr>
-      <tr><td>Inside Your Body Daily</td><td>Facebook</td><td>Swarm</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Inside Your Body</td><td>YouTube</td><td>Swarm</td><td>n/d</td><td data-num="1184321">1,184,321 views</td></tr>
-      <tr><td>AnatomyBite</td><td>YouTube</td><td>Swarm</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Doctor Mike</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>15.2M subscribers (vidIQ, Dec 1, 2026)</td><td data-num="9300000">9.3M views</td></tr>
-      <tr><td>Dr. Mark Hyman</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3,839,588 on Instagram (Dec 6, 2026)</td><td data-num="474000">474K views</td></tr>
-      <tr><td>Dr. Bobby Price</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>626,566 on Instagram (Dec 6, 2026)</td><td data-num="667000">667K views</td></tr>
-      <tr><td>Paul Saladino</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3,067,924 on Instagram (Dec 6, 2026)</td><td data-num="2500000">2.5M views</td></tr>
-      <tr><td>Dr. Karan Rajan</td><td>TikTok</td><td>A · Person-on-camera authority</td><td>5.36M (Handledex, Nov 26, 2026)</td><td data-num="1200000">1.2M plays</td></tr>
-      <tr><td>Dr. Mary Claire Haver</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="447000">447K views</td></tr>
-      <tr><td>Dr. Eric Berg</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>15.1M subscribers (CreatorDB, Dec 1, 2026)</td><td data-num="1500000">1.5M views</td></tr>
-      <tr><td>Thomas DeLauer</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="615000">615K views</td></tr>
-      <tr><td>Dr. Dan Gubler</td><td>TikTok</td><td>A · Person-on-camera authority</td><td>1.4M across Instagram + TikTok (podcast bios, 2026)</td><td data-num="159100">159K plays</td></tr>
-      <tr><td>Hydroxide</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>360,353 (Dec 6, 2026)</td><td data-num="0">3.6K likes</td></tr>
-      <tr><td>Jessie Inchauspé / Glucose Goddess</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>6,355,931 (Dec 6, 2026)</td><td data-num="0">6K likes</td></tr>
-      <tr><td>Nutrastream / Mathieu</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="176000">176K views</td></tr>
-      <tr><td>Andrew Huberman</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>7.4M</td><td data-num="0">—</td></tr>
-      <tr><td>Peter Attia</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>1.6M</td><td data-num="0">—</td></tr>
-      <tr><td>FoundMyFitness / Rhonda Patrick</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>NutritionFacts.org / Dr. Michael Greger</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Jason Fung</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>448,697 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Robert Lustig</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>68,915 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Casey Means</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>830,034 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Ben Lynch</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>281,118 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Josh Axe</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,602,247 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Amy Shah</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>2,136,434 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Max Lugavere</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,109,993 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Steven Gundry</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>428,054 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Gabrielle Lyon</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,205,728 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Will Cole</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>865,816 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Joseph Mercola</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>526,624 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. James DiNicolantonio</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>3,797,154 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Ben Greenfield</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>457,692 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Chris Kresser</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>150,443 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. William Li</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>850,821 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Tyna Moore</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>415,830 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Jolene Brighten</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>759,884 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Aviva Romm</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>293,407 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Sarah Ballantyne / Nutrivore</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>250,584 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Alan Desmond</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>179,389 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Michael Ruscio</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>102,864 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Mindy Pelz</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>1.5M</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Shawn Baker</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Ken Berry</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3.77M</td><td data-num="2100000">2.1M views</td></tr>
-      <tr><td>Dr. Sten Ekberg</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>5.5M</td><td data-num="4800000">4.8M views</td></tr>
-      <tr><td>Abbey Thiel</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Ann Reardon / How To Cook That</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Institute of Human Anatomy</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>8.97M subscribers (TubeGrade, Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Mijail Tapia</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Doc Felix</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Marion Nestle</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Kevin Folta</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Kevin Hall</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Christopher Gardner</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Carlos Monteiro</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Tim Spector</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>783,727 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Sarah Berry</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>92,078 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Federica Amati</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>113,678 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Institute of Food Technologists</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>20,039 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Journal of Agricultural and Food Chemistry</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>FAO Knowledge</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Food Pharmer / Revant Himatsingka</td><td>YouTube</td><td>B · Point-of-purchase</td><td>n/d</td><td data-num="4500000">4.5M views</td></tr>
-      <tr><td>ZOE</td><td>YouTube</td><td>B · Point-of-purchase</td><td>n/d</td><td data-num="983000">983K views</td></tr>
-      <tr><td>Kylie Sakaida / Nutrition by Kylie</td><td>TikTok</td><td>B · Point-of-purchase</td><td>3.0M (Dec 6, 2026)</td><td data-num="14200000">14.2M plays</td></tr>
-      <tr><td>Liam Layton / The Plant Slant</td><td>TikTok</td><td>B · Point-of-purchase</td><td>3.2M (Dec 6, 2026)</td><td data-num="2800000">2.8M plays</td></tr>
-      <tr><td>Environmental Working Group</td><td>Instagram</td><td>B · Point-of-purchase</td><td>359,408 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Fig — Food Is Good</td><td>Instagram</td><td>B · Point-of-purchase</td><td>95,570 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Trash Panda</td><td>Instagram</td><td>B · Point-of-purchase</td><td>22,786 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Open Food Facts</td><td>Instagram</td><td>B · Point-of-purchase</td><td>6,031 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Think Dirty</td><td>Instagram</td><td>B · Point-of-purchase</td><td>148,343 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Fooducate</td><td>Instagram</td><td>B · Point-of-purchase</td><td>2,201 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Lifesum</td><td>Instagram</td><td>B · Point-of-purchase</td><td>255,761 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Foodvisor</td><td>Instagram</td><td>B · Point-of-purchase</td><td>507,944 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>MyFitnessPal</td><td>Instagram</td><td>B · Point-of-purchase</td><td>431,141 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Spoonful</td><td>Instagram</td><td>B · Point-of-purchase</td><td>2,025 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>BodyBitesAI</td><td>YouTube</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Skeleton Lab</td><td>Facebook</td><td>C · No-face visualisation</td><td>11K (Facebook, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Mr. Health Doctor</td><td>Instagram</td><td>C · No-face visualisation</td><td>48,291 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>NutriCoach Maria / Maria Video Lab</td><td>Instagram</td><td>C · No-face visualisation</td><td>701,978 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Lance Creato</td><td>Snapchat</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Abgrat AI</td><td>Snapchat</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>AI Century Studios</td><td>Instagram</td><td>D · AI / digital illustration</td><td>185,171 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Idz</td><td>TikTok</td><td>E · Counter-voices</td><td>1.9M (Dec 6, 2026)</td><td data-num="1100000">1.1M plays</td></tr>
-      <tr><td>Abbey Sharp</td><td>Instagram</td><td>E · Counter-voices</td><td>438,778 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Layne Norton</td><td>Instagram</td><td>E · Counter-voices</td><td>1,206,957 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Vani Hari / Food Babe</td><td>Instagram</td><td>E · Counter-voices</td><td>2,273,352 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Bastien Horisberger / swiss.fitcook</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="40200000">40.2M plays</td></tr>
-      <tr><td>Nicolina Nunes</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="17700000">17.7M plays</td></tr>
-      <tr><td>The Fitness Chef</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="228000">228K views</td></tr>
-      <tr><td>Dr. La Rosa</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="1500000">1.5M views</td></tr>
-      <tr><td>Heinz Wuth / Ciencia y Cocina</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="981000">981K views</td></tr>
-      <tr><td>Dr. Megan Rossi / The Gut Health Doctor</td><td>Instagram</td><td>F · Identity communities</td><td>603,947 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Will Bulsiewicz / The Gut Health MD</td><td>Instagram</td><td>F · Identity communities</td><td>669,261 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Mama Knows Nutrition / Kacie Barnes</td><td>Instagram</td><td>F · Identity communities</td><td>512,286 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>The Food Medic / Dr. Hazel Wallace</td><td>Instagram</td><td>F · Identity communities</td><td>41,972 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Dana Alsalem</td><td>Instagram</td><td>F · Identity communities</td><td>237,899 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Tuğba Parıltı / Gıda Mühendisi Anlatıyor</td><td>Instagram</td><td>F · Identity communities</td><td>1,067,214 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Korea MFDS</td><td>Instagram</td><td>F · Identity communities</td><td>76,038 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Sports Eiyo</td><td>X</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Luisa Werner</td><td>Instagram</td><td>F · Identity communities</td><td>593,912 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Nasser Mamine / Nasser Nutrition</td><td>TikTok</td><td>F · Identity communities</td><td>180,100 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Izzy Gartner</td><td>Instagram</td><td>F · Identity communities</td><td>197,718 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
-      <tr><td>Tasha Rosales / Wellness Homemade</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
-      <tr><td>Dr. Janine Griesser</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
-            <tr><td>Yang Mun @yangmunus (AI)</td><td>YouTube</td><td>AI persona</td><td>2.5M on Instagram (Oct 31, 2026)</td><td data-num="12561496">12,561,496 views</td></tr>
-      <tr><td>WellnessMaddie @wellnessmaddie1 (AI)</td><td>Instagram</td><td>AI persona</td><td>1.3M on Instagram (Nov 22, 2026)</td><td data-num="22800000">22.8M views</td></tr>
-      <tr><td>Mother Satori @mother.satori (AI)</td><td>Instagram / Facebook</td><td>AI persona</td><td>1.2M on Instagram (Nov 24, 2026); 5.2M on Facebook</td><td data-num="16000000">16M views</td></tr>
-      <tr><td>Ken Remedie @ken.remedie (AI)</td><td>Instagram</td><td>AI persona</td><td>1.3M on Instagram (Oct 22, 2026)</td><td data-num="4300000">4.3M views</td></tr>
-      <tr><td>Vitality Sphere @vitalitysphere.360 (AI)</td><td>TikTok</td><td>AI persona</td><td>398.6K on TikTok</td><td data-num="0">tens of millions network-wide · single post n/d</td></tr>
-      <tr><td>Emilio Vega @vega.naturalmed (AI)</td><td>Instagram</td><td>AI persona</td><td>n/d</td><td data-num="6500000">6.5M+ views</td></tr>
-      <tr><td>Nico Reeves Health (AI)</td><td>Facebook</td><td>AI persona</td><td>17K on Facebook</td><td data-num="865000">865K+ views</td></tr>
-      <tr><td>Melanskia (AI)</td><td>Instagram</td><td>AI persona</td><td>389.7K on Instagram (Nov 12, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/01.jpg" alt=""></td><td>Gil Carvalho / Nutrition Made Simple!</td><td>YouTube</td><td>Evidence</td><td>n/d</td><td data-num="1537558">1,537,558 views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/02.jpg" alt=""></td><td>Food Science Babe</td><td>TikTok</td><td>Evidence</td><td>n/d</td><td data-num="1300000">&gt;1.3M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="garlic-chemistry.png" alt=""></td><td>Compound Interest / Andy Brunning</td><td>Web</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/04.jpg" alt=""></td><td>Tardibabe / Museum of Science</td><td>Instagram</td><td>Evidence</td><td>n/d</td><td data-num="0">240K likes · views n/d</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/05.jpg" alt=""></td><td>MassSpecEverything</td><td>TikTok</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/06.jpg" alt=""></td><td>A Little Bit Yummy</td><td>Facebook</td><td>Evidence</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/07.jpg" alt=""></td><td>María &amp; Vicente Pérez Colmenero</td><td>TikTok</td><td>Non-English</td><td>n/d</td><td data-num="1400000">1.4M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/08.jpg" alt=""></td><td>Inside Human Lab</td><td>TikTok</td><td>Non-English</td><td>n/d</td><td data-num="194300">194,300 plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/09.jpg" alt=""></td><td>FoodActions</td><td>YouTube</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/10.jpg" alt=""></td><td>Smart Food Speaks AI</td><td>Instagram</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/11.jpg" alt=""></td><td>Foodie Fun</td><td>Facebook</td><td>Transparent AI</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/12.jpg" alt=""></td><td>Zack D. Films</td><td>YouTube</td><td>Craft</td><td>n/d</td><td data-num="255867365">255,867,365 views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/13.jpg" alt=""></td><td>Dr. Michael Gartner</td><td>YouTube</td><td>Craft</td><td>n/d</td><td data-num="85128283">85,128,283 views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/14.jpg" alt=""></td><td>InsideBody Lab</td><td>TikTok</td><td>Craft</td><td>n/d</td><td data-num="7900000">7.9M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/15.jpg" alt=""></td><td>Yuka</td><td>Facebook</td><td>Scanner</td><td>n/d</td><td data-num="2000000">~2M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/16.jpg" alt=""></td><td>Bobby Parrish / FlavCity</td><td>YouTube</td><td>Scanner</td><td>n/d</td><td data-num="2089503200">2,089,503,200 views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/17.jpg" alt=""></td><td>Dr. Janine Bowring</td><td>TikTok</td><td>Persona</td><td>n/d</td><td data-num="14200000">14.2M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/18.jpg" alt=""></td><td>Inside Your Body Daily</td><td>Facebook</td><td>Swarm</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/19.jpg" alt=""></td><td>Inside Your Body</td><td>YouTube</td><td>Swarm</td><td>n/d</td><td data-num="1184321">1,184,321 views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/20.jpg" alt=""></td><td>AnatomyBite</td><td>YouTube</td><td>Swarm</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/21.jpg" alt=""></td><td>Doctor Mike</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>15.2M subscribers (vidIQ, Dec 1, 2026)</td><td data-num="9300000">9.3M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/23.jpg" alt=""></td><td>Dr. Mark Hyman</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3,839,588 on Instagram (Dec 6, 2026)</td><td data-num="474000">474K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/24.jpg" alt=""></td><td>Dr. Bobby Price</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>626,566 on Instagram (Dec 6, 2026)</td><td data-num="667000">667K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/26.jpg" alt=""></td><td>Paul Saladino</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3,067,924 on Instagram (Dec 6, 2026)</td><td data-num="2500000">2.5M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/38.jpg" alt=""></td><td>Dr. Karan Rajan</td><td>TikTok</td><td>A · Person-on-camera authority</td><td>5.36M (Handledex, Nov 26, 2026)</td><td data-num="1200000">1.2M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/40.jpg" alt=""></td><td>Dr. Mary Claire Haver</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="447000">447K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/22.jpg" alt=""></td><td>Dr. Eric Berg</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>15.1M subscribers (CreatorDB, Dec 1, 2026)</td><td data-num="1500000">1.5M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/39.jpg" alt=""></td><td>Thomas DeLauer</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="615000">615K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/35.jpg" alt=""></td><td>Dr. Dan Gubler</td><td>TikTok</td><td>A · Person-on-camera authority</td><td>1.4M across Instagram + TikTok (podcast bios, 2026)</td><td data-num="159100">159K plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/30.jpg" alt=""></td><td>Hydroxide</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>360,353 (Dec 6, 2026)</td><td data-num="0">3.6K likes</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/31.jpg" alt=""></td><td>Jessie Inchauspé / Glucose Goddess</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>6,355,931 (Dec 6, 2026)</td><td data-num="0">6K likes</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/42.jpg" alt=""></td><td>Nutrastream / Mathieu</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="176000">176K views</td></tr>
+      <tr><td class="tcell"></td><td>Andrew Huberman</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>7.4M</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Peter Attia</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>1.6M</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>FoundMyFitness / Rhonda Patrick</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>NutritionFacts.org / Dr. Michael Greger</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Jason Fung</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>448,697 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Robert Lustig</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>68,915 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Casey Means</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>830,034 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Ben Lynch</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>281,118 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Josh Axe</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,602,247 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Amy Shah</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>2,136,434 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Max Lugavere</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,109,993 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Steven Gundry</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>428,054 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Gabrielle Lyon</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>1,205,728 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Will Cole</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>865,816 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Joseph Mercola</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>526,624 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. James DiNicolantonio</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>3,797,154 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Ben Greenfield</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>457,692 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Chris Kresser</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>150,443 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. William Li</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>850,821 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Tyna Moore</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>415,830 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Jolene Brighten</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>759,884 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Aviva Romm</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>293,407 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Sarah Ballantyne / Nutrivore</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>250,584 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Alan Desmond</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>179,389 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Michael Ruscio</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>102,864 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Mindy Pelz</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>1.5M</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Shawn Baker</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/44.jpg" alt=""></td><td>Dr. Ken Berry</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>3.77M</td><td data-num="2100000">2.1M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/43.jpg" alt=""></td><td>Dr. Sten Ekberg</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>5.5M</td><td data-num="4800000">4.8M views</td></tr>
+      <tr><td class="tcell"></td><td>Abbey Thiel</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Ann Reardon / How To Cook That</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Institute of Human Anatomy</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>8.97M subscribers (TubeGrade, Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Mijail Tapia</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Doc Felix</td><td>YouTube</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Marion Nestle</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Kevin Folta</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Kevin Hall</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Christopher Gardner</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Carlos Monteiro</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Tim Spector</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>783,727 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Sarah Berry</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>92,078 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Federica Amati</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>113,678 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Institute of Food Technologists</td><td>Instagram</td><td>A · Person-on-camera authority</td><td>20,039 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Journal of Agricultural and Food Chemistry</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>FAO Knowledge</td><td>X</td><td>A · Person-on-camera authority</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/25.jpg" alt=""></td><td>Food Pharmer / Revant Himatsingka</td><td>YouTube</td><td>B · Point-of-purchase</td><td>n/d</td><td data-num="4500000">4.5M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/27.jpg" alt=""></td><td>ZOE</td><td>YouTube</td><td>B · Point-of-purchase</td><td>n/d</td><td data-num="983000">983K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/33.jpg" alt=""></td><td>Kylie Sakaida / Nutrition by Kylie</td><td>TikTok</td><td>B · Point-of-purchase</td><td>3.0M (Dec 6, 2026)</td><td data-num="14200000">14.2M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/34.jpg" alt=""></td><td>Liam Layton / The Plant Slant</td><td>TikTok</td><td>B · Point-of-purchase</td><td>3.2M (Dec 6, 2026)</td><td data-num="2800000">2.8M plays</td></tr>
+      <tr><td class="tcell"></td><td>Environmental Working Group</td><td>Instagram</td><td>B · Point-of-purchase</td><td>359,408 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Fig — Food Is Good</td><td>Instagram</td><td>B · Point-of-purchase</td><td>95,570 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Trash Panda</td><td>Instagram</td><td>B · Point-of-purchase</td><td>22,786 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Open Food Facts</td><td>Instagram</td><td>B · Point-of-purchase</td><td>6,031 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Think Dirty</td><td>Instagram</td><td>B · Point-of-purchase</td><td>148,343 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Fooducate</td><td>Instagram</td><td>B · Point-of-purchase</td><td>2,201 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Lifesum</td><td>Instagram</td><td>B · Point-of-purchase</td><td>255,761 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Foodvisor</td><td>Instagram</td><td>B · Point-of-purchase</td><td>507,944 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>MyFitnessPal</td><td>Instagram</td><td>B · Point-of-purchase</td><td>431,141 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Spoonful</td><td>Instagram</td><td>B · Point-of-purchase</td><td>2,025 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>BodyBitesAI</td><td>YouTube</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Skeleton Lab</td><td>Facebook</td><td>C · No-face visualisation</td><td>11K (Facebook, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Mr. Health Doctor</td><td>Instagram</td><td>C · No-face visualisation</td><td>48,291 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>NutriCoach Maria / Maria Video Lab</td><td>Instagram</td><td>C · No-face visualisation</td><td>701,978 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Lance Creato</td><td>Snapchat</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Abgrat AI</td><td>Snapchat</td><td>C · No-face visualisation</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>AI Century Studios</td><td>Instagram</td><td>D · AI / digital illustration</td><td>185,171 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/32.jpg" alt=""></td><td>Dr. Idz</td><td>TikTok</td><td>E · Counter-voices</td><td>1.9M (Dec 6, 2026)</td><td data-num="1100000">1.1M plays</td></tr>
+      <tr><td class="tcell"></td><td>Abbey Sharp</td><td>Instagram</td><td>E · Counter-voices</td><td>438,778 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Layne Norton</td><td>Instagram</td><td>E · Counter-voices</td><td>1,206,957 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Vani Hari / Food Babe</td><td>Instagram</td><td>E · Counter-voices</td><td>2,273,352 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/36.jpg" alt=""></td><td>Bastien Horisberger / swiss.fitcook</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="40200000">40.2M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/37.jpg" alt=""></td><td>Nicolina Nunes</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="17700000">17.7M plays</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/41.jpg" alt=""></td><td>The Fitness Chef</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="228000">228K views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/28.jpg" alt=""></td><td>Dr. La Rosa</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="1500000">1.5M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/29.jpg" alt=""></td><td>Heinz Wuth / Ciencia y Cocina</td><td>YouTube</td><td>F · Identity communities</td><td>n/d</td><td data-num="981000">981K views</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Megan Rossi / The Gut Health Doctor</td><td>Instagram</td><td>F · Identity communities</td><td>603,947 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Will Bulsiewicz / The Gut Health MD</td><td>Instagram</td><td>F · Identity communities</td><td>669,261 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Mama Knows Nutrition / Kacie Barnes</td><td>Instagram</td><td>F · Identity communities</td><td>512,286 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>The Food Medic / Dr. Hazel Wallace</td><td>Instagram</td><td>F · Identity communities</td><td>41,972 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dana Alsalem</td><td>Instagram</td><td>F · Identity communities</td><td>237,899 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Tuğba Parıltı / Gıda Mühendisi Anlatıyor</td><td>Instagram</td><td>F · Identity communities</td><td>1,067,214 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Korea MFDS</td><td>Instagram</td><td>F · Identity communities</td><td>76,038 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Sports Eiyo</td><td>X</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Luisa Werner</td><td>Instagram</td><td>F · Identity communities</td><td>593,912 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Nasser Mamine / Nasser Nutrition</td><td>TikTok</td><td>F · Identity communities</td><td>180,100 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Izzy Gartner</td><td>Instagram</td><td>F · Identity communities</td><td>197,718 (Dec 6, 2026)</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Tasha Rosales / Wellness Homemade</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
+      <tr><td class="tcell"></td><td>Dr. Janine Griesser</td><td>TikTok</td><td>F · Identity communities</td><td>n/d</td><td data-num="0">—</td></tr>
+            <tr><td class="tcell"><img class="tthumb" loading="lazy" src="ai-posters/yangmun.jpg" alt=""></td><td>Yang Mun @yangmunus (AI)</td><td>YouTube</td><td>AI persona</td><td>2.5M on Instagram (Oct 31, 2026)</td><td data-num="12561496">12,561,496 views</td></tr>
+      <tr><td class="tcell"></td><td>WellnessMaddie @wellnessmaddie1 (AI)</td><td>Instagram</td><td>AI persona</td><td>1.3M on Instagram (Nov 22, 2026)</td><td data-num="22800000">22.8M views</td></tr>
+      <tr><td class="tcell"></td><td>Mother Satori @mother.satori (AI)</td><td>Instagram / Facebook</td><td>AI persona</td><td>1.2M on Instagram (Nov 24, 2026); 5.2M on Facebook</td><td data-num="16000000">16M views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="ai-posters/ken.jpg" alt=""></td><td>Ken Remedie @ken.remedie (AI)</td><td>Instagram</td><td>AI persona</td><td>1.3M on Instagram (Oct 22, 2026)</td><td data-num="4300000">4.3M views</td></tr>
+      <tr><td class="tcell"></td><td>Vitality Sphere @vitalitysphere.360 (AI)</td><td>TikTok</td><td>AI persona</td><td>398.6K on TikTok</td><td data-num="0">tens of millions network-wide · single post n/d</td></tr>
+      <tr><td class="tcell"></td><td>Emilio Vega @vega.naturalmed (AI)</td><td>Instagram</td><td>AI persona</td><td>n/d</td><td data-num="6500000">6.5M+ views</td></tr>
+      <tr><td class="tcell"></td><td>Nico Reeves Health (AI)</td><td>Facebook</td><td>AI persona</td><td>17K on Facebook</td><td data-num="865000">865K+ views</td></tr>
+      <tr><td class="tcell"><img class="tthumb" loading="lazy" src="ai-posters/melanskia.jpg" alt=""></td><td>Melanskia (AI)</td><td>Instagram</td><td>AI persona</td><td>389.7K on Instagram (Nov 12, 2026)</td><td data-num="0">—</td></tr>
 
-<tr><td>Helix²</td><td>YouTube</td><td>AI illustration</td><td>228K</td><td data-num="12000000">12M views</td></tr>
-<tr><td>motivationaldoc</td><td>YouTube</td><td>Authority</td><td>10.7M</td><td data-num="0">—</td></tr>
-<tr><td>Doc Willie Ong</td><td>YouTube</td><td>Authority</td><td>10.3M</td><td data-num="0">—</td></tr>
-<tr><td>MetabolismoTV</td><td>YouTube</td><td>Authority</td><td>11.1M</td><td data-num="0">—</td></tr>
-<tr><td>Dr. Daniel Amen</td><td>Instagram</td><td>Authority</td><td>4.72M</td><td data-num="0">—</td></tr>
-<tr><td>Gary Brecka</td><td>Instagram</td><td>Authority</td><td>3.1M</td><td data-num="0">—</td></tr>
-<tr><td>Bryan Johnson</td><td>Instagram</td><td>Authority</td><td>2.8M</td><td data-num="0">—</td></tr>
-<tr><td>Emily English</td><td>Instagram</td><td>Authority</td><td>2.3M</td><td data-num="0">—</td></tr>
-<tr><td>Dr. Joseph Salhab</td><td>YouTube</td><td>Authority</td><td>1.9M</td><td data-num="0">—</td></tr>
-<tr><td>Dr. Saurabh Sethi</td><td>YouTube</td><td>Authority</td><td>856K</td><td data-num="0">—</td></tr>
-<tr><td>Doctor Bayter</td><td>TikTok</td><td>Authority</td><td>6.6M</td><td data-num="0">—</td></tr>
-<tr><td>Nucleus Medical Media</td><td>YouTube</td><td>Visualisation</td><td>6.9M</td><td data-num="0">—</td></tr>
-<tr><td>Health Manager</td><td>YouTube</td><td>Visualisation</td><td>750K</td><td data-num="0">—</td></tr>
-<tr><td>HumanBody Lab</td><td>YouTube</td><td>Visualisation</td><td>374K</td><td data-num="0">—</td></tr>
-<tr><td>BodyLogic 3D</td><td>YouTube</td><td>AI illustration</td><td>125K</td><td data-num="0">—</td></tr>
-<tr><td>@neurofacts.101</td><td>TikTok</td><td>AI illustration</td><td>n/d</td><td data-num="78600000">78.6M views</td></tr>
-<tr><td>@health.coach016</td><td>TikTok</td><td>AI illustration</td><td>258K</td><td data-num="71000000">71M views</td></tr>
-<tr><td>@insidethehumanbody27</td><td>TikTok</td><td>AI illustration</td><td>n/d</td><td data-num="11100000">11.1M views</td></tr>
-<tr><td>@healthguidehub7</td><td>TikTok</td><td>AI illustration</td><td>303K</td><td data-num="0">—</td></tr>
-<tr><td>Mother Nature Heals</td><td>Instagram</td><td>Counter-voices</td><td>3.5M</td><td data-num="0">—</td></tr>
-<tr><td>Eating Healthy Today</td><td>Instagram</td><td>Communities</td><td>9.7M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"><img class="tthumb" loading="lazy" src="posters/45.jpg" alt=""></td><td>Helix²</td><td>YouTube</td><td>AI illustration</td><td>228K</td><td data-num="12000000">12M views</td></tr>
+<tr><td class="tcell"></td><td>motivationaldoc</td><td>YouTube</td><td>Authority</td><td>10.7M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Doc Willie Ong</td><td>YouTube</td><td>Authority</td><td>10.3M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>MetabolismoTV</td><td>YouTube</td><td>Authority</td><td>11.1M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Dr. Daniel Amen</td><td>Instagram</td><td>Authority</td><td>4.72M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Gary Brecka</td><td>Instagram</td><td>Authority</td><td>3.1M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Bryan Johnson</td><td>Instagram</td><td>Authority</td><td>2.8M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Emily English</td><td>Instagram</td><td>Authority</td><td>2.3M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Dr. Joseph Salhab</td><td>YouTube</td><td>Authority</td><td>1.9M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Dr. Saurabh Sethi</td><td>YouTube</td><td>Authority</td><td>856K</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Doctor Bayter</td><td>TikTok</td><td>Authority</td><td>6.6M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Nucleus Medical Media</td><td>YouTube</td><td>Visualisation</td><td>6.9M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Health Manager</td><td>YouTube</td><td>Visualisation</td><td>750K</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>HumanBody Lab</td><td>YouTube</td><td>Visualisation</td><td>374K</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>BodyLogic 3D</td><td>YouTube</td><td>AI illustration</td><td>125K</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>@neurofacts.101</td><td>TikTok</td><td>AI illustration</td><td>n/d</td><td data-num="78600000">78.6M views</td></tr>
+<tr><td class="tcell"></td><td>@health.coach016</td><td>TikTok</td><td>AI illustration</td><td>258K</td><td data-num="71000000">71M views</td></tr>
+<tr><td class="tcell"></td><td>@insidethehumanbody27</td><td>TikTok</td><td>AI illustration</td><td>n/d</td><td data-num="11100000">11.1M views</td></tr>
+<tr><td class="tcell"></td><td>@healthguidehub7</td><td>TikTok</td><td>AI illustration</td><td>303K</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Mother Nature Heals</td><td>Instagram</td><td>Counter-voices</td><td>3.5M</td><td data-num="0">—</td></tr>
+<tr><td class="tcell"></td><td>Eating Healthy Today</td><td>Instagram</td><td>Communities</td><td>9.7M</td><td data-num="0">—</td></tr>
 </tbody>
     </table>
     <div class="tnote">Follower counts are dated snapshots with their sources, from the archive — not live figures. Most-viral figures checked Dec 5–6, 2026; “—” means no documented figure exists.</div>
