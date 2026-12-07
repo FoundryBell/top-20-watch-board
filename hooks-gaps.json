@@ -1,0 +1,679 @@
+{
+ "instrument": "V4-8 hook codebook two-pass (Coder A panel record; Coder B aligned words + panel text + action rules) over 0-3s; V4-9 gap ledger hand-coded against full dialogue with word-timing spot checks",
+ "codebook": {
+  "question": "spoken or shown interrogative addressed to viewer",
+  "anomaly": "object/character/situation violating the format expectation",
+  "claim": "a testable assertion stated as fact or promise",
+  "motion": "process/action already underway at t=0",
+  "face": "human face to camera as the primary t=0 signal",
+  "text-led": "on-screen text carries the premise before speech does",
+  "character": "named/voiced fictional character opens",
+  "contrast": "beauty/shock contrast image as primary signal",
+  "instruction": "imperative how-to opening",
+  "none": "no codable hook signal in this channel in 0-3s"
+ },
+ "alpha": {
+  "verbal": {
+   "alpha_krippendorff_nominal": 0.854,
+   "agreement": 17,
+   "n": 19
+  },
+  "visual": {
+   "alpha_krippendorff_nominal": 0.694,
+   "agreement": 15,
+   "n": 19
+  },
+  "text": {
+   "alpha_krippendorff_nominal": 0.908,
+   "agreement": 18,
+   "n": 19
+  }
+ },
+ "boards": {
+  "16-parrish": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "none",
+    "visual": "anomaly",
+    "text": "none"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "none",
+    "visual": "face",
+    "text": "none"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": false,
+    "text": true
+   },
+   "speech_0_3s": "Oh, two hands, oh!",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "12-zack": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "none"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "question",
+    "visual": "motion",
+    "text": "none"
+   },
+   "agreed": {
+    "verbal": false,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "When you get stitches, a doctor threads a",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "13-gartner": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "If you get a really bad burn, a doctor will scrape",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "17-bowring": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "question",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "question",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "What does this poop mean? If you have this type of poop, you may",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "14-insidebody": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "none"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "none"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "07-perez": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "question",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "question",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "melatonina para dormir, cu\u00e1l es la mejor seg\u00fan tu",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "08-ihl": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "Here's one natural remedy that may help clear atherosclerosis.",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "01-carvalho": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "face",
+    "text": "question"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": false
+   },
+   "speech_0_3s": "you're over 60, your doctor wants you to start a statin,",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "04-tardibabe": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "none",
+    "visual": "contrast",
+    "text": "question"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "none",
+    "visual": "contrast",
+    "text": "question"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "19-insideyourbody": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": false,
+    "text": true
+   },
+   "speech_0_3s": "Most people think eating raw eggs gives you more protein,",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "05-massspec": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "question",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "question",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "What is in",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "09-foodactions": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "One in three adults lives with hypertension.",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "18-iybdaily": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "question",
+    "visual": "anomaly",
+    "text": "none"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "anomaly",
+    "text": "none"
+   },
+   "agreed": {
+    "verbal": false,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "You crushed garlic into dinner last night, so where",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "20-anatomybite": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "question"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "question"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "02-foodsciencebabe": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": false,
+    "text": true
+   },
+   "speech_0_3s": "Shredded cheese here, pre -shredded. This is filtered water and",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "06-alittlebityummy": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "claim",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "claim",
+    "visual": "face",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "going without onion and garlic is a huge",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "10-smartfood": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "character",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "character",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "Knock knock! It's Doc Brock! A dark force",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "11-foodiefun": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "instruction",
+    "visual": "motion",
+    "text": "text-led"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "instruction",
+    "visual": "anomaly",
+    "text": "text-led"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": false,
+    "text": true
+   },
+   "speech_0_3s": "Stop struggling to squeeze cold stubborn citrus. Microwave",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  },
+  "15-yuka": {
+   "window_s": [
+    0,
+    3
+   ],
+   "coder_a_panel_record": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "question"
+   },
+   "coder_b_aligned_evidence": {
+    "verbal": "none",
+    "visual": "motion",
+    "text": "question"
+   },
+   "agreed": {
+    "verbal": true,
+    "visual": true,
+    "text": true
+   },
+   "speech_0_3s": "",
+   "label": "interpretive (codebook-coded, two-pass; not a measurement)"
+  }
+ },
+ "gaps": {
+  "17-bowring": [
+   {
+    "gap": "What does this poop mean? / ghost poop explained",
+    "form": "explicit",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Answer delivered in the same speech: ghost poop = fibre + fatty acids + circadian alignment; the opening question is answered by ~25s.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "07-perez": [
+   {
+    "gap": "Which melatonin is best for your sleep problem?",
+    "form": "explicit",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Two-branch answer: buccal spray for sleep onset, prolonged-release for night waking \u2014 both branches closed in the speech.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "18-iybdaily": [
+   {
+    "gap": "Where is last night's garlic right now?",
+    "form": "explicit",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Journey traced stomach->gut->bloodstream->vessel walls; closes with a deflating qualifier (see second gap).",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   },
+   {
+    "gap": "Is garlic a miracle cure? (implied by the journey build)",
+    "form": "implied",
+    "opened_at_s": null,
+    "outcome": "closed-but-disappointing",
+    "evidence": "Speech itself closes it down: \"real biology, not a miracle cure, just chemistry\" \u2014 Loewenstein disappointment clause, coded from the maker's own words.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "01-carvalho": [
+   {
+    "gap": "Does a statin help prevent heart attacks/strokes over 60/70?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "Posed explicitly in speech (\"So does a statin help you prevent those or not?\") and taken up as the lecture's organising question across the 873s file.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   },
+   {
+    "gap": "Will a statin harm muscles or brain / cause dementia?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "Posed explicitly (\"Is it going to mess up your muscles or your brain? Does it cause dementia?\") and examined in the lecture body.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "19-insideyourbody": [
+   {
+    "gap": "What actually happens inside your body when you swallow a raw egg?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "Step-by-step digestion trace follows the question; the \"hidden\" difference from cooked egg is the carried sub-gap, answered in the body of the speech.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "09-foodactions": [
+   {
+    "gap": "Why does swallowing a whole garlic clove give no benefit?",
+    "form": "implied",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "Implied by \"a completely intact clove contains zero active medicine... relies on a dormant biological defense\" \u2014 the mechanism (crushing activates) is the payoff the format is built on.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "02-foodsciencebabe": [
+   {
+    "gap": "Did you know shredded cheese also contains natamycin?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "reopens",
+    "evidence": "The water-clouding demonstration pays off the anti-caking gap, then the natamycin reveal opens a larger one mid-video \u2014 a reopen, not a close.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "10-smartfood": [
+   {
+    "gap": "Will the villains take the body tonight? (serial premise)",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "reopens",
+    "evidence": "Ends on \"next episode the battle\" \u2014 the gap is deliberately carried to the next post; open by design.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "12-zack": [
+   {
+    "gap": "What happens as stitches heal, week by week?",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "No spoken question; the wound-close premise is paid off stage by stage to full healing. Recipe claim corrected: gaps here are IMPLIED, zero explicit interrogatives in the transcript.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "13-gartner": [
+   {
+    "gap": "How is a bad burn actually treated?",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Procedure narrated, then corrected against the source film (\"That's not how it's done\") \u2014 payoff includes a correction of the shown video.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "05-massspec": [
+   {
+    "gap": "What is in the meat / seasoning?",
+    "form": "explicit",
+    "opened_at_s": 0.0,
+    "outcome": "deflates",
+    "evidence": "Question is procedural (\"what is in the meat, with some meat in it\") and the read-out trails into partial identifications (\"we have a carnicine...\") \u2014 no clean named answer lands in the transcript.",
+    "explicit_test": "spoken interrogative form in aligned speech"
+   }
+  ],
+  "11-foodiefun": [
+   {
+    "gap": "Want an easier citrus / pickle / stew hack? (imperative series)",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Each imperative beat pays off inside its own beat (microwave 10s -> more juice; vinegar -> pickle in minutes).",
+    "explicit_test": "n/a"
+   }
+  ],
+  "06-alittlebityummy": [
+   {
+    "gap": "How do you get onion/garlic flavour back on low-FODMAP?",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "Promised in the opening (\"easy ways you can bring that flavour back\") and delivered via the infused-oil interview.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "04-tardibabe": [
+   {
+    "gap": "What do tears look like under the microscope?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "On-screen text question (no speech in 0-3s); the microscopy sequence is the payoff. Form coded explicit via TEXT channel, spoken-form test n/a \u2014 labelled as such.",
+    "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+   }
+  ],
+  "20-anatomybite": [
+   {
+    "gap": "What happens when you eat garlic?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "On-screen text question; the body-journey animation is the payoff. TEXT-channel explicit, no speech.",
+    "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+   }
+  ],
+  "15-yuka": [
+   {
+    "gap": "What's really in your energy bar?",
+    "form": "explicit",
+    "opened_at_s": null,
+    "outcome": "pays-off",
+    "evidence": "On-screen text question; the scan/verdict sequence pays it off product by product. TEXT-channel explicit, no speech.",
+    "explicit_test": "on-screen text interrogative (spoken-form test n/a, labelled)"
+   }
+  ],
+  "08-ihl": [
+   {
+    "gap": "One natural remedy that may help clear atherosclerosis (unnamed at open)",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "pays-off",
+    "evidence": "The remedy is withheld for one beat then named: garlic. Hedge \"may help\" carried in the opening line itself.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "14-insidebody": [
+   {
+    "gap": "What happens when the chili enters the body?",
+    "form": "implied",
+    "opened_at_s": 0.0,
+    "outcome": "open-at-end",
+    "evidence": "No speech, no text; the journey premise is visual only and no verbal payoff is codable from the record \u2014 outcome n/d beyond open-at-end.",
+    "explicit_test": "n/a"
+   }
+  ],
+  "16-parrish": [
+   {
+    "gap": "(no gap)",
+    "form": "none",
+    "opened_at_s": null,
+    "outcome": "none",
+    "evidence": "No question, promise or withheld item in the record; charm video \u2014 gap ledger entry exists to state the absence.",
+    "explicit_test": "n/a"
+   }
+  ]
+ }
+}
