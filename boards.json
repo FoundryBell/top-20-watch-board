@@ -412,6 +412,24 @@
      "youtube_delta_db": -1.93,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": -2.93
+    },
+    "color_drift": {
+     "n_panels": 5,
+     "mean_consecutive_deltaE2000": 12.52,
+     "max_consecutive_deltaE2000": 37.37,
+     "max_step": "shot-04>shot-05",
+     "first_to_last_deltaE2000": 28.45,
+     "cumulative_path_deltaE2000": 50.08,
+     "consecutive_deltaE2000": [
+      3.31,
+      5.67,
+      3.73,
+      37.37
+     ],
+     "drift_class": "moderate (5-15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -611,6 +629,24 @@
      "youtube_delta_db": 6.06,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 5.06
+    },
+    "color_drift": {
+     "n_panels": 5,
+     "mean_consecutive_deltaE2000": 18.01,
+     "max_consecutive_deltaE2000": 27.27,
+     "max_step": "shot-02>shot-03",
+     "first_to_last_deltaE2000": 11.92,
+     "cumulative_path_deltaE2000": 72.03,
+     "consecutive_deltaE2000": [
+      16.16,
+      27.27,
+      21.06,
+      7.54
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -1081,6 +1117,26 @@
      "youtube_delta_db": 8.36,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 7.36
+    },
+    "color_drift": {
+     "n_panels": 7,
+     "mean_consecutive_deltaE2000": 17.75,
+     "max_consecutive_deltaE2000": 27.77,
+     "max_step": "shot-04>shot-05",
+     "first_to_last_deltaE2000": 10.98,
+     "cumulative_path_deltaE2000": 106.52,
+     "consecutive_deltaE2000": [
+      19.12,
+      14.15,
+      11.8,
+      27.77,
+      17.6,
+      16.08
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -1487,6 +1543,24 @@
      "youtube_delta_db": 5.1,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 4.1
+    },
+    "color_drift": {
+     "n_panels": 5,
+     "mean_consecutive_deltaE2000": 20.2,
+     "max_consecutive_deltaE2000": 24.58,
+     "max_step": "shot-01>shot-02",
+     "first_to_last_deltaE2000": 22.22,
+     "cumulative_path_deltaE2000": 80.78,
+     "consecutive_deltaE2000": [
+      24.58,
+      19.14,
+      20.67,
+      16.39
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -2185,6 +2259,25 @@
      "youtube_delta_db": 4.53,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 3.53
+    },
+    "color_drift": {
+     "n_panels": 6,
+     "mean_consecutive_deltaE2000": 17.57,
+     "max_consecutive_deltaE2000": 28.29,
+     "max_step": "shot-05>shot-06",
+     "first_to_last_deltaE2000": 15.66,
+     "cumulative_path_deltaE2000": 87.87,
+     "consecutive_deltaE2000": [
+      20.0,
+      12.5,
+      17.15,
+      9.93,
+      28.29
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -2631,6 +2724,29 @@
      "youtube_delta_db": 3.66,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 2.66
+    },
+    "color_drift": {
+     "n_panels": 10,
+     "mean_consecutive_deltaE2000": 23.7,
+     "max_consecutive_deltaE2000": 43.4,
+     "max_step": "shot-06>shot-07",
+     "first_to_last_deltaE2000": 2.68,
+     "cumulative_path_deltaE2000": 213.27,
+     "consecutive_deltaE2000": [
+      3.23,
+      3.97,
+      25.82,
+      25.92,
+      35.38,
+      43.4,
+      12.55,
+      30.51,
+      32.49
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -2809,6 +2925,23 @@
      "youtube_delta_db": 10.69,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": 9.69
+    },
+    "color_drift": {
+     "n_panels": 4,
+     "mean_consecutive_deltaE2000": 26.37,
+     "max_consecutive_deltaE2000": 33.75,
+     "max_step": "shot-03>shot-04",
+     "first_to_last_deltaE2000": 42.26,
+     "cumulative_path_deltaE2000": 79.12,
+     "consecutive_deltaE2000": [
+      29.3,
+      16.07,
+      33.75
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -3003,6 +3136,24 @@
      "youtube_delta_db": -0.15,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": -1.15
+    },
+    "color_drift": {
+     "n_panels": 5,
+     "mean_consecutive_deltaE2000": 12.12,
+     "max_consecutive_deltaE2000": 18.81,
+     "max_step": "shot-03>shot-04",
+     "first_to_last_deltaE2000": 15.74,
+     "cumulative_path_deltaE2000": 48.46,
+     "consecutive_deltaE2000": [
+      7.07,
+      18.62,
+      18.81,
+      3.96
+     ],
+     "drift_class": "moderate (5-15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
@@ -3621,6 +3772,25 @@
      "youtube_delta_db": 0.11,
      "tiktok_target_lufs": -15,
      "tiktok_delta_db": -0.89
+    },
+    "color_drift": {
+     "n_panels": 6,
+     "mean_consecutive_deltaE2000": 22.58,
+     "max_consecutive_deltaE2000": 33.99,
+     "max_step": "shot-05>shot-06",
+     "first_to_last_deltaE2000": 2.92,
+     "cumulative_path_deltaE2000": 112.88,
+     "consecutive_deltaE2000": [
+      13.5,
+      17.86,
+      22.4,
+      25.13,
+      33.99
+     ],
+     "drift_class": "high (>15)",
+     "instrument": "panel mean sRGB -> CIELAB (D65) per published panel (panels/<id>/shot-NN.jpg); CIEDE2000 between consecutive panel means \u2014 script tools/color_drift_pass.py (whisper-venv, numpy+PIL)",
+     "limit": "scene-inclusive global colour: consecutive panels are different shots, so a step mixes scene change with any object/character colour change; object/character-specific drift = n/d (no object/face tracking instrument in the local files)",
+     "object_character_drift": "n/d \u2014 see limit"
     }
    }
   },
