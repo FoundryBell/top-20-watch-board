@@ -103,6 +103,7 @@ are reported, never endorsed.
 | [watch-board-practice-audit-2026-12-06.md](archive/reports/watch-board-practice-audit-2026-12-06.md) | Practice audit — the real audit (2026-12-06, by Muse personally) | 3 KB |
 | [watch-board-utility-review-2026-12-06.md](archive/reports/watch-board-utility-review-2026-12-06.md) | Watch board utility review — 2026-12-06 (evening) | 1 KB |
 | [url-and-coverage-audit-2026-12-07.md](archive/reports/url-and-coverage-audit-2026-12-07.md) | URL and coverage audit — corpus census, 550 unique URLs, backfill queue (2026-12-07) | 6 KB |
+| [url-repair-apps-index-2026-12-07.md](archive/reports/url-repair-apps-index-2026-12-07.md) | URL repair queue (d) — apps-index URLs 4/20 → 18/20, all opened first-hand; GoodGuide defunct, Giki DNS-unresolvable (2026-12-07) | 3 KB |
 | [url-status-register-2026-12-07.md](archive/reports/url-status-register-2026-12-07.md) | URL status register — all 543 corpus URLs live-checked, with resolutions (2026-12-07) | 5 KB |
 | [viral-informational-content-operational-database-2026-12-07.md](archive/reports/viral-informational-content-operational-database-2026-12-07.md) | Viral operational database — 52 coded rules, verbatim as supplied (2026-12-07) | 50 KB |
 | [viral-operational-integration-2026-12-07.md](archive/reports/viral-operational-integration-2026-12-07.md) | Viral operational integration map — Phase V5 blocks + adjudications (2026-12-07) | 9 KB |

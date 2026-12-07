@@ -234,6 +234,31 @@ every live change screenshot-verified by Muse personally before it is reported.
       GitHub-side PR listing (gh CLI unauthenticated in shell). Queue item
       (d) apps-index STARTED this run (url columns; 4 opened official
       pages). Job NOT removed.
+      — 2026-12-07 16:36 run: URL queue item (a) indexing pass DONE
+      (report: reports/url-repair-fieldguide-2026-12-07.md):
+      field-guide-index.csv 28 -> 63 rows (all named guide entries),
+      verified URLs 19 -> 39 (expansion-index + boards.json sources only,
+      never handle-constructed); 24 rows explicitly URL-less with reasons
+      (3 structural networks/lists, 2 guide-barred UNCONFIRMED, rest await
+      a first-hand verification pass). Spot-verified this run: Izzy
+      Gartner profile opened (198,844 followers); Lance Creato Snapchat
+      URL opened — visible content does NOT match the guide's skeleton
+      description, identity UNCONFIRMED, recorded in the row. Block stays
+      OPEN on (a)-verification for 24 rows, (b) bare domains, (d)
+      apps-index 4/20, and GitHub-side PR listing.
+      — 2026-12-07 17:06 run: URL queue item (d) apps-index DONE
+      (report: reports/url-repair-apps-index-2026-12-07.md):
+      data/apps-index.csv named apps with verified URLs 4/20 -> 18/20,
+      every new URL opened first-hand this run (14 added: Fooducate,
+      Think Dirty, ZOE, MyFitnessPal, Bobby Approved + QuelProduit via
+      their official Google Play listings, Fig, Spoonful, Sift,
+      CodeCheck, Buycott, CSPI Chemical Cuisine, INCI Beauty, Olive).
+      Two rows stay URL-less with reasons: GoodGuide defunct (shut down
+      2020-06-01, verified this run) and Giki Badges (badges.giki.earth
+      cited in two opened pages but DNS-unresolvable in both the text
+      fetch and the live browser this run — not counted as opened).
+      Block stays OPEN on (a)-verification for 24 rows, (b) bare
+      domains, and GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")

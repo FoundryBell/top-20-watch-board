@@ -67,3 +67,10 @@ Two finished reports existed only on branches (PRs #2/#3 went `dirty` when PR #1
 | watch-board-practice-audit-2026-12-06.md | 0 | 0 | 0 | 0 |
 | watch-board-utility-review-2026-12-06.md | 0 | 0 | 0 | 0 |
 | wave2-expansion-2026-12-06.md | 0 | 0 | 0 | 0 |
+
+## Repair progress — 2026-12-07 16:36 CT run
+
+- [x] (a) Field-guide indexing pass: `data/field-guide-index.csv` expanded 28 → 63 rows (all named entries), URLs 19 → 39, sourced only from opened/verified fleet pages; 24 rows remain explicitly URL-less with reasons. Detail: `reports/url-repair-fieldguide-2026-12-07.md`. A first-hand verification pass for the 24 remains open.
+- [ ] (b) Bare-domain URLs — unchanged this run.
+- [ ] (c) XXXX placeholders — unchanged this run (register disposition stands).
+- [x] (d) Apps-index URLs — DONE 2026-12-07 17:06 run: 4/20 → 18/20, all opened first-hand (detail: `reports/url-repair-apps-index-2026-12-07.md`). Remaining two rows documented: GoodGuide defunct (shut down 2020-06-01), Giki Badges subdomain DNS-unresolvable at check time.
