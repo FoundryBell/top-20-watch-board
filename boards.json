@@ -813,6 +813,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 5845836,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "2.09B views",
+     "views_numeric_parsed": 2090000000,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -1549,6 +1586,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-assisted 3D (human-authored CGI)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia",
+     "iptc_term": "algorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — human-authored CGI render (Blender-class per recipe record); no trained-model generation evidenced in the board record",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 1628395,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "255.9M views",
+     "views_numeric_parsed": 255900000,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 3.5,
+      "ssim_to_previous_1fps_frame": 0.592
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -2298,6 +2380,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "hybrid (human reaction + CGI source)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic",
+     "iptc_term": "compositeSynthetic",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — human capture composited with a CGI source film",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2192819,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "85.1M views",
+     "views_numeric_parsed": 85100000,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 12.5,
+      "ssim_to_previous_1fps_frame": -0.203
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -3206,6 +3333,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['Follow'])"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2919277,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "14.2M plays · 1.1M likes",
+     "views_numeric_parsed": 14200000,
+     "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -4126,6 +4290,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — whole asset generated by a trained model per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2976750,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "7.9M plays · 111.6K likes",
+     "views_numeric_parsed": 7900000,
+     "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 2.5,
+      "ssim_to_previous_1fps_frame": -0.106
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -4924,6 +5133,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 5061130,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "1.4M plays · 15.1K likes",
+     "views_numeric_parsed": 1400000,
+     "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -5678,6 +5924,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated (stock + animation)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic",
+     "iptc_term": "compositeSynthetic",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — composite of stock elements + generated animation per the coded class name",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2841482,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "194,300 plays · 2,840 likes",
+     "views_numeric_parsed": 194300,
+     "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 25.5,
+      "ssim_to_previous_1fps_frame": -0.209
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -6928,6 +7219,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['follow', 'follow', 'follow', 'follow'])"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 43882325,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "1,537,558 views",
+     "views_numeric_parsed": 1537558,
+     "metric_definition": "YouTube long-form views (platform counter as recorded)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -7736,6 +8064,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured (microscopy)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — microscopy is still a digital capture of a real specimen",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 5613491,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "240K likes · views n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Instagram: the board record carries likes only for this post; views n/d — likes and views are different objects and are never converted",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -8549,6 +8914,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — whole asset generated by a trained model per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 6110302,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "1,184,321 views",
+     "views_numeric_parsed": 1184321,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 8.5,
+      "ssim_to_previous_1fps_frame": -0.032
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -9163,6 +9573,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2834061,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -10358,6 +10805,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated (3D)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — generated 3D asset per coded provenance class; no human-authored-CGI documentation in the board record",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 4364730,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "YouTube long-form views (platform counter as recorded)",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 244.5,
+      "ssim_to_previous_1fps_frame": -0.155
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -11023,6 +11515,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — whole asset generated by a trained model per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2577476,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 18.5,
+      "ssim_to_previous_1fps_frame": 0.007
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -11768,6 +12305,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — whole asset generated by a trained model per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 1981583,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 1,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+     "metric_regime": "n/d — post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 27.5,
+      "ssim_to_previous_1fps_frame": -0.166
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -12385,6 +12967,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 6126505,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Facebook video views as recorded; n/d where the record carries no count",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -13317,6 +13936,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 6035615,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Facebook video views as recorded; n/d where the record carries no count",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -14128,6 +14784,51 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: ['follow', 'follow'])"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "AI-generated",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+     "iptc_term": "trainedAlgorithmicMedia",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — whole asset generated by a trained model per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 2391864,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Instagram: the board record carries likes only for this post; views n/d — likes and views are different objects and are never converted",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+    },
+    "drift_v4": {
+     "min_1fps_ssim": {
+      "at_s": 14.5,
+      "ssim_to_previous_1fps_frame": -0.125
+     },
+     "hand_log_entries": 0,
+     "note": "similarity-dip seam candidates in provenance-drift-comparability.json; hand drift log: no codable entry from the panel record — object drift n/d"
     }
    },
    "exact_time": {
@@ -14742,6 +15443,43 @@
      "timestamp_s": 29.92,
      "verbatim": "Smash that follow button on FoodieFun right now",
      "source": "V4-4 CTA candidate, field-coded here; word timing from tiers.json"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+     "iptc_term": "digitalCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — camera capture per coded provenance class",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 1346517,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -15442,6 +16180,43 @@
      "offer": null,
      "timestamp_s": null,
      "scan_note": "no CTA in transcript or panel text records (keyword scan hits: none)"
+    },
+    "provenance_v4": {
+     "provenance_class_coded": "human-captured (screen recording)",
+     "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/screenCapture",
+     "iptc_term": "screenCapture",
+     "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file — the boarded copy is a screen recording of the app UI",
+     "c2pa_in_board_copy": {
+      "manifest_state": "not found in board copy",
+      "states_per_spec_1_3": {
+       "embedded": "no",
+       "external": "unknown — originals not inspectable from here",
+       "redacted_assertions": "n/d — no manifest to inspect",
+       "ingredient_count": "n/d — no manifest to inspect"
+      },
+      "scan": {
+       "bytes": 845524,
+       "jumbf_boxes": 0,
+       "urn_c2pa": 0,
+       "content_credentials": 0,
+       "c2pa_substring_raw": 0,
+       "manifest_state_in_copy": "not found"
+      },
+      "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+     },
+     "disclosure_channel": "n/d — maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+    },
+    "comparability": {
+     "post_date": "n/d — not in the board record",
+     "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+     "followers_at_posting": "n/d — no dated follower snapshot for this account at posting time in the local files",
+     "account_median_views": "n/d — only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+     "breakout_multiple": "n/d — requires the account median (above); computed only within one metric regime",
+     "views_as_recorded": "n/d",
+     "views_numeric_parsed": null,
+     "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+     "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+     "comparability_scope": "associational only — cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
     }
    },
    "exact_time": {
@@ -15471,7 +16246,8 @@
    "transcription (dialogue layer)"
   ],
   "transcription": "Dialogue layer added 2026-12-06: every boarded video transcribed locally (faster-whisper, Whisper small, automatic language detection); per-shot Dialogue slugged from the timed segments; full transcript on each board. Proper-name and terminology spellings normalized against on-screen text and context — the full normalization list is filed in the archive report transcripts-2026-12-06.md.",
-  "claims_cta": "V4-10/V4-11 (2026-12-07): garlic set double-rated (Krippendorff alpha 0.843 over 69 paired items); CTA field-coded on all 19 boards (1 present: 11-foodiefun follow at 29.92 s); full data in claims-cta.json"
+  "claims_cta": "V4-10/V4-11 (2026-12-07): garlic set double-rated (Krippendorff alpha 0.843 over 69 paired items); CTA field-coded on all 19 boards (1 present: 11-foodiefun follow at 29.92 s); full data in claims-cta.json",
+  "provenance_comparability": "V4-12/13/14 (2026-12-07): C2PA byte scan of all 46 board copies found 0 manifests (embedded not found in copy; external/redacted/ingredient n/d — originals not inspectable); IPTC Digital Source Type analyst-assigned per board; 1 fps SSIM dip series for the 9 AI boards; comparability fields (metric definition per board, post date/followers-at-posting/account median/breakout n/d with reasons); full data in provenance-drift-comparability.json"
  },
  "loop_reconciliation": "2026-12-07 V4-1: stored Phase 1 signature.loop values are irreproducible (generating script not retained; no tested variant — 4 last-frame offsets x 2 grayscale definitions, CIEDE2000/CIE76, panel-pair — reproduces them; worst: IYB dE stored 57.83 vs 21.84 measured on every variant). Corrected on all 19 boards to the retained P17 re-implementation (tools/loop_all46_pass.py). Class flips: 07-perez seamless candidate -> no visual loop (0.897/5.46); 06-alittlebityummy no visual loop -> seamless candidate (0.906/4.41). Full probe table in the archive report deconstruction-v4-1-exact-time-2026-12-07.md."
 }

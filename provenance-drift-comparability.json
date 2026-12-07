@@ -1,0 +1,1677 @@
+{
+ "generated": "2026-12-07",
+ "block": "V4-12/V4-13/V4-14",
+ "c2pa_scan_all_files": {
+  "01.mp4": {
+   "bytes": 43882325,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "02.mp4": {
+   "bytes": 6126505,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "04.mp4": {
+   "bytes": 5613491,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "05.mp4": {
+   "bytes": 2834061,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "06.mp4": {
+   "bytes": 6035615,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "07.mp4": {
+   "bytes": 5061130,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "08.mp4": {
+   "bytes": 2841482,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "09.mp4": {
+   "bytes": 4364730,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "10.mp4": {
+   "bytes": 2391864,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "11.mp4": {
+   "bytes": 1346517,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "12.mp4": {
+   "bytes": 1761730,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "12v.mp4": {
+   "bytes": 1628395,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "13.mp4": {
+   "bytes": 1936677,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "13v.mp4": {
+   "bytes": 2192819,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "14.mp4": {
+   "bytes": 2976750,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "15.mp4": {
+   "bytes": 845524,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "16.mp4": {
+   "bytes": 5845836,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "17.mp4": {
+   "bytes": 2919277,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "18.mp4": {
+   "bytes": 2577476,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "19.mp4": {
+   "bytes": 6110302,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "20.mp4": {
+   "bytes": 1981583,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 1,
+   "manifest_state_in_copy": "not found"
+  },
+  "21.mp4": {
+   "bytes": 4270254,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "22.mp4": {
+   "bytes": 2594339,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "23.mp4": {
+   "bytes": 2870678,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "24.mp4": {
+   "bytes": 8453920,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "25.mp4": {
+   "bytes": 2879646,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "26.mp4": {
+   "bytes": 4569517,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "27.mp4": {
+   "bytes": 3899985,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "28.mp4": {
+   "bytes": 4064898,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "29.mp4": {
+   "bytes": 6260028,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "30.mp4": {
+   "bytes": 3628690,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "31.mp4": {
+   "bytes": 701199,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "32.mp4": {
+   "bytes": 3728564,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "33.mp4": {
+   "bytes": 4821903,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "34.mp4": {
+   "bytes": 8235006,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "35.mp4": {
+   "bytes": 2568129,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "36.mp4": {
+   "bytes": 5572811,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "37.mp4": {
+   "bytes": 1239666,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "38.mp4": {
+   "bytes": 4095032,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "39.mp4": {
+   "bytes": 4444289,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "40.mp4": {
+   "bytes": 1569646,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "41.mp4": {
+   "bytes": 5626344,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "42.mp4": {
+   "bytes": 3977712,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "43.mp4": {
+   "bytes": 7546826,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "44.mp4": {
+   "bytes": 10966581,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  },
+  "45.mp4": {
+   "bytes": 8305468,
+   "jumbf_boxes": 0,
+   "urn_c2pa": 0,
+   "content_credentials": 0,
+   "c2pa_substring_raw": 0,
+   "manifest_state_in_copy": "not found"
+  }
+ },
+ "boards": {
+  "16-parrish": {
+   "slug": "16-parrish",
+   "board_file": "16.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 5845836,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "2.09B views",
+    "views_numeric_parsed": 2090000000,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "12-zack": {
+   "slug": "12-zack",
+   "board_file": "12v.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-assisted 3D (human-authored CGI)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia",
+    "iptc_term": "algorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 human-authored CGI render (Blender-class per recipe record); no trained-model generation evidenced in the board record",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 1628395,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "255.9M views",
+    "views_numeric_parsed": 255900000,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 30,
+    "min_ssim": {
+     "at_s": 3.5,
+     "ssim_to_previous_1fps_frame": 0.592
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 3.5,
+      "ssim_to_previous_1fps_frame": 0.592
+     },
+     {
+      "at_s": 27.5,
+      "ssim_to_previous_1fps_frame": 0.615
+     },
+     {
+      "at_s": 2.5,
+      "ssim_to_previous_1fps_frame": 0.633
+     },
+     {
+      "at_s": 26.5,
+      "ssim_to_previous_1fps_frame": 0.666
+     },
+     {
+      "at_s": 1.5,
+      "ssim_to_previous_1fps_frame": 0.67
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "13-gartner": {
+   "slug": "13-gartner",
+   "board_file": "13v.mp4",
+   "provenance": {
+    "provenance_class_coded": "hybrid (human reaction + CGI source)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic",
+    "iptc_term": "compositeSynthetic",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 human capture composited with a CGI source film",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2192819,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "85.1M views",
+    "views_numeric_parsed": 85100000,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 37,
+    "min_ssim": {
+     "at_s": 12.5,
+     "ssim_to_previous_1fps_frame": -0.203
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 12.5,
+      "ssim_to_previous_1fps_frame": -0.203
+     },
+     {
+      "at_s": 19.5,
+      "ssim_to_previous_1fps_frame": -0.153
+     },
+     {
+      "at_s": 16.5,
+      "ssim_to_previous_1fps_frame": -0.129
+     },
+     {
+      "at_s": 23.5,
+      "ssim_to_previous_1fps_frame": -0.094
+     },
+     {
+      "at_s": 11.5,
+      "ssim_to_previous_1fps_frame": -0.089
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "17-bowring": {
+   "slug": "17-bowring",
+   "board_file": "17.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2919277,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "14.2M plays \u00b7 1.1M likes",
+    "views_numeric_parsed": 14200000,
+    "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "14-insidebody": {
+   "slug": "14-insidebody",
+   "board_file": "14.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 whole asset generated by a trained model per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2976750,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "7.9M plays \u00b7 111.6K likes",
+    "views_numeric_parsed": 7900000,
+    "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 29,
+    "min_ssim": {
+     "at_s": 2.5,
+     "ssim_to_previous_1fps_frame": -0.106
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 2.5,
+      "ssim_to_previous_1fps_frame": -0.106
+     },
+     {
+      "at_s": 7.5,
+      "ssim_to_previous_1fps_frame": 0.045
+     },
+     {
+      "at_s": 20.5,
+      "ssim_to_previous_1fps_frame": 0.105
+     },
+     {
+      "at_s": 27.5,
+      "ssim_to_previous_1fps_frame": 0.109
+     },
+     {
+      "at_s": 23.5,
+      "ssim_to_previous_1fps_frame": 0.12
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "07-perez": {
+   "slug": "07-perez",
+   "board_file": "07.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 5061130,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "1.4M plays \u00b7 15.1K likes",
+    "views_numeric_parsed": 1400000,
+    "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "08-ihl": {
+   "slug": "08-ihl",
+   "board_file": "08.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated (stock + animation)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic",
+    "iptc_term": "compositeSynthetic",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 composite of stock elements + generated animation per the coded class name",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2841482,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "194,300 plays \u00b7 2,840 likes",
+    "views_numeric_parsed": 194300,
+    "metric_definition": "TikTok plays (a play counts on start; not the same object as a YouTube view)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 30,
+    "min_ssim": {
+     "at_s": 25.5,
+     "ssim_to_previous_1fps_frame": -0.209
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 25.5,
+      "ssim_to_previous_1fps_frame": -0.209
+     },
+     {
+      "at_s": 12.5,
+      "ssim_to_previous_1fps_frame": -0.104
+     },
+     {
+      "at_s": 22.5,
+      "ssim_to_previous_1fps_frame": -0.093
+     },
+     {
+      "at_s": 30.5,
+      "ssim_to_previous_1fps_frame": 0.0
+     },
+     {
+      "at_s": 4.5,
+      "ssim_to_previous_1fps_frame": 0.033
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "01-carvalho": {
+   "slug": "01-carvalho",
+   "board_file": "01.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 43882325,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "1,537,558 views",
+    "views_numeric_parsed": 1537558,
+    "metric_definition": "YouTube long-form views (platform counter as recorded)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "04-tardibabe": {
+   "slug": "04-tardibabe",
+   "board_file": "04.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured (microscopy)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 microscopy is still a digital capture of a real specimen",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 5613491,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "240K likes \u00b7 views n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Instagram: the board record carries likes only for this post; views n/d \u2014 likes and views are different objects and are never converted",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "19-insideyourbody": {
+   "slug": "19-insideyourbody",
+   "board_file": "19.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 whole asset generated by a trained model per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 6110302,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "1,184,321 views",
+    "views_numeric_parsed": 1184321,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 75,
+    "min_ssim": {
+     "at_s": 8.5,
+     "ssim_to_previous_1fps_frame": -0.032
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 8.5,
+      "ssim_to_previous_1fps_frame": -0.032
+     },
+     {
+      "at_s": 21.5,
+      "ssim_to_previous_1fps_frame": 0.061
+     },
+     {
+      "at_s": 36.5,
+      "ssim_to_previous_1fps_frame": 0.112
+     },
+     {
+      "at_s": 68.5,
+      "ssim_to_previous_1fps_frame": 0.114
+     },
+     {
+      "at_s": 52.5,
+      "ssim_to_previous_1fps_frame": 0.154
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "05-massspec": {
+   "slug": "05-massspec",
+   "board_file": "05.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2834061,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "09-foodactions": {
+   "slug": "09-foodactions",
+   "board_file": "09.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated (3D)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 generated 3D asset per coded provenance class; no human-authored-CGI documentation in the board record",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 4364730,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "YouTube long-form views (platform counter as recorded)",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 250,
+    "min_ssim": {
+     "at_s": 244.5,
+     "ssim_to_previous_1fps_frame": -0.155
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 244.5,
+      "ssim_to_previous_1fps_frame": -0.155
+     },
+     {
+      "at_s": 250.5,
+      "ssim_to_previous_1fps_frame": -0.02
+     },
+     {
+      "at_s": 46.5,
+      "ssim_to_previous_1fps_frame": -0.009
+     },
+     {
+      "at_s": 90.5,
+      "ssim_to_previous_1fps_frame": -0.001
+     },
+     {
+      "at_s": 165.5,
+      "ssim_to_previous_1fps_frame": 0.01
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "18-iybdaily": {
+   "slug": "18-iybdaily",
+   "board_file": "18.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 whole asset generated by a trained model per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2577476,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 46,
+    "min_ssim": {
+     "at_s": 18.5,
+     "ssim_to_previous_1fps_frame": 0.007
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 18.5,
+      "ssim_to_previous_1fps_frame": 0.007
+     },
+     {
+      "at_s": 11.5,
+      "ssim_to_previous_1fps_frame": 0.019
+     },
+     {
+      "at_s": 39.5,
+      "ssim_to_previous_1fps_frame": 0.046
+     },
+     {
+      "at_s": 7.5,
+      "ssim_to_previous_1fps_frame": 0.061
+     },
+     {
+      "at_s": 24.5,
+      "ssim_to_previous_1fps_frame": 0.063
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "20-anatomybite": {
+   "slug": "20-anatomybite",
+   "board_file": "20.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 whole asset generated by a trained model per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 1981583,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 1,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "YouTube Shorts views: from 2025-03-31 a view counts any start/replay with no minimum watch time (YouTube Help, verified first-hand in R0); before that date a view required meaningful watch time; the retained pre-change metric is Engaged views",
+    "metric_regime": "n/d \u2014 post date is n/d, so whether this count predates or postdates the 2025-03-31 YouTube Shorts change cannot be determined for this post",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 32,
+    "min_ssim": {
+     "at_s": 27.5,
+     "ssim_to_previous_1fps_frame": -0.166
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 27.5,
+      "ssim_to_previous_1fps_frame": -0.166
+     },
+     {
+      "at_s": 20.5,
+      "ssim_to_previous_1fps_frame": -0.029
+     },
+     {
+      "at_s": 30.5,
+      "ssim_to_previous_1fps_frame": -0.005
+     },
+     {
+      "at_s": 29.5,
+      "ssim_to_previous_1fps_frame": 0.022
+     },
+     {
+      "at_s": 19.5,
+      "ssim_to_previous_1fps_frame": 0.03
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "02-foodsciencebabe": {
+   "slug": "02-foodsciencebabe",
+   "board_file": "02.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 6126505,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Facebook video views as recorded; n/d where the record carries no count",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "06-alittlebityummy": {
+   "slug": "06-alittlebityummy",
+   "board_file": "06.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 6035615,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Facebook video views as recorded; n/d where the record carries no count",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "10-smartfood": {
+   "slug": "10-smartfood",
+   "board_file": "10.mp4",
+   "provenance": {
+    "provenance_class_coded": "AI-generated",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+    "iptc_term": "trainedAlgorithmicMedia",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 whole asset generated by a trained model per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 2391864,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Instagram: the board record carries likes only for this post; views n/d \u2014 likes and views are different objects and are never converted",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": true,
+    "instrument": "consecutive-frame global SSIM at 1 fps sampling (90x160 luma, retained P17 SSIM implementation) on the board copy; VBench metrics NOT used (saturation caution; the second cited source for that claim, arXiv 2602.04939, is SynthForensics and was retired at R0)",
+    "n_pairs": 43,
+    "min_ssim": {
+     "at_s": 14.5,
+     "ssim_to_previous_1fps_frame": -0.125
+    },
+    "five_deepest_dips": [
+     {
+      "at_s": 14.5,
+      "ssim_to_previous_1fps_frame": -0.125
+     },
+     {
+      "at_s": 21.5,
+      "ssim_to_previous_1fps_frame": -0.106
+     },
+     {
+      "at_s": 15.5,
+      "ssim_to_previous_1fps_frame": -0.063
+     },
+     {
+      "at_s": 26.5,
+      "ssim_to_previous_1fps_frame": -0.027
+     },
+     {
+      "at_s": 20.5,
+      "ssim_to_previous_1fps_frame": -0.009
+     }
+    ],
+    "interpretation": "a dip locates a candidate seam OR an adjudicated cut / scene change \u2014 dips at V4-2 adjudicated boundaries are cuts, not drift; within-shot drift requires the hand log",
+    "hand_drift_log": [],
+    "hand_log_note": "no drift entry is codable from this board's panel record (panel action/continuity prose records narrative changes only \u2014 checked 2026-12-07); object/character drift stays n/d, consistent with P8 (panel-mean colour cannot prove object drift)"
+   }
+  },
+  "11-foodiefun": {
+   "slug": "11-foodiefun",
+   "board_file": "11.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+    "iptc_term": "digitalCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 camera capture per coded provenance class",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 1346517,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  },
+  "15-yuka": {
+   "slug": "15-yuka",
+   "board_file": "15.mp4",
+   "provenance": {
+    "provenance_class_coded": "human-captured (screen recording)",
+    "iptc_digital_source_type": "http://cv.iptc.org/newscodes/digitalsourcetype/screenCapture",
+    "iptc_term": "screenCapture",
+    "iptc_basis": "analyst-assigned from the coded provenance class (IPTC vocabulary verified first-hand 2026-12-07 at cv.iptc.org, 20 terms); this is a coding, NOT metadata read from the file \u2014 the boarded copy is a screen recording of the app UI",
+    "c2pa_in_board_copy": {
+     "manifest_state": "not found in board copy",
+     "states_per_spec_1_3": {
+      "embedded": "no",
+      "external": "unknown \u2014 originals not inspectable from here",
+      "redacted_assertions": "n/d \u2014 no manifest to inspect",
+      "ingredient_count": "n/d \u2014 no manifest to inspect"
+     },
+     "scan": {
+      "bytes": 845524,
+      "jumbf_boxes": 0,
+      "urn_c2pa": 0,
+      "content_credentials": 0,
+      "c2pa_substring_raw": 0,
+      "manifest_state_in_copy": "not found"
+     },
+     "note": "absence in a re-encoded board copy (ffprobe encoder Lavf on sampled files) is no-evidence about the platform original, never a finding (C2PA spec 1.3: validation is not a value judgment)"
+    },
+    "disclosure_channel": "n/d \u2014 maker/platform disclosure (platform AI label, in-video disclosure, bio, website) is not recorded in the board record and was not re-checked on the platform pages in this run"
+   },
+   "comparability": {
+    "post_date": "n/d \u2014 not in the board record",
+    "scrape_date": "2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)",
+    "followers_at_posting": "n/d \u2014 no dated follower snapshot for this account at posting time in the local files",
+    "account_median_views": "n/d \u2014 only this one post per account is boarded; an account median cannot be computed from n=1 boarded post",
+    "breakout_multiple": "n/d \u2014 requires the account median (above); computed only within one metric regime",
+    "views_as_recorded": "n/d",
+    "views_numeric_parsed": null,
+    "metric_definition": "Facebook Reel views/plays as recorded; n/d where the record carries no count",
+    "metric_regime": "single-regime as recorded (no cross-regime comparison is made)",
+    "comparability_scope": "associational only \u2014 cross-post comparisons are valid only within one metric definition + one date regime (V4-14)"
+   },
+   "drift": {
+    "applies": false,
+    "note": "human-captured board \u2014 V4-13 drift log covers the 9 AI-involved boards only"
+   }
+  }
+ },
+ "corpus_hand_drift_log": [
+  {
+   "entry": 1,
+   "entity": "Nico Reeves (AI-card post, not a boarded post)",
+   "attribute": "US flag on screen",
+   "first_seen": "flag rendered with 11 stripes (and wrong star count); two flags stacked in some videos",
+   "changed_at": "across videos in the same account (Upworthy frame-by-frame, as reported in reports/ai-viral-accounts-2026-12-06.md)",
+   "severity": "high \u2014 a countable, checkable artefact",
+   "source": "Upworthy frame-by-frame via the archive report ai-viral-accounts-2026-12-06.md (second-hand, labelled); the post is not in the boarded 19, so no board signature carries it"
+  }
+ ],
+ "recipe_element_tiers": [
+  {
+   "recipe": "1 \u00b7 The Process Film",
+   "basis_posts": "12-zack",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "single unbroken move",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "magnification only increases",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "\u226435 s",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "2 \u00b7 The Reaction Harvest",
+   "basis_posts": "13-gartner",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "real credential",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "real-time reactions",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "source visible throughout",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "3 \u00b7 The Prop Table",
+   "basis_posts": "17-bowring",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "a physical object in frame one",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "a list the viewer can count",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "4 \u00b7 The Decision Tree",
+   "basis_posts": "07-perez",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "every branch ends in something you can buy",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "the twist is saved for the last card",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "5 \u00b7 The Scanner Verdict",
+   "basis_posts": "15-yuka",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "verdict visible in the same shot as the product",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "worst last",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "6 \u00b7 The AI Anatomy Template",
+   "basis_posts": "swarm (14-insidebody, 19-insideyourbody, 08-ihl, 20-anatomybite, 09-foodactions, 10-smartfood)",
+   "tier": "replicated",
+   "elements": [
+    {
+     "element": "same body",
+     "tier": "replicated (\u22653 independent swarm posts)"
+    },
+    {
+     "element": "same route",
+     "tier": "replicated (\u22653 independent swarm posts)"
+    },
+    {
+     "element": "same order",
+     "tier": "replicated (\u22653 independent swarm posts)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "7 \u00b7 The Skeleton Escalation",
+   "basis_posts": "not boarded (Helix\u00b2 card)",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "a visible counter",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "a question mark at the top of it",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "8 \u00b7 The Single-Shot Persona",
+   "basis_posts": "not boarded (Yang Mun card)",
+   "tier": "observed",
+   "elements": [
+    {
+     "element": "borrowed authority in the first line",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "a countable list",
+     "tier": "observed (n=1)"
+    },
+    {
+     "element": "no cuts",
+     "tier": "observed (n=1)"
+    }
+   ],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  },
+  {
+   "recipe": "9 \u00b7 The Ambient Accident",
+   "basis_posts": "16-parrish",
+   "tier": "observed \u2014 recipe itself states it is not a format",
+   "elements": [],
+   "tested": "no element is tiered tested: under the FRAPA/C21 definition carried in the reference audit, tested requires a corpus variant lacking the element \u2014 no such controlled variant pair is coded in the corpus"
+  }
+ ],
+ "documented_breakouts_not_boarded": [
+  {
+   "post": "Ken Remedie \"Comment GUT\" (AI card, not boarded)",
+   "breakout": "52\u00d7 his usual (Klint, as recorded on the watch board card)",
+   "views": "4.3M"
+  },
+  {
+   "post": "WhisperMaddie breakout (AI card, not boarded)",
+   "breakout": "22.8M was the breakout, not the norm; AIPopDB Nov 2026: 176 posts, average 18.9K views/video (watch board card)",
+   "views": "22.8M breakout vs \u224818.9K average \u2014 the \u22481,200\u00d7 figure in the plan is the ratio of those two recorded numbers, not a median-based multiple"
+  }
+ ]
+}
