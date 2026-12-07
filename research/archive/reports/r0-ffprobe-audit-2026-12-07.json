@@ -1,0 +1,1144 @@
+[
+ {
+  "file": "01.mp4",
+  "codec": "h264",
+  "w": 854,
+  "h": 480,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "26174",
+  "frames_pts_count": 26174,
+  "duration_format": 873.344,
+  "size": 43882325,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    17449
+   ],
+   [
+    0.033366,
+    8724
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "02.mp4",
+  "codec": "h264",
+  "w": 420,
+  "h": 746,
+  "r_frame_rate": "96945/3232",
+  "avg_frame_rate": "96945/3232",
+  "nb_frames_stream": "6463",
+  "frames_pts_count": 6463,
+  "duration_format": 215.499665,
+  "size": 6126505,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033338,
+    3290
+   ],
+   [
+    0.033339,
+    3172
+   ]
+  ],
+  "pts_duration_min": 0.033338,
+  "pts_duration_max": 0.033339
+ },
+ {
+  "file": "04.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1693",
+  "frames_pts_count": 1693,
+  "duration_format": 56.449002,
+  "size": 5613491,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1128
+   ],
+   [
+    0.033334,
+    564
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "05.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "2997/100",
+  "avg_frame_rate": "2997/100",
+  "nb_frames_stream": "1798",
+  "frames_pts_count": 1798,
+  "duration_format": 60.07,
+  "size": 2834061,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    1258
+   ],
+   [
+    0.033366,
+    539
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "06.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "11001",
+  "frames_pts_count": 11001,
+  "duration_format": 366.733008,
+  "size": 6035615,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    7334
+   ],
+   [
+    0.033334,
+    3666
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "07.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1674",
+  "frames_pts_count": 1674,
+  "duration_format": 55.8,
+  "size": 5061130,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1115
+   ],
+   [
+    0.033334,
+    558
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "08.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "920",
+  "frames_pts_count": 920,
+  "duration_format": 30.675011,
+  "size": 2841482,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    613
+   ],
+   [
+    0.033334,
+    306
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "09.mp4",
+  "codec": "h264",
+  "w": 854,
+  "h": 480,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "7532",
+  "frames_pts_count": 7532,
+  "duration_format": 251.137,
+  "size": 4364730,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    5021
+   ],
+   [
+    0.033334,
+    2510
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "10.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1334",
+  "frames_pts_count": 1334,
+  "duration_format": 44.501,
+  "size": 2391864,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    889
+   ],
+   [
+    0.033334,
+    444
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "11.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1138",
+  "frames_pts_count": 1138,
+  "duration_format": 37.994,
+  "size": 1346517,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    758
+   ],
+   [
+    0.033334,
+    379
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "12.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "2997/100",
+  "avg_frame_rate": "2997/100",
+  "nb_frames_stream": "1139",
+  "frames_pts_count": 1139,
+  "duration_format": 38.08,
+  "size": 1761730,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    797
+   ],
+   [
+    0.033366,
+    341
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "12v.mp4",
+  "codec": "h264",
+  "w": 482,
+  "h": 854,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "930",
+  "frames_pts_count": 930,
+  "duration_format": 31.033,
+  "size": 1628395,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    619
+   ],
+   [
+    0.033366,
+    310
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "13.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2195",
+  "frames_pts_count": 2195,
+  "duration_format": 73.237,
+  "size": 1936677,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1463
+   ],
+   [
+    0.033334,
+    731
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "13v.mp4",
+  "codec": "h264",
+  "w": 482,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1137",
+  "frames_pts_count": 1137,
+  "duration_format": 37.906,
+  "size": 2192819,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    757
+   ],
+   [
+    0.033334,
+    379
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "14.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "901",
+  "frames_pts_count": 901,
+  "duration_format": 30.033008,
+  "size": 2976750,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    600
+   ],
+   [
+    0.033334,
+    300
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "15.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "761",
+  "frames_pts_count": 761,
+  "duration_format": 25.408,
+  "size": 845524,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    507
+   ],
+   [
+    0.033334,
+    253
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "16.mp4",
+  "codec": "h264",
+  "w": 482,
+  "h": 854,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "1777",
+  "frames_pts_count": 1777,
+  "duration_format": 59.304,
+  "size": 5845836,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    1184
+   ],
+   [
+    0.033366,
+    592
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "17.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "2997/100",
+  "avg_frame_rate": "2997/100",
+  "nb_frames_stream": "880",
+  "frames_pts_count": 880,
+  "duration_format": 29.373991,
+  "size": 2919277,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    615
+   ],
+   [
+    0.033366,
+    264
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "18.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "24/1",
+  "avg_frame_rate": "24/1",
+  "nb_frames_stream": "1117",
+  "frames_pts_count": 1117,
+  "duration_format": 46.64,
+  "size": 2577476,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.041667,
+    744
+   ],
+   [
+    0.041666,
+    372
+   ]
+  ],
+  "pts_duration_min": 0.041666,
+  "pts_duration_max": 0.041667
+ },
+ {
+  "file": "19.mp4",
+  "codec": "h264",
+  "w": 482,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2270",
+  "frames_pts_count": 2270,
+  "duration_format": 75.685,
+  "size": 6110302,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1513
+   ],
+   [
+    0.033334,
+    756
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "20.mp4",
+  "codec": "h264",
+  "w": 360,
+  "h": 640,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "993",
+  "frames_pts_count": 993,
+  "duration_format": 33.153,
+  "size": 1981583,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    662
+   ],
+   [
+    0.033334,
+    330
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "21.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "24/1",
+  "avg_frame_rate": "24/1",
+  "nb_frames_stream": "2256",
+  "frames_pts_count": 2256,
+  "duration_format": 94.037,
+  "size": 4270254,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.041667,
+    1503
+   ],
+   [
+    0.041666,
+    752
+   ]
+  ],
+  "pts_duration_min": 0.041666,
+  "pts_duration_max": 0.041667
+ },
+ {
+  "file": "22.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1558",
+  "frames_pts_count": 1558,
+  "duration_format": 51.968,
+  "size": 2594339,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1038
+   ],
+   [
+    0.033334,
+    519
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "23.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "24000/1001",
+  "avg_frame_rate": "24000/1001",
+  "nb_frames_stream": "1438",
+  "frames_pts_count": 1438,
+  "duration_format": 59.976583,
+  "size": 2870678,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.041708,
+    958
+   ],
+   [
+    0.041709,
+    479
+   ]
+  ],
+  "pts_duration_min": 0.041708,
+  "pts_duration_max": 0.041709
+ },
+ {
+  "file": "24.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "4644",
+  "frames_pts_count": 4644,
+  "duration_format": 154.816,
+  "size": 8453920,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    3095
+   ],
+   [
+    0.033334,
+    1548
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "25.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 270,
+  "r_frame_rate": "25/1",
+  "avg_frame_rate": "25/1",
+  "nb_frames_stream": "3000",
+  "frames_pts_count": 3000,
+  "duration_format": 120.0,
+  "size": 2879646,
+  "distinct_pts_durations": 1,
+  "top_pts_durations": [
+   [
+    0.04,
+    2999
+   ]
+  ],
+  "pts_duration_min": 0.04,
+  "pts_duration_max": 0.04
+ },
+ {
+  "file": "26.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2263",
+  "frames_pts_count": 2263,
+  "duration_format": 75.456,
+  "size": 4569517,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1508
+   ],
+   [
+    0.033334,
+    754
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "27.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "24000/1001",
+  "avg_frame_rate": "24000/1001",
+  "nb_frames_stream": "1055",
+  "frames_pts_count": 1055,
+  "duration_format": 44.032,
+  "size": 3899985,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.041708,
+    703
+   ],
+   [
+    0.041709,
+    351
+   ]
+  ],
+  "pts_duration_min": 0.041708,
+  "pts_duration_max": 0.041709
+ },
+ {
+  "file": "28.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "2391",
+  "frames_pts_count": 2391,
+  "duration_format": 79.786,
+  "size": 4064898,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    1593
+   ],
+   [
+    0.033366,
+    797
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "29.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "3107",
+  "frames_pts_count": 3107,
+  "duration_format": 103.573,
+  "size": 6260028,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    2071
+   ],
+   [
+    0.033334,
+    1035
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "30.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "29999/1000",
+  "avg_frame_rate": "29999/1000",
+  "nb_frames_stream": "2662",
+  "frames_pts_count": 2662,
+  "duration_format": 88.736291,
+  "size": 3628690,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033334,
+    1478
+   ],
+   [
+    0.033335,
+    1183
+   ]
+  ],
+  "pts_duration_min": 0.033334,
+  "pts_duration_max": 0.033335
+ },
+ {
+  "file": "31.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1181",
+  "frames_pts_count": 1181,
+  "duration_format": 39.424,
+  "size": 701199,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    787
+   ],
+   [
+    0.033334,
+    393
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "32.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "2633/88",
+  "nb_frames_stream": "2633",
+  "frames_pts_count": 2633,
+  "duration_format": 88.05,
+  "size": 3728564,
+  "distinct_pts_durations": 3,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1752
+   ],
+   [
+    0.033334,
+    872
+   ],
+   [
+    0.066667,
+    8
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.066667
+ },
+ {
+  "file": "33.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2385",
+  "frames_pts_count": 2385,
+  "duration_format": 79.505011,
+  "size": 4821903,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1589
+   ],
+   [
+    0.033334,
+    795
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "34.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "3105",
+  "frames_pts_count": 3105,
+  "duration_format": 103.560998,
+  "size": 8235006,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    2069
+   ],
+   [
+    0.033334,
+    1035
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "35.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1668",
+  "frames_pts_count": 1668,
+  "duration_format": 55.635011,
+  "size": 2568129,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1111
+   ],
+   [
+    0.033334,
+    556
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "36.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "25/1",
+  "avg_frame_rate": "25/1",
+  "nb_frames_stream": "1783",
+  "frames_pts_count": 1783,
+  "duration_format": 71.330998,
+  "size": 5572811,
+  "distinct_pts_durations": 1,
+  "top_pts_durations": [
+   [
+    0.04,
+    1782
+   ]
+  ],
+  "pts_duration_min": 0.04,
+  "pts_duration_max": 0.04
+ },
+ {
+  "file": "37.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "341",
+  "frames_pts_count": 341,
+  "duration_format": 11.423991,
+  "size": 1239666,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    227
+   ],
+   [
+    0.033334,
+    113
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "38.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2992",
+  "frames_pts_count": 2992,
+  "duration_format": 99.799002,
+  "size": 4095032,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1994
+   ],
+   [
+    0.033334,
+    997
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "39.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "1800",
+  "frames_pts_count": 1800,
+  "duration_format": 60.032,
+  "size": 4444289,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1199
+   ],
+   [
+    0.033334,
+    600
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "40.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "7487/250",
+  "avg_frame_rate": "7487/250",
+  "nb_frames_stream": "1154",
+  "frames_pts_count": 1154,
+  "duration_format": 38.549,
+  "size": 1569646,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033391,
+    909
+   ],
+   [
+    0.033392,
+    244
+   ]
+  ],
+  "pts_duration_min": 0.033391,
+  "pts_duration_max": 0.033392
+ },
+ {
+  "file": "41.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 850,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "3226",
+  "frames_pts_count": 3226,
+  "duration_format": 107.541,
+  "size": 5626344,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    2150
+   ],
+   [
+    0.033334,
+    1075
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "42.mp4",
+  "codec": "h264",
+  "w": 396,
+  "h": 854,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "nb_frames_stream": "2450",
+  "frames_pts_count": 2450,
+  "duration_format": 81.685,
+  "size": 3977712,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033333,
+    1633
+   ],
+   [
+    0.033334,
+    816
+   ]
+  ],
+  "pts_duration_min": 0.033333,
+  "pts_duration_max": 0.033334
+ },
+ {
+  "file": "43.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 270,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "5395",
+  "frames_pts_count": 5395,
+  "duration_format": 180.013167,
+  "size": 7546826,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    3596
+   ],
+   [
+    0.033366,
+    1798
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ },
+ {
+  "file": "44.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 270,
+  "r_frame_rate": "25/1",
+  "avg_frame_rate": "25/1",
+  "nb_frames_stream": "7393",
+  "frames_pts_count": 7393,
+  "duration_format": 295.734,
+  "size": 10966581,
+  "distinct_pts_durations": 1,
+  "top_pts_durations": [
+   [
+    0.04,
+    7392
+   ]
+  ],
+  "pts_duration_min": 0.04,
+  "pts_duration_max": 0.04
+ },
+ {
+  "file": "45.mp4",
+  "codec": "h264",
+  "w": 480,
+  "h": 854,
+  "r_frame_rate": "30000/1001",
+  "avg_frame_rate": "30000/1001",
+  "nb_frames_stream": "1849",
+  "frames_pts_count": 1849,
+  "duration_format": 61.714,
+  "size": 8305468,
+  "distinct_pts_durations": 2,
+  "top_pts_durations": [
+   [
+    0.033367,
+    1232
+   ],
+   [
+    0.033366,
+    616
+   ]
+  ],
+  "pts_duration_min": 0.033366,
+  "pts_duration_max": 0.033367
+ }
+]

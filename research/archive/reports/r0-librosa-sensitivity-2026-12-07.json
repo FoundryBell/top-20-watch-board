@@ -1,0 +1,173 @@
+{
+ "16-parrish": {
+  "stored": 89.1,
+  "start60": 66.3,
+  "start120": 89.1,
+  "start180": 184.6,
+  "tight10": 89.1,
+  "tight100": 89.1,
+  "tight400": 89.1
+ },
+ "12-zack": {
+  "stored": 112.3,
+  "start60": 50.7,
+  "start120": 112.3,
+  "start180": 112.3,
+  "tight10": 112.3,
+  "tight100": 112.3,
+  "tight400": 112.3
+ },
+ "13-gartner": {
+  "stored": 95.7,
+  "start60": 95.7,
+  "start120": 95.7,
+  "start180": 161.5,
+  "tight10": 95.7,
+  "tight100": 95.7,
+  "tight400": 95.7
+ },
+ "17-bowring": {
+  "stored": 107.7,
+  "start60": 58.7,
+  "start120": 107.7,
+  "start180": 172.3,
+  "tight10": 107.7,
+  "tight100": 107.7,
+  "tight400": 107.7
+ },
+ "14-insidebody": {
+  "stored": 107.7,
+  "start60": 107.7,
+  "start120": 107.7,
+  "start180": 172.3,
+  "tight10": 107.7,
+  "tight100": 107.7,
+  "tight400": 107.7
+ },
+ "07-perez": {
+  "stored": 136.0,
+  "start60": 68.0,
+  "start120": 136.0,
+  "start180": 143.6,
+  "tight10": 136.0,
+  "tight100": 136.0,
+  "tight400": 136.0
+ },
+ "08-ihl": {
+  "stored": 184.6,
+  "start60": 60.1,
+  "start120": 184.6,
+  "start180": 184.6,
+  "tight10": 184.6,
+  "tight100": 184.6,
+  "tight400": 184.6
+ },
+ "01-carvalho": {
+  "stored": 103.4,
+  "start60": 57.4,
+  "start120": 103.4,
+  "start180": 184.6,
+  "tight10": 103.4,
+  "tight100": 103.4,
+  "tight400": 103.4
+ },
+ "04-tardibabe": {
+  "stored": 99.4,
+  "start60": 48.8,
+  "start120": 99.4,
+  "start180": 123.0,
+  "tight10": 99.4,
+  "tight100": 99.4,
+  "tight400": 99.4
+ },
+ "19-insideyourbody": {
+  "stored": 123.0,
+  "start60": 57.4,
+  "start120": 123.0,
+  "start180": 215.3,
+  "tight10": 123.0,
+  "tight100": 123.0,
+  "tight400": 123.0
+ },
+ "05-massspec": {
+  "stored": 112.3,
+  "start60": 61.5,
+  "start120": 112.3,
+  "start180": 198.8,
+  "tight10": 112.3,
+  "tight100": 112.3,
+  "tight400": 112.3
+ },
+ "09-foodactions": {
+  "stored": 117.5,
+  "start60": 64.6,
+  "start120": 117.5,
+  "start180": 215.3,
+  "tight10": 117.5,
+  "tight100": 117.5,
+  "tight400": 117.5
+ },
+ "18-iybdaily": {
+  "stored": 112.3,
+  "start60": 78.3,
+  "start120": 112.3,
+  "start180": 234.9,
+  "tight10": 112.3,
+  "tight100": 112.3,
+  "tight400": 112.3
+ },
+ "20-anatomybite": {
+  "stored": 112.3,
+  "start60": 56.2,
+  "start120": 112.3,
+  "start180": 112.3,
+  "tight10": 112.3,
+  "tight100": 112.3,
+  "tight400": 112.3
+ },
+ "02-foodsciencebabe": {
+  "stored": 123.0,
+  "start60": 66.3,
+  "start120": 123.0,
+  "start180": 172.3,
+  "tight10": 123.0,
+  "tight100": 123.0,
+  "tight400": 123.0
+ },
+ "06-alittlebityummy": {
+  "stored": 136.0,
+  "start60": 66.3,
+  "start120": 136.0,
+  "start180": 143.6,
+  "tight10": 136.0,
+  "tight100": 136.0,
+  "tight400": 136.0
+ },
+ "10-smartfood": {
+  "stored": 136.0,
+  "start60": 64.6,
+  "start120": 136.0,
+  "start180": 215.3,
+  "tight10": 136.0,
+  "tight100": 136.0,
+  "tight400": 136.0
+ },
+ "11-foodiefun": {
+  "stored": 103.4,
+  "start60": 64.6,
+  "start120": 103.4,
+  "start180": 198.8,
+  "tight10": 103.4,
+  "tight100": 103.4,
+  "tight400": 103.4
+ },
+ "15-yuka": {
+  "stored": 136.0,
+  "start60": 69.8,
+  "start120": 136.0,
+  "start180": 136.0,
+  "tight10": 136.0,
+  "tight100": 136.0,
+  "tight400": 136.0
+ }
+}
