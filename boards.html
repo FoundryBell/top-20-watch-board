@@ -13,7 +13,7 @@
   header.top{position:sticky;top:0;background:rgba(14,14,14,.96);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:6px;align-items:center;z-index:5}
   header.top .ttl{font-size:17px;margin:0 12px 0 0}
   header.top b{font-size:17px;font-weight:600;letter-spacing:.02em;margin-right:12px}
-  .navbtn{background:#1b1b1b;color:#c9c9c9;border:1px solid #2c2c2c;border-radius:999px;padding:6px 12px;font-size:12.5px;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
+  .navbtn{background:#1b1b1b;color:#e6e6e6;border:1px solid #2c2c2c;border-radius:999px;padding:7px 13px;font-size:13.5px;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
   .navbtn.active{background:#f2f2f2;color:#111;border-color:#f2f2f2;font-weight:600}
   .navbtn{min-height:38px;display:inline-flex;align-items:center;touch-action:manipulation}
   .navbtn:hover{background:#262626;color:#f2f2f2}
@@ -29,14 +29,14 @@
   .std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
   .std p{margin:6px 0;color:#d8d8d8;max-width:75ch}
   .std summary{cursor:pointer;font-size:16px;font-weight:600;padding:2px 0}
-  .std summary span{color:#c9c9c9;font-weight:400;font-size:13.5px}
+  .std summary span{color:#d8d8d8;font-weight:400;font-size:14px}
   #boardgrid{display:flex;flex-wrap:wrap;gap:8px;padding:12px 2px 4px}
-  .bicon{position:relative;width:92px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
-  .bicon img{width:92px;height:92px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
-  .bicon .bnum{position:absolute;top:68px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 11.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
+  .bicon{position:relative;width:104px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
+  .bicon img{width:104px;height:104px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
+  .bicon .bnum{position:absolute;top:80px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 11.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
   .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
-  .bname{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em;font-size:12px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word}
+  .bname{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em;font-size:12px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:normal;word-break:normal}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:var(--mut);font-weight:600;white-space:nowrap}
@@ -90,6 +90,7 @@
 <header class="top"><h1 class="ttl">Boards</h1><a class="navbtn" href="index.html">Watch board</a>
   <a class="navbtn" href="#recipes">Recipes</a><a class="navbtn" href="megapicture.html">Megapicture</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
 <div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
+<p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:13.5px;color:#c9c9c9"></span></p>
 <main>
 <details class="std" id="standard"><summary>The standard — v2.0 <span>framework · fields · vocabulary · sources</span></summary>
   <h2>The standard — v2.0</h2>
@@ -268,7 +269,8 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
   const markCur=()=>{ const h=location.hash.slice(1); nav.querySelectorAll('.bicon').forEach(a=>a.classList.toggle('cur', a.getAttribute('data-bid')===h)); };
   nav.addEventListener('click',()=>setTimeout(markCur,0));
   markCur();
-  d.videos.forEach(v=>{
+  const sorted=[...d.videos].sort((a,b)=>a.board-b.board);
+  sorted.forEach(v=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
       <div class="meta">Board card ${String(v.board).padStart(2,'0')} · ${v.platform} · ${v.duration} · ${v.views} · ${v.shots.length} shots</div>
@@ -278,7 +280,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
       <p class="form"><a class="navbtn" href="index.html#card-${String(v.board).padStart(2,'0')}">Watch the post</a></p>
       <video controls preload="none" playsinline src="videos/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.mp4" poster="posters/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.jpg"></video>
       <p class="hint">Tap any panel to play the video from that shot.</p>
-      ${v.source ? `<p class="form"><b>Source.</b> <a href="${v.source}">Source: ${new URL(v.source).hostname.replace(/^www\./,'')} ↗</a></p>` : ''}
+      ${v.source ? `<p class="form"><b>Original post:</b> <a href="${v.source}">${new URL(v.source).hostname.replace(/^www\./,'')} ↗</a></p>` : ''}
       ${v.fingerprint ? `<p class="form"><b>Production fingerprint</b> (Salt statistical style analysis). ASL ${v.fingerprint.asl_logged_s}s logged · ${v.fingerprint.asl_detected_s}s detected · median shot ${v.fingerprint.msl_s}s · scale mix ${Object.entries(v.fingerprint.scale_mix_pct).map(([k,pc])=>k+' '+pc+'%').join(', ')} · camera moving ${v.fingerprint.camera_moving_pct}% of shots · speech ${v.fingerprint.speech_rate_wps} words/s${v.fingerprint.speech_words ? ' ('+v.fingerprint.speech_words+' words)' : ''}.</p>` : ''}
       ${v.signature ? `<details class="tx"><summary><b>Full signature — 30-proposal deconstruction framework.</b></summary><p>
 <b>Exact time (V4-1).</b> ${v.exact_time.file} · ${v.exact_time.avg_frame_rate} fps (${v.exact_time.fps_exact}) · ${v.exact_time.frame_count_pts} frames by PTS · duration ${v.exact_time.duration_pts_s}s (PTS-built) · ${v.exact_time.vfr?'VFR (vfrdet '+v.exact_time.vfrdet_ratio+')':'CFR (vfrdet 0 + constant PTS intervals)'}<br>
@@ -318,10 +320,10 @@ ${v.signature.color_drift ? `<b>Colour drift (P8, AI boards).</b> Panel-mean ΔE
     });
     sec.appendChild(g);
     const foot=document.createElement('div'); foot.className='boardfoot';
-    const idx=d.videos.indexOf(v);
+    const idx=sorted.indexOf(v);
     let fh='';
-    if(idx>0) fh+=`<a class="navbtn" href="#${d.videos[idx-1].id}">← ${d.videos[idx-1].account.split(' /')[0]}</a>`;
-    if(idx<d.videos.length-1) fh+=`<a class="navbtn" href="#${d.videos[idx+1].id}">${d.videos[idx+1].account.split(' /')[0]} →</a>`;
+    if(idx>0) fh+=`<a class="navbtn" href="#${sorted[idx-1].id}">← Board ${sorted[idx-1].board} · ${sorted[idx-1].account.split(' /')[0]}</a>`;
+    if(idx<sorted.length-1) fh+=`<a class="navbtn" href="#${sorted[idx+1].id}">Board ${sorted[idx+1].board} · ${sorted[idx+1].account.split(' /')[0]} →</a>`;
     foot.innerHTML=fh; sec.appendChild(foot);
     host.appendChild(sec);
   });
@@ -329,6 +331,10 @@ ${v.signature.color_drift ? `<b>Colour drift (P8, AI boards).</b> Panel-mean ΔE
   document.querySelectorAll('video').forEach(function(v){ v.addEventListener('play',function(){ document.querySelectorAll('video').forEach(function(o){ if(o!==v) o.pause(); }); }); });
   const sb=document.getElementById('stdbtn');
   if(sb){ sb.addEventListener('click',()=>{ const d=document.getElementById('standard'); d.open=true; d.scrollIntoView(); }); }
+  const bf=document.getElementById('bfilter'), bc=document.getElementById('bcount');
+  if(bf){ bf.addEventListener('input',()=>{ const q=bf.value.trim().toLowerCase(); let n=0;
+    sorted.forEach(v=>{ const hit=!q||(v.account+' '+v.title).toLowerCase().includes(q); const sec=document.getElementById(v.id); if(sec) sec.style.display=hit?'':'none'; const ic=nav.querySelector('[data-bid="'+v.id+'"]'); if(ic) ic.style.display=hit?'':'none'; if(hit) n++; });
+    bc.textContent=q? n+' of '+sorted.length+' boards':''; }); }
 }).catch(e=>{document.getElementById('boards').innerHTML='<p class="err">Boards data failed to load.</p>';});
 </script>
 <button id="totop" type="button" aria-label="Back to top">↑</button>

@@ -8,7 +8,7 @@ stated so any future gap is visible at a glance.
 ## Layer 1 — The board itself (live)
 - Site: https://foundrybell.github.io/top-20-watch-board/ — 149 accounts,
   46 videos, 46/46 transcribed, 19 storyboards.
-- `index.html` / `boards.html` — the two pages. `boards.json` — all board
+- `index.html` / `boards.html` / `megapicture.html` — the three pages. `boards.json` — all board
   data (slug is the only join key). `transcripts.json` — every transcript.
   `loop-metrics.json` — loop SSIM + ΔE2000 for all 46 videos.
   `videos/`, `panels/`, `posters/`, `ai-posters/`, `icons/` — the media.
@@ -47,7 +47,7 @@ are reported, never endorsed.
 |---|---|---|
 | [academics-and-app-reviewers-2026-12-05-part2.md](archive/reports/academics-and-app-reviewers-2026-12-05-part2.md) | Report Part 2 — Completion of §10–§11, Could Not Verify, Sources Addendum | 5 KB |
 | [academics-and-app-reviewers-2026-12-05.md](archive/reports/academics-and-app-reviewers-2026-12-05.md) | Food Ingredient Academics, App Reviewers & Official App Accounts — Expansion Research | 45 KB |
-| [academics-and-app-reviewers-synthesis-2026-12-05.md](archive/reports/academics-and-app-reviewers-synthesis-2026-12-05.md) | All sources via browser_search index 2026-12-05. No follower count invented - all counts q | 1 KB |
+| [academics-and-app-reviewers-synthesis-2026-12-05.md](archive/reports/academics-and-app-reviewers-synthesis-2026-12-05.md) | All sources via the 2026-12-05 search index; no follower count invented — every count is quoted from a cited source | 1 KB |
 | [account-expansion-2026-12-06.md](archive/reports/account-expansion-2026-12-06.md) | Account expansion — 100 more accounts (2026-12-06) | 2 KB |
 | [ai-viral-accounts-2026-12-06.md](archive/reports/ai-viral-accounts-2026-12-06.md) | AI health personas — most viral, added to the watch board 2026-12-06 | 10 KB |
 | [apparatus-audit-2026-12-06.md](archive/reports/apparatus-audit-2026-12-06.md) | Apparatus audit — references, format, tools, techniques, system, vocabulary | 3 KB |
