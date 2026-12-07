@@ -112,9 +112,13 @@ at the viewer who knows roughly a third of the answer.
   quoted line stands as supplied, not verified by me. Adjacent PACIS
   work on health-short-video instructor movement exists but is a
   *different source* and was not substituted.
-- **Sallam et al., E/I/P/R (NS-01/02)** — ACM returned 403; the
-  database's percentages (32.5% / 30% / Linker 20%/17%) stand as
-  supplied.
+- **Sallam et al., E/I/P/R (NS-01/02)** — ACM is bot-walled to
+  this agent: nine Cloudflare verify-then-reset rounds across two
+  browsers and four routes (article, home page, reload, DOI
+  resolver), plus two web searches that found no abstract mirror.
+  Exhausted for now; the database's percentages (32.5% / 30% /
+  Linker 20%/17%) stand as supplied, and the paper stays
+  unverified until a readable copy is reached.
 - **WhisperCUT retention analyzer (RT-01/02)** — the glama.ai blob
   did not render its content today; the database's quoted tables
   stand as supplied.
@@ -387,7 +391,7 @@ any rater's scores (including a model's) are trusted. Ad-hoc
 - **Still supplied-not-reread:** CL-01/CL-05 (Cambridge paywalled;
   CL-05's link a known 404), AT-01 (403 via this route), AT-05,
   PL-03/04, RT-01/02/05, SD-02's recipe (source 404 at main),
-  TX-01 (npm fetch failed), TX-03, NS-01/02 (ACM read in flight),
+  TX-01 (npm fetch failed), TX-03, NS-01/02 (ACM bot-walled, EX-6),
   MF-01/02, RM-01/02, MC-01…03 (practice-derived, no single source),
   PV-01 (spec re-pull owed). Each stays usable only at the strength
   the integration map already assigns it — PG/OBS rules were never
