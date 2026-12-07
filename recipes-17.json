@@ -8,7 +8,7 @@
    "representative_slugs": [
     "12-zack"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -174,7 +174,7 @@
      "value": {
       "views_recorded": "255.9M views",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "single unbroken move: observed; scale oscillation between stages with escalation inside each stage: observed; ≤35s: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -185,6 +185,27 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~31.031s with this recipe's gap-payoff structure is designed for full-watch completion",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "single unbroken move",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "scale oscillation between stages with escalation inside each stage",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "≤35s",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -193,7 +214,7 @@
    "representative_slugs": [
     "13-gartner"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -379,7 +400,7 @@
      "value": {
       "views_recorded": "85.1M views",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "real credential: observed; real-time reactions: observed; source visible throughout: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -390,6 +411,27 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~37.9s with this recipe's gap-payoff structure is designed for full-watch completion",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "real credential",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "real-time reactions",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "source visible throughout",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -398,7 +440,7 @@
    "representative_slugs": [
     "17-bowring"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -585,7 +627,7 @@
      "value": {
       "views_recorded": "14.2M plays · 1.1M likes",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "a physical object in frame one: observed; a list the viewer can count: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -596,6 +638,22 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~29.363s with this recipe's gap-payoff structure is designed for full-watch completion",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "a physical object in frame one",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "a list the viewer can count",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -604,7 +662,7 @@
    "representative_slugs": [
     "07-perez"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -788,7 +846,7 @@
      "value": {
       "views_recorded": "1.4M plays · 15.1K likes",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "every branch ends in something you can buy: observed; the twist is saved for the last card: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -799,6 +857,22 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'replay design' class at ~55.8s with this recipe's gap-payoff structure is designed for replay (loop return)",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "every branch ends in something you can buy",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "the twist is saved for the last card",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -807,7 +881,7 @@
    "representative_slugs": [
     "15-yuka"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -971,7 +1045,7 @@
      "value": {
       "views_recorded": "n/d",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "verdict visible in the same shot as the product: observed; worst last: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -982,6 +1056,22 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~25.367s with this recipe's gap-payoff structure is designed for full-watch completion",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "verdict visible in the same shot as the product",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     },
+     {
+      "element": "worst last",
+      "tier": "observed",
+      "basis": "present on the recipe's single boarded post (n=1)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -995,7 +1085,7 @@
     "10-smartfood",
     "18-iybdaily"
    ],
-   "tier_note": " (recipe tier: replicated — 6 independent boarded swarm posts",
+   "tier_note": " (recipe tier: replicated, 6 boarded swarm posts; no element tested (no boarded swarm variant lacks any element))",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -1138,7 +1228,7 @@
      "value": {
       "views_recorded": "7.9M plays · 111.6K likes",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "replicated (≥3 independent swarm posts) — AI Anatomy Template elements only"
+      "element_tiering": "same body: replicated; same route: replicated; same order: replicated"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -1149,6 +1239,27 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~30.033s with this recipe's gap-payoff structure is designed for full-watch completion",
     "p16_survival_method_test": "partially runnable: 6 boarded swarm posts, but outcome fields are n/d on 3 of 6 and views use 3 different metric definitions — parameters common to all 6 are listed in the report; survival-across-outcomes cannot be established"
+   },
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "same body",
+      "tier": "replicated",
+      "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+     },
+     {
+      "element": "same route",
+      "tier": "replicated",
+      "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+     },
+     {
+      "element": "same order",
+      "tier": "replicated",
+      "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -1224,6 +1335,23 @@
      "value": "n/d",
      "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     }
+   },
+   "tier_note": " (recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded)",
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "a visible counter",
+      "tier": "n/d",
+      "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+     },
+     {
+      "element": "a question mark at the top of it",
+      "tier": "n/d",
+      "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -1299,6 +1427,28 @@
      "value": "n/d",
      "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     }
+   },
+   "tier_note": " (recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded)",
+   "element_tiering": {
+    "elements": [
+     {
+      "element": "borrowed authority in the first line",
+      "tier": "n/d",
+      "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+     },
+     {
+      "element": "a countable list",
+      "tier": "n/d",
+      "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+     },
+     {
+      "element": "no cuts to hide behind",
+      "tier": "n/d",
+      "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+     }
+    ],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   },
   {
@@ -1307,7 +1457,7 @@
    "representative_slugs": [
     "16-parrish"
    ],
-   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "tier_note": " (recipe tier: observed, n=1 boarded post; the recipe states no Non-negotiables list (its own text: the post cannot be replicated exactly), so there are no elements to tier)",
    "sections": {
     "1 Temporal": {
      "value": {
@@ -1473,7 +1623,7 @@
      "value": {
       "views_recorded": "2.09B views",
       "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+      "element_tiering": "recipe tier: observed, n=1 boarded post; the recipe states no Non-negotiables list (its own text: the post cannot be replicated exactly), so there are no elements to tier"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -1484,6 +1634,11 @@
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'partial-tolerant (hook-front-loaded)' class at ~59.293s with this recipe's gap-payoff structure is designed for front-loaded partial watch (value delivered before the drop-off point)",
     "p16_survival_method_test": "not runnable as specified: the method requires multiple posts with different completion outcomes per recipe; this recipe has n=1 boarded post, so its non-negotiables remain observed (n=1), not survival-tested"
+   },
+   "element_tiering": {
+    "elements": [],
+    "tested_count": 0,
+    "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
    }
   }
  ]

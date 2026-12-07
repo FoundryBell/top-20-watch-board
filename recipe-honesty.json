@@ -1,0 +1,159 @@
+{
+ "generated": "2026-12-07",
+ "method": "Elements copied verbatim from each recipe's rendered Non-negotiables list on boards.html. Tiers: observed = present on the recipe's single boarded post (n=1); replicated = present across >=3 independent boarded posts; tested = a corpus variant lacking the element exists (reference-audit dimension 16, FRAPA/C21 repeatability reading). P16 survival test: not runnable as specified (see per-recipe verdict); no element is a survival-tested non-negotiable.",
+ "recipes": {
+  "1-process-film": {
+   "name": "The Process Film",
+   "tier_note": "recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element)",
+   "elements": [
+    {
+     "element": "single unbroken move",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "scale oscillation between stages with escalation inside each stage",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "≤35s",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    }
+   ]
+  },
+  "2-reaction-harvest": {
+   "name": "The Reaction Harvest",
+   "tier_note": "recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element)",
+   "elements": [
+    {
+     "element": "real credential",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "real-time reactions",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "source visible throughout",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    }
+   ]
+  },
+  "3-prop-table": {
+   "name": "The Prop Table",
+   "tier_note": "recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element)",
+   "elements": [
+    {
+     "element": "a physical object in frame one",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "a list the viewer can count",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    }
+   ]
+  },
+  "4-decision-tree": {
+   "name": "The Decision Tree",
+   "tier_note": "recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element)",
+   "elements": [
+    {
+     "element": "every branch ends in something you can buy",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "the twist is saved for the last card",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    }
+   ]
+  },
+  "5-scanner-verdict": {
+   "name": "The Scanner Verdict",
+   "tier_note": "recipe tier: observed, n=1 boarded post; no element tested (no corpus variant lacks any element)",
+   "elements": [
+    {
+     "element": "verdict visible in the same shot as the product",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    },
+    {
+     "element": "worst last",
+     "tier": "observed",
+     "basis": "present on the recipe's single boarded post (n=1)"
+    }
+   ]
+  },
+  "6-ai-anatomy": {
+   "name": "The AI Anatomy Template",
+   "tier_note": "recipe tier: replicated, 6 boarded swarm posts; no element tested (no boarded swarm variant lacks any element)",
+   "elements": [
+    {
+     "element": "same body",
+     "tier": "replicated",
+     "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+    },
+    {
+     "element": "same route",
+     "tier": "replicated",
+     "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+    },
+    {
+     "element": "same order",
+     "tier": "replicated",
+     "basis": "AI Anatomy Template element, present across the 6 boarded swarm posts (V4-14 tiering)"
+    }
+   ]
+  },
+  "7-skeleton-escalation": {
+   "name": "The Skeleton Escalation",
+   "tier_note": "recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded",
+   "elements": [
+    {
+     "element": "a visible counter",
+     "tier": "n/d",
+     "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+    },
+    {
+     "element": "a question mark at the top of it",
+     "tier": "n/d",
+     "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+    }
+   ]
+  },
+  "8-single-shot-persona": {
+   "name": "The Single-Shot Persona",
+   "tier_note": "recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded",
+   "elements": [
+    {
+     "element": "borrowed authority in the first line",
+     "tier": "n/d",
+     "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+    },
+    {
+     "element": "a countable list",
+     "tier": "n/d",
+     "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+    },
+    {
+     "element": "no cuts to hide behind",
+     "tier": "n/d",
+     "basis": "exemplar is a wider-corpus card, not a boarded post; element presence not verified on a boarded post"
+    }
+   ]
+  },
+  "9-ambient-accident": {
+   "name": "The Ambient Accident",
+   "tier_note": "recipe tier: observed, n=1 boarded post; the recipe states no Non-negotiables list (its own text: the post cannot be replicated exactly), so there are no elements to tier",
+   "elements": []
+  }
+ }
+}

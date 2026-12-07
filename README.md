@@ -34,6 +34,7 @@ The pages are built from these files. None of them needs opening by hand — thi
 | `pitch-register.json` | P15 pitch register per post: measured voice pitch (median F0) and prosodic variability for the 19 storyboarded posts — 16 measured, 3 n/d with reasons. |
 | `cover-p29.json` | P29 cover coding per post: human visual coding of the 19 poster images — face presence, cover text, concreteness, sentiment and safe-zone. |
 | `redundancy-p23.json` | P23 three-channel redundancy + working-memory load coding for the 113 boarded shots. |
+| `recipe-honesty.json` | Recipe honesty pass: per-element tiering (observed / replicated / tested / n/d) for all nine recipes' elements, plus the P16 survival-method verdict. |
 | `vertical-axis.json` | Where subjects, eyes, hands and text sit vertically in each shot (P11C position coding against the platform UI bands). |
 | `claims-cta.json` | The health claim and the call-to-action in each post, extracted. |
 | `predicted-effects.json` | Per-board predicted effects: 117 rule-derived hypothesis lines drawn from the measured signature fields, scope-labelled. |
