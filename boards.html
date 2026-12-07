@@ -68,13 +68,14 @@
   .tag{font-size:10.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:var(--mut)}
   .tag b{color:var(--txt);font-weight:600}
   .gapline{font-size:11px;color:#e3c565;margin-top:4px}
-  .mrow{display:flex;align-items:center;gap:7px;margin:4px 0;font-size:11px;color:var(--mut)}
-  .mrow .ml{width:58px;flex:none;text-transform:uppercase;letter-spacing:.07em;font-size:10px}
-  .mtrack{position:relative;flex:1;height:6px;background:#262626;border-radius:3px}
+  .mrow{margin:6px 0;font-size:11px;color:var(--mut)}
+  .mhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:3px}
+  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:10px}
+  .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
   .mfill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:#8a8a8a}
   .tick{position:absolute;top:-2px;width:1px;height:10px;background:#e3c565}
   .bmark{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#f2f2f2}
-  .mrow .mv{width:86px;flex:none;text-align:right;color:var(--txt)}
+  .mrow .mv{color:var(--txt);white-space:nowrap}
   .f{margin:5px 0}
   .f .k{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin-bottom:1px}
   .err{color:#ff7b72;padding:20px 0}
@@ -248,11 +249,11 @@ function anBlock(s){
     if(a.gap) h+='<div class="gapline">Opens gap: '+a.gap+'</div>';
   }
   const wpct=Math.min(100, a.wps/5*100);
-  h+='<div class="mrow"><span class="ml">Speech</span><div class="mtrack"><div class="mfill" style="width:'+wpct+'%"></div></div><span class="mv">'+a.speech_words+' words · '+a.wps+' w/s</span></div>';
-  if(a.boundary==='first') h+='<div class="mrow"><span class="ml">Boundary</span><div class="mtrack"></div><span class="mv">first frame</span></div>';
-  else if(a.boundary===null) h+='<div class="mrow"><span class="ml">Boundary</span><div class="mtrack"><div class="tick" style="left:35%"></div></div><span class="mv">&lt;0.35 · no candidate</span></div>';
-  else h+='<div class="mrow"><span class="ml">Boundary</span><div class="mtrack"><div class="tick" style="left:35%"></div><div class="bmark" style="left:calc('+(a.boundary*100)+'% - 1px)"></div></div><span class="mv">score '+a.boundary.toFixed(2)+'</span></div>';
-  h+='<div class="mrow"><span class="ml">Text</span><span style="color:var(--txt)">'+a.text_items+' item'+(a.text_items===1?'':'s')+' on screen in this shot</span></div>';
+  h+='<div class="mrow"><div class="mhead"><span class="ml">Speech</span><span class="mv">'+a.speech_words+' words · '+a.wps+' w/s</span></div><div class="mtrack"><div class="mfill" style="width:'+wpct+'%"></div></div></div>';
+  if(a.boundary==='first') h+='<div class="mrow"><div class="mhead"><span class="ml">Boundary</span><span class="mv">first frame</span></div><div class="mtrack"></div></div>';
+  else if(a.boundary===null) h+='<div class="mrow"><div class="mhead"><span class="ml">Boundary</span><span class="mv">&lt;0.35 · no candidate</span></div><div class="mtrack"><div class="tick" style="left:35%"></div></div></div>';
+  else h+='<div class="mrow"><div class="mhead"><span class="ml">Boundary</span><span class="mv">score '+a.boundary.toFixed(2)+'</span></div><div class="mtrack"><div class="tick" style="left:35%"></div><div class="bmark" style="left:calc('+(a.boundary*100)+'% - 1px)"></div></div></div>';
+  h+='<div class="mrow"><div class="mhead"><span class="ml">Text</span><span class="mv">'+a.text_items+' item'+(a.text_items===1?'':'s')+' on screen</span></div></div>';
   return h+'</div>';
 }
 fetch('boards.json').then(r=>r.json()).then(d=>{
