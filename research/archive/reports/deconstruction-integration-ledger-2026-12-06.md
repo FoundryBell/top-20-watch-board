@@ -314,8 +314,22 @@ now every 30 minutes (Yogi's order, same message).
       board means Perez 3.33, Carvalho/MassSpec/FoodScienceBabe 3.0.
       boards.json signature.redundancy_p23 x19 + boards.html line rendered,
       screenshot-verified locally pre-push.
-- [ ] P29 cover coding: cover type, face presence, text concreteness, cover-text sentiment,
+- [x] P29 cover coding: cover type, face presence, text concreteness, cover-text sentiment,
       grid/search safe-zone compliance — Phase 3.
+      — DONE 2026-12-07 12:06 run: script ~/workspace/tools/p29_cover.py;
+      public dataset cover-p29.json; full report
+      reports/deconstruction-p29-cover-2026-12-07.md. Human visual coding of
+      the 19 STORED POSTER images (not shot 1 — the poster differs from the
+      first frame on at least MassSpec/Carvalho/FoodActions/SmartFood).
+      Face: human 7/19, rendered/illustrated 5/19, none 7/19 (Bowring's person
+      is cropped at chin/neck). Cover text present 9/19: concrete 6, abstract 3
+      (stated tangible-noun rule); sentiment negative 1 (Gartner "bad"),
+      neutral 6, positive-leaning 2 (stated valence lists; no text = n/a).
+      Text zones: lower x4, middle-family x3, centre x1, upper x1 (ALBY title
+      card by design); no overlay text intersects the P11C top UI band as
+      coded. Subject grid/search safe-zone compliance n/d with reason (no
+      segmentation instrument passed R0). boards.json signature.cover_p29
+      x19 + boards.html line rendered, screenshot-verified.
 - [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
       with different completion outcomes, not merely correlate with high views — Phase 4.
 - [x] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
