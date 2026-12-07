@@ -1,0 +1,606 @@
+{
+ "instrument": "Shot analysis v3 hand-coding, remaining boards: Muse single-coder from frame-verified panel record + V4-9 gap ledger + V4-6 aligned speech; interpretive, codebook in reports/shot-analysis-v3-2026-12-07.md",
+ "coverage_rule": "straight = speaker on camera; wavy = speech present, speaker off camera; none = no speech in shot; animated voiced character in frame = straight",
+ "boards": {
+  "01-carvalho": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": "Does a statin help prevent heart attacks/strokes over 60/70? [explicit → pays-off] · Opens gap: Will a statin harm muscles or brain / cause dementia? [explicit → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "DEMONSTRATE",
+    "murch": "RHYTHM",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 7,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 8,
+    "function": "REACT",
+    "murch": "EMOTION",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 9,
+    "function": "INSTRUCT",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 10,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "COLOR",
+    "coverage": "straight",
+    "gap": null
+   }
+  ],
+  "04-tardibabe": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SHAPE",
+    "coverage": "none",
+    "gap": "What do tears look like under the microscope? [explicit via TEXT → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "ESTABLISH",
+    "murch": "STORY",
+    "block": "SPACE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "REVEAL",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "AMBIENT",
+    "murch": "RHYTHM",
+    "block": "TONE",
+    "coverage": "none",
+    "gap": null
+   }
+  ],
+  "19-insideyourbody": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": "What actually happens inside your body when you swallow a raw egg? [explicit → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "ESTABLISH",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "REVEAL",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "SPACE",
+    "coverage": "wavy",
+    "gap": null
+   }
+  ],
+  "05-massspec": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": "What is in the meat / seasoning? [explicit → deflates]"
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "RHYTHM",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "PAYOFF",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   }
+  ],
+  "09-foodactions": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": "Why does swallowing a whole garlic clove give no benefit? [implied → pays-off]"
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "SPACE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 7,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 8,
+    "function": "INSTRUCT",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 9,
+    "function": "INSTRUCT",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 10,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "SHAPE",
+    "coverage": "wavy",
+    "gap": null
+   }
+  ],
+  "18-iybdaily": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": "Where is last night's garlic right now? [explicit → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "AMBIENT",
+    "murch": "RHYTHM",
+    "block": "TONE",
+    "coverage": "none",
+    "gap": null
+   }
+  ],
+  "20-anatomybite": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SHAPE",
+    "coverage": "none",
+    "gap": "What happens when you eat garlic? [explicit via TEXT → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "none",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "none",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "none",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "COLOR",
+    "coverage": "none",
+    "gap": null
+   }
+  ],
+  "02-foodsciencebabe": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": "Did you know shredded cheese also contains natamycin? [explicit → reopens]"
+   },
+   {
+    "n": 2,
+    "function": "INSTRUCT",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "EVIDENCE",
+    "murch": "STORY",
+    "block": "LINE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   }
+  ],
+  "06-alittlebityummy": [
+   {
+    "n": 1,
+    "function": "ESTABLISH",
+    "murch": "first frame",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": "How do you get onion/garlic flavour back on low-FODMAP? [implied → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "INSTRUCT",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "INSTRUCT",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "INSTRUCT",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "INSTRUCT",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 7,
+    "function": "INSTRUCT",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 8,
+    "function": "PAYOFF",
+    "murch": "n/a — uncut (CONT)",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   }
+  ],
+  "10-smartfood": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": "Will the villains take the body tonight? (serial premise) [implied → reopens]"
+   },
+   {
+    "n": 2,
+    "function": "REVEAL",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "ESTABLISH",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "REVEAL",
+    "murch": "STORY",
+    "block": "SPACE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "REVEAL",
+    "murch": "RHYTHM",
+    "block": "COLOR",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 6,
+    "function": "REACT",
+    "murch": "EMOTION",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   }
+  ],
+  "11-foodiefun": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "MOVEMENT",
+    "coverage": "straight",
+    "gap": "Want an easier citrus / pickle / stew hack? (imperative series) [implied → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "MOVEMENT",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "SHAPE",
+    "coverage": "straight",
+    "gap": null
+   }
+  ],
+  "15-yuka": [
+   {
+    "n": 1,
+    "function": "HOOK",
+    "murch": "first frame",
+    "block": "SPACE",
+    "coverage": "none",
+    "gap": "What's really in your energy bar? [explicit via TEXT → pays-off]"
+   },
+   {
+    "n": 2,
+    "function": "DEMONSTRATE",
+    "murch": "STORY",
+    "block": "COLOR",
+    "coverage": "none",
+    "gap": null
+   },
+   {
+    "n": 3,
+    "function": "DEMONSTRATE",
+    "murch": "RHYTHM",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 4,
+    "function": "DEMONSTRATE",
+    "murch": "RHYTHM",
+    "block": "COLOR",
+    "coverage": "wavy",
+    "gap": null
+   },
+   {
+    "n": 5,
+    "function": "PAYOFF",
+    "murch": "EMOTION",
+    "block": "COLOR",
+    "coverage": "none",
+    "gap": null
+   }
+  ]
+ }
+}

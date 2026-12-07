@@ -248,6 +248,7 @@ function anBlock(s){
       +'<span class="tag">cut serves <b>'+a.murch+'</b></span><span class="tag">dominant <b>'+a.block+'</b></span></div>';
     if(a.gap) h+='<div class="gapline">Opens gap: '+a.gap+'</div>';
   }
+  if(a.coverage) h+='<div class="mrow"><div class="mhead"><span class="ml">Coverage</span><span class="mv">'+({straight:'straight — speaker on camera',wavy:'wavy — speaker off camera',none:'none — no speech in shot'})[a.coverage]+'</span></div></div>';
   const wpct=Math.min(100, a.wps/5*100);
   h+='<div class="mrow"><div class="mhead"><span class="ml">Speech</span><span class="mv">'+a.speech_words+' words · '+a.wps+' w/s</span></div><div class="mtrack"><div class="mfill" style="width:'+wpct+'%"></div></div></div>';
   if(a.boundary==='first') h+='<div class="mrow"><div class="mhead"><span class="ml">Boundary</span><span class="mv">first frame</span></div><div class="mtrack"></div></div>';
