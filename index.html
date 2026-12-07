@@ -14,7 +14,9 @@
   .navrow { display: flex; align-items: center; gap: 6px; width: 100%; }
   .navrow.views { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding-top: 8px; margin-top: 8px; border-top: 1px solid #1e1e1e; }
   @media (min-width: 900px) { .navrow.views { grid-template-columns: repeat(12, 1fr); } }
-  .icobtn { flex-direction: column; justify-content: center; gap: 3px; padding: 6px 2px 5px; border-radius: 12px; min-height: 56px; width: 100%; }
+  .navrow.views > * { min-width: 0; }
+  .navbtn.icobtn { flex-direction: column; justify-content: center; gap: 3px; padding: 6px 2px 5px; border-radius: 12px; min-height: 56px; width: 100%; }
+  .icobtn span { overflow-wrap: break-word; }
   .icobtn img { width: 30px; height: 30px; border-radius: 8px; object-fit: cover; display: block; }
   .icobtn span { font-size: 9.5px; line-height: 1.05; text-align: center; }
   .icobtn.active img { box-shadow: 0 0 0 2px #111, 0 0 0 3.5px #f2f2f2; }
