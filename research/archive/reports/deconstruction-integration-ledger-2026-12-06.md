@@ -725,3 +725,29 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
   unless a scheduled run finds a lawful public source. No invented values, ever.
 - BPM ships in Phase 2 (librosa not installed at opening); until then signature.bpm reads
   "pending (Phase 2, librosa)".
+
+## Phase V5 — viral operational database (added 2026-12-07, Yogi's order 01:11 CT)
+Source: reports/viral-informational-content-operational-database-2026-12-07.md +
+integration map reports/viral-operational-integration-2026-12-07.md (V5-1..V5-6,
+adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 on.
+- [x] V5-1 Cognitive load (CL-01..05)
+      — DONE 2026-12-07 13:06 run: script ~/workspace/tools/v5_1_cognitive_load.py;
+      public dataset cognitive-load-v5.json; full report
+      reports/deconstruction-v5-1-cognitive-load-2026-12-07.md. Sources verified
+      first-hand: CL-02 (Crossref/OpenAlex; database's "detrimental" stronger than
+      the quoting source - nuance filed) + CL-03 (OUCI/UTU records) VERIFIED;
+      CL-01/CL-04 chapter URLs UNVERIFIED (hash-like segments), CL-04's Carranza &
+      Geller 2026 caveat NOT FOUND, CL-05 Frontiers URL 404 - all recorded.
+      CL-01: 11/113 shots over the <=3 novel-channel cap (all at 4; corpus mean
+      2.39). CL-05 two-channel conflict (stated operationalisation): 33 shots,
+      0.84/min corpus; 6/19 boards OVER the <=3/min cap (Smart Food 6.75, Perez
+      5.38, Bowring 4.09, MassSpec 4.00, Gartner 3.17, FoodieFun 3.16);
+      three-channel conflict n/d corpus-wide with reason. CL-04 scoped to
+      decorative burned-in text (adjudication A). CL-02 WMC band = DECLARATION
+      in recipes-17.json s.8 x9. boards.json signature.cognitive_load_v5 x19 +
+      boards.html line rendered.
+- [ ] V5-2 Attention & first frame (AT-01..05)
+- [ ] V5-3 Retention & platform (RT-01..05, PL-01..04)
+- [ ] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
+- [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
+- [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe

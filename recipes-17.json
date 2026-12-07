@@ -45,7 +45,7 @@
        "high": 4,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 0.030555, \"ffmpeg_max_at_s\": 23.9573, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 0, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 0, \"adaptive\": 0, \"threshold\": 0}, \"adjudic…"
+      "cut_scores": "{\"ffmpeg_max_score\": 0.030555, \"ffmpeg_max_at_s\": 23.9573, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 0, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 0, \"adaptive\": 0, \"threshold\": 0}, \"adjudic\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -53,27 +53,27 @@
      "value": {
       "lufs_i": -12.07,
       "lra_lu": 2.0,
-      "bpm": "{\"value\": 112.3, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 59, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "bpm": "{\"value\": 112.3, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 59, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d\u2026",
       "voice_provenance": "human (creator narration)",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 0, \"n_shots\": 5, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 5, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2\u2026",
       "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)\": 1, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 3, \"pull-back — dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1…",
+     "value": "{\"primitive_mix_per_shot\": {\"push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)\": 1, \"push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 3, \"pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": false, \"…",
-      "gap_ledger": "[{\"gap\": \"What happens as stitches heal, week by week?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"No spoken question; the wound-close premise is …"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": false, \"\u2026",
+      "gap_ledger": "[{\"gap\": \"What happens as stitches heal, week by week?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"No spoken question; the wound-close premise is \u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -82,7 +82,12 @@
       "info_density_proxy": 2.35,
       "dual_channel_share_pct": 0,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "low-WMC-first (general audience): keep concurrent novel channels <=3, pauses and caption support retained",
+       "basis_mean_novel_channels": 2.0,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -90,7 +95,7 @@
      "value": {
       "platform": "YouTube Short",
       "completion_design": "full-watch design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.622, \"first_last_deltaE2000\": 17.23, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.622, \"first_last_deltaE2000\": 17.23, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)\u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -127,19 +132,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"AI-assisted 3D (human-authored CGI)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia\", \"iptc_term\": \"algorithmicMedia\", \"iptc_basis\": \"analyst-as…",
+      "iptc": "{\"provenance_class_coded\": \"AI-assisted 3D (human-authored CGI)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia\", \"iptc_term\": \"algorithmicMedia\", \"iptc_basis\": \"analyst-as\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre…",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre\u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -147,8 +152,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -160,11 +165,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -173,8 +178,8 @@
     "17 Outcome": {
      "value": {
       "views_recorded": "255.9M views",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
-      "element_tiering": "single unbroken move: observed; scale oscillation between stages with escalation inside each stage: observed; ≤35s: observed"
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
+      "element_tiering": "single unbroken move: observed; scale oscillation between stages with escalation inside each stage: observed; \u226435s: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
     }
@@ -199,7 +204,7 @@
       "basis": "present on the recipe's single boarded post (n=1)"
      },
      {
-      "element": "≤35s",
+      "element": "\u226435s",
       "tier": "observed",
       "basis": "present on the recipe's single boarded post (n=1)"
      }
@@ -250,7 +255,7 @@
        "high": 4,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 0.804967, \"ffmpeg_max_at_s\": 22.6, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 11, \"0.35\": 8, \"0.5\": 8}, \"pyscenedetect_cuts\": {\"content\": 9, \"adaptive\": 10, \"threshold\": 0}, \"adjudica…"
+      "cut_scores": "{\"ffmpeg_max_score\": 0.804967, \"ffmpeg_max_at_s\": 22.6, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 11, \"0.35\": 8, \"0.5\": 8}, \"pyscenedetect_cuts\": {\"content\": 9, \"adaptive\": 10, \"threshold\": 0}, \"adjudica\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -258,27 +263,27 @@
      "value": {
       "lufs_i": -20.06,
       "lra_lu": 1.3,
-      "bpm": "{\"value\": 95.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 25.0, \"n_beats_detected\": 60, \"n_cuts_detected\": 8, \"tolerance\": \"+/-2 frames of a det…",
+      "bpm": "{\"value\": 95.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 25.0, \"n_beats_detected\": 60, \"n_cuts_detected\": 8, \"tolerance\": \"+/-2 frames of a det\u2026",
       "voice_provenance": "human",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 15, \"total_words_verbatim\": 44, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"sequential static segments\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_re…",
-      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 3, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 15, \"total_words_verbatim\": 44, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"sequential static segments\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_re\u2026",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 3, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"\u2026"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"static\": 5}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 11, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.29, \"dost_huang_field_band\": \"mid (around the 0.331 median)…",
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 5}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 11, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.29, \"dost_huang_field_band\": \"mid (around the 0.331 median)\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t…",
-      "gap_ledger": "[{\"gap\": \"How is a bad burn actually treated?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Procedure narrated, then corrected against the source fi…"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t\u2026",
+      "gap_ledger": "[{\"gap\": \"How is a bad burn actually treated?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Procedure narrated, then corrected against the source fi\u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -287,7 +292,12 @@
       "info_density_proxy": 3.45,
       "dual_channel_share_pct": 100,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "low-WMC-first (general audience): keep concurrent novel channels <=3, pauses and caption support retained",
+       "basis_mean_novel_channels": 2.8,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -295,7 +305,7 @@
      "value": {
       "platform": "YouTube Short",
       "completion_design": "full-watch design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.335, \"first_last_deltaE2000\": 31.58, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.335, \"first_last_deltaE2000\": 31.58, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)\u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -353,19 +363,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"hybrid (human reaction + CGI source)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic\", \"iptc_term\": \"compositeSynthetic\", \"iptc_basis\": \"analy…",
+      "iptc": "{\"provenance_class_coded\": \"hybrid (human reaction + CGI source)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic\", \"iptc_term\": \"compositeSynthetic\", \"iptc_basis\": \"analy\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited \u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -373,8 +383,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -386,11 +396,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -399,7 +409,7 @@
     "17 Outcome": {
      "value": {
       "views_recorded": "85.1M views",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "real credential: observed; real-time reactions: observed; source visible throughout: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
@@ -477,7 +487,7 @@
        "high": 6,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 21.4214, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 8, \"0.35\": 5, \"0.5\": 3}, \"pyscenedetect_cuts\": {\"content\": 7, \"adaptive\": 3, \"threshold\": 0}, \"adjudicated_…"
+      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 21.4214, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 8, \"0.35\": 5, \"0.5\": 3}, \"pyscenedetect_cuts\": {\"content\": 7, \"adaptive\": 3, \"threshold\": 0}, \"adjudicated_\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -485,27 +495,27 @@
      "value": {
       "lufs_i": -17.28,
       "lra_lu": 7.0,
-      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 20.0, \"n_beats_detected\": 52, \"n_cuts_detected\": 5, \"tolerance\": \"+/-2 frames of a de…",
+      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 20.0, \"n_beats_detected\": 52, \"n_cuts_detected\": 5, \"tolerance\": \"+/-2 frames of a de\u2026",
       "voice_provenance": "human",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 7, \"n_shots\": 7, \"total_segments\": 8, \"total_words_verbatim\": 20, \"shots_word_count_nd\": 1, \"reveal_counts\": {\"static single segment\": 4, \"karaoke (word-by-word, as logged)\": 1, \"sequential static se…",
-      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 5, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+      "typography": "{\"shots_with_text\": 7, \"n_shots\": 7, \"total_segments\": 8, \"total_words_verbatim\": 20, \"shots_word_count_nd\": 1, \"reveal_counts\": {\"static single segment\": 4, \"karaoke (word-by-word, as logged)\": 1, \"sequential static se\u2026",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 5, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"\u2026"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"static\": 7}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 10, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.341, \"dost_huang_field_band\": \"mid (around the 0.331 median…",
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 7}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 10, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.341, \"dost_huang_field_band\": \"mid (around the 0.331 median\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verb…",
-      "gap_ledger": "[{\"gap\": \"What does this poop mean? / ghost poop explained\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Answer delivered in the same speech: ghost…"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verb\u2026",
+      "gap_ledger": "[{\"gap\": \"What does this poop mean? / ghost poop explained\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Answer delivered in the same speech: ghost\u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -514,7 +524,12 @@
       "info_density_proxy": 4.07,
       "dual_channel_share_pct": 100,
       "pathway": "overload-prone",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "low-WMC-first (general audience): keep concurrent novel channels <=3, pauses and caption support retained",
+       "basis_mean_novel_channels": 2.71,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -522,7 +537,7 @@
      "value": {
       "platform": "TikTok",
       "completion_design": "full-watch design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.201, \"first_last_deltaE2000\": 32.99, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py…"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.201, \"first_last_deltaE2000\": 32.99, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py\u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -580,19 +595,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited \u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -600,8 +615,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -613,11 +628,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -625,8 +640,8 @@
     },
     "17 Outcome": {
      "value": {
-      "views_recorded": "14.2M plays · 1.1M likes",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "views_recorded": "14.2M plays \u00b7 1.1M likes",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "a physical object in frame one: observed; a list the viewer can count: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
@@ -696,7 +711,7 @@
        "high": 5,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 0.314874, \"ffmpeg_max_at_s\": 35.4, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 6, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 3, \"adaptive\": 6, \"threshold\": 0}, \"adjudicate…"
+      "cut_scores": "{\"ffmpeg_max_score\": 0.314874, \"ffmpeg_max_at_s\": 35.4, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 6, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 3, \"adaptive\": 6, \"threshold\": 0}, \"adjudicate\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -704,27 +719,27 @@
      "value": {
       "lufs_i": -25.95,
       "lra_lu": 3.1,
-      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 124, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 124, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d\u2026",
       "voice_provenance": "human",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 6, \"n_shots\": 6, \"total_segments\": 7, \"total_words_verbatim\": 59, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 1, \"embedded UI/document text (…",
-      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 1, \"independent text (not the spoken words)\": 5}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+      "typography": "{\"shots_with_text\": 6, \"n_shots\": 6, \"total_segments\": 7, \"total_words_verbatim\": 59, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 1, \"embedded UI/document text (\u2026",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 1, \"independent text (not the spoken words)\": 5}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"\u2026"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"static\": 6}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 0, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.0, \"dost_huang_field_band\": \"low\", \"bands_source\": \"Dost & H…",
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 6}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 0, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.0, \"dost_huang_field_band\": \"low\", \"bands_source\": \"Dost & H\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t…",
-      "gap_ledger": "[{\"gap\": \"Which melatonin is best for your sleep problem?\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Two-branch answer: buccal spray for sleep o…"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t\u2026",
+      "gap_ledger": "[{\"gap\": \"Which melatonin is best for your sleep problem?\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Two-branch answer: buccal spray for sleep o\u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -733,7 +748,12 @@
       "info_density_proxy": 3.09,
       "dual_channel_share_pct": 100,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "low-WMC-first (general audience): keep concurrent novel channels <=3, pauses and caption support retained",
+       "basis_mean_novel_channels": 3.33,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -741,7 +761,7 @@
      "value": {
       "platform": "TikTok",
       "completion_design": "replay design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.897, \"first_last_deltaE2000\": 5.46, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) …"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.897, \"first_last_deltaE2000\": 5.46, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) \u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -761,7 +781,7 @@
         "count": 2
        },
        {
-        "term": "sueño",
+        "term": "sue\u00f1o",
         "count": 2
        },
        {
@@ -779,7 +799,7 @@
         "count": 2
        },
        {
-        "term": "sueño",
+        "term": "sue\u00f1o",
         "count": 2
        },
        {
@@ -787,7 +807,7 @@
         "count": 2
        },
        {
-        "term": "cuál",
+        "term": "cu\u00e1l",
         "count": 1
        }
       ],
@@ -799,19 +819,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited \u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -819,8 +839,8 @@
      "value": {
       "language": "Spanish",
       "format_localisation": "Spanish-language instance of a format family boarded in English elsewhere (glocalised instance, coded from the record's language field)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -832,11 +852,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -844,8 +864,8 @@
     },
     "17 Outcome": {
      "value": {
-      "views_recorded": "1.4M plays · 15.1K likes",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "views_recorded": "1.4M plays \u00b7 15.1K likes",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "every branch ends in something you can buy: observed; the twist is saved for the last card: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
@@ -916,7 +936,7 @@
        "high": 4,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 24.933, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 10, \"0.35\": 3, \"0.5\": 1}, \"pyscenedetect_cuts\": {\"content\": 10, \"adaptive\": 5, \"threshold\": 0}, \"adjudicated…"
+      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 24.933, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 10, \"0.35\": 3, \"0.5\": 1}, \"pyscenedetect_cuts\": {\"content\": 10, \"adaptive\": 5, \"threshold\": 0}, \"adjudicated\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -924,27 +944,27 @@
      "value": {
       "lufs_i": -13.35,
       "lra_lu": 2.2,
-      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": 66.7, \"n_beats_detected\": 57, \"n_cuts_detected\": 3, \"tolerance\": \"+/-2 frames of a det…",
+      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": 66.7, \"n_beats_detected\": 57, \"n_cuts_detected\": 3, \"tolerance\": \"+/-2 frames of a det\u2026",
       "voice_provenance": "none (UI only)",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 10, \"total_words_verbatim\": 45, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 3}, \"shots_exceeding_dwell_upp…",
-      "text_tier": "{\"class_counts\": {\"independent text (not the spoken words)\": 2, \"text over non-speech interval\": 3}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_p…"
+      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 10, \"total_words_verbatim\": 45, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 3}, \"shots_exceeding_dwell_upp\u2026",
+      "text_tier": "{\"class_counts\": {\"independent text (not the spoken words)\": 2, \"text over non-speech interval\": 3}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_p\u2026"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 9, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.355, \"dost_huang…",
+     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 9, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.355, \"dost_huang\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"agreed\": {\"verbal\": true,…",
-      "gap_ledger": "[{\"gap\": \"What's really in your energy bar?\", \"form\": \"explicit\", \"opened_at_s\": null, \"outcome\": \"pays-off\", \"evidence\": \"On-screen text question; the scan/verdict sequence pays …"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"agreed\": {\"verbal\": true,\u2026",
+      "gap_ledger": "[{\"gap\": \"What's really in your energy bar?\", \"form\": \"explicit\", \"opened_at_s\": null, \"outcome\": \"pays-off\", \"evidence\": \"On-screen text question; the scan/verdict sequence pays \u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -953,7 +973,12 @@
       "info_density_proxy": 0.32,
       "dual_channel_share_pct": 0,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "low-WMC-first (general audience): keep concurrent novel channels <=3, pauses and caption support retained",
+       "basis_mean_novel_channels": 2.2,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -961,7 +986,7 @@
      "value": {
       "platform": "Facebook Reel",
       "completion_design": "full-watch design",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.0, \"first_last_deltaE2000\": 42.8, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) — …"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.0, \"first_last_deltaE2000\": 42.8, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) \u2014 \u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -998,19 +1023,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"human-captured (screen recording)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/screenCapture\", \"iptc_term\": \"screenCapture\", \"iptc_basis\": \"analyst-assigned f…",
+      "iptc": "{\"provenance_class_coded\": \"human-captured (screen recording)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/screenCapture\", \"iptc_term\": \"screenCapture\", \"iptc_basis\": \"analyst-assigned f\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe…",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe\u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -1018,8 +1043,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -1031,11 +1056,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -1044,7 +1069,7 @@
     "17 Outcome": {
      "value": {
       "views_recorded": "n/d",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "verdict visible in the same shot as the product: observed; worst last: observed"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
@@ -1122,7 +1147,7 @@
        "high": 6,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 0.347301, \"ffmpeg_max_at_s\": 2.7667, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 3, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 4, \"adaptive\": 4, \"threshold\": 0}, \"adjudica…"
+      "cut_scores": "{\"ffmpeg_max_score\": 0.347301, \"ffmpeg_max_at_s\": 2.7667, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 3, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 4, \"adaptive\": 4, \"threshold\": 0}, \"adjudica\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -1130,27 +1155,27 @@
      "value": {
       "lufs_i": -22.36,
       "lra_lu": 13.4,
-      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 44, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 44, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d\u2026",
       "voice_provenance": "none (music only)",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 0, \"n_shots\": 7, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 7}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 7, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 7}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2\u2026",
       "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"tracking (generator-simulated)\": 1, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 2, \"tracking\": 3, \"pull-back — dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"tr…",
+     "value": "{\"primitive_mix_per_shot\": {\"tracking (generator-simulated)\": 1, \"push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 2, \"tracking\": 3, \"pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"tr\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual…",
-      "gap_ledger": "[{\"gap\": \"What happens when the chili enters the body?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"open-at-end\", \"evidence\": \"No speech, no text; the journey premise is v…"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual\u2026",
+      "gap_ledger": "[{\"gap\": \"What happens when the chili enters the body?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"open-at-end\", \"evidence\": \"No speech, no text; the journey premise is v\u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -1159,13 +1184,18 @@
       "info_density_proxy": 0.0,
       "dual_channel_share_pct": 0,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "mixed-WMC: load already low; design principles applied conditionally per CL-02",
+       "basis_mean_novel_channels": 1.97,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
     "9 Platform": {
      "value": {
-      "cross_platform_split": "TikTok 2 posts / YouTube 3 / Facebook 1 / Instagram 1 — durations, LUFS-I, P20 tiers and loop classes per platform in seo-cultural-lifecycle.json (P21)"
+      "cross_platform_split": "TikTok 2 posts / YouTube 3 / Facebook 1 / Instagram 1 \u2014 durations, LUFS-I, P20 tiers and loop classes per platform in seo-cultural-lifecycle.json (P21)"
      },
      "basis": "P21 pass 2026-12-07, associational only"
     },
@@ -1181,19 +1211,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"AI-generated\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"iptc_term\": \"trainedAlgorithmicMedia\", \"iptc_basis\": \"analyst-assigned fr…",
+      "iptc": "{\"provenance_class_coded\": \"AI-generated\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"iptc_term\": \"trainedAlgorithmicMedia\", \"iptc_basis\": \"analyst-assigned fr\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe…",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe\u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -1201,8 +1231,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language instance of the transnational AI-anatomy swarm template (replicated across 6 boarded posts / 4 platforms)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -1214,20 +1244,20 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 6,
-      "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms — replication is counted, not inferred"
+      "format_lifecycle_reading": "replication phase (descriptive): the swarm template is boarded on 6 posts across 4 platforms \u2014 replication is counted, not inferred"
      },
      "basis": "P18/P25 pass 2026-12-07: every lifecycle quantity ships n/d with its missing instrument named; the swarm's replication count (6 boarded posts, 4 platforms) is the one counted lifecycle fact"
     },
     "17 Outcome": {
      "value": {
-      "views_recorded": "7.9M plays · 111.6K likes",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "views_recorded": "7.9M plays \u00b7 111.6K likes",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "same body: replicated; same route: replicated; same order: replicated"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
@@ -1238,7 +1268,7 @@
     "duration_s": 30.033,
     "loop_type": "no visual loop (measured)",
     "target_statement_hypothesis": "hypothesis (corpus scope n=19 boards, mechanism description only): a post built to the 'full-watch design' class at ~30.033s with this recipe's gap-payoff structure is designed for full-watch completion",
-    "p16_survival_method_test": "partially runnable: 6 boarded swarm posts, but outcome fields are n/d on 3 of 6 and views use 3 different metric definitions — parameters common to all 6 are listed in the report; survival-across-outcomes cannot be established"
+    "p16_survival_method_test": "partially runnable: 6 boarded swarm posts, but outcome fields are n/d on 3 of 6 and views use 3 different metric definitions \u2014 parameters common to all 6 are listed in the report; survival-across-outcomes cannot be established"
    },
    "element_tiering": {
     "elements": [
@@ -1269,55 +1299,61 @@
    "sections": {
     "1 Temporal": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "2 Scale": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "3 Transition": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "4 Sonic": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "5 Text": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "6 Motion": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "7 Hook": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "8 Cognitive": {
-     "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "value": {
+      "_previous": "n/d",
+      "wmc_target_band_CL02": {
+       "declaration": "n/d - exemplar not boarded, no load measured",
+       "status": "DECLARATION field present per CL-02; no basis in this corpus"
+      }
+     },
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "9 Platform": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "10 Discoverability": {
      "value": "n/d",
-     "reason": "exemplar not boarded — no transcript/title record to inventory (P24 pass 2026-12-07)"
+     "reason": "exemplar not boarded \u2014 no transcript/title record to inventory (P24 pass 2026-12-07)"
     },
     "11 Provenance": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "12 Accessibility": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "13 Audience": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "14 Cultural": {
      "value": "n/d",
@@ -1325,7 +1361,7 @@
     },
     "15 Remix": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "16 Lifecycle": {
      "value": "n/d",
@@ -1333,7 +1369,7 @@
     },
     "17 Outcome": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     }
    },
    "tier_note": " (recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded)",
@@ -1361,55 +1397,61 @@
    "sections": {
     "1 Temporal": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "2 Scale": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "3 Transition": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "4 Sonic": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "5 Text": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "6 Motion": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "7 Hook": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "8 Cognitive": {
-     "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "value": {
+      "_previous": "n/d",
+      "wmc_target_band_CL02": {
+       "declaration": "n/d - exemplar not boarded, no load measured",
+       "status": "DECLARATION field present per CL-02; no basis in this corpus"
+      }
+     },
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "9 Platform": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "10 Discoverability": {
      "value": "n/d",
-     "reason": "exemplar not boarded — no transcript/title record to inventory (P24 pass 2026-12-07)"
+     "reason": "exemplar not boarded \u2014 no transcript/title record to inventory (P24 pass 2026-12-07)"
     },
     "11 Provenance": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "12 Accessibility": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "13 Audience": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "14 Cultural": {
      "value": "n/d",
@@ -1417,7 +1459,7 @@
     },
     "15 Remix": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     },
     "16 Lifecycle": {
      "value": "n/d",
@@ -1425,7 +1467,7 @@
     },
     "17 Outcome": {
      "value": "n/d",
-     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+     "reason": "recipe's exemplar (Helix\u00b2 / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts \u2014 no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
     }
    },
    "tier_note": " (recipe tier: n/d (wider-corpus card, not a boarded post); elements untiered until the exemplar is boarded)",
@@ -1492,7 +1534,7 @@
        "high": 5,
        "low": 0
       },
-      "cut_scores": "{\"ffmpeg_max_score\": 0.526524, \"ffmpeg_max_at_s\": 41.7417, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 26, \"0.35\": 16, \"0.5\": 4}, \"pyscenedetect_cuts\": {\"content\": 28, \"adaptive\": 26, \"threshold\": 0}, \"adj…"
+      "cut_scores": "{\"ffmpeg_max_score\": 0.526524, \"ffmpeg_max_at_s\": 41.7417, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 26, \"0.35\": 16, \"0.5\": 4}, \"pyscenedetect_cuts\": {\"content\": 28, \"adaptive\": 26, \"threshold\": 0}, \"adj\u2026"
      },
      "basis": "P12 coding + V4-2 adjudicated boundaries"
     },
@@ -1500,27 +1542,27 @@
      "value": {
       "lufs_i": -19.25,
       "lra_lu": 16.6,
-      "bpm": "{\"value\": 89.1, \"bucket\": \"slow (<90)\", \"beat_cut_alignment_pct\": 12.5, \"n_beats_detected\": 86, \"n_cuts_detected\": 16, \"tolerance\": \"+/-2 frames of a detected …",
+      "bpm": "{\"value\": 89.1, \"bucket\": \"slow (<90)\", \"beat_cut_alignment_pct\": 12.5, \"n_beats_detected\": 86, \"n_cuts_detected\": 16, \"tolerance\": \"+/-2 frames of a detected \u2026",
       "voice_provenance": "none (ambient family audio)",
-      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta\u2026"
      },
-     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d \u2014 P15 DEEPEN block still open"
     },
     "5 Text": {
      "value": {
-      "typography": "{\"shots_with_text\": 0, \"n_shots\": 6, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 6}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 6, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 6}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2\u2026",
       "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
      },
      "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
     },
     "6 Motion": {
-     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 81.4, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM ins…",
+     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5, \"push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 81.4, \"push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM ins\u2026",
      "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
     },
     "7 Hook": {
      "value": {
-      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"anomaly\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"face\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual\"…",
-      "gap_ledger": "[{\"gap\": \"(no gap)\", \"form\": \"none\", \"opened_at_s\": null, \"outcome\": \"none\", \"evidence\": \"No question, promise or withheld item in the record; charm video — gap ledger entry exist…"
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"anomaly\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"face\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual\"\u2026",
+      "gap_ledger": "[{\"gap\": \"(no gap)\", \"form\": \"none\", \"opened_at_s\": null, \"outcome\": \"none\", \"evidence\": \"No question, promise or withheld item in the record; charm video \u2014 gap ledger entry exist\u2026"
      },
      "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
     },
@@ -1529,7 +1571,12 @@
       "info_density_proxy": 0.42,
       "dual_channel_share_pct": 0,
       "pathway": "fluency-optimised",
-      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+      "redundancy_index_proper": "n/d \u2014 three-channel same-proposition coding is the open P23-upgrade ledger block",
+      "wmc_target_band_CL02": {
+       "declaration": "mixed-WMC: load already low; design principles applied conditionally per CL-02",
+       "basis_mean_novel_channels": 1.5,
+       "status": "DECLARATION by the format recipe (CL-02), not a measurement; CL-02 evidence is an experiment with children - applying it to adult short-form audiences is a design choice, stated as such"
+      }
      },
      "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
     },
@@ -1537,7 +1584,7 @@
      "value": {
       "platform": "YouTube Short",
       "completion_design": "partial-tolerant (hook-front-loaded)",
-      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.008, \"first_last_deltaE2000\": 29.01, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py…"
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.008, \"first_last_deltaE2000\": 29.01, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py\u2026"
      },
      "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
     },
@@ -1576,19 +1623,19 @@
     },
     "11 Provenance": {
      "value": {
-      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro\u2026",
       "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
      },
      "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
     },
     "12 Accessibility": {
-     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre…",
-     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre\u2026",
+     "basis": "P20 recode under the proposal's 0\u20133 definitions (speaker ID + non-speech discriminators)"
     },
     "13 Audience": {
      "value": {
-      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
-      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d \u2014 no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam\u2026",
+      "comment_sentiment": "n/d \u2014 P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
      },
      "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
     },
@@ -1596,8 +1643,8 @@
      "value": {
       "language": "English",
       "format_localisation": "English-language original-format post (no cross-language instance in the boarded set)",
-      "hofstede_dimensions": "n/d — Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
-      "hall_context_class": "n/d — high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
+      "hofstede_dimensions": "n/d \u2014 Hofstede scores are national-culture aggregates; the board record carries no audience geography, and assigning a nation's scores from the creator's language alone is the ecological fallacy",
+      "hall_context_class": "n/d \u2014 high/low-context is a property of the addressed audience's communication norms; no audience data in the record (message directness is coded instead in the hook/gap layers)"
      },
      "basis": "P27 pass 2026-12-07: language + format-localisation coded from the record; Hofstede/Hall n/d with the ecological-fallacy reason stated"
     },
@@ -1609,11 +1656,11 @@
     },
     "16 Lifecycle": {
      "value": {
-      "post_date": "n/d — not in the board record (V4-14 comparability)",
-      "trend_age": "n/d — no post date and no dated trend-origin record in the local files",
-      "saturation": "n/d — saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
-      "half_life": "n/d — requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
-      "creative_center_trend_state_p25": "n/d — TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
+      "post_date": "n/d \u2014 not in the board record (V4-14 comparability)",
+      "trend_age": "n/d \u2014 no post date and no dated trend-origin record in the local files",
+      "saturation": "n/d \u2014 saturation is a population rate (posts using the format per unit time); no dated population series in the local files",
+      "half_life": "n/d \u2014 requires a dated view-accrual series; only one dated snapshot per post exists (2026-12-06 board record)",
+      "creative_center_trend_state_p25": "n/d \u2014 TikTok Creative Center reports current trend state only; no dated capture exists for these historical posts and a current reading cannot be back-dated",
       "format_replication_count_boarded": 1,
       "format_lifecycle_reading": "single boarded instance; format lifecycle beyond this post is n/d"
      },
@@ -1622,7 +1669,7 @@
     "17 Outcome": {
      "value": {
       "views_recorded": "2.09B views",
-      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "comparability": "{\"post_date\": \"n/d \u2014 not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d \u2014 no dated follower snapshot for this account at posting t\u2026",
       "element_tiering": "recipe tier: observed, n=1 boarded post; the recipe states no Non-negotiables list (its own text: the post cannot be replicated exactly), so there are no elements to tier"
      },
      "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"

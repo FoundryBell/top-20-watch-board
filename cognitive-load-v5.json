@@ -1,0 +1,721 @@
+{
+ "instrument": "V5-1: CL-01 novel-channel counts and CL-04 redundancy reused from the P23 upgrade pass (measured Pass A + coded Pass B, codebook in redundancy-p23.json); CL-05 conflict derived by the stated rule in this file's docstring; durations are V4-1 PTS durations",
+ "source_verification_2026_12_07": {
+  "CL-01": "Cambridge Handbook CTML chapter URL as supplied carries a hash-like segment and does not resolve as a canonical chapter URL - URL UNVERIFIED; dual-channel limited-capacity principle cited at one remove from the handbook",
+  "CL-02": "VERIFIED via Crossref/OpenAlex metadata (Pinelli & Cojean, Educ. Inf. Technol. 30(13), 2025, DOI 10.1007/s10639-025-13545-1, title exact) + an independent 2026 paper quoting the finding as benefit for low-WMC and NO benefit for high-WMC; the database's 'may even be detrimental' is stronger than the quoting source - nuance filed",
+  "CL-03": "VERIFIED: Haavisto, Lepola & Jaakkola, Learning and Instruction 100:102200 (2025) exists (OUCI/UTU records); findings as supplied (video > illustrated text on retention/delayed retention/load/efficiency, no transfer difference; slow readers benefit most)",
+  "CL-04": "Handbook redundancy chapter URL as supplied UNVERIFIED (same hash-segment pattern as CL-01); Carranza & Geller 2026 replication-caveat citation NOT FOUND in search 2026-12-07 - caveat carried as UNVERIFIED, principle applied only to decorative burned-in text per adjudication A regardless",
+  "CL-05": "Frontiers URL as supplied returns 404 (checked 2026-12-07) - UNVERIFIED; CL-05 is labelled OBS/operational synthesis in the database itself, so the metric ships as our stated operationalisation, not as a sourced finding"
+ },
+ "adjudication_A": "CL-04 redundancy coding applies to decorative burned-in text only; accessibility captions are a separate CAPTION channel (P20/AC), never penalised",
+ "boards": {
+  "16-parrish": {
+   "n_shots": 6,
+   "cl01_novel_channels_per_shot": {
+    "mean": 1.5,
+    "max": 2,
+    "distribution": {
+     "1": 3,
+     "2": 3
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.988
+  },
+  "12-zack": {
+   "n_shots": 5,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.0,
+    "max": 2,
+    "distribution": {
+     "2": 5
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.517
+  },
+  "13-gartner": {
+   "n_shots": 5,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.8,
+    "max": 4,
+    "distribution": {
+     "2": 2,
+     "3": 2,
+     "4": 1
+    },
+    "shots_over_cap_gt3": 1,
+    "over_cap_shot_numbers": [
+     4
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     2,
+     4
+    ],
+    "two_channel_per_min": 3.17,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 3,
+    "redundancy_index_pct_of_all_shots": 60.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.632
+  },
+  "17-bowring": {
+   "n_shots": 7,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.71,
+    "max": 4,
+    "distribution": {
+     "2": 3,
+     "3": 3,
+     "4": 1
+    },
+    "shots_over_cap_gt3": 1,
+    "over_cap_shot_numbers": [
+     7
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     2,
+     7
+    ],
+    "two_channel_per_min": 4.09,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 3,
+    "redundancy_index_pct_of_all_shots": 42.9,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.489
+  },
+  "14-insidebody": {
+   "n_shots": 7,
+   "cl01_novel_channels_per_shot": {
+    "mean": 1.0,
+    "max": 1,
+    "distribution": {
+     "1": 7
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": false,
+    "reading_load_removed": "n/a - no speech coded",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.501
+  },
+  "07-perez": {
+   "n_shots": 6,
+   "cl01_novel_channels_per_shot": {
+    "mean": 3.33,
+    "max": 4,
+    "distribution": {
+     "2": 1,
+     "3": 2,
+     "4": 3
+    },
+    "shots_over_cap_gt3": 3,
+    "over_cap_shot_numbers": [
+     3,
+     4,
+     5
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "two_channel_per_min": 5.38,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.93
+  },
+  "08-ihl": {
+   "n_shots": 5,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.0,
+    "max": 2,
+    "distribution": {
+     "2": 5
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 5,
+    "redundancy_index_pct_of_all_shots": 100.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.511
+  },
+  "01-carvalho": {
+   "n_shots": 10,
+   "cl01_novel_channels_per_shot": {
+    "mean": 3.0,
+    "max": 4,
+    "distribution": {
+     "2": 3,
+     "3": 4,
+     "4": 3
+    },
+    "shots_over_cap_gt3": 3,
+    "over_cap_shot_numbers": [
+     2,
+     4,
+     5
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "two_channel_per_min": 0.34,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 2,
+    "redundancy_index_pct_of_all_shots": 20.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 14.556
+  },
+  "04-tardibabe": {
+   "n_shots": 6,
+   "cl01_novel_channels_per_shot": {
+    "mean": 1.67,
+    "max": 3,
+    "distribution": {
+     "1": 3,
+     "2": 2,
+     "3": 1
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": false,
+    "reading_load_removed": "n/a - no speech coded",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.941
+  },
+  "19-insideyourbody": {
+   "n_shots": 6,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.0,
+    "max": 2,
+    "distribution": {
+     "2": 6
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 6,
+    "redundancy_index_pct_of_all_shots": 100.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 1.261
+  },
+  "05-massspec": {
+   "n_shots": 4,
+   "cl01_novel_channels_per_shot": {
+    "mean": 3.0,
+    "max": 3,
+    "distribution": {
+     "3": 4
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "two_channel_per_min": 4.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 1.0
+  },
+  "09-foodactions": {
+   "n_shots": 10,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.8,
+    "max": 4,
+    "distribution": {
+     "2": 4,
+     "3": 4,
+     "4": 2
+    },
+    "shots_over_cap_gt3": 2,
+    "over_cap_shot_numbers": [
+     5,
+     8
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     5,
+     8
+    ],
+    "two_channel_per_min": 0.48,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 3,
+    "redundancy_index_pct_of_all_shots": 30.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 4.184
+  },
+  "18-iybdaily": {
+   "n_shots": 4,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.0,
+    "max": 2,
+    "distribution": {
+     "2": 4
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.776
+  },
+  "20-anatomybite": {
+   "n_shots": 5,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.0,
+    "max": 2,
+    "distribution": {
+     "2": 5
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": false,
+    "reading_load_removed": "n/a - no speech coded",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.552
+  },
+  "02-foodsciencebabe": {
+   "n_shots": 4,
+   "cl01_novel_channels_per_shot": {
+    "mean": 3.0,
+    "max": 3,
+    "distribution": {
+     "3": 4
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "two_channel_per_min": 1.11,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 3.591
+  },
+  "06-alittlebityummy": {
+   "n_shots": 8,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.5,
+    "max": 4,
+    "distribution": {
+     "2": 5,
+     "3": 2,
+     "4": 1
+    },
+    "shots_over_cap_gt3": 1,
+    "over_cap_shot_numbers": [
+     8
+    ],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     7,
+     8
+    ],
+    "two_channel_per_min": 0.33,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 1,
+    "redundancy_index_pct_of_all_shots": 12.5,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 6.112
+  },
+  "10-smartfood": {
+   "n_shots": 6,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.83,
+    "max": 3,
+    "distribution": {
+     "2": 1,
+     "3": 5
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "two_channel_per_min": 6.75,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.741
+  },
+  "11-foodiefun": {
+   "n_shots": 4,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.75,
+    "max": 3,
+    "distribution": {
+     "2": 1,
+     "3": 3
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [
+     1,
+     3
+    ],
+    "two_channel_per_min": 3.16,
+    "cap_per_min": 3,
+    "two_channel_within_cap": false,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 1,
+    "redundancy_index_pct_of_all_shots": 25.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": true,
+    "reading_load_removed": "speech carries the verbal content, so decoding load is removed for the spoken share",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.632
+  },
+  "15-yuka": {
+   "n_shots": 5,
+   "cl01_novel_channels_per_shot": {
+    "mean": 2.2,
+    "max": 3,
+    "distribution": {
+     "2": 4,
+     "3": 1
+    },
+    "shots_over_cap_gt3": 0,
+    "over_cap_shot_numbers": [],
+    "rule": "CL-01 cap <=3 concurrent novel channels (visual+speech+novel text+inset, P23 stated count rule)"
+   },
+   "cl05_channel_conflict": {
+    "two_channel_conflict_shots": [],
+    "two_channel_per_min": 0.0,
+    "cap_per_min": 3,
+    "two_channel_within_cap": true,
+    "note": "three-channel count is a lower bound: visual_same_proposition is coded only on caption-of-speech candidates (P23 Pass B); elsewhere the visual third channel is not-coded, never assumed distinct",
+    "three_channel_conflict": "n/d - visual proposition-distinctness was coded only on caption-of-speech candidates (P23 Pass B), and conflict shots are by definition non-candidates; the visual third channel is not coded for them, so a three-channel count cannot be derived without a new visual pass - not assumed"
+   },
+   "cl04_redundancy_decorative_text": {
+    "redundant_three_channel_shots": 0,
+    "redundancy_index_pct_of_all_shots": 0.0,
+    "scope": "burned-in on-screen text only (V5 adjudication A); accessibility captions are the separate CAPTION channel (P20 tiers), not penalised here"
+   },
+   "cl03_modality": {
+    "speech_present": false,
+    "reading_load_removed": "n/a - no speech coded",
+    "scope_caveat": "CL-03 evidence is a fifth-grade within-subjects experiment (Haavisto et al. 2025, verified); the advantage shrinks for high-literacy audiences - stated, not measured on this corpus"
+   },
+   "duration_min": 0.423
+  }
+ },
+ "corpus": {
+  "n_boards": 19,
+  "n_shots": 113,
+  "wm_load_distribution": {
+   "1": 13,
+   "2": 54,
+   "3": 35,
+   "4": 11
+  },
+  "shots_over_cl01_cap": 11,
+  "two_channel_conflict_shots_total": 33,
+  "two_channel_conflicts_per_min_corpus": 0.84,
+  "boards_over_cl05_cap_two_channel": [
+   "13-gartner",
+   "17-bowring",
+   "07-perez",
+   "05-massspec",
+   "10-smartfood",
+   "11-foodiefun"
+  ],
+  "three_channel_conflict": "n/d (same reason, corpus-wide)"
+ }
+}
