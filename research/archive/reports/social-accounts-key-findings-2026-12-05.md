@@ -1,0 +1,12 @@
+Researched 2026-12-05 via web index (browser_search). All follower counts dated in report.
+- Dr Janine described = Janine Bowring ND, not Griesser (Austrian pharmacist PhD, @janine.griesser 52.2K TikTok - different person, also real). Bowring: Waterloo BSc 1994, Canadian College of Naturopathic Medicine, ND not MD, VitaTree formulator, TikTok @j9naturally ~983K in Focus articles, IG @doctorjanine 680K in IG post metadata / 424K Ikaroa, YT @DoctorJanine 750K+ per podcast bio, 2.5M combined claim.
+- Bobby Parrish: no nutrition/chef professional training per 2022 analysis; ex stock trader; YT ~10-10.7M, IG 3.4-3.5M, TikTok 1.7M (Oct 2025 Modern Retail via RFKTeamReport / BuiltByFoundry)
+- Dr Bobby Price: PharmD Mercer, not MD; conflicting low-quality net-worth sites; IG @doctorholistic 607K Feedspot, YT ~475-580K varying dates
+- Berg: DC Palmer 1988 not MD, YT 14.7M May 2026 FoodFacts / 15.1M CreatorDB Dec 1 2026
+- Hyman: real MD Ottawa, 7.2-7.3M combined Nov 28 2026 LongevityNews
+- Idz: MBBS MRes DipIBLM, 1.9M TikTok Sep 2026 Hypefy; note consultingtimes AI-slop page falsely says not doctor - disregard, contradicted by NHS profiles
+- FoodScienceBabe Erin: BS ChemEng Minnesota, food industry
+- Food Babe Vani Hari: computer science, no nutrition credential, Truvani
+- AI viz: Inside Your Body @insideyourbody68 7.92M subs but only 2.12M views/45 videos vidIQ Dec 1-2 2026 (anomaly - flag), Zack D Films 29.8-29.9M, human-made Blender not AI, Institute Human Anatomy 8.95-8.97M real cadavers, Body Hub 1.52M, Health Hub 3D 31 subs explicitly AI, plus Facebook swarm: Science Visualized5 5K, Inside You 16K, Daily Health 220K, Anatomy Daily 14K etc all transparent-body garlic/ginger/coffee templates
+- Gartner: NO verified match. Closest Dr Michael Gartner plastic surgeon 1.6M YouTube per TubeAI Dec 2 2026 - not AI food viz.
+- Misinformation: JMIR Form Res 2026: 78.5% of 1000 posts misinfo, only 24% verifiable quals; MyFitnessPal/DCU 2.1% accurate of 67k TikTok videos (preliminary companion)

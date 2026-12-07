@@ -1,0 +1,234 @@
+# Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT)
+
+Yogi's order: integrate the full 30-proposal deconstruction framework explicitly and
+granularly; work continuously for 12 hours; do it personally, no delegation.
+Programme: Phase 1 ran in the opening session (all nine blocks checked, 2026-12-06 evening); a scheduled run every ~2 hours advances
+the next phase block, verifies on the live site, files evidence, and reports to the
+originating chat. Each run: read this ledger, take the FIRST unchecked block, finish it,
+check it off with a dated note, commit both repos.
+
+Discipline (unchanged): replace adjectives with instruments; n/d over invention; pipeline
+and provenance claims only from the files themselves or the makers' own documentation;
+every live change screenshot-verified by Muse personally before it is reported.
+
+## Phase 1 — pure computation (opening session, 2026-12-06 evening)
+- [x] P11 scale signature: per-scale ASL + scale transition matrix (top transitions) per board
+- [x] P12 transition coding: mechanical mix + correspondence (high/low) + cognitive function
+      (continuity / elision / fluency-reset / terminal) by stated rules
+- [x] P23 information density: words/s + text events + detected changes (density proxy),
+      dual-channel share, channel-conflict flag (Perez coded conflict by design), pathway class
+- [x] P29 cover metrics: poster colorfulness (Hasler–Süsstrunk) + edge density
+- [x] P17 loop metrics: first/last frame global SSIM + mean ΔE2000 (own implementation), loop class
+- [x] P22 hook: trigger class per board (from the verified record), time-to-first-interrupt
+      (ffmpeg scene timestamps), interrupt density per 10s
+- [x] P15/P19/P20/P21/P28 coded layer: voice provenance, provenance class + C2PA note,
+      accessibility tier by rule, platform tag + completion-design class, remix class
+- [x] Render: boards.html header gains a Signature block per board; Standard section gains
+      the 30-proposal integration map
+- [x] File: deconstruction standard v3 addendum (this framework, citations as supplied)
+
+## Phase 2 — standard library passes (scheduled runs)
+- [x] P1B/1C loudness done in Phase 1 via ffmpeg loudnorm (LUFS-I + LRA per board) — verify
+      values render; add platform-normalisation note (YouTube ≈ −14 LUFS, TikTok ≈ −15)
+      — DONE 2026-12-06 23:06 run: re-measured with ffmpeg loudnorm on the board copies;
+      sampled boards match stored values exactly (Perez −25.95 LUFS-I / LRA 3.1 LU on 07.mp4;
+      Parrish −19.25 / 16.6 on 16.mp4; Zack −12.07 / 2.0 and Gartner −20.06 / 1.3 on the
+      vertical board copies 12v/13v — the plain 12.mp4 reads −12.31 / 2.7, so the stored
+      values provably came from the board copies). Values render in each board's Full
+      signature Sound line (live-verified by screenshot this run). Added
+      signature.platform_normalisation to all 19 boards (Δ = target − LUFS-I): YouTube Δ
+      range −1.93 dB (Zack, loudest) to +11.95 dB (Perez, quietest); only 3/19 boards are
+      louder than −14 (Zack −1.93, Yuka −0.65, AnatomyBite −0.15); TikTok Δ = YouTube Δ − 1
+      throughout. Note + per-board Δ now render on boards.html.
+- [x] P14A BPM: install librosa into a dedicated venv; BPM + BPM bucket + beat-cut alignment
+      (% detected cuts within ±2 frames of a beat) per board; fill signature.bpm
+      — DONE 2026-12-06 23:36 run: librosa 1.0.1 in ~/workspace/tools/librosa-venv;
+      script ~/workspace/tools/bpm_pass.py; full report
+      reports/deconstruction-p14a-bpm-2026-12-06.md. All 19 boards measured on the
+      board copies' full audio mix (stated caveat: speech+music, not an isolated stem).
+      BPM range 89.1 (Parrish, slow) to 184.6 (IHL, fast); buckets 1 slow / 11 moderate /
+      6 upbeat / 1 fast. Cuts re-derived with ffmpeg scene 0.35 (verified against stored
+      interrupt metrics: Parrish 11.678s/16 cuts, Smart Food 0.166s/5, Carvalho 111 vs
+      110.9 implied). Alignment: Yuka 66.7% (2/3), Smart Food 60.0% (3/5), IHL and
+      MassSpec 50.0%, Parrish lowest 12.5% (2/16); n/d on Zack/InsideBody/Perez
+      (0 cuts detected — matches their null first-interrupt). signature.bpm is now an
+      object (value/bucket/alignment/counts/instrument) and renders in the Sound line
+      on boards.html, screenshot-verified live this run.
+- [x] P8 colour: panel-level ΔE2000 drift log for the AI boards (object/character drift,
+      Proposal from the Standard's own gap list) — per-board drift summary into signature
+      — DONE 2026-12-07 00:06 run: script ~/workspace/tools/color_drift_pass.py
+      (whisper-venv numpy+PIL); full report
+      reports/deconstruction-p8-colour-drift-2026-12-07.md. Scope = the 9 boards whose
+      provenance is not purely human-captured (7 AI-generated + Zack AI-assisted CGI +
+      Gartner hybrid); all 19 measured, human boards are the comparison set. Per panel:
+      mean sRGB → CIELAB (D65); CIEDE2000 between consecutive panel means.
+      signature.color_drift now on all 9 AI boards (mean/max/first→last/cumulative +
+      full step log + instrument + limit) and renders on boards.html (screenshot-verified
+      live this run). AI-board mean consecutive ΔE2000: AnatomyBite lowest 12.12
+      (moderate), IYB Daily highest 26.37; mean of AI means 18.98, pure-AI subset 20.04,
+      human comparison 11.26 — BUT overlap is wide (human Carvalho 32.18 exceeds every
+      AI board; human ALBY 0.73 is the floor), so the log is scene-inclusive global
+      colour and does NOT prove object/character drift: object_character_drift ships as
+      n/d in every signature (no object/face tracking instrument in the local files).
+- [x] P17 loop: extend loop metrics to all 46 videos (not only the 19 boarded)
+      — DONE 2026-12-07 00:36 run: script ~/workspace/tools/loop_all46_pass.py
+      (whisper-venv numpy+PIL, ffmpeg frame extraction); full report
+      reports/deconstruction-p17-loop-all46-2026-12-07.md; dataset
+      loop-metrics.json in the public repo. Instrument stated in full because
+      the Phase 1 generating script was not retained in either repo: first
+      decoded frame vs frame at sseof −0.1s, global (single-window) SSIM on
+      luma-mean grayscale, mean per-pixel CIEDE2000 at native resolution;
+      class rule SSIM ≥0.90 AND ΔE ≤10 (derived from Phase 1's own Perez/ALBY
+      calls). All 46 measured: SSIM −0.246 (34) to 0.906 (06); ΔE 3.37 (31,
+      Glucose Goddess) to 47.72 (08). Seamless candidates 2/46: 06 ALBY
+      (0.906/4.41) and 44 Dr. Ken Berry (0.900/5.05) — both long fixed-camera
+      files, frame-return measured, not proven loop engineering. Against
+      stored Phase 1 values: mean |ΔSSIM| 0.111, mean |ΔΔE| 4.39 (max 35.99,
+      IYB Daily); class flips on exactly 2 borderline boards (Perez 0.897 vs
+      stored 0.943; ALBY 0.906 vs stored 0.881) — stored signature.loop values
+      NOT overwritten; both instruments filed side by side. Loop length (= file
+      duration) now carried per video in the dataset; predicted replay
+      multiplier ships n/d (no conversion instrument in the local files), so
+      the P17-completion amendment below is half-closed by this run.
+
+## Phase 3 — annotation-protocol passes (scheduled runs)
+- [ ] P13 typography: per-board text-event coding from frames (word count, reveal mode,
+      line count, karaoke vs static) for the flagship boards first, then all 19
+- [ ] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
+      primitives for flagship boards; jump-cut sub-typing where present
+- [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
+      accessibility tier review with speaker-ID and non-speech-info fields
+- [ ] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
+      ONLY where comments are publicly readable without login; otherwise n/d, stated
+
+## Phase 4 — structural + outcome layer (scheduled runs)
+- [ ] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
+      populated from signatures (n/d where a section has no instrument yet)
+- [ ] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
+      (trend age/saturation as n/d-with-reason where no instrument exists); cross-platform
+      parameter split where the same format exists on 2+ platforms; SEO keyword inventories
+      from transcripts + on-screen text; cultural tags per board
+- [ ] Final audit: every signature field on every board traced to an instrument or a stated
+      rule; integration map updated to final state; closing report to Yogi; remove the
+      12-hour job
+
+
+## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
+Re-reading the framework against Phase 1 caught the following. The programme cadence is
+now every 30 minutes (Yogi's order, same message).
+- [x] P4/P6 temporal shape (via P30 s.1): CV, lognormal sigma, first-sixth cut share on
+      detected cuts — computed + rendered 2026-12-06 22:40. (Smart Food: 80% of cuts in the
+      first sixth; Bowring sigma 2.6, Yuka 2.39 — extreme skew; Parrish/Gartner/Bowring/Yuka
+      first-sixth share 0% — long first shots.)
+- [ ] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
+      "predicted effect" reading — why the measured choice works, per the cited studies
+      (e.g. P12: low-correspondence dissolve predicted preferred over low-correspondence cut;
+      seamless jump cuts raise fluency). Measurements without predicted effects do not
+      satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
+- [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
+      frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
+- [ ] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
+      safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
+- [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
+      (original / licensed library / trending original sound), cross-domain spread flag —
+      with the Phase 2 BPM pass.
+- [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+      PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
+      all 46 videos in loop-metrics.json; predicted replay multiplier remains
+      n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
+      (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
+      on the multiplier half only.
+- [ ] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
+      action carry the SAME proposition (three-channel), plus working-memory load = count
+      of concurrent channels carrying novel information — Phase 3 annotation.
+- [ ] P29 cover coding: cover type, face presence, text concreteness, cover-text sentiment,
+      grid/search safe-zone compliance — Phase 3.
+- [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
+      with different completion outcomes, not merely correlate with high views — Phase 4.
+- [ ] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
+      class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
+- [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
+      not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
+
+## V4 amendment — fifteen proposals, dependency order (Yogi, 2026-12-07 00:39 CT)
+
+Full plan: goal workspace files/deconstruction-v4-work-plan-2026-12-07.md.
+V4 preempts Phase 3/4 and defers the P17 loop extension until V4-1/V4-2 land
+(exact time + cut scores are the foundation every other metric derives from).
+Verified by Muse before planning (2026-12-07 00:40): boards.json assumes 30 fps
+but 21.mp4 is 24/1 (01 = 29.97, 12 = 2997/100) — frame counts on 24 fps files are
+overstated 25%; slug `id` exists per boarded post but display numbers 21–28 collide
+with videos/21–28.mp4 (slug is the only join key from now on); PySceneDetect,
+WhisperX, inaSpeechSegmenter/inaVAMOS and PaddleOCR are NOT installed on this
+CPU-only box — feasibility is R0's job, with named fallbacks.
+
+- [ ] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
+      tool feasibility tests (PySceneDetect / inaVAMOS / WhisperX / videocr-PaddleOCR)
+      on one small file each; ffprobe + field-defect audit of all 46 files.
+      NOTHING implements before R0 closes.
+- [ ] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
+- [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
+      Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
+- [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
+      scale shares per shot AND per second) + field redefinitions (SIZE ratio + cut-lines,
+      CAMERA split, ANGLE 3 axes, TRANS = 4 relations + join mechanism, Murch ordinal)
+- [ ] V4-4 tiers SHOT/BEAT/SPEECH/TEXT/MUSIC-SFX/INSET/CTA, ELAN-typed; OTIO export
+      with namespaced metadata; slug-keyed throughout
+- [ ] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
+      offset, audio-source field) + OCR text tier aligned to speech, human-verified
+- [ ] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +
+      curiosity gap ledger (opened/closed/payoff; spoken-form test for "explicit")
+- [ ] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,
+      two raters) + CTA as fields (type/keyword/delivery/offer/timestamp)
+- [ ] V4-12/13/14 C2PA + IPTC source-type provenance; similarity-dip seam location +
+      hand drift log; comparability fields (dates, followers-at-posting, account
+      median + breakout multiple, metric-definition per platform, associational only;
+      recipe elements tiered observed/replicated/tested)
+- [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
+- QUADRUPLE-CHECK (2026-12-07 00:48): all fifteen re-read line by line — none missing.
+      Corrections filed in the plan's quadruple-check addendum: (a) P17 loop-all-46 in
+      fact COMPLETED 00:36 (d055862) under the pre-v4 job — it stands, but V4-1/V4-2 gain
+      an SSIM reconciliation sub-task (re-implementation vs stored Phase 1 values differ,
+      mean |ΔSSIM| 0.111; loop lengths re-derived from PTS); Addendum 2's "P17 QUEUED"
+      line is stale. (b) VFR flag via vfrdet + PTS durations, not rate-equality.
+      (c) OCR sampling driven by V4-2 scene scores (caption pops are boundaries).
+      (d) Gap close gains closed-but-disappointing (Loewenstein). (e) One word-alignment
+      pass feeds SPEECH tier, hook verbal channel, gap timing and ducking — V4-6/7 must
+      run before V4-8/9. (f) CTA contrast always cited with its median-3 baseline.
+
+
+## Triple-check blocks (added 2026-12-07 00:45, from Addendum 2 of the v3 standard)
+- [ ] P20 RECODE: accessibility tiers recomputed to the proposal's 0-3 definitions
+      (speaker ID + non-speech info as discriminators) from panel evidence.
+- [ ] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
+      dispersion) per spoken board; fill voice fields computationally.
+- [ ] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
+- [ ] RECIPE HONESTY (Phase 4, pulled forward as a note): element tiering
+      (observed n=1 / replicated >=3 / tested) on all nine recipes; Zack recipe reworded
+      (scale oscillation within stages; gaps implied, per the gap ledger); Murch reframed
+      as ordinal; metric-definition field per boarded post (V4-14).
+- [ ] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
+      codebook pass lands; align classes with the Estonian-study types where they map.
+
+
+## Reference-audit amendments (2026-12-07 01:05, from reports/reference-audit-2026-12-07.md)
+- [ ] CAMERA recode under Salt's rule: movement counts only >10deg pan/tilt or true
+      translation; reframing excluded; scale fields gain "relative to copy framing"
+      qualifier (Phase 3 / V4-5 pass).
+- [ ] GAP LEDGER payoff field: every gap coded pays-off / deflates / reopens
+      (Loewenstein disappointment clause), alongside explicit/implied + open/close times.
+- [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
+      scope; n=19 supports mechanism description only (Estonian-study humility clause,
+      from the first-hand read).
+- [ ] METRIC REGIME field: each outcome number carries its metric definition + whether
+      it predates/postdates the 2025-03-31 YouTube change; breakout multiples computed
+      only within one regime.
+- [ ] R0 CITATION FIX: V4-13's second link (arXiv 2602.04939) is SynthForensics, not
+      VBench — re-verify the saturation claim against 2411.13503 before citing.
+
+## Honest limits (recorded at opening)
+- Retention curves (P10), Creative Center trend state (P25) and comment sentiment (P26)
+  require platform-side data not in the local files; they ship as fields with n/d + reason
+  unless a scheduled run finds a lawful public source. No invented values, ever.
+- BPM ships in Phase 2 (librosa not installed at opening); until then signature.bpm reads
+  "pending (Phase 2, librosa)".

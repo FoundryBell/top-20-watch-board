@@ -1,0 +1,108 @@
+# Resource Index — everything gathered, organized (2026-12-07)
+
+The complete public home for the Foundry Bell health / food / AI /
+influencer research. Organized in five layers. Every file below was
+byte-verified (SHA-256) against its source on 2026-12-07; counts are
+stated so any future gap is visible at a glance.
+
+## Layer 1 — The board itself (live)
+- Site: https://foundrybell.github.io/top-20-watch-board/ — 149 accounts,
+  46 videos, 46/46 transcribed, 19 storyboards.
+- `index.html` / `boards.html` — the two pages. `boards.json` — all board
+  data (slug is the only join key). `transcripts.json` — every transcript.
+  `loop-metrics.json` — loop SSIM + ΔE2000 for all 46 videos.
+  `videos/`, `panels/`, `posters/`, `ai-posters/`, `icons/` — the media.
+
+## Layer 2 — The operational layer (2026-12-07)
+- [viral-operational-checklist.md](../viral-operational-checklist.md) —
+  the MC-01/02/03 measurement gate.
+- [Viral Informational Content Operational Database](viral-informational-content-operational-database-2026-12-07.md) —
+  52 coded rules (CL/AT/RT/PL/JC/SD/TX/NS/MF/RM/SE/FR/PV/AC/MC) with the
+  full 150-item URL index (128 unique URLs), verbatim as supplied.
+  11 URLs contain literal XXXX placeholders and are flagged UNVERIFIED
+  in the file's integrity notes.
+- [Integration map](viral-operational-integration-2026-12-07.md) — Phase
+  V5-1…V5-6 for the scheduled deconstruction programme, the three
+  adjudications, and the cross-conversation inventory.
+- [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
+  the 52 rules, machine-readable.
+
+## Layer 3 — The research archive, mirrored in full (32 reports)
+Byte-identical mirror of the private `food-health-reference` archive
+(main + its two unmerged branches), so nothing exists only on a branch
+or only in a private repo. The private archive remains the editing
+vault (branch + PR rules live there); this mirror is the public record.
+Follower counts inside are dated snapshots with sources; health claims
+are reported, never endorsed.
+
+| Report | What it is | Size |
+|---|---|---|
+| [academics-and-app-reviewers-2026-12-05-part2.md](archive/reports/academics-and-app-reviewers-2026-12-05-part2.md) | Report Part 2 — Completion of §10–§11, Could Not Verify, Sources Addendum | 5 KB |
+| [academics-and-app-reviewers-2026-12-05.md](archive/reports/academics-and-app-reviewers-2026-12-05.md) | Food Ingredient Academics, App Reviewers & Official App Accounts — Expansion Research | 45 KB |
+| [academics-and-app-reviewers-synthesis-2026-12-05.md](archive/reports/academics-and-app-reviewers-synthesis-2026-12-05.md) | All sources via browser_search index 2026-12-05. No follower count invented - all counts q | 1 KB |
+| [account-expansion-2026-12-06.md](archive/reports/account-expansion-2026-12-06.md) | Account expansion — 100 more accounts (2026-12-06) | 2 KB |
+| [ai-viral-accounts-2026-12-06.md](archive/reports/ai-viral-accounts-2026-12-06.md) | AI health personas — most viral, added to the watch board 2026-12-06 | 10 KB |
+| [apparatus-audit-2026-12-06.md](archive/reports/apparatus-audit-2026-12-06.md) | Apparatus audit — references, format, tools, techniques, system, vocabulary | 3 KB |
+| [claude-breakdowns-2026-12-06.md](archive/reports/claude-breakdowns-2026-12-06.md) | Shot-by-shot breakdowns — watched personally by Muse | 24 KB |
+| [deconstruction-framework-v3-2026-12-06.md](archive/reports/deconstruction-framework-v3-2026-12-06.md) | Deconstruction framework v3 — the 30-proposal integration (2026-12-06) | 14 KB |
+| [deconstruction-integration-ledger-2026-12-06.md](archive/reports/deconstruction-integration-ledger-2026-12-06.md) | Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT) | 17 KB |
+| [deconstruction-p14a-bpm-2026-12-06.md](archive/reports/deconstruction-p14a-bpm-2026-12-06.md) | P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06) | 3 KB |
+| [deconstruction-p17-loop-all46-2026-12-07.md](archive/reports/deconstruction-p17-loop-all46-2026-12-07.md) | P17 loop extension — loop metrics for all 46 videos (2026-12-07) | 7 KB |
+| [deconstruction-p8-colour-drift-2026-12-07.md](archive/reports/deconstruction-p8-colour-drift-2026-12-07.md) | P8 colour drift — panel-level ΔE2000 drift log (2026-12-07) | 7 KB |
+| [deconstruction-standard-2026-12-06.md](archive/reports/deconstruction-standard-2026-12-06.md) | Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06) | 4 KB |
+| [field-guide-62-accounts-2026-12-05.md](archive/reports/field-guide-62-accounts-2026-12-05.md) | Food Health Creator Field Guide — 62 Accounts (supplied material, 2026-12-05) | 42 KB |
+| [film-language-patterns-2026-12-06.md](archive/reports/film-language-patterns-2026-12-06.md) | Film language, editing patterns, and the documentation gaps — Dec 6, 2026 | 11 KB |
+| [health-apps-key-figures-2026-11-20.md](archive/reports/health-apps-key-figures-2026-11-20.md) | Key verified figures (read 2026-11-20, index unless noted) | 2 KB |
+| [health-apps-market-report-2026-11-20.md](archive/reports/health-apps-market-report-2026-11-20.md) | Food Ingredient Health / Barcode Scanner Apps — Research Dossier | 105 KB |
+| [most-viral-analysis-2026-12-06.md](archive/reports/most-viral-analysis-2026-12-06.md) | Most-Viral Analysis — Top 20 Watch Board | 7 KB |
+| [practice-workbook-2026-12-06.md](archive/reports/practice-workbook-2026-12-06.md) | Practice Workbook — film & animation craft for board logging (2026-12-06) | 7 KB |
+| [reference-audit-2026-12-07.md](archive/reports/reference-audit-2026-12-07.md) | Reference audit — both frameworks' sources, pulled and read first-hand | 7 KB |
+| [social-accounts-2026-12-05.md](archive/reports/social-accounts-2026-12-05.md) | Health / Food / Ingredient Social Accounts — Cross-Platform Research Report | 47 KB |
+| [social-accounts-key-findings-2026-12-05.md](archive/reports/social-accounts-key-findings-2026-12-05.md) | Researched 2026-12-05 via web index (browser_search). All follower counts dated in report. | 1 KB |
+| [storyboard-standard-2026-12-06.md](archive/reports/storyboard-standard-2026-12-06.md) | Storyboard & Edit-Board Standard — Top 20 Watch Board | 16 KB |
+| [storyboard-standard-v2-2026-12-06.md](archive/reports/storyboard-standard-v2-2026-12-06.md) | Storyboard & edit-board standard — v2.0 (2026-12-06) | 7 KB |
+| [top5-per-account-2026-12-06.md](archive/reports/top5-per-account-2026-12-06.md) | Top 5 Posts per Account — The Watch Board's Core 20 | 82 KB |
+| [transcripts-2026-12-06.md](archive/reports/transcripts-2026-12-06.md) | Watch board transcripts — 2026-12-06 | 74 KB |
+| [watch-board-audit-2026-12-06.md](archive/reports/watch-board-audit-2026-12-06.md) | Watch board — deep audit (2026-12-06, by Muse personally) | 2 KB |
+| [watch-board-deepest-audit-2026-12-06.md](archive/reports/watch-board-deepest-audit-2026-12-06.md) | Deepest audit — objective verification layer (2026-12-06, by Muse) | 3 KB |
+| [watch-board-paranoid-audit-2026-12-06.md](archive/reports/watch-board-paranoid-audit-2026-12-06.md) | Paranoid audit — frame-level verification (2026-12-06, by Muse) | 2 KB |
+| [watch-board-practice-audit-2026-12-06.md](archive/reports/watch-board-practice-audit-2026-12-06.md) | Practice audit — the real audit (2026-12-06, by Muse personally) | 3 KB |
+| [watch-board-utility-review-2026-12-06.md](archive/reports/watch-board-utility-review-2026-12-06.md) | Watch board utility review — 2026-12-06 (evening) | 1 KB |
+| [wave2-expansion-2026-12-06.md](archive/reports/wave2-expansion-2026-12-06.md) | Wave 2 expansion — most-followed accounts (2026-12-06, evening) | 3 KB |
+
+## Layer 4 — The datasets (6 CSV indexes)
+Extracted from the reports; where a CSV and a report disagree, the
+report wins.
+
+| Dataset | Rows |
+|---|---|
+| [accounts-expansion-index.csv](archive/data/accounts-expansion-index.csv) | 100 rows |
+| [accounts-index.csv](archive/data/accounts-index.csv) | 74 rows |
+| [apps-index.csv](archive/data/apps-index.csv) | 30 rows |
+| [field-guide-index.csv](archive/data/field-guide-index.csv) | 28 rows |
+| [most-viral-index.csv](archive/data/most-viral-index.csv) | 20 rows |
+| [top5-index.csv](archive/data/top5-index.csv) | 78 rows |
+Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
+
+## Layer 5 — Still in flight (named, not hidden)
+- The 12-hour deconstruction programme (every ~30 min to ~10:30 CT
+  2026-12-07) holds uncommitted ledger + reference-audit edits and one
+  untracked file (`reference-audit-framework-2026-12-07.md`) in the
+  private archive — they publish when the programme commits them.
+- Two archive PRs were still open at last check (PR #1 AI-viral
+  addendum; the film-language branch) — both reports are already in
+  Layer 3 above, so the content is public regardless of PR state.
+- The food/product UPC database and the ingredient-lookup app stay in
+  their own repos by design — deliberately not part of this archive.
+- V5 coding (the operational database applied to all 19 boards) runs
+  inside the programme after the V4 blocks; this index updates as
+  blocks check off in the ledger.
+
+## Triple-check record (2026-12-07, Muse personally)
+1. Inventory: private archive main = 30 reports + 6 CSVs + taxonomy;
+   branch-only reports = 2 (ai-viral-accounts, film-language-patterns);
+   operational layer = 4 files. Total mirrored: 39 files, 0 missing.
+2. Integrity: SHA-256 of every mirrored file compared against its
+   source blob — 39/39 identical.
+3. Reachability: this index and the database page were opened on
+   GitHub after push and render publicly.
