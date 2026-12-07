@@ -53,7 +53,7 @@ are reported, never endorsed.
 | [apparatus-audit-2026-12-06.md](archive/reports/apparatus-audit-2026-12-06.md) | Apparatus audit — references, format, tools, techniques, system, vocabulary | 3 KB |
 | [claude-breakdowns-2026-12-06.md](archive/reports/claude-breakdowns-2026-12-06.md) | Shot-by-shot breakdowns — watched personally by Muse | 24 KB |
 | [deconstruction-framework-v3-2026-12-06.md](archive/reports/deconstruction-framework-v3-2026-12-06.md) | Deconstruction framework v3 — the 30-proposal integration (2026-12-06) | 14 KB |
-| [deconstruction-integration-ledger-2026-12-06.md](archive/reports/deconstruction-integration-ledger-2026-12-06.md) | Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT) | 17 KB |
+| [deconstruction-integration-ledger-2026-12-06.md](archive/reports/deconstruction-integration-ledger-2026-12-06.md) | Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT) | 26 KB |
 | [deconstruction-p14a-bpm-2026-12-06.md](archive/reports/deconstruction-p14a-bpm-2026-12-06.md) | P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06) | 3 KB |
 | [deconstruction-p17-loop-all46-2026-12-07.md](archive/reports/deconstruction-p17-loop-all46-2026-12-07.md) | P17 loop extension — loop metrics for all 46 videos (2026-12-07) | 7 KB |
 | [deconstruction-p8-colour-drift-2026-12-07.md](archive/reports/deconstruction-p8-colour-drift-2026-12-07.md) | P8 colour drift — panel-level ΔE2000 drift log (2026-12-07) | 7 KB |
@@ -61,6 +61,7 @@ are reported, never endorsed.
 | [deconstruction-v4-1-exact-time-2026-12-07.md](archive/reports/deconstruction-v4-1-exact-time-2026-12-07.md) | V4-1 exact time — PTS timelines for all 46 files, loop reconciliation (2026-12-07) | 4 KB |
 | [deconstruction-v4-2-cut-scores-2026-12-07.md](archive/reports/deconstruction-v4-2-cut-scores-2026-12-07.md) | V4-2 cut scores — ffmpeg scene-score series + PySceneDetect, 337 candidates adjudicated (2026-12-07) | 9 KB |
 | [deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md](archive/reports/deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md) | V4-3/V4-5 Cinemetrics — shots/beats/events tables, scale shares per shot + per second, SIZE/ANGLE/CAMERA/TRANS redefinitions, Murch ordinal (2026-12-07) | 5 KB |
+| [deconstruction-v4-4-tiers-otio-2026-12-07.md](archive/reports/deconstruction-v4-4-tiers-otio-2026-12-07.md) | V4-4 tier timelines + OTIO — seven ELAN-typed tiers per board (SHOT 113 / BEAT 337 / SPEECH 107 / TEXT 82 / MUSIC-SFX 113 / INSET 25 / CTA 1), OTIO exports read-back verified (2026-12-07) | 6 KB |
 | [deconstruction-standard-2026-12-06.md](archive/reports/deconstruction-standard-2026-12-06.md) | Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06) | 4 KB |
 | [field-guide-62-accounts-2026-12-05.md](archive/reports/field-guide-62-accounts-2026-12-05.md) | Food Health Creator Field Guide — 62 Accounts (supplied material, 2026-12-05) | 42 KB |
 | [film-language-patterns-2026-12-06.md](archive/reports/film-language-patterns-2026-12-06.md) | Film language, editing patterns, and the documentation gaps — Dec 6, 2026 | 11 KB |
@@ -109,7 +110,7 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
 - The 12-hour deconstruction programme (every ~30 min to ~10:30 CT
   2026-12-07) commits each run's reports to the private archive's
   main; the mirror is re-synced as they land (last sync 2026-12-07
-  02:05 CT: 42/42 files, SHA-256 verified).
+  03:06 CT: V4-4 report + updated ledger mirrored).
 - All archive PRs from this work (#1–#5) are merged or closed as
   superseded; no finished report sits branch-only.
 - The food/product UPC database and the ingredient-lookup app stay in

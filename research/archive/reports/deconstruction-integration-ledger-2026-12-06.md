@@ -251,8 +251,26 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       TRANS: join mechanism (cut 64 / continuous 22 / end 19 / jump 5 / dissolve-label 3)
       + graphic/rhythmic relations coded, spatial/temporal n/d where prose does not
       code them. Murch ordinal only. Rendered on boards.html, screenshot-verified.
-- [ ] V4-4 tiers SHOT/BEAT/SPEECH/TEXT/MUSIC-SFX/INSET/CTA, ELAN-typed; OTIO export
+- [x] V4-4 tiers SHOT/BEAT/SPEECH/TEXT/MUSIC-SFX/INSET/CTA, ELAN-typed; OTIO export
       with namespaced metadata; slug-keyed throughout
+      — DONE 2026-12-07 03:06 run: script ~/workspace/tools/v4_4_tiers.py; public
+      datasets tiers.json + otio/<slug>.otio (19 files); full report
+      reports/deconstruction-v4-4-tiers-otio-2026-12-07.md. Corpus 779 tier items:
+      SHOT 113, BEAT 337, SPEECH 107 (segment level across 15 boards; 4 boards have
+      zero speech segments — a transcription-record statement, not a no-speech
+      finding; word level re-exports from V4-6), TEXT 82 (panel-timed; OCR timing
+      is V4-7), MUSIC-SFX 113 (panel sound log verbatim — identified music stays
+      n/d where panels log it n/d), INSET-GRAPHIC 25 (stated keyword rule, 10
+      boards), CTA exactly 1 distinct candidate (FoodieFun 29.92s "Smash that
+      follow button"; transcript+panel records deduped — an in-run double-count
+      of 2 was caught and corrected; the plan's keyword funnels are AI-card posts,
+      outside the boarded tier scope, deferred to V4-11). OTIO 0.18.1 (R0 venv):
+      tiers as Tracks, items as Clips, uncovered spans as Gaps, all 337 V4-2
+      candidates as Markers on the SHOT track, RationalTime rates inherited from
+      V4-1 (24.0 IYB / 29.9954 FSB read back); ZERO Transition objects — V4-2
+      adjudicated 0 dissolves and cuts are clip boundaries, recorded in metadata.
+      All 19 exports read back and count-verified against tiers.json.
+      boards.json signature.tiers on all 19 + boards.html Tiers line rendered.
 - [ ] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
       offset, audio-source field) + OCR text tier aligned to speech, human-verified
 - [ ] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +

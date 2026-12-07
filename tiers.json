@@ -1,0 +1,5671 @@
+{
+ "instrument": "V4-4: one timeline, seven tiers per boarded post, slug-keyed, ELAN-typed,",
+ "tier_definitions": {
+  "SHOT": {
+   "elan_linguistic_type": "Shot structure (independent tier)",
+   "elan_stereotype": "None",
+   "parent_tier": null
+  },
+  "BEAT": {
+   "elan_linguistic_type": "Beat segmentation (independent tier)",
+   "elan_stereotype": "None",
+   "parent_tier": null
+  },
+  "SPEECH": {
+   "elan_linguistic_type": "Speech transcription (segment level)",
+   "elan_stereotype": "Time Subdivision",
+   "parent_tier": "SHOT"
+  },
+  "TEXT": {
+   "elan_linguistic_type": "On-screen text (panel-timed)",
+   "elan_stereotype": "Symbolic Association",
+   "parent_tier": "SHOT"
+  },
+  "MUSIC-SFX": {
+   "elan_linguistic_type": "Music and sound effects (panel-logged)",
+   "elan_stereotype": "None",
+   "parent_tier": null
+  },
+  "INSET-GRAPHIC": {
+   "elan_linguistic_type": "Inset / graphic elements (keyword rule)",
+   "elan_stereotype": "Symbolic Association",
+   "parent_tier": "SHOT"
+  },
+  "CTA": {
+   "elan_linguistic_type": "Call-to-action candidates (pending V4-11)",
+   "elan_stereotype": "Symbolic Association",
+   "parent_tier": "SPEECH"
+  }
+ },
+ "speech_level": "segment (faster-whisper segments, transcripts.json); word level n/d until the V4-6 alignment pass re-exports this tier",
+ "text_timing": "panel-timed (shot interval of the panel that logs the text); OCR-verified timing is V4-7",
+ "cta_status": "candidates only, keyword scan as stated; field coding is V4-11",
+ "boards": {
+  "16-parrish": {
+   "file": "videos/16.mp4",
+   "fps": 29.97,
+   "duration_s": 59.293,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Rose (floral dress, pink bow) at a kitchen counter with an adult-height bowl. She cracks eggs into a glass bowl; one egg misses and goes to the floor. She looks to camera and smiles, holding an egg.",
+      "join_mechanism_out": "jump cut"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 18.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "She pours from a glass jug, then works a red hand mixer in the bowl of chocolate batter, both hands, concentrating.",
+      "join_mechanism_out": "jump cut"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 27.0,
+      "name": "shot-03",
+      "scale": "MS",
+      "action": "She adds dry ingredients from a small bowl and a bag of baking mix; the batter thickens. Spill beat — she bends down and wipes up.",
+      "join_mechanism_out": "jump cut"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 36.0,
+      "name": "shot-04",
+      "scale": "MS",
+      "action": "She whisks white powder into the chocolate batter, then pours a caramel-colored liquid from a second bowl into the batter.",
+      "join_mechanism_out": "jump cut"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "shot-05",
+      "scale": "MS",
+      "action": "An empty baking pan sits on the table; batter is scraped and poured in with a spatula. She licks batter, chocolate on her face, grinning at someone off-camera.",
+      "join_mechanism_out": "jump cut"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 59.0,
+      "name": "shot-06",
+      "scale": "CU",
+      "action": "Finished brownies in the pan. She plates a square, adds a dusting from a jar, beams — final close-up laugh.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 1.001,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 1.001,
+      "end_s": 3.7037,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 3.7037,
+      "end_s": 4.5379,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 4.5379,
+      "end_s": 5.9726,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 5.9726,
+      "end_s": 8.1415,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 8.1415,
+      "end_s": 10.5772,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 10.5772,
+      "end_s": 11.6783,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 11.6783,
+      "end_s": 14.2476,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 14.2476,
+      "end_s": 16.3163,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 16.3163,
+      "end_s": 18.4518,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 18.4518,
+      "end_s": 19.9199,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 19.9199,
+      "end_s": 20.5539,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 20.5539,
+      "end_s": 22.5225,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 22.5225,
+      "end_s": 24.8582,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 24.8582,
+      "end_s": 26.7934,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 26.7934,
+      "end_s": 32.0654,
+      "name": "beat-016"
+     },
+     {
+      "start_s": 32.0654,
+      "end_s": 35.8692,
+      "name": "beat-017"
+     },
+     {
+      "start_s": 35.8692,
+      "end_s": 38.8388,
+      "name": "beat-018"
+     },
+     {
+      "start_s": 38.8388,
+      "end_s": 39.7063,
+      "name": "beat-019"
+     },
+     {
+      "start_s": 39.7063,
+      "end_s": 41.7417,
+      "name": "beat-020"
+     },
+     {
+      "start_s": 41.7417,
+      "end_s": 43.7437,
+      "name": "beat-021"
+     },
+     {
+      "start_s": 43.7437,
+      "end_s": 45.9793,
+      "name": "beat-022"
+     },
+     {
+      "start_s": 45.9793,
+      "end_s": 50.417,
+      "name": "beat-023"
+     },
+     {
+      "start_s": 50.417,
+      "end_s": 51.8518,
+      "name": "beat-024"
+     },
+     {
+      "start_s": 51.8518,
+      "end_s": 52.4524,
+      "name": "beat-025"
+     },
+     {
+      "start_s": 52.4524,
+      "end_s": 55.6222,
+      "name": "beat-026"
+     },
+     {
+      "start_s": 55.6222,
+      "end_s": 57.6242,
+      "name": "beat-027"
+     },
+     {
+      "start_s": 57.6242,
+      "end_s": 58.6586,
+      "name": "beat-028"
+     },
+     {
+      "start_s": 58.6586,
+      "end_s": 59.293,
+      "name": "beat-029"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 1.23,
+      "end_s": 17.26,
+      "name": "speech-001",
+      "text": "two hands oh dirty",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 17.26,
+      "end_s": 21.48,
+      "name": "speech-002",
+      "text": "oh",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 21.48,
+      "end_s": 42.84,
+      "name": "speech-003",
+      "text": "dirty whoa",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 42.84,
+      "end_s": 59.293,
+      "name": "speech-004",
+      "text": "easy girl",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Ambient kitchen/location sound; no narration. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 18.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Ambient location sound; mixer noise. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 27.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Ambient location sound. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 36.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Ambient location sound. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Ambient location sound. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 59.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Ambient location sound. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 6,
+    "BEAT": 29,
+    "SPEECH": 4,
+    "TEXT": 0,
+    "MUSIC-SFX": 6,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/16-parrish.otio"
+  },
+  "12-zack": {
+   "file": "videos/12v.mp4",
+   "fps": 29.97,
+   "duration_s": 31.031,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "CGI leg with an open vertical wound on the shin. A suture thread enters frame and begins a continuous spiral weave down the wound. Blocking: wound centered, thread enters from frame left.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "The weave completes; the thread pulls the wound edges together and the final knot/tail is trimmed. Wound closed — a neat stitch line.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 20.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Time-lapse healing: tissue around the stitches reddens and swells (inflammation), then begins to knit.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 20.0,
+      "end_s": 26.0,
+      "name": "shot-04",
+      "scale": "ECU",
+      "action": "Macro cross-section under the stitch line: tissue layers and vessel-like structures reconnect and reorganize in bright red/orange; the stitches sit on top like scaffolding.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 26.0,
+      "end_s": 31.0,
+      "name": "shot-05",
+      "scale": "FS",
+      "action": "Stitches dissolved; the scar fades to a faint line. Pull-back to the full leg — the character walks off frame in shorts and sneakers.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 31.031,
+      "name": "beat-001"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 31.031,
+      "name": "speech-001",
+      "text": "When you get stitches, a doctor threads a needle through your wound and pulls it tight to close the skin. As the stitches hold the edges together, the wound becomes inflamed as new cells begin to repair the tissue. Afterwards, connective tissues and collagen start to create skin, then blood vessels form to nourish these developing tissues, filling in the area. And over a few weeks, the wound will have healed together and",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 20.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 20.0,
+      "end_s": 26.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 26.0,
+      "end_s": 31.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 5,
+    "BEAT": 1,
+    "SPEECH": 1,
+    "TEXT": 0,
+    "MUSIC-SFX": 5,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/12-zack.otio"
+  },
+  "13-gartner": {
+   "file": "videos/13v.mp4",
+   "fps": 30.0,
+   "duration_s": 37.9,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "name": "shot-01",
+      "scale": "FS",
+      "action": "Zack animation full-frame: a dermatome shaves the burned area on a shoulder. Gartner watches from a small circular inset, top-left. Blocking: animation carries the frame; reactor held small so the process stays primary.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 16.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "Animation: a sheet of healthy skin is cut and lifted from the back. Cut to Gartner full-frame in his office (white coat, surgical cap), mid-correction.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 24.0,
+      "name": "shot-03",
+      "scale": "MS",
+      "action": "Split screen — Gartner talking (top), animation below. Insert: a photo of an actual dermatome device, labeled. Diagram card: “Split thickness — PARTIAL” skin-layer cross-section.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 32.0,
+      "name": "shot-04",
+      "scale": "FS",
+      "action": "Animation: the harvested sheet is carried over and placed on the burned shoulder. Gartner's inset returns.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 32.0,
+      "end_s": 38.0,
+      "name": "shot-05",
+      "scale": "CU",
+      "action": "Medical-animation cross-sections of the healing phases. Gartner closes to camera.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 10.9333,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 10.9333,
+      "end_s": 12.0667,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 12.0667,
+      "end_s": 15.7667,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 15.7667,
+      "end_s": 17.1667,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 17.1667,
+      "end_s": 18.7,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 18.7,
+      "end_s": 19.5,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 19.5,
+      "end_s": 22.6,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 22.6,
+      "end_s": 28.7,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 28.7,
+      "end_s": 30.7667,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 30.7667,
+      "end_s": 32.4,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 32.4,
+      "end_s": 36.2667,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 36.2667,
+      "end_s": 37.9,
+      "name": "beat-012"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.84,
+      "name": "speech-001",
+      "text": "If you get a really bad burn, a doctor will scrape off all of the dead damaged skin. Then they will cut off a piece of healthy skin from another part of your body. They mixed this up a little bit. This video shows like a whole thickness skin removal of the lower back. That's not how it's done. Actually, that thing when you scrape off is actually dermatome, which helps you get partial thickness of the skin graft. So then that partial thickness skin graft is placed over the burnt skin that's removed and stitched in. So this video doesn't",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.84,
+      "end_s": 37.9,
+      "name": "speech-002",
+      "text": "explain how the donor site is closed. And so that's my explanation. Partial thickness graft, the skin",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "name": "text-shot-01",
+      "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 16.0,
+      "name": "text-shot-02",
+      "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 24.0,
+      "name": "text-shot-03",
+      "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 32.0,
+      "name": "text-shot-04",
+      "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 32.0,
+      "end_s": 38.0,
+      "name": "text-shot-05",
+      "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 16.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 24.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 32.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 32.0,
+      "end_s": 38.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 16.0,
+      "end_s": 24.0,
+      "name": "inset-shot-03",
+      "matched_term": "split screen",
+      "evidence_field_text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 32.0,
+      "name": "inset-shot-04",
+      "matched_term": "split screen",
+      "evidence_field_text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 5,
+    "BEAT": 12,
+    "SPEECH": 2,
+    "TEXT": 5,
+    "MUSIC-SFX": 5,
+    "INSET-GRAPHIC": 2,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/13-gartner.otio"
+  },
+  "17-bowring": {
+   "file": "videos/17.mp4",
+   "fps": 29.97,
+   "duration_s": 29.363,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Hook prop: Bowring (white coat, studio desk set with green wall) holds a metal tray of fake stool models in several shapes and colors toward camera.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "Cutaway insert: a woman grimacing and recoiling — the “patient reaction” beat.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "shot-03",
+      "scale": "MCU",
+      "action": "Bowring to camera, wide-eyed, hands spread flat on the desk — the disappearing / “ghost” stool idea delivered as a reveal.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 15.0,
+      "name": "shot-04",
+      "scale": "FS",
+      "action": "Full-screen flat-lay of fiber foods — vegetables, legumes, seeds, avocado.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "shot-05",
+      "scale": "MCU",
+      "action": "Back to Bowring at the desk, concerned expression — the not-enough-fiber diagnosis.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "shot-06",
+      "scale": "FS",
+      "action": "Graphic card: “Your CIRCADIAN RHYTHMS” clock/head diagram; then a sunrise-over-mountains stock shot.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 29.0,
+      "name": "shot-07",
+      "scale": "MCU",
+      "action": "Bowring closing beat at the desk; a “Following” button graphic sits on screen.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.9373,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 3.9373,
+      "end_s": 5.8058,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 5.8058,
+      "end_s": 8.7421,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 8.7421,
+      "end_s": 13.1131,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 13.1131,
+      "end_s": 13.1798,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 13.1798,
+      "end_s": 14.9816,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 14.9816,
+      "end_s": 20.3203,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 20.3203,
+      "end_s": 21.4214,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 21.4214,
+      "end_s": 21.4548,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 21.4548,
+      "end_s": 21.8552,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 21.8552,
+      "end_s": 29.363,
+      "name": "beat-011"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.363,
+      "name": "speech-001",
+      "text": "What does this poop mean? If you have this type of poop, you may just be the healthiest person on the planet. And it is the ghost poop, the poop that you look in the toilet, you're like, I'm sure I pooped, but it's gone. Well, it's gone. Why? Because you probably have enough fiber. You even wipe and you're like, I thought I pooped. I don't see anything. It's because you've got that fiber. You've got enough of those essential fatty acids. Your circadian rhythms are in tune with nature with the light and dark cycle of the day. And you've got that ghost poop.",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "text-shot-01",
+      "text": "“POOP — mean if…”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "name": "text-shot-02",
+      "text": "Word-by-word captions continue.",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "text-shot-03",
+      "text": "“The poop… but it's gone…”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 15.0,
+      "name": "text-shot-04",
+      "text": "“FIBER”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "text-shot-05",
+      "text": "“I don't… got enough…”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "text-shot-06",
+      "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 29.0,
+      "name": "text-shot-07",
+      "text": "“natural” · “Following” (UI graphic)",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 15.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 29.0,
+      "name": "sound-shot-07",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 12.0,
+      "end_s": 15.0,
+      "name": "inset-shot-04",
+      "matched_term": "graphic",
+      "evidence_field_text": "“FIBER”"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "inset-shot-06",
+      "matched_term": "graphic",
+      "evidence_field_text": "“Your CIRCADIAN RHYTHMS” · “the day”"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 29.0,
+      "name": "inset-shot-07",
+      "matched_term": "graphic",
+      "evidence_field_text": "“natural” · “Following” (UI graphic)"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 7,
+    "BEAT": 11,
+    "SPEECH": 1,
+    "TEXT": 7,
+    "MUSIC-SFX": 7,
+    "INSET-GRAPHIC": 3,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/17-bowring.otio"
+  },
+  "14-insidebody": {
+   "file": "videos/14.mp4",
+   "fps": 30.0,
+   "duration_s": 30.033,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Transparent anatomical figure against a green background bites a whole green chili. Blocking: figure centered, head at top of frame — the start of the descent path.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "name": "shot-02",
+      "scale": "ECU",
+      "action": "Extreme close-up of the mouth chewing; glowing orange spark particles read as capsaicin “heat”.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "The chili travels down the esophagus into the stomach; a second chili follows. Stomach contents begin to sparkle and break apart.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 18.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "Chopped chili pieces move through the coils of the small intestine.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "shot-05",
+      "scale": "ECU",
+      "action": "Villus cross-section: glowing particles are absorbed through the intestinal wall into the capillaries.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 27.0,
+      "name": "shot-06",
+      "scale": "CU",
+      "action": "Heart cross-section — particles arrive and glow inside the chambers.",
+      "join_mechanism_out": "no join — continuous take"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 30.0,
+      "name": "shot-07",
+      "scale": "FS",
+      "action": "Full-body transparent figure; the whole circulatory network is lit with particles. The descent resolves into a body-wide map.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 2.7667,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 2.7667,
+      "end_s": 10.0333,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 10.0333,
+      "end_s": 20.0333,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 20.0333,
+      "end_s": 24.5667,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 24.5667,
+      "end_s": 30.033,
+      "name": "beat-005"
+     }
+    ],
+    "SPEECH": [],
+    "TEXT": [],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "sound-shot-01",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "name": "sound-shot-02",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "sound-shot-03",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 18.0,
+      "name": "sound-shot-04",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "sound-shot-05",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 27.0,
+      "name": "sound-shot-06",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 30.0,
+      "name": "sound-shot-07",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 7,
+    "BEAT": 5,
+    "SPEECH": 0,
+    "TEXT": 0,
+    "MUSIC-SFX": 7,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/14-insidebody.otio"
+  },
+  "07-perez": {
+   "file": "videos/07.mp4",
+   "fps": 30.0,
+   "duration_s": 55.8,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "shot-01",
+      "scale": "MCU",
+      "action": "María in a white pharmacist coat in front of pharmacy shelving, to camera. Hook overlay sets the premise. Blocking: presenter centered, shelving as credential backdrop.",
+      "join_mechanism_out": "no join — overlay beat on a continuous take"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "shot-02",
+      "scale": "MCU",
+      "action": "Same framing. Key-fact overlay lands — the one fact the whole decision tree hangs on.",
+      "join_mechanism_out": "no join — overlay beat on a continuous take"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 24.0,
+      "name": "shot-03",
+      "scale": "MCU",
+      "action": "Problem card 1 appears beside her: instant-release product box (Chronobiane) plus a release-curve graphic peaking at ~2h.",
+      "join_mechanism_out": "no join — overlay beat on a continuous take"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 36.0,
+      "name": "shot-04",
+      "scale": "MCU",
+      "action": "Problem card 2: prolonged-release box plus a flatter, longer curve graphic.",
+      "join_mechanism_out": "no join — overlay beat on a continuous take"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "shot-05",
+      "scale": "MCU",
+      "action": "Problem card 3: delayed-release (diferida) box plus a late-rising curve.",
+      "join_mechanism_out": "no join — overlay beat on a continuous take"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 56.0,
+      "name": "shot-06",
+      "scale": "MCU",
+      "action": "Twist closer — she smiles; end. The category, not the product, is the punchline.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 55.8,
+      "name": "beat-001"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.38,
+      "name": "speech-001",
+      "text": "melatonina para dormir, cuál es la mejor según tu problema de sueño. El efecto de la melatonina dura apenas una hora y media desde que se libera y no todos los suplementos de melatonina son iguales, por eso si lo que te cuesta es dormirte cuando te vas a la cama debes tomar una melatonina en spray bucal que se absorbe por la vía sublingual y va directamente al cerebro y así te dormirás más rápido. Si lo que te pasa es que te despiertas muchas veces por la noche toma una melatonina de liberación",
+      "level": "segment",
+      "lang": "Spanish"
+     },
+     {
+      "start_s": 29.38,
+      "end_s": 55.8,
+      "name": "speech-002",
+      "text": "prolongada que se va liberando poco a poco en el estómago y el efecto sostenido durante la noche y si lo que te pasa es que te despiertas muy pronto sin quererlo busca una melatonina que sea de liberación diferida, es decir que se empiece a liberar en las últimas horas de sueño. Para dormir mejor no solo existe la melatonina también hay otras alternativas como por ejemplo el magnesio. Próximamente te",
+      "level": "segment",
+      "lang": "Spanish"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "text-shot-01",
+      "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "text-shot-02",
+      "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 24.0,
+      "name": "text-shot-03",
+      "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 36.0,
+      "name": "text-shot-04",
+      "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "text-shot-05",
+      "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 56.0,
+      "name": "text-shot-06",
+      "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 24.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 36.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 56.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 12.0,
+      "end_s": 24.0,
+      "name": "inset-shot-03",
+      "matched_term": "graphic",
+      "evidence_field_text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 36.0,
+      "name": "inset-shot-04",
+      "matched_term": "graphic",
+      "evidence_field_text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 48.0,
+      "name": "inset-shot-05",
+      "matched_term": "graphic",
+      "evidence_field_text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 6,
+    "BEAT": 1,
+    "SPEECH": 2,
+    "TEXT": 6,
+    "MUSIC-SFX": 6,
+    "INSET-GRAPHIC": 3,
+    "CTA": 0
+   },
+   "text_overlay_markers": [
+    {
+     "t_s": 4.5,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 13.1333,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 24.4,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 35.4,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 45.9333,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 52.7667,
+     "verdict": "caption pop / overlay change"
+    }
+   ],
+   "otio": "otio/07-perez.otio"
+  },
+  "08-ihl": {
+   "file": "videos/08.mp4",
+   "fps": 30.0,
+   "duration_s": 30.667,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "shot-01",
+      "scale": "ECU",
+      "action": "CGI artery cross-section: plaque buildup squeezes the red blood cells through a narrowing passage.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "Stylized vessel sequence: the passage narrows further as deposits grow.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 18.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Still photos of garlic bulbs fill the frame — the remedy, presented as a product shot.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "Garlic and chili frying in a pan; then a cut to a stock photo of a doctor at a desk — the disclaimer beat, staged as a person.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 31.0,
+      "name": "shot-05",
+      "scale": "CU",
+      "action": "Garlic bulb close-ups hold to the end — the remedy gets the final frame.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.3,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 4.3,
+      "end_s": 16.5667,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 16.5667,
+      "end_s": 18.6333,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 18.6333,
+      "end_s": 22.0667,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 22.0667,
+      "end_s": 28.8,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 28.8,
+      "end_s": 30.667,
+      "name": "beat-006"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 5.34,
+      "name": "speech-001",
+      "text": "Here's one natural remedy that may help clear atherosclerosis.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 5.34,
+      "end_s": 12.7,
+      "name": "speech-002",
+      "text": "Atherosclerosis is a condition where fat and cholesterol build up in the arteries, making it harder for blood to flow.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 12.7,
+      "end_s": 30.667,
+      "name": "speech-003",
+      "text": "Garlic is known to reduce bad cholesterol, lower blood pressure, and slow plaque build up. You can eat it raw, cooked, or as a supplement, but always check with your doctor first. Adding garlic to your daily routine may support cleaner",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "text-shot-01",
+      "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "text-shot-02",
+      "text": "“WHERE FAT AND… MAKING IT HARDER”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 18.0,
+      "name": "text-shot-03",
+      "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "text-shot-04",
+      "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 31.0,
+      "name": "text-shot-05",
+      "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Synthetic voice. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 12.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Synthetic voice. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 18.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Synthetic voice. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Synthetic voice. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 31.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Synthetic voice. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 5,
+    "BEAT": 6,
+    "SPEECH": 3,
+    "TEXT": 5,
+    "MUSIC-SFX": 5,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/08-ihl.otio"
+  },
+  "01-carvalho": {
+   "file": "videos/01.mp4",
+   "fps": 29.97,
+   "duration_s": 873.339,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 90.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Carvalho at his studio desk (bookshelves, broadcast mic) opens the question; hexagon icons beside him name the fears the lecture will examine — muscle, brain, dementia.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 90.0,
+      "end_s": 180.0,
+      "name": "shot-02",
+      "scale": "FS",
+      "action": "Full-screen data graphics on a deep-blue field, Carvalho reduced to a circular picture-in-picture: an Ezetimibe bottle beside a 100-person pictogram array; LDL figures — baseline ~120 mg/dL, then 69.5 vs 42.5. A 'Coming up' card bridges inside the movement.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 270.0,
+      "name": "shot-03",
+      "scale": "FS",
+      "action": "Outcome percentages build on the pictogram (38% vs 65%; a side-effect row at 13.6%); insert: a CGI artery cross-section with plaque and cells.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 270.0,
+      "end_s": 360.0,
+      "name": "shot-04",
+      "scale": "FS",
+      "action": "More outcome rows resolve (21.1%; then 20% / 41.7% / 28.2%); back to full-frame Carvalho with heart and brain graphics — the no-heart-disease, no-dementia readings.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 360.0,
+      "end_s": 450.0,
+      "name": "shot-05",
+      "scale": "FS",
+      "action": "LDL-reduction pictogram arrays: rows of person icons recolor as the graphic compares the groups.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 450.0,
+      "end_s": 540.0,
+      "name": "shot-06",
+      "scale": "FS",
+      "action": "Head-to-head block: statin vs placebo — LDL reduction 48 vs 16 mg/dL, cardiovascular events 6.0% vs 8.3%. A heart-illustration card bridges: 'Coming up: Side effects'.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 540.0,
+      "end_s": 660.0,
+      "name": "shot-07",
+      "scale": "FS",
+      "action": "The evidence movement: the actual trial paper is shown on screen; side-effect tables resolve — dementia and disability 'No significant difference', muscle/bone/joint complaints 29.4%, serious events 0.2%, and a blood-sugar row.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 660.0,
+      "end_s": 750.0,
+      "name": "shot-08",
+      "scale": "MS",
+      "action": "Carvalho full-frame, then stock footage: a doctor consulting an older woman — the decision staged as a clinical conversation.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 750.0,
+      "end_s": 840.0,
+      "name": "shot-09",
+      "scale": "MS",
+      "action": "Synthesis at the desk: a lower-third decision graphic ties the benefit to a blood-pressure threshold.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 840.0,
+      "end_s": 873.0,
+      "name": "shot-10",
+      "scale": "MS",
+      "action": "Close: back to full-frame talking head, hands making the summarizing point; a glowing-heart render carries the final line.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.8048,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 4.8048,
+      "end_s": 11.4114,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 11.4114,
+      "end_s": 13.4134,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 13.4134,
+      "end_s": 15.8158,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 15.8158,
+      "end_s": 18.5519,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 18.5519,
+      "end_s": 25.5589,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 25.5589,
+      "end_s": 27.0604,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 27.0604,
+      "end_s": 30.4971,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 30.4971,
+      "end_s": 32.0987,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 32.0987,
+      "end_s": 33.667,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 33.667,
+      "end_s": 36.6032,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 36.6032,
+      "end_s": 44.2442,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 44.2442,
+      "end_s": 52.8194,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 52.8194,
+      "end_s": 57.2572,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 57.2572,
+      "end_s": 59.9933,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 59.9933,
+      "end_s": 63.3299,
+      "name": "beat-016"
+     },
+     {
+      "start_s": 63.3299,
+      "end_s": 65.3987,
+      "name": "beat-017"
+     },
+     {
+      "start_s": 65.3987,
+      "end_s": 66.433,
+      "name": "beat-018"
+     },
+     {
+      "start_s": 66.433,
+      "end_s": 71.0043,
+      "name": "beat-019"
+     },
+     {
+      "start_s": 71.0043,
+      "end_s": 79.5128,
+      "name": "beat-020"
+     },
+     {
+      "start_s": 79.5128,
+      "end_s": 108.8087,
+      "name": "beat-021"
+     },
+     {
+      "start_s": 108.8087,
+      "end_s": 111.9118,
+      "name": "beat-022"
+     },
+     {
+      "start_s": 111.9118,
+      "end_s": 120.2201,
+      "name": "beat-023"
+     },
+     {
+      "start_s": 120.2201,
+      "end_s": 124.2908,
+      "name": "beat-024"
+     },
+     {
+      "start_s": 124.2908,
+      "end_s": 129.763,
+      "name": "beat-025"
+     },
+     {
+      "start_s": 129.763,
+      "end_s": 131.131,
+      "name": "beat-026"
+     },
+     {
+      "start_s": 131.131,
+      "end_s": 134.9682,
+      "name": "beat-027"
+     },
+     {
+      "start_s": 134.9682,
+      "end_s": 142.5424,
+      "name": "beat-028"
+     },
+     {
+      "start_s": 142.5424,
+      "end_s": 146.4463,
+      "name": "beat-029"
+     },
+     {
+      "start_s": 146.4463,
+      "end_s": 172.5057,
+      "name": "beat-030"
+     },
+     {
+      "start_s": 172.5057,
+      "end_s": 179.2457,
+      "name": "beat-031"
+     },
+     {
+      "start_s": 179.2457,
+      "end_s": 181.3812,
+      "name": "beat-032"
+     },
+     {
+      "start_s": 181.3812,
+      "end_s": 183.4166,
+      "name": "beat-033"
+     },
+     {
+      "start_s": 183.4166,
+      "end_s": 202.836,
+      "name": "beat-034"
+     },
+     {
+      "start_s": 202.836,
+      "end_s": 212.7792,
+      "name": "beat-035"
+     },
+     {
+      "start_s": 212.7792,
+      "end_s": 214.4476,
+      "name": "beat-036"
+     },
+     {
+      "start_s": 214.4476,
+      "end_s": 215.3818,
+      "name": "beat-037"
+     },
+     {
+      "start_s": 215.3818,
+      "end_s": 216.4829,
+      "name": "beat-038"
+     },
+     {
+      "start_s": 216.4829,
+      "end_s": 221.8883,
+      "name": "beat-039"
+     },
+     {
+      "start_s": 221.8883,
+      "end_s": 225.6588,
+      "name": "beat-040"
+     },
+     {
+      "start_s": 225.6588,
+      "end_s": 272.1052,
+      "name": "beat-041"
+     },
+     {
+      "start_s": 272.1052,
+      "end_s": 278.6784,
+      "name": "beat-042"
+     },
+     {
+      "start_s": 278.6784,
+      "end_s": 297.2636,
+      "name": "beat-043"
+     },
+     {
+      "start_s": 297.2636,
+      "end_s": 306.0391,
+      "name": "beat-044"
+     },
+     {
+      "start_s": 306.0391,
+      "end_s": 308.9753,
+      "name": "beat-045"
+     },
+     {
+      "start_s": 308.9753,
+      "end_s": 321.4878,
+      "name": "beat-046"
+     },
+     {
+      "start_s": 321.4878,
+      "end_s": 323.6233,
+      "name": "beat-047"
+     },
+     {
+      "start_s": 323.6233,
+      "end_s": 325.3584,
+      "name": "beat-048"
+     },
+     {
+      "start_s": 325.3584,
+      "end_s": 326.2926,
+      "name": "beat-049"
+     },
+     {
+      "start_s": 326.2926,
+      "end_s": 335.1348,
+      "name": "beat-050"
+     },
+     {
+      "start_s": 335.1348,
+      "end_s": 339.1388,
+      "name": "beat-051"
+     },
+     {
+      "start_s": 339.1388,
+      "end_s": 342.3754,
+      "name": "beat-052"
+     },
+     {
+      "start_s": 342.3754,
+      "end_s": 353.1194,
+      "name": "beat-053"
+     },
+     {
+      "start_s": 353.1194,
+      "end_s": 360.1932,
+      "name": "beat-054"
+     },
+     {
+      "start_s": 360.1932,
+      "end_s": 386.2859,
+      "name": "beat-055"
+     },
+     {
+      "start_s": 386.2859,
+      "end_s": 389.5225,
+      "name": "beat-056"
+     },
+     {
+      "start_s": 389.5225,
+      "end_s": 393.2262,
+      "name": "beat-057"
+     },
+     {
+      "start_s": 393.2262,
+      "end_s": 398.031,
+      "name": "beat-058"
+     },
+     {
+      "start_s": 398.031,
+      "end_s": 401.6679,
+      "name": "beat-059"
+     },
+     {
+      "start_s": 401.6679,
+      "end_s": 422.8224,
+      "name": "beat-060"
+     },
+     {
+      "start_s": 422.8224,
+      "end_s": 424.7243,
+      "name": "beat-061"
+     },
+     {
+      "start_s": 424.7243,
+      "end_s": 425.8588,
+      "name": "beat-062"
+     },
+     {
+      "start_s": 425.8588,
+      "end_s": 448.6482,
+      "name": "beat-063"
+     },
+     {
+      "start_s": 448.6482,
+      "end_s": 454.9211,
+      "name": "beat-064"
+     },
+     {
+      "start_s": 454.9211,
+      "end_s": 456.8564,
+      "name": "beat-065"
+     },
+     {
+      "start_s": 456.8564,
+      "end_s": 458.7917,
+      "name": "beat-066"
+     },
+     {
+      "start_s": 458.7917,
+      "end_s": 462.2618,
+      "name": "beat-067"
+     },
+     {
+      "start_s": 462.2618,
+      "end_s": 488.3212,
+      "name": "beat-068"
+     },
+     {
+      "start_s": 488.3212,
+      "end_s": 489.5891,
+      "name": "beat-069"
+     },
+     {
+      "start_s": 489.5891,
+      "end_s": 491.9581,
+      "name": "beat-070"
+     },
+     {
+      "start_s": 491.9581,
+      "end_s": 494.1937,
+      "name": "beat-071"
+     },
+     {
+      "start_s": 494.1937,
+      "end_s": 496.2958,
+      "name": "beat-072"
+     },
+     {
+      "start_s": 496.2958,
+      "end_s": 497.8307,
+      "name": "beat-073"
+     },
+     {
+      "start_s": 497.8307,
+      "end_s": 501.3342,
+      "name": "beat-074"
+     },
+     {
+      "start_s": 501.3342,
+      "end_s": 503.5364,
+      "name": "beat-075"
+     },
+     {
+      "start_s": 503.5364,
+      "end_s": 506.4059,
+      "name": "beat-076"
+     },
+     {
+      "start_s": 506.4059,
+      "end_s": 509.6425,
+      "name": "beat-077"
+     },
+     {
+      "start_s": 509.6425,
+      "end_s": 512.8123,
+      "name": "beat-078"
+     },
+     {
+      "start_s": 512.8123,
+      "end_s": 514.2471,
+      "name": "beat-079"
+     },
+     {
+      "start_s": 514.2471,
+      "end_s": 522.9224,
+      "name": "beat-080"
+     },
+     {
+      "start_s": 522.9224,
+      "end_s": 526.6928,
+      "name": "beat-081"
+     },
+     {
+      "start_s": 526.6928,
+      "end_s": 539.1386,
+      "name": "beat-082"
+     },
+     {
+      "start_s": 539.1386,
+      "end_s": 546.5126,
+      "name": "beat-083"
+     },
+     {
+      "start_s": 546.5126,
+      "end_s": 567.1332,
+      "name": "beat-084"
+     },
+     {
+      "start_s": 567.1332,
+      "end_s": 573.6397,
+      "name": "beat-085"
+     },
+     {
+      "start_s": 573.6397,
+      "end_s": 637.2366,
+      "name": "beat-086"
+     },
+     {
+      "start_s": 637.2366,
+      "end_s": 661.294,
+      "name": "beat-087"
+     },
+     {
+      "start_s": 661.294,
+      "end_s": 666.6326,
+      "name": "beat-088"
+     },
+     {
+      "start_s": 666.6326,
+      "end_s": 668.4011,
+      "name": "beat-089"
+     },
+     {
+      "start_s": 668.4011,
+      "end_s": 672.1715,
+      "name": "beat-090"
+     },
+     {
+      "start_s": 672.1715,
+      "end_s": 675.5415,
+      "name": "beat-091"
+     },
+     {
+      "start_s": 675.5415,
+      "end_s": 677.8105,
+      "name": "beat-092"
+     },
+     {
+      "start_s": 677.8105,
+      "end_s": 681.047,
+      "name": "beat-093"
+     },
+     {
+      "start_s": 681.047,
+      "end_s": 683.1158,
+      "name": "beat-094"
+     },
+     {
+      "start_s": 683.1158,
+      "end_s": 684.9843,
+      "name": "beat-095"
+     },
+     {
+      "start_s": 684.9843,
+      "end_s": 691.4574,
+      "name": "beat-096"
+     },
+     {
+      "start_s": 691.4574,
+      "end_s": 693.6596,
+      "name": "beat-097"
+     },
+     {
+      "start_s": 693.6596,
+      "end_s": 704.6373,
+      "name": "beat-098"
+     },
+     {
+      "start_s": 704.6373,
+      "end_s": 707.0063,
+      "name": "beat-099"
+     },
+     {
+      "start_s": 707.0063,
+      "end_s": 717.0163,
+      "name": "beat-100"
+     },
+     {
+      "start_s": 717.0163,
+      "end_s": 723.2892,
+      "name": "beat-101"
+     },
+     {
+      "start_s": 723.2892,
+      "end_s": 726.4591,
+      "name": "beat-102"
+     },
+     {
+      "start_s": 726.4591,
+      "end_s": 728.8615,
+      "name": "beat-103"
+     },
+     {
+      "start_s": 728.8615,
+      "end_s": 729.8291,
+      "name": "beat-104"
+     },
+     {
+      "start_s": 729.8291,
+      "end_s": 748.0807,
+      "name": "beat-105"
+     },
+     {
+      "start_s": 748.0807,
+      "end_s": 750.8835,
+      "name": "beat-106"
+     },
+     {
+      "start_s": 750.8835,
+      "end_s": 753.8865,
+      "name": "beat-107"
+     },
+     {
+      "start_s": 753.8865,
+      "end_s": 756.5558,
+      "name": "beat-108"
+     },
+     {
+      "start_s": 756.5558,
+      "end_s": 762.9956,
+      "name": "beat-109"
+     },
+     {
+      "start_s": 762.9956,
+      "end_s": 776.4423,
+      "name": "beat-110"
+     },
+     {
+      "start_s": 776.4423,
+      "end_s": 788.4877,
+      "name": "beat-111"
+     },
+     {
+      "start_s": 788.4877,
+      "end_s": 795.6949,
+      "name": "beat-112"
+     },
+     {
+      "start_s": 795.6949,
+      "end_s": 803.5027,
+      "name": "beat-113"
+     },
+     {
+      "start_s": 803.5027,
+      "end_s": 809.4086,
+      "name": "beat-114"
+     },
+     {
+      "start_s": 809.4086,
+      "end_s": 816.0486,
+      "name": "beat-115"
+     },
+     {
+      "start_s": 816.0486,
+      "end_s": 820.3862,
+      "name": "beat-116"
+     },
+     {
+      "start_s": 820.3862,
+      "end_s": 835.1343,
+      "name": "beat-117"
+     },
+     {
+      "start_s": 835.1343,
+      "end_s": 837.0696,
+      "name": "beat-118"
+     },
+     {
+      "start_s": 837.0696,
+      "end_s": 838.8046,
+      "name": "beat-119"
+     },
+     {
+      "start_s": 838.8046,
+      "end_s": 845.7449,
+      "name": "beat-120"
+     },
+     {
+      "start_s": 845.7449,
+      "end_s": 847.1797,
+      "name": "beat-121"
+     },
+     {
+      "start_s": 847.1797,
+      "end_s": 849.0148,
+      "name": "beat-122"
+     },
+     {
+      "start_s": 849.0148,
+      "end_s": 850.6164,
+      "name": "beat-123"
+     },
+     {
+      "start_s": 850.6164,
+      "end_s": 856.6558,
+      "name": "beat-124"
+     },
+     {
+      "start_s": 856.6558,
+      "end_s": 859.5921,
+      "name": "beat-125"
+     },
+     {
+      "start_s": 859.5921,
+      "end_s": 866.499,
+      "name": "beat-126"
+     },
+     {
+      "start_s": 866.499,
+      "end_s": 873.339,
+      "name": "beat-127"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.68,
+      "name": "speech-001",
+      "text": "you're over 60, your doctor wants you to start a statin, but you're not sure about it. Brand new evidence just came out looking exactly at your situation, and they report an effect on plaque in the arteries that honestly surprised me. I didn't realize this was possible in such a short period of time. They also show that one type of plaque got smaller, but another type of plaque actually grew, got bigger. So I'll show you what all of that means. And they also looked at actual heart attacks and",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.68,
+      "end_s": 57.9,
+      "name": "speech-002",
+      "text": "strokes in people over 60 and even over 70. So does a statin help you prevent those or not? And another huge question is the statin going to cause some harm? Is it going to mess up your muscles or your brain? Does it cause dementia? So we'll go over all of that. I'll also tell you about someone in my own family who started a statin and had some side effects and how we dealt with all that. So brand new study just came out of Denmark, and they looked at people with an average age",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 57.9,
+      "end_s": 87.88,
+      "name": "speech-003",
+      "text": "of 64, and they had a lot of plaque in their coronary arteries. So these are the arteries that feed blood to the heart muscle. They had blockage of at least 50% of the diameter of the blood vessel. So they looked at what happens to their plaque over a period of a year and a half. Does it get worse? Does it stay steady? Or can we reverse some of it? They gave half the participants a drug called lipitor, 40 milligrams. So that's a type of statin called atorvastatin, and that's a pretty high",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 87.88,
+      "end_s": 117.72,
+      "name": "speech-004",
+      "text": "dose. But the other group got an even stronger, more intense treatment. They got another drug called crestor, also 40 milligrams. And that's a different type of statin called rosuvastatin. And then they also got a second drug on top called the ezetimibe, 10 milligrams of that. All of these drugs lower your cholesterol, but they do it in different ways. Statins put the brakes on your body's production of cholesterol. Zetomybe puts the brakes on your intestine, absorbing cholesterol. But in both cases, the liver",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.72,
+      "end_s": 147.66,
+      "name": "speech-005",
+      "text": "has less cholesterol available, so it's going to pull more of it from the blood, and your blood levels are going to come down. And because they have slightly different modes of action, the typical side effects that we sometimes see on statins like muscle pains, we don't really see that on a ezetimibe. So that becomes important for later. So this trial is comparing intense treatment with even more intense treatment. There's no group with no treatment. These people are coming in with a lot of plaque already. You can't leave them untreated. So let's look at what happened",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 147.66,
+      "end_s": 177.32,
+      "name": "speech-006",
+      "text": "to their blood work. Their LDL cholesterol was about 120 milligrams per deciliter before the trial. Normal is usually under 100, and it dropped to about 70 on the intense treatment and about 40 on the more intense treatment. So that's a 38% drop versus a 65% drop. And when I said that something happened to their arteries that I didn't know was possible, this is what I meant. They got this scan. It's called the CTA, where you get a dye, a contrast",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 177.32,
+      "end_s": 177.76,
+      "name": "speech-007",
+      "text": "injected",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 177.76,
+      "end_s": 207.72,
+      "name": "speech-008",
+      "text": "into your bloodstream, and then you go through a CAT scan. And they can basically image your blood vessels. And total plaque volume in all the coronary territories that the imaged shrink in the intense treatment by 13.6% and in the more intense treatment by 21%. Just to put that in context, we knew from older trials that on statins you can see some reduction of plaque. But usually the numbers we see are smaller. It's 1%, 2%, 5",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 207.72,
+      "end_s": 237.64,
+      "name": "speech-009",
+      "text": "% may be reduction of plaque over a year or so. Now it's different trials, different populations, and the techniques are also different, so we can't really compare head to head. But this is a very encouraging result. You built plaque over years and years over a lifetime, and over a year and a half you can drop 21% of that plaque. That's a pretty exciting result. This shows that the disease is not static, it's not irreversible. We can intervene and change this",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 237.64,
+      "end_s": 238.1,
+      "name": "speech-010",
+      "text": "thing.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 238.1,
+      "end_s": 267.76,
+      "name": "speech-011",
+      "text": "And this gets even better, because they looked at specific types of plaque. So there's two main types of plaque, soft plaque and hardened or calcified plaque. And soft plaque is the more vulnerable type of plaque that's more likely to rupture and cause a heart attack. And their soft plaque shrank by 20% on the intense treatment. These are averages of all the participants and by 28% on the more intense treatment. In this more intense group, 51 out of",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 267.76,
+      "end_s": 297.72,
+      "name": "speech-012",
+      "text": "52 participants had a reduction in their soft plaque, almost everyone. And the authors noticed a clear pattern. The lower their LDL was pushed, the more the plaque shrank. And the type of plaque that I told you got bigger, it was the calcified plaque. It went up in both groups by 42% on the intense treatment and by 62% on the more intense treatment. Although the difference between the two groups didn't reach statistical significance, but clearly both went up. So from",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 297.72,
+      "end_s": 327.7,
+      "name": "speech-013",
+      "text": "everything we know, these changes would be expected to make the plaque more stable overall because there's less soft  plaque. And that's the vulnerable part. And there's more of this harder, more stable material. But here's the catch. And it's a big one. Looking at changes in plaque morphology is not the same thing as actually measuring heart attacks and showing that there's fewer heart attacks. At the end of the day, what you want to know is, does the statin prevent a heart attack? And does it keep me out of the hospital? Or a coffin? So a second brand",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 327.7,
+      "end_s": 357.46,
+      "name": "speech-014",
+      "text": "new trial that also just came out they came out at almost the same time looked at exactly this question in people a lot like you they rounded up about ten thousand people massive trial all over 70 so average age was 75 and they had no diagnosed heart disease dementia or diabetes so this was a relatively healthy population healthier than the folks in the other trial we saw that had a lot of plaque and another cool thing about this one is that they were about 50 50 men and",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 357.46,
+      "end_s": 357.72,
+      "name": "speech-015",
+      "text": "women",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 357.72,
+      "end_s": 387.56,
+      "name": "speech-016",
+      "text": "and this becomes interesting for later so they gave half the participants 40 milligrams of Lipitor, atorvastatin that's the same treatment as the intense group in the previous trial and they gave the other half a placebo a dummy pill here they can actually do that these participants don't have diagnosed heart disease or chest pain or something like that and they're basically asking in this healthier population lower risk population do the statin still help and the participants didn't",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 387.56,
+      "end_s": 417.22,
+      "name": "speech-017",
+      "text": "know which pill they're getting of course and the doctors that are in contact with them also don't know so it's pretty unbiased and here they follow them for longer almost six years of follow up because you're looking at actual heart attacks those take a while to show up so first let's look at their blood work their LDL was about 127 milligrams per deciliter before the trial on the statin it dropped 48 points to 79 roughly on the placebo still dropped a little bit 16 points sometimes this happens",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 417.22,
+      "end_s": 417.88,
+      "name": "speech-018",
+      "text": "they",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 417.88,
+      "end_s": 447.88,
+      "name": "speech-019",
+      "text": "know they're in a trial they know they're being watched sometimes people clean up their act a little they start eating a little cleaner or they start exercising a bit more so the main thing they measured was a combo of these bad cardiovascular events so heart attacks and specifically they're looking at nonfatal heart attacks heart attacks that don't kill or strokes also nonfatal also that don't kill or deaths from cardiovascular disease or an intervention like getting a stent put in any of those",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 447.88,
+      "end_s": 477.38,
+      "name": "speech-020",
+      "text": "four combined so on the placebo group 8.3% of people had one of those so most did not again it's a relatively healthy population no heart disease diagnosed if this was a sicker population we would expect more of these issues and on the statin that number was 6% so the statin is avoiding about one in four of these issues so that's for that combo of all those different issues when they looked just at heart attacks total heart attacks of any kind the number was 2.75%",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 477.38,
+      "end_s": 507.26,
+      "name": "speech-021",
+      "text": "of people on the placebo group again pretty low risk population and 1.6% on the statin so the statin is avoiding about two out of every five heart attacks now you might be wondering these people didn't have diagnosed heart disease how come some of them are having heart attacks they likely had smaller amounts of plaque that didn't cause any symptoms and hadn't been detected we call this subclinical plaque and if it ruptures if it breaks it can still cause problems in a smaller percentage of people looking just",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 507.26,
+      "end_s": 537.02,
+      "name": "speech-022",
+      "text": "at strokes alone there was no significant effect so no significant reduction of strokes on the statin and they also looked at deaths the vast majority of deaths 80% were not from cardiovascular causes again it's a group without a plaque diagnosed or heart disease diagnosed at baseline and in fact the statin did not significantly reduce the number of deaths when we look at general statin data not restricted to a specific age we do see a reduction in deaths so this depends on the characteristics of the population we're looking at likelihood",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 537.02,
+      "end_s": 537.78,
+      "name": "speech-023",
+      "text": "of dying and",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 537.78,
+      "end_s": 567.76,
+      "name": "speech-024",
+      "text": "causes of death and all that all right next we're going to take a look at side effects on the statin which is really important just real quick on funding which is a common question many of these trials looking at medications are supported or have ties to the pharmaceutical industry and the first trial we looked at did this one didn't this one was completely independent and this is becoming more common now that statins are generic and cheap some of these trials are popping up even these large ones that are not pharmaceutical industry funded okay so big",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 567.76,
+      "end_s": 597.58,
+      "name": "speech-025",
+      "text": "question do the statins cause some harm namely are they going to harm your brain do they cause dementia so the study looked at that they saw no significant difference in dementia between the two groups and permanent physical disability also no difference between them so the statin didn't seem to help didn't seem to hurt either when it came to those outcomes okay what about muscle pains because that's pretty common on statins so on the placebo group about 29% of participants had some muscle or bone or",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 597.58,
+      "end_s": 627.4,
+      "name": "speech-026",
+      "text": "joint complaint that's a pretty high number this is an elderly population it's pretty common to have some aches and pains and the number was 32% on the statin so maybe a little higher and then the majority of those issues are not serious the percentage that was serious was .2% in both groups looking at liver issues which is another thing that sometimes happens on statins 0.9% on the placebo group had liver problems and 3.3% on the statin so yeah a little higher there the most common issue",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 627.4,
+      "end_s": 657.32,
+      "name": "speech-027",
+      "text": "pertaining to liver is the liver enzymes going up on a blood test serious liver or gallbladder issues were .1% and .2% and then blood sugar and diabetes related issues this is another very common question when it comes to statins 2.7% on placebo and 4% on statins so it is something to keep an eye on and out of those the percentage that was serious issues was less than .1% in both groups and finally nervous system",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 657.32,
+      "end_s": 657.88,
+      "name": "speech-028",
+      "text": "complaints",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 657.88,
+      "end_s": 687.58,
+      "name": "speech-029",
+      "text": "were the same in both groups 23.5% now I've actually dealt with some of this in my own family a very close family member started a statin not long ago and shortly after complained of some pain on her back that's not typical of statins but just in case we stopped the statin and the pain went away a couple days later and then we started the statin again at half dose and she had no complaints and her blood work looked great at that dose everything on target she actually responded",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 687.58,
+      "end_s": 717.58,
+      "name": "speech-030",
+      "text": "really well so we just left it at that half dose so sometimes you can solve the issue that simply another strategy is taking the statin every other day also some people can't tolerate Lipitor but they do fine on Crestor so that's another thing to bear in mind and with all of these work with your doctor on this don't do this alone and also different medications that have a similar end result to statins we talked about ezetimibe and Repatha is another one great medication that's becoming more commonly used all of this of",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 717.58,
+      "end_s": 717.92,
+      "name": "speech-031",
+      "text": "course is",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 717.92,
+      "end_s": 747.88,
+      "name": "speech-032",
+      "text": "if you need the meds if you have great numbers just with diet and exercise perfect but if you already have a lot of plaque or you can't optimize your numbers just with diet then the meds can help now we said it got interesting when we looked at men versus women and what they found is that the benefit of statins that reduction in cardiovascular events like heart attacks was only significant in men in women there was no significant difference between the statin and the placebo group",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 747.88,
+      "end_s": 777.76,
+      "name": "speech-033",
+      "text": "women have fewer heart attacks to begin with fewer heart issues in general when matched for age so that's probably part of the explanation also the authors warn that they didn't perform statistical adjustments for multiple comparisons and also they didn't statistically compare between men and women so we don't really know if they're officially statistically different so some caveats there it's an interesting observation to keep an eye on and this actually was similar",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 777.76,
+      "end_s": 807.22,
+      "name": "speech-034",
+      "text": "for blood pressure and BMI so they saw that benefit of the statins with a systolic blood pressure that's the higher value in your reading over 128 but people who had it under 128 millimeters mercury there was no significant difference between statin and placebo and for BMI they saw the benefit for overweight or obese BMI over 25 but under 25 again no significant benefit interesting observations again the exact same statistical caveats",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 807.22,
+      "end_s": 837.14,
+      "name": "speech-035",
+      "text": "that we said for the sexes apply here when we look at general statin data the large data sets not restricting to this age we don't really see this there's a large meta analysis looking at 26 randomized control trials and they found the benefit of statins reducing cardiovascular events like heart attacks in both men and women it was actually a little stronger than men it was like 30 something percent reduction in men and 27 percent in women but significant in both and also for all blood pressure and",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 837.14,
+      "end_s": 837.68,
+      "name": "speech-036",
+      "text": "all BMI",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 837.68,
+      "end_s": 867.44,
+      "name": "speech-037",
+      "text": "ranges they see a significant benefit so interesting observation here with this older population to keep in mind TBD to some extent this makes sense if your blood pressure is great and you're a healthy body weight your overall risk cardiovascular and risk of disease in general is lower so there's less to prevent all good things to bring up in your conversations with your doctor what if you want to shrink your plaque just by playing with your foods not using any medication is that possible we went over exactly",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 867.44,
+      "end_s": 873.339,
+      "name": "speech-038",
+      "text": "how to do that in this previous video watch that next",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 90.0,
+      "name": "text-shot-01",
+      "text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 90.0,
+      "end_s": 180.0,
+      "name": "text-shot-02",
+      "text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 270.0,
+      "name": "text-shot-03",
+      "text": "38% / 65% · 13.6% (outcome rows as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 270.0,
+      "end_s": 360.0,
+      "name": "text-shot-04",
+      "text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 360.0,
+      "end_s": 450.0,
+      "name": "text-shot-05",
+      "text": "“LDL REDUCTION” (pictogram arrays as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 450.0,
+      "end_s": 540.0,
+      "name": "text-shot-06",
+      "text": "“STATIN” / “PLACEBO” · “LDL REDUCTION ↓48 mg/dL” / “↓16 mg/dL” · “Coming up: Side effects”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 540.0,
+      "end_s": 660.0,
+      "name": "text-shot-07",
+      "text": "“Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults” (paper as shown) · “PLACEBO” / “STATIN” · “DEMENTIA — No significant difference” · “MUSCLE, BONE & JOINT COMPLAINTS 29.4%” · “SERIOUS 0.2%”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 750.0,
+      "end_s": 840.0,
+      "name": "text-shot-09",
+      "text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 840.0,
+      "end_s": 873.0,
+      "name": "text-shot-10",
+      "text": "“LOWER RISK”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 90.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 90.0,
+      "end_s": 180.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 270.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 270.0,
+      "end_s": 360.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 360.0,
+      "end_s": 450.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 450.0,
+      "end_s": 540.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 540.0,
+      "end_s": 660.0,
+      "name": "sound-shot-07",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 660.0,
+      "end_s": 750.0,
+      "name": "sound-shot-08",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 750.0,
+      "end_s": 840.0,
+      "name": "sound-shot-09",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 840.0,
+      "end_s": 873.0,
+      "name": "sound-shot-10",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 0.0,
+      "end_s": 90.0,
+      "name": "inset-shot-01",
+      "matched_term": "icon",
+      "evidence_field_text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)"
+     },
+     {
+      "start_s": 90.0,
+      "end_s": 180.0,
+      "name": "inset-shot-02",
+      "matched_term": "graphic",
+      "evidence_field_text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”"
+     },
+     {
+      "start_s": 270.0,
+      "end_s": 360.0,
+      "name": "inset-shot-04",
+      "matched_term": "graphic",
+      "evidence_field_text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)"
+     },
+     {
+      "start_s": 360.0,
+      "end_s": 450.0,
+      "name": "inset-shot-05",
+      "matched_term": "icon",
+      "evidence_field_text": "“LDL REDUCTION” (pictogram arrays as displayed)"
+     },
+     {
+      "start_s": 750.0,
+      "end_s": 840.0,
+      "name": "inset-shot-09",
+      "matched_term": "graphic",
+      "evidence_field_text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 10,
+    "BEAT": 127,
+    "SPEECH": 38,
+    "TEXT": 9,
+    "MUSIC-SFX": 10,
+    "INSET-GRAPHIC": 5,
+    "CTA": 0
+   },
+   "text_overlay_markers": [
+    {
+     "t_s": 434.2004,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 528.5947,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 530.9304,
+     "verdict": "caption pop / overlay change"
+    }
+   ],
+   "otio": "otio/01-carvalho.otio"
+  },
+  "04-tardibabe": {
+   "file": "videos/04.mp4",
+   "fps": 30.0,
+   "duration_s": 56.433,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "name": "shot-01",
+      "scale": "CU",
+      "action": "Her face in close-up, a tear track on her cheek; she collects a sample with a swab.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 4.0,
+      "end_s": 8.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "The microscope in a dark, purple-lit lab; the slide goes on the stage.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 8.0,
+      "end_s": 22.0,
+      "name": "shot-03",
+      "scale": "ECU",
+      "action": "Pure microscopy: dried-tear crystallization ('ferning') — fern and fractal crystal structures fill the frame, teal-green fields first.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 22.0,
+      "end_s": 37.0,
+      "name": "shot-04",
+      "scale": "ECU",
+      "action": "Microscopy continues: star crystals and fern fronds on magenta and deep-blue polarized fields; pattern density varies from sparse stars to dense forests.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 37.0,
+      "end_s": 52.0,
+      "name": "shot-05",
+      "scale": "ECU",
+      "action": "Microscopy closes: the densest crystal forests, teal-blue fields packed edge to edge.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 52.0,
+      "end_s": 56.0,
+      "name": "shot-06",
+      "scale": "FS",
+      "action": "Black end card: her tardigrade logo and handle.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.8667,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 4.8667,
+      "end_s": 7.7667,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 7.7667,
+      "end_s": 11.1,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 11.1,
+      "end_s": 13.8333,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 13.8333,
+      "end_s": 17.7667,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 17.7667,
+      "end_s": 20.2333,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 20.2333,
+      "end_s": 21.9,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 21.9,
+      "end_s": 23.2333,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 23.2333,
+      "end_s": 26.4667,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 26.4667,
+      "end_s": 28.0333,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 28.0333,
+      "end_s": 29.3667,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 29.3667,
+      "end_s": 32.5667,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 32.5667,
+      "end_s": 34.1667,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 34.1667,
+      "end_s": 35.8333,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 35.8333,
+      "end_s": 38.7,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 38.7,
+      "end_s": 40.2667,
+      "name": "beat-016"
+     },
+     {
+      "start_s": 40.2667,
+      "end_s": 41.9,
+      "name": "beat-017"
+     },
+     {
+      "start_s": 41.9,
+      "end_s": 44.8,
+      "name": "beat-018"
+     },
+     {
+      "start_s": 44.8,
+      "end_s": 46.4,
+      "name": "beat-019"
+     },
+     {
+      "start_s": 46.4,
+      "end_s": 52.4333,
+      "name": "beat-020"
+     },
+     {
+      "start_s": 52.4333,
+      "end_s": 56.433,
+      "name": "beat-021"
+     }
+    ],
+    "SPEECH": [],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "name": "text-shot-01",
+      "text": "“What do tears look like under the microscope?”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 52.0,
+      "end_s": 56.0,
+      "name": "text-shot-06",
+      "text": "“@tardibabe”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "name": "sound-shot-01",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 4.0,
+      "end_s": 8.0,
+      "name": "sound-shot-02",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 8.0,
+      "end_s": 22.0,
+      "name": "sound-shot-03",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 22.0,
+      "end_s": 37.0,
+      "name": "sound-shot-04",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 37.0,
+      "end_s": 52.0,
+      "name": "sound-shot-05",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 52.0,
+      "end_s": 56.0,
+      "name": "sound-shot-06",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 22.0,
+      "end_s": 37.0,
+      "name": "inset-shot-04",
+      "matched_term": "graphic",
+      "evidence_field_text": "None."
+     },
+     {
+      "start_s": 52.0,
+      "end_s": 56.0,
+      "name": "inset-shot-06",
+      "matched_term": "logo",
+      "evidence_field_text": "“@tardibabe”"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 6,
+    "BEAT": 21,
+    "SPEECH": 0,
+    "TEXT": 2,
+    "MUSIC-SFX": 6,
+    "INSET-GRAPHIC": 2,
+    "CTA": 0
+   },
+   "text_overlay_markers": [
+    {
+     "t_s": 15.7333,
+     "verdict": "caption pop / overlay change"
+    }
+   ],
+   "otio": "otio/04-tardibabe.otio"
+  },
+  "19-insideyourbody": {
+   "file": "videos/19.mp4",
+   "fps": 30.0,
+   "duration_s": 75.667,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 8.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "An anatomical figure drinks a raw egg from a glass; the yolk descends the esophagus.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 8.0,
+      "end_s": 20.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "Stomach sequence: two yolks sit in rising stomach fluid as the narration sets up digestion.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 20.0,
+      "end_s": 36.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Breakdown: stomach acid and digestive enzymes dissolve the yolks into particles.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 44.0,
+      "name": "shot-04",
+      "scale": "ECU",
+      "action": "The risk twist: green bacteria colonies appear on the intestinal wall.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "shot-05",
+      "scale": "ECU",
+      "action": "Absorption: amino-acid particles pass through the villi of the small intestine into the bloodstream.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 60.0,
+      "end_s": 76.0,
+      "name": "shot-06",
+      "scale": "FS",
+      "action": "Delivery and verdict: muscle tissue lit with an energy effect, then a full-body X-ray view delivers the efficiency verdict.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 7.7667,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 7.7667,
+      "end_s": 20.8667,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 20.8667,
+      "end_s": 28.2,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 28.2,
+      "end_s": 36.2,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 36.2,
+      "end_s": 51.6667,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 51.6667,
+      "end_s": 59.6667,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 59.6667,
+      "end_s": 67.6667,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 67.6667,
+      "end_s": 75.667,
+      "name": "beat-008"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.72,
+      "name": "speech-001",
+      "text": "Most people think eating raw eggs gives you more protein. But what actually happens inside your body when you swallow one? The moment you drink it, the raw egg slides smoothly down your esophagus and drops straight into your stomach. But here's what most people don't realize. Your body treats it very differently than a cooked egg. Your stomach acid immediately attacks it, unfolding the egg's proteins and starting to break its structure apart. Then, digestive enzymes",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.72,
+      "end_s": 57.8,
+      "name": "speech-002",
+      "text": "step in like tiny scissors, cutting those long proteins into smaller pieces called peptides. But at the same time, there's a hidden risk. Bacteria like salmonella can survive and move into your intestines. As the mixture moves into your small intestine, those peptides are broken down even further into amino acids. Tiny finger-like structures called villi absorb these amino acids, pulling them",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 57.8,
+      "end_s": 75.667,
+      "name": "speech-003",
+      "text": "into your bloodstream. From there, your body delivers them to your muscles, helping repair and rebuild microscopic damage from daily movement or exercise. But here's the catch. With a raw egg, your body absorbs only about half the protein, meaning more effort, less",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 8.0,
+      "name": "text-shot-01",
+      "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 8.0,
+      "end_s": 20.0,
+      "name": "text-shot-02",
+      "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 20.0,
+      "end_s": 36.0,
+      "name": "text-shot-03",
+      "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 44.0,
+      "name": "text-shot-04",
+      "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "text-shot-05",
+      "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 60.0,
+      "end_s": 76.0,
+      "name": "text-shot-06",
+      "text": "“BUT HERE'S THE CATCH” · “DELIVERS THEM TO YOUR MUSCLES…” · “FROM DAILY MOVEMENT OR EXERCISE” · “YOUR BODY ABSORBS ONLY…” · “MEANING MORE EFFORT LESS BENEFIT”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 8.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 8.0,
+      "end_s": 20.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 20.0,
+      "end_s": 36.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 44.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 60.0,
+      "end_s": 76.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 6,
+    "BEAT": 8,
+    "SPEECH": 3,
+    "TEXT": 6,
+    "MUSIC-SFX": 6,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/19-insideyourbody.otio"
+  },
+  "05-massspec": {
+   "file": "videos/05.mp4",
+   "fps": 29.97,
+   "duration_s": 59.993,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "name": "shot-01",
+      "scale": "CU",
+      "action": "Hands-only lab work: gloved hands pipette a yellow sauce sample; tubes sit in an orange rack; a vial of H2O; samples are loaded into a centrifuge rotor.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 28.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "Two microcentrifuge tubes are held to camera with orange layers separated; tubes are racked; the mass spectrometer (a Waters Xevo-class instrument) and its plumbing.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 28.0,
+      "end_s": 44.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Screen recordings: instrument software, method settings, a chromatogram peak rising, compound tables resolving.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "The reveal, as a text list over the data: the compounds found in the seasoning.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 5.038,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 5.038,
+      "end_s": 6.6066,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 6.6066,
+      "end_s": 10.1765,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 10.1765,
+      "end_s": 14.2472,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 14.2472,
+      "end_s": 18.1512,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 18.1512,
+      "end_s": 19.5192,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 19.5192,
+      "end_s": 22.8559,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 22.8559,
+      "end_s": 26.8936,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 26.8936,
+      "end_s": 27.961,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 27.961,
+      "end_s": 34.2339,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 34.2339,
+      "end_s": 44.4444,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 44.4444,
+      "end_s": 46.4464,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 46.4464,
+      "end_s": 52.2856,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 52.2856,
+      "end_s": 57.7244,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 57.7244,
+      "end_s": 58.9256,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 58.9256,
+      "end_s": 59.993,
+      "name": "beat-016"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.21,
+      "end_s": 14.05,
+      "name": "speech-001",
+      "text": "what is in the meat, with some meat in it, add one mil of water, going to sonicate the mixture.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 14.05,
+      "end_s": 34.64,
+      "name": "speech-002",
+      "text": "The fatty layer going to the top, let's spin this out. Spin this guy out, analyze the murky layer in the middle. Alright so there's the layer separated and it's into the end. Small molecules on the big boy, the Xevo. Feets off,",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 34.64,
+      "end_s": 36.56,
+      "name": "speech-003",
+      "text": "like this,",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 36.56,
+      "end_s": 59.993,
+      "name": "speech-004",
+      "text": "quick preview how we're doing things, no exclusion list, ramp on the collision energy, but look at the gradient. The emz mine and looks like this and then you can probably feel identified. We have a carnicine, feel bromine, a carnitin, it's",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "name": "text-shot-01",
+      "text": "“Part 3 Finale — Small molecules 'Seasoning'” (header, throughout)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 28.0,
+      "name": "text-shot-02",
+      "text": "Header continues: “Part 3 Finale — Small molecules 'Seasoning'”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 28.0,
+      "end_s": 44.0,
+      "name": "text-shot-03",
+      "text": "Instrument software UI: method settings, chromatogram, compound tables (as displayed).",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "text-shot-04",
+      "text": "“Carnosine 🥩, Theobromine 🍫, Carnitine 🥩, Cholesterol 🧈, Citric acid 🍋, Putrescine 🤢”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 28.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 28.0,
+      "end_s": 44.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 60.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 4,
+    "BEAT": 16,
+    "SPEECH": 4,
+    "TEXT": 4,
+    "MUSIC-SFX": 4,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/05-massspec.otio"
+  },
+  "09-foodactions": {
+   "file": "videos/09.mp4",
+   "fps": 30.0,
+   "duration_s": 251.067,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 24.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling capsules, a mortar and pestle, then history — a sepia pyramid photograph (garlic in ancient Egypt).",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 48.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "A clean 3D garlic clove on a plate; a honeycomb structure; a knife slices the clove; a cell shatters into fragments around a sphere — crushing as molecular release, visualized.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 72.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Molecule cards name the chemistry: 'Alliin (Amino Acid)' and 'Alliinase (Enzyme)' combine into the 'Allicin' card; a particle cluster resolves.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 72.0,
+      "end_s": 96.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "A woman holds a clove at her lips; hands mince fresh garlic; inside the body, red blood cells carry particles through a vessel.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 96.0,
+      "end_s": 120.0,
+      "name": "shot-05",
+      "scale": "CU",
+      "action": "Gas labels appear — H₂S, NO — then a brick-pattern vessel-wall diagram: the mechanism drawn as masonry.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 120.0,
+      "end_s": 150.0,
+      "name": "shot-06",
+      "scale": "CU",
+      "action": "Artery cross-sections with cells flowing through; a kidney illustration; vessel interiors; a molecule cluster — the system tour completes.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 150.0,
+      "end_s": 180.0,
+      "name": "shot-07",
+      "scale": "MS",
+      "action": "The evidence card: a bar chart of the clinical trial — systolic blood pressure, baseline vs post-trial, a drop of 11.2 mmHg as drawn; then a garlic clove and a capsule converge by arrows on the same vessel cross-section.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 204.0,
+      "name": "shot-08",
+      "scale": "CU",
+      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass — time and preparation as the conditions.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 204.0,
+      "end_s": 228.0,
+      "name": "shot-09",
+      "scale": "CU",
+      "action": "Still lifes alternate the two forms — garlic measured out, peeled cloves, capsules in a tray and spilling from a bottle — and a vintage market photograph grounds the ingredient in ordinary food history.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 228.0,
+      "end_s": 251.0,
+      "name": "shot-10",
+      "scale": "MS",
+      "action": "Final beats: a board with garlic; a lifestyle triptych — trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 16.0,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 16.0,
+      "end_s": 23.7,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 23.7,
+      "end_s": 27.0,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 29.5667,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 29.5667,
+      "end_s": 31.0333,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 31.0333,
+      "end_s": 32.5,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 32.5,
+      "end_s": 34.3333,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 34.3333,
+      "end_s": 35.4333,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 35.4333,
+      "end_s": 39.4997,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 39.4997,
+      "end_s": 46.0997,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 46.0997,
+      "end_s": 67.2663,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 67.2663,
+      "end_s": 69.8,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 69.8,
+      "end_s": 76.7663,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 76.7663,
+      "end_s": 84.0997,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 84.0997,
+      "end_s": 90.2997,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 90.2997,
+      "end_s": 115.8663,
+      "name": "beat-016"
+     },
+     {
+      "start_s": 115.8663,
+      "end_s": 123.533,
+      "name": "beat-017"
+     },
+     {
+      "start_s": 123.533,
+      "end_s": 130.8,
+      "name": "beat-018"
+     },
+     {
+      "start_s": 130.8,
+      "end_s": 133.7663,
+      "name": "beat-019"
+     },
+     {
+      "start_s": 133.7663,
+      "end_s": 142.1663,
+      "name": "beat-020"
+     },
+     {
+      "start_s": 142.1663,
+      "end_s": 165.1333,
+      "name": "beat-021"
+     },
+     {
+      "start_s": 165.1333,
+      "end_s": 171.3333,
+      "name": "beat-022"
+     },
+     {
+      "start_s": 171.3333,
+      "end_s": 178.2667,
+      "name": "beat-023"
+     },
+     {
+      "start_s": 178.2667,
+      "end_s": 183.3997,
+      "name": "beat-024"
+     },
+     {
+      "start_s": 183.3997,
+      "end_s": 188.8663,
+      "name": "beat-025"
+     },
+     {
+      "start_s": 188.8663,
+      "end_s": 207.4333,
+      "name": "beat-026"
+     },
+     {
+      "start_s": 207.4333,
+      "end_s": 214.0663,
+      "name": "beat-027"
+     },
+     {
+      "start_s": 214.0663,
+      "end_s": 216.9997,
+      "name": "beat-028"
+     },
+     {
+      "start_s": 216.9997,
+      "end_s": 220.6333,
+      "name": "beat-029"
+     },
+     {
+      "start_s": 220.6333,
+      "end_s": 225.0,
+      "name": "beat-030"
+     },
+     {
+      "start_s": 225.0,
+      "end_s": 230.4667,
+      "name": "beat-031"
+     },
+     {
+      "start_s": 230.4667,
+      "end_s": 236.3663,
+      "name": "beat-032"
+     },
+     {
+      "start_s": 236.3663,
+      "end_s": 240.3667,
+      "name": "beat-033"
+     },
+     {
+      "start_s": 240.3667,
+      "end_s": 244.0333,
+      "name": "beat-034"
+     },
+     {
+      "start_s": 244.0333,
+      "end_s": 251.067,
+      "name": "beat-035"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.54,
+      "name": "speech-001",
+      "text": "One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if you swallow a whole clove of garlic, you won't get any of those benefits. A completely",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.54,
+      "end_s": 57.66,
+      "name": "speech-002",
+      "text": "intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 57.66,
+      "end_s": 87.52,
+      "name": "speech-003",
+      "text": "compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 87.52,
+      "end_s": 117.36,
+      "name": "speech-004",
+      "text": "circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.36,
+      "end_s": 117.86,
+      "name": "speech-005",
+      "text": "forced to",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.86,
+      "end_s": 148.1,
+      "name": "speech-006",
+      "text": "relax and widen. Within 15 minutes of eating that crushed clove, you have physically expanded your body's internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 148.1,
+      "end_s": 177.84,
+      "name": "speech-007",
+      "text": "They bind to the ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 177.84,
+      "end_s": 207.84,
+      "name": "speech-008",
+      "text": "actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 207.84,
+      "end_s": 237.8,
+      "name": "speech-009",
+      "text": "rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 237.8,
+      "end_s": 251.067,
+      "name": "speech-010",
+      "text": "medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 24.0,
+      "name": "text-shot-01",
+      "text": "“Mechanical Strain” (vessel diagram)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 72.0,
+      "name": "text-shot-03",
+      "text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 96.0,
+      "end_s": 120.0,
+      "name": "text-shot-05",
+      "text": "“H₂S” · “NO”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 150.0,
+      "end_s": 180.0,
+      "name": "text-shot-07",
+      "text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 204.0,
+      "name": "text-shot-08",
+      "text": "“TEMP” · “Alliin (Precursor)”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 24.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 48.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 72.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 72.0,
+      "end_s": 96.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 96.0,
+      "end_s": 120.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 120.0,
+      "end_s": 150.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 150.0,
+      "end_s": 180.0,
+      "name": "sound-shot-07",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 204.0,
+      "name": "sound-shot-08",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 204.0,
+      "end_s": 228.0,
+      "name": "sound-shot-09",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 228.0,
+      "end_s": 251.0,
+      "name": "sound-shot-10",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 0.0,
+      "end_s": 24.0,
+      "name": "inset-shot-01",
+      "matched_term": "diagram",
+      "evidence_field_text": "“Mechanical Strain” (vessel diagram)"
+     },
+     {
+      "start_s": 48.0,
+      "end_s": 72.0,
+      "name": "inset-shot-03",
+      "matched_term": "equation",
+      "evidence_field_text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”"
+     },
+     {
+      "start_s": 96.0,
+      "end_s": 120.0,
+      "name": "inset-shot-05",
+      "matched_term": "diagram",
+      "evidence_field_text": "“H₂S” · “NO”"
+     },
+     {
+      "start_s": 120.0,
+      "end_s": 150.0,
+      "name": "inset-shot-06",
+      "matched_term": "diagram",
+      "evidence_field_text": "None."
+     },
+     {
+      "start_s": 150.0,
+      "end_s": 180.0,
+      "name": "inset-shot-07",
+      "matched_term": "chart",
+      "evidence_field_text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)"
+     },
+     {
+      "start_s": 180.0,
+      "end_s": 204.0,
+      "name": "inset-shot-08",
+      "matched_term": "diagram",
+      "evidence_field_text": "“TEMP” · “Alliin (Precursor)”"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 10,
+    "BEAT": 35,
+    "SPEECH": 10,
+    "TEXT": 5,
+    "MUSIC-SFX": 10,
+    "INSET-GRAPHIC": 6,
+    "CTA": 0
+   },
+   "text_overlay_markers": [
+    {
+     "t_s": 6.1333,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 11.9667,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 59.2,
+     "verdict": "caption pop / overlay change"
+    },
+    {
+     "t_s": 197.6,
+     "verdict": "caption pop / overlay change"
+    }
+   ],
+   "otio": "otio/09-foodactions.otio"
+  },
+  "18-iybdaily": {
+   "file": "videos/18.mp4",
+   "fps": 24.0,
+   "duration_s": 46.542,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 12.0,
+      "name": "shot-01",
+      "scale": "CU",
+      "action": "Glossy AI stills with slow zooms: garlic bulbs in dramatic firelight and smoke; a halved bulb glowing inside a blue vessel-like space.",
+      "join_mechanism_out": "dissolve (panel label; NOT corroborated by V4-2 candidate adjudication where that board was measured)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 28.0,
+      "name": "shot-02",
+      "scale": "ECU",
+      "action": "Fiery orange fluid with molecular structures; red blood cells drifting; a glowing molecule chain beside a single large cell.",
+      "join_mechanism_out": "dissolve (panel label; NOT corroborated by V4-2 candidate adjudication where that board was measured)"
+     },
+     {
+      "start_s": 28.0,
+      "end_s": 44.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Artery-wall cross-sections: cells begin flowing and golden light builds inside the vessel until it is fully lit.",
+      "join_mechanism_out": "dissolve (panel label; NOT corroborated by V4-2 candidate adjudication where that board was measured)"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 47.0,
+      "name": "shot-04",
+      "scale": "FS",
+      "action": "Title card closes the Reel.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.7913,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 6.7913,
+      "end_s": 16.9163,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 16.9163,
+      "end_s": 17.6667,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 17.6667,
+      "end_s": 19.5833,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 19.5833,
+      "end_s": 24.125,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 24.125,
+      "end_s": 25.1667,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 25.1667,
+      "end_s": 38.6663,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 38.6663,
+      "end_s": 46.542,
+      "name": "beat-008"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.74,
+      "name": "speech-001",
+      "text": "You crushed garlic into dinner last night, so where is it right now? Not in your stomach anymore. Chewing breaks the cloves open and an enzyme wakes up a sulfur compound called allicin. Your stomach acid takes the garlic apart, freeing those compounds into your gut. From the gut, they slip into your bloodstream, riding the blood like tiny messengers, heading straight for your blood vessels. Inside the vessel walls, research suggests those compounds help the vessels relax",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.74,
+      "end_s": 46.542,
+      "name": "speech-002",
+      "text": "and widen a little, so blood flows more freely. That is real biology, not a miracle cure, just chemistry doing its quiet work.",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 44.0,
+      "end_s": 47.0,
+      "name": "text-shot-04",
+      "text": "“Inside Your Body — Daily”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 12.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 28.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 28.0,
+      "end_s": 44.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 44.0,
+      "end_s": 47.0,
+      "name": "sound-shot-04",
+      "sound_raw": "No speech in this shot. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 4,
+    "BEAT": 8,
+    "SPEECH": 2,
+    "TEXT": 1,
+    "MUSIC-SFX": 4,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/18-iybdaily.otio"
+  },
+  "20-anatomybite": {
+   "file": "videos/20.mp4",
+   "fps": 30.0,
+   "duration_s": 33.1,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "name": "shot-01",
+      "scale": "CU",
+      "action": "A man's profile with anatomy exposed — lungs, heart, vessels visible under the skin.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "Torso view: a golden stream descends through the body.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 18.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "Stomach particles, then the intestine with bacteria.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "Heart and vessel map, then a vessel interior with red cells.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 33.0,
+      "name": "shot-05",
+      "scale": "ECU",
+      "action": "Glowing immune cells in close-up for the closing claim.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 1.3997,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 1.3997,
+      "end_s": 7.133,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 7.133,
+      "end_s": 10.5997,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 10.5997,
+      "end_s": 13.9333,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 13.9333,
+      "end_s": 15.4663,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 15.4663,
+      "end_s": 21.4663,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 21.4663,
+      "end_s": 27.4663,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 27.4663,
+      "end_s": 29.4663,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 29.4663,
+      "end_s": 30.9,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 30.9,
+      "end_s": 33.1,
+      "name": "beat-010"
+     }
+    ],
+    "SPEECH": [],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "name": "text-shot-01",
+      "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "name": "text-shot-02",
+      "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 18.0,
+      "name": "text-shot-03",
+      "text": "“IT REACHES YOUR GUT”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "text-shot-04",
+      "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 33.0,
+      "name": "text-shot-05",
+      "text": "“ONE CLOVE, YOUR WHOLE BODY”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "name": "sound-shot-01",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 5.0,
+      "end_s": 10.0,
+      "name": "sound-shot-02",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 10.0,
+      "end_s": 18.0,
+      "name": "sound-shot-03",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 18.0,
+      "end_s": 24.0,
+      "name": "sound-shot-04",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 33.0,
+      "name": "sound-shot-05",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 5,
+    "BEAT": 10,
+    "SPEECH": 0,
+    "TEXT": 5,
+    "MUSIC-SFX": 5,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/20-anatomybite.otio"
+  },
+  "02-foodsciencebabe": {
+   "file": "videos/02.mp4",
+   "fps": 29.9954,
+   "duration_s": 215.467,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 33.0,
+      "name": "shot-01",
+      "scale": "MCU",
+      "action": "Stitch format: another creator's video plays in an inset (pouring water over pre-shredded cheese to 'wash off' the coating) while Erin reacts in the main frame, captions carrying her response.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 33.0,
+      "end_s": 70.0,
+      "name": "shot-02",
+      "scale": "MCU",
+      "action": "Full-frame to camera at home (green fleece): the pivot from mockery to dose — natamycin the medication vs natamycin in food.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 70.0,
+      "end_s": 160.0,
+      "name": "shot-03",
+      "scale": "MCU",
+      "action": "The documents come on screen and stay: the CFR regulation text, then the WHO/JECFA safety evaluation (ninety-ninth meeting, November 2024). She reads the exposure estimates off the page, the evaluation's own tables behind her.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 160.0,
+      "end_s": 216.0,
+      "name": "shot-04",
+      "scale": "MCU",
+      "action": "Close: natamycin is an antifungal, also used as a pesticide/fungicide — and the conclusion is addressed to the fear itself.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 32.9047,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 32.9047,
+      "end_s": 42.0732,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 42.0732,
+      "end_s": 54.3747,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 54.3747,
+      "end_s": 63.7099,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 63.7099,
+      "end_s": 74.8446,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 74.8446,
+      "end_s": 84.5798,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 84.5798,
+      "end_s": 90.6474,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 90.6474,
+      "end_s": 100.9486,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 100.9486,
+      "end_s": 111.4502,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 111.4502,
+      "end_s": 115.1178,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 115.1178,
+      "end_s": 146.656,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 146.656,
+      "end_s": 156.1238,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 156.1238,
+      "end_s": 171.4599,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 171.4599,
+      "end_s": 188.9626,
+      "name": "beat-014"
+     },
+     {
+      "start_s": 188.9626,
+      "end_s": 202.598,
+      "name": "beat-015"
+     },
+     {
+      "start_s": 202.598,
+      "end_s": 210.5659,
+      "name": "beat-016"
+     },
+     {
+      "start_s": 210.5659,
+      "end_s": 215.467,
+      "name": "beat-017"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.98,
+      "name": "speech-001",
+      "text": "Shredded cheese here. Pre-shredded. This is filtered water. And let's pour some water over the pre-shredded cheese. Do you see that water? It was completely clear. Now, look at the water. This is what all the anti-caking agents... Oh no, search makes water cloudy! Ah, but did you know that there's also natamycin added to shredded cheese, which is an anti-fungal medication that isn't indicated for oral use and it can also be utilized as a pesticide in the agricultural industry that's directly added to your cheese? Ah, maybe we shouldn't shame people for",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.98,
+      "end_s": 57.9,
+      "name": "speech-002",
+      "text": "their valid concerns about food additives. Ah, okay, so natamycin is an anti-fungal, which is why it can be used as a medication, and it can also be used in food to prevent mold growth. So one, dose matters. Yes, the medication that is supposed to be used in your eyes is not indicated for oral consumption because the dose in that medication is a lot larger than the dose in food. Of course, the medication that is supposed to be used in your eyes is not supposed",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 57.9,
+      "end_s": 87.4,
+      "name": "speech-003",
+      "text": "to be ingested. As you can see here, it's a proof for use on cheese on amounts not to exceed 20 parts per million. The dose prescribed for a fungal eye medication is about 40 milligrams per day. An acceptable daily intake was also established by the World Health Organization of 0 to 0.3 milligrams per kilogram of body weight. According to a World Health Organization report, if you were to assume that all of the cheese that somebody were to consume contained natamycin, which isn't the case, but if you were to assume that it did, somebody who consumes a lot of cheese would be exposed to about 0",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 87.4,
+      "end_s": 117.4,
+      "name": "speech-004",
+      "text": ".02 milligrams per kilogram of body weight per day, which amounts to about 1.4 milligrams per day for somebody weighing about 150 pounds. Again, the dose in the eye medication is about 40 milligrams per day, which is why you should not consume the eye medication. This is actually a very timely topic, considering Jack Fah's recent safety evaluation of certain food additives, which includes natamycin. This was published November 4th, 2024, so very recently. So in this report, they have estimates of dietary exposure to natamycin. In estimates range up to 0.12 milligrams",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.4,
+      "end_s": 117.72,
+      "name": "speech-005",
+      "text": "per",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.72,
+      "end_s": 147.64,
+      "name": "speech-006",
+      "text": "kilogram of body weight per day for children and 0.09 milligrams per kilogram of body weight per day for adults. Estimates of high dietary exposure, so assuming that all of those foods that could contain natamycin were at the highest levels, that would end up being 0.25 milligrams per kilogram of body weight per day for children and up to 0.18 milligrams per kilogram of body weight per day for adults. So even at that highest estimate, it's still below the 0.3 milligrams per kilogram of body weight per day, ADI established by the World Health Organization. I reaffirmed that ADI",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 147.64,
+      "end_s": 177.48,
+      "name": "speech-007",
+      "text": "of 0.2.3 milligrams per kilogram of body weight per day. And concluded that dietary exposure to natamycin was of no toxicological concern. And the fact that it can be used as a pesticide in agriculture, again at much higher doses than we consume in foods, of course, yes, because pesticide is an umbrella term that includes things like fungicides. It is an antifungal, and so it can be used as a pesticide or fungicide. So really, this just comes down to dose. The dose in the eye medication is of course much higher than the dose that you would consume in",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 177.48,
+      "end_s": 178.02,
+      "name": "speech-008",
+      "text": "foods.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 178.02,
+      "end_s": 207.82,
+      "name": "speech-009",
+      "text": "And also just because something can be used as a pesticide, that doesn't mean that it's unsafe to consume either. I mean, things like vinegar can be used to kill weeds that would be considered a pesticide, but obviously vinegar can be consumed safely as well. So yeah, no shaming here, just a science-based explanation about why you don't need to be afraid of this ingredient in your food. And of course, it is on the label, so if you do want to avoid it for some reason, it's on the label, and you don't need to buy shredded cheese with that ingredient in it. However, scaring people about perfectly safe additives like the starch in that video that was stitched, as",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 207.82,
+      "end_s": 215.467,
+      "name": "speech-010",
+      "text": "well as this ingredient, a mold inhibitor, really isn't helpful and just adds to unnecessary",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 33.0,
+      "name": "text-shot-01",
+      "text": "Word-by-word captions throughout (incl. the stitched clip's own line about pouring filtered water over the cheese).",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 33.0,
+      "end_s": 70.0,
+      "name": "text-shot-02",
+      "text": "Word-by-word captions throughout.",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 70.0,
+      "end_s": 160.0,
+      "name": "text-shot-03",
+      "text": "CFR text: “approved for use on cheese” · JECFA document (as displayed): “3.3 Estimates of dietary exposure to natamycin” · “mean estimates range up to 0.12”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 160.0,
+      "end_s": 216.0,
+      "name": "text-shot-04",
+      "text": "Word-by-word captions throughout.",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 33.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 33.0,
+      "end_s": 70.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 70.0,
+      "end_s": 160.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 160.0,
+      "end_s": 216.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 4,
+    "BEAT": 17,
+    "SPEECH": 10,
+    "TEXT": 4,
+    "MUSIC-SFX": 4,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/02-foodsciencebabe.otio"
+  },
+  "06-alittlebityummy": {
+   "file": "videos/06.mp4",
+   "fps": 30.0,
+   "duration_s": 366.7,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 46.0,
+      "name": "shot-01",
+      "scale": "MCU",
+      "action": "Introductions, and the problem named: onion and garlic are in everything, and people feel their loss.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 46.0,
+      "end_s": 92.0,
+      "name": "shot-02",
+      "scale": "MCU",
+      "action": "The elimination phase: what to avoid — no fresh onion and garlic.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 92.0,
+      "end_s": 138.0,
+      "name": "shot-03",
+      "scale": "MCU",
+      "action": "Why infused oils are low FODMAP: the fructans are water-soluble — the water is removed, the FODMAPs go with it, and they don't leach into oil.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 138.0,
+      "end_s": 184.0,
+      "name": "shot-04",
+      "scale": "MCU",
+      "action": "How to make or buy infused oil; the bought products are 'a bit of an investment' that pays off.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 184.0,
+      "end_s": 230.0,
+      "name": "shot-05",
+      "scale": "MCU",
+      "action": "Dosing: start with a few drops — about a quarter teaspoon — added at the end of cooking; the control is the point.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 230.0,
+      "end_s": 276.0,
+      "name": "shot-06",
+      "scale": "MCU",
+      "action": "Leek leaves chopped finely as an onion stand-in — the bulb itself avoided; a tiny amount carries the impression of onion.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 276.0,
+      "end_s": 322.0,
+      "name": "shot-07",
+      "scale": "MCU",
+      "action": "Dried herbs and spices blooming in oil — flavour rebuilt from the pantry.",
+      "join_mechanism_out": "no join — section beat on a continuous take"
+     },
+     {
+      "start_s": 322.0,
+      "end_s": 367.0,
+      "name": "shot-08",
+      "scale": "MCU",
+      "action": "Recap: the ways to recapture flavour, gathered up; the interview closes warmly.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 366.7,
+      "name": "beat-001"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.16,
+      "name": "speech-001",
+      "text": "Going without onion and garlic is a huge pain point on the low FODMAP diet. These ingredients are in so many dishes and a lot of people feel like their food is just going to be bland and boring without them. But there are some really good news. There are some easy ways you can bring that flavour back into your dishes while you settle your symptoms on the low FODMAP diet. Today I'm talking to Chloe Valentine. She is a research dietitian from the Monash University dietitian team.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.16,
+      "end_s": 38.84,
+      "name": "speech-002",
+      "text": "She's here to talk to us about onion and garlic infused oil and how they can be included during the first phase. Hi Chloe. Hi Alana.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 38.84,
+      "end_s": 57.88,
+      "name": "speech-003",
+      "text": "Now Chloe, just before we get started let's talk about onion and garlic no-gos on the diet. What should we be avoiding in the first phase? Sure. I think everyone starting the FODMAP diet, I feel like the first thing they always know is that onion and garlic are those really concentrated source of FODMAPs. But some of them we often get asked",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 57.88,
+      "end_s": 87.68,
+      "name": "speech-004",
+      "text": "about and I'm sure you do as well, is powdered or dried onion and garlic. Now these are actually really even more concentrated versions of onion and garlic because the water is removed and we've actually got a lot of FODMAPs in there. So no fresh onion and garlic, no dried or powdered onion and garlic either. Okay. So there's your baseline. We are removing those. So how do we get that flavour back in our diet? Why onion and garlic infused oils considered low FODMAP? So this is what we get into a bit of a",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 87.68,
+      "end_s": 117.6,
+      "name": "speech-005",
+      "text": "science, I guess, the nitty gritty of the FODMAPs and the carbohydrates. So the FODMAPs that we find in onion and garlic, so this is usually fructans, they're what's called water soluble carbohydrates. So that means when it comes into water, they can actually leech out of the food itself and go into the water. However, when these water soluble carbohydrates come in contact with oil, they don't leech out. So what that means is with the garlic infused oils and onion infused oils is that if you put your garlic and onion in oil, the flavour from the garlic",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.6,
+      "end_s": 117.98,
+      "name": "speech-006",
+      "text": "and onion",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 117.98,
+      "end_s": 130.64,
+      "name": "speech-007",
+      "text": "can infuse into the oil, but the FODMAPs themselves aren't transferred into that oil. So you can either do that through just cooking the oil with garlic and onion, remove it, or there's the commercial infused oils as well.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 130.64,
+      "end_s": 144.44,
+      "name": "speech-008",
+      "text": "Absolutely. That's such a good way to get that base flavour back in. Now Chloe, do you want me to talk about how we use those in our test kitchen over on a little bit yummy? Please. Your meals look so nice. Tell me what you do.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 144.44,
+      "end_s": 174.18,
+      "name": "speech-009",
+      "text": "Okay. So the first thing to understand about these infused oils, we tend to use the commercial ones in our kitchen. It's less messing round at the start of a recipe. And one bottle will last you like a good month or so when you buy it. So even though it feels like it's a bit of an embarrassment, these products do last in your kitchen. Now if you are using garlic infused oil or even onion infused oil and you're using it in say like spaghetti bolognese that you're making, we would start",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 174.18,
+      "end_s": 177.92,
+      "name": "speech-010",
+      "text": "by going one tablespoon to four serves and we'd",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 177.92,
+      "end_s": 207.92,
+      "name": "speech-011",
+      "text": "just swap out your regular olive oil with that. Now if you're doing like a, I don't know, a low form of aioli, so you're trying to make something that's suitable, you don't want to add a tablespoon of that. It's going to be way too much. It's going to be super overpowering and it'll taste really weird. So if you're doing something like an infused mayonnaise or a salad dressing, we'd suggest you start with a few drops or like quarter of a teaspoon and then you build up the flavor from there. That way you've got a lot more control.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 207.92,
+      "end_s": 224.0,
+      "name": "speech-012",
+      "text": "And if you really love onion or garlic and those flavors, you can always add an extra drizzle of the garlic infused oils to your meals at the end of cooking and it will just boost the flavor right back up again. So that's how we use them.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 224.0,
+      "end_s": 237.94,
+      "name": "speech-013",
+      "text": "Yeah, super easy, very simple, definitely a staple here for us. Now Chloe, some people are going to say, but I don't have access to the onion or garlic infused oils. What do I do now? And there are some",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 237.94,
+      "end_s": 267.76,
+      "name": "speech-014",
+      "text": "other low format options. Could you talk to us about those? Sure. So looking at other things that are sort of in that onion and garlic family. So you've got things like chives, garlic chives, asin chives, even things like leeks. So we want to be evolving the bulb that looks a bit like an onion, but using the leaves, it can still have that sort of flavor. Same with spring onions using the green leaves. They're really handy. And a really interesting one that's sort of popping up a lot more in the format community is it's called asafoetida powder. So it's often quite often",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 267.76,
+      "end_s": 277.7,
+      "name": "speech-015",
+      "text": "used in Indian cooking, but just a little note on that one is it's quite pungent. So you actually only need Yeah, yeah.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 277.7,
+      "end_s": 289.78,
+      "name": "speech-016",
+      "text": "But it feels like there's onion and meal. So there's some options. What do you guys use for replacements? Yeah, so we love chives and fresh herbs and bringing in some other",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 289.78,
+      "end_s": 297.98,
+      "name": "speech-017",
+      "text": "most dried herbs and spices have a low fob map serving size. So you can definitely use those just to bring lots of flavor into your meal.",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 297.98,
+      "end_s": 327.92,
+      "name": "speech-018",
+      "text": "The asafoetida powder, you never know if I'm saying that correctly, but powder double bag it if it's going into your pantry because it will make everything smell. And it's really important that if you're using that, you add it to oil. The flavors need to bloom. So you would add a small pinch to oil. You'll you'll smell it change and then continue cooking other ingredients. Definitely don't throw that in at the end of cooking because it's not it might not end well for you in terms of the flavor profile. So",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 327.92,
+      "end_s": 357.26,
+      "name": "speech-019",
+      "text": "yeah, so we love we love leek leaves as well with leek leaves and make sure you top them finally just like an onion and then fry them off at the start of your meal and then continue adding the rest of your ingredients. So you're greatly on track with exactly how we like to use them. Awesome. Now that's a little segment on onion and garlic today. Chloe, thank you for sharing your knowledge with us. If you are looking for more tips on low FODMAP ways to recapture flavor, then please go and check out the Monash University",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 357.26,
+      "end_s": 366.7,
+      "name": "speech-020",
+      "text": "FODMAP blog. That's MonashFODMAP.com or www.ElizabethYummy.com for more information. Thanks Chloe.",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 46.0,
+      "name": "text-shot-01",
+      "text": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 46.0,
+      "end_s": 92.0,
+      "name": "text-shot-02",
+      "text": "Caption: “So no fresh onion and garlic”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 92.0,
+      "end_s": 138.0,
+      "name": "text-shot-03",
+      "text": "Caption: “…if you put your garlic and onion in oil the flavour from the…” (as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 138.0,
+      "end_s": 184.0,
+      "name": "text-shot-04",
+      "text": "Caption: “So even though it feels like it's a bit of an investment these products do…” (as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 184.0,
+      "end_s": 230.0,
+      "name": "text-shot-05",
+      "text": "Caption: “That way you've got a lot more control”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 230.0,
+      "end_s": 276.0,
+      "name": "text-shot-06",
+      "text": "Caption: “…we want to be avoiding the bulb that looks you know a bit like an onion” (as displayed)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 276.0,
+      "end_s": 322.0,
+      "name": "text-shot-07",
+      "text": "Captions throughout (no single line documented for this section).",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 322.0,
+      "end_s": 367.0,
+      "name": "text-shot-08",
+      "text": "Caption: “Awesome” (closing beat)",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 46.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 46.0,
+      "end_s": 92.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 92.0,
+      "end_s": 138.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 138.0,
+      "end_s": 184.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 184.0,
+      "end_s": 230.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 230.0,
+      "end_s": 276.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 276.0,
+      "end_s": 322.0,
+      "name": "sound-shot-07",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 322.0,
+      "end_s": 367.0,
+      "name": "sound-shot-08",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 46.0,
+      "end_s": 92.0,
+      "name": "inset-shot-02",
+      "matched_term": "split-screen",
+      "evidence_field_text": "Caption: “So no fresh onion and garlic”"
+     },
+     {
+      "start_s": 322.0,
+      "end_s": 367.0,
+      "name": "inset-shot-08",
+      "matched_term": "graphic",
+      "evidence_field_text": "Caption: “Awesome” (closing beat)"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 8,
+    "BEAT": 1,
+    "SPEECH": 20,
+    "TEXT": 8,
+    "MUSIC-SFX": 8,
+    "INSET-GRAPHIC": 2,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/06-alittlebityummy.otio"
+  },
+  "10-smartfood": {
+   "file": "videos/10.mp4",
+   "fps": 30.0,
+   "duration_s": 44.467,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "'Doc Broc', a broccoli character in a suit and glasses, stands in a red-lit control room; the screens behind him flash glucose alarms.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 15.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "The Sugar King — a crystal-armored figure on a throne, glowing pink skull emblem — delivers his threat.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "shot-03",
+      "scale": "MS",
+      "action": "The villain court stands ready: crystal knights and a fries-headed enforcer.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "shot-04",
+      "scale": "MS",
+      "action": "A hologram table renders a glowing human figure with its heart, the court assembled around it.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 36.0,
+      "name": "shot-05",
+      "scale": "CU",
+      "action": "The infiltration lands: the King's face fills a screen, then the frame itself, wreathed in lightning.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 45.0,
+      "name": "shot-06",
+      "scale": "CU",
+      "action": "Doc Broc's closing beat in the control room — the episode fragment ends on the hero, mid-crisis: a cliffhanger.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 0.1663,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 0.1663,
+      "end_s": 2.6663,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 2.6663,
+      "end_s": 4.033,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 4.033,
+      "end_s": 5.9,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 5.9,
+      "end_s": 6.3997,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 6.3997,
+      "end_s": 6.6667,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 6.6667,
+      "end_s": 14.2667,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 14.2667,
+      "end_s": 20.7333,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 20.7333,
+      "end_s": 26.0333,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 26.0333,
+      "end_s": 26.8,
+      "name": "beat-010"
+     },
+     {
+      "start_s": 26.8,
+      "end_s": 32.3667,
+      "name": "beat-011"
+     },
+     {
+      "start_s": 32.3667,
+      "end_s": 32.633,
+      "name": "beat-012"
+     },
+     {
+      "start_s": 32.633,
+      "end_s": 38.9,
+      "name": "beat-013"
+     },
+     {
+      "start_s": 38.9,
+      "end_s": 44.467,
+      "name": "beat-014"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.27,
+      "end_s": 14.18,
+      "name": "speech-001",
+      "text": "Knock knock it's Doc Brock a dark forces gathering the villains are rising inside the body The body belongs to sweetness Tonight we take control",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 14.18,
+      "end_s": 26.61,
+      "name": "speech-002",
+      "text": "Tonight we strike. I'll overload their energy. I'll crush their defenses. I'll break their minds We attack the heart first then the brain follows",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 26.61,
+      "end_s": 31.07,
+      "name": "speech-003",
+      "text": "sugar surge detected for",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 31.07,
+      "end_s": 38.37,
+      "name": "speech-004",
+      "text": "Collapse",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 38.37,
+      "end_s": 44.467,
+      "name": "speech-005",
+      "text": "the villains are ready And next episode the battle",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "text-shot-01",
+      "text": "Screens: “CRITICAL GLUCOSE LEVELS” · “ON AIR” · captions: “KNOCK… IT'S… RISING”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 15.0,
+      "name": "text-shot-02",
+      "text": "Captions: “TONIGHT… BELONGS… WE…” (threat, word-by-word)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "text-shot-03",
+      "text": "Captions: “…CRUSH”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "text-shot-04",
+      "text": "Word-by-word captions throughout.",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 36.0,
+      "name": "text-shot-05",
+      "text": "Screen: “ALERT: SUGAR KING INFILTRATION” · captions: “DETECTED… COLLAPSE… TOMORROW”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 45.0,
+      "name": "text-shot-06",
+      "text": "Captions: “READY” · “EPISODE” (fragment)",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 6.0,
+      "end_s": 15.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 27.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 36.0,
+      "name": "sound-shot-05",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 36.0,
+      "end_s": 45.0,
+      "name": "sound-shot-06",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 6,
+    "BEAT": 14,
+    "SPEECH": 5,
+    "TEXT": 6,
+    "MUSIC-SFX": 6,
+    "INSET-GRAPHIC": 0,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/10-smartfood.otio"
+  },
+  "11-foodiefun": {
+   "file": "videos/11.mp4",
+   "fps": 30.0,
+   "duration_s": 37.933,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "name": "shot-01",
+      "scale": "MS",
+      "action": "Lemmy, a lemon character, on the counter by the microwave — the first hack beat plays out around the appliance.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 21.0,
+      "name": "shot-02",
+      "scale": "MS",
+      "action": "A pineapple character stands in a pot of stew, flames rising, trading lines with a meat character.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 29.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "A cucumber-slice character steams inside a glass jar.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 29.0,
+      "end_s": 38.0,
+      "name": "shot-04",
+      "scale": "MS",
+      "action": "Closing on a lemon-girl chef character — apron, glasses, spoon and whisk — with a FOLLOW button graphic.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 0.133,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 0.133,
+      "end_s": 9.8663,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 9.8663,
+      "end_s": 19.5997,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 19.5997,
+      "end_s": 29.6663,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 29.6663,
+      "end_s": 37.933,
+      "name": "beat-005"
+     }
+    ],
+    "SPEECH": [
+     {
+      "start_s": 0.0,
+      "end_s": 29.92,
+      "name": "speech-001",
+      "text": "Stop struggling to squeeze cold stubborn citrus. Microwave me for just 10 seconds, then roll me firmly on the counter. The heat weakens my cell walls giving you way more juice with half the effort. Stop throwing me in the trash. Toss me into your stew pot with those cheap chewy cuts. My natural enzymes break down stubborn fibers, turning tough meat into melt-in-your-mouth perfection. Stop waiting weeks for a good crunch. Pour equal parts boiling water and white vinegar over me with a dash of salt. In just minutes, I magically become a crunchy tangy pickle ready for your sandwiches. Want to",
+      "level": "segment",
+      "lang": "English"
+     },
+     {
+      "start_s": 29.92,
+      "end_s": 37.933,
+      "name": "speech-002",
+      "text": "cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your",
+      "level": "segment",
+      "lang": "English"
+     }
+    ],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "name": "text-shot-01",
+      "text": "Captions: “STUBBORN… COUNTER” (fragments, word-by-word)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 21.0,
+      "name": "text-shot-02",
+      "text": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 29.0,
+      "name": "text-shot-03",
+      "text": "Captions: “EQUAL… IN” (fragments)",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 29.0,
+      "end_s": 38.0,
+      "name": "text-shot-04",
+      "text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.0,
+      "name": "sound-shot-01",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 21.0,
+      "name": "sound-shot-02",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 29.0,
+      "name": "sound-shot-03",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 29.0,
+      "end_s": 38.0,
+      "name": "sound-shot-04",
+      "sound_raw": "Speech — see Dialogue. Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 29.0,
+      "end_s": 38.0,
+      "name": "inset-shot-04",
+      "matched_term": "graphic",
+      "evidence_field_text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)"
+     }
+    ],
+    "CTA": [
+     {
+      "start_s": 29.92,
+      "end_s": 37.933,
+      "name": "cta-cand-01",
+      "source": "transcript segment",
+      "text": "cook smarter, eat safer, and save so much time in the kitchen? Smash that follow button on FoodieFun right now for your",
+      "status": "candidate-pending-V4-11"
+     }
+    ]
+   },
+   "tier_counts": {
+    "SHOT": 4,
+    "BEAT": 5,
+    "SPEECH": 2,
+    "TEXT": 4,
+    "MUSIC-SFX": 4,
+    "INSET-GRAPHIC": 1,
+    "CTA": 1
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/11-foodiefun.otio"
+  },
+  "15-yuka": {
+   "file": "videos/15.mp4",
+   "fps": 30.0,
+   "duration_s": 25.367,
+   "tiers": {
+    "SHOT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "shot-01",
+      "scale": "WS",
+      "action": "A supermarket bar aisle; the title lands in frame with the Yuka carrot mark.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 9.0,
+      "name": "shot-02",
+      "scale": "CU",
+      "action": "First verdicts, hand-held: a FITCRUNCH bar flagged with a six-additive list; a KIND breakfast bar cleared green.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 15.0,
+      "name": "shot-03",
+      "scale": "CU",
+      "action": "The parade continues: Nutri-Grain flagged on four additives; a Made Good bar cleared; a David protein bar flagged on two sweeteners.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "shot-04",
+      "scale": "CU",
+      "action": "RXBAR cleared; a Barebells Cookies & Cream bar flagged on sucralose; a GoMacro bar cleared.",
+      "join_mechanism_out": "cut"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 25.0,
+      "name": "shot-05",
+      "scale": "CU",
+      "action": "An ALOHA bar closes the parade on a green verdict.",
+      "join_mechanism_out": "end (no join)"
+     }
+    ],
+    "BEAT": [
+     {
+      "start_s": 0.0,
+      "end_s": 2.4333,
+      "name": "beat-001"
+     },
+     {
+      "start_s": 2.4333,
+      "end_s": 5.0997,
+      "name": "beat-002"
+     },
+     {
+      "start_s": 5.0997,
+      "end_s": 7.5333,
+      "name": "beat-003"
+     },
+     {
+      "start_s": 7.5333,
+      "end_s": 10.2,
+      "name": "beat-004"
+     },
+     {
+      "start_s": 10.2,
+      "end_s": 12.5667,
+      "name": "beat-005"
+     },
+     {
+      "start_s": 12.5667,
+      "end_s": 14.9667,
+      "name": "beat-006"
+     },
+     {
+      "start_s": 14.9667,
+      "end_s": 17.4667,
+      "name": "beat-007"
+     },
+     {
+      "start_s": 17.4667,
+      "end_s": 19.8333,
+      "name": "beat-008"
+     },
+     {
+      "start_s": 19.8333,
+      "end_s": 22.433,
+      "name": "beat-009"
+     },
+     {
+      "start_s": 22.433,
+      "end_s": 25.367,
+      "name": "beat-010"
+     }
+    ],
+    "SPEECH": [],
+    "TEXT": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "text-shot-01",
+      "text": "“ADDITIVE ALERT! What's really in your energy bar?”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 9.0,
+      "name": "text-shot-02",
+      "text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky additives”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 15.0,
+      "name": "text-shot-03",
+      "text": "Nutri-Grain: “Mono- & diglycerides · Calcium phosphate · Carrageenan · Cellulose” · Made Good: “No risky additives” · David: “Sucralose · Acesulfame K”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "text-shot-04",
+      "text": "RXBAR: “No risky additives” · Barebells: “Sucralose” · GoMacro: “No risky additives”",
+      "timing": "panel interval"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 25.0,
+      "name": "text-shot-05",
+      "text": "ALOHA: “No risky additives”",
+      "timing": "panel interval"
+     }
+    ],
+    "MUSIC-SFX": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "name": "sound-shot-01",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 3.0,
+      "end_s": 9.0,
+      "name": "sound-shot-02",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 9.0,
+      "end_s": 15.0,
+      "name": "sound-shot-03",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 21.0,
+      "name": "sound-shot-04",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 25.0,
+      "name": "sound-shot-05",
+      "sound_raw": "No speech (transcription-verified). Music: n/d.",
+      "music": "n/d (panel logs no identified music)"
+     }
+    ],
+    "INSET-GRAPHIC": [
+     {
+      "start_s": 3.0,
+      "end_s": 9.0,
+      "name": "inset-shot-02",
+      "matched_term": "icon",
+      "evidence_field_text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky addi"
+     }
+    ],
+    "CTA": []
+   },
+   "tier_counts": {
+    "SHOT": 5,
+    "BEAT": 10,
+    "SPEECH": 0,
+    "TEXT": 5,
+    "MUSIC-SFX": 5,
+    "INSET-GRAPHIC": 1,
+    "CTA": 0
+   },
+   "text_overlay_markers": [],
+   "otio": "otio/15-yuka.otio"
+  }
+ }
+}
