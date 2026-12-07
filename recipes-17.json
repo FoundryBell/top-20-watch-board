@@ -1,0 +1,1140 @@
+{
+ "generated": "2026-12-07",
+ "schema": "P30 17 sections per Addendum 1 of deconstruction-framework-v3: 1 Temporal, 2 Scale, 3 Transition, 4 Sonic, 5 Text, 6 Motion, 7 Hook, 8 Cognitive, 9 Platform, 10 Discoverability, 11 Provenance, 12 Accessibility, 13 Audience, 14 Cultural, 15 Remix, 16 Lifecycle, 17 Outcome",
+ "recipes": [
+  {
+   "recipe_id": "1-process-film",
+   "name": "The Process Film",
+   "representative_slugs": [
+    "12-zack"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 31.031,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": "n/d (fewer than 3 detected shots)",
+       "lognormal_sigma": "n/d",
+       "first_sixth_cut_share_pct": "n/d"
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-oscillating (close/wide alternation)",
+      "share_by_second_pct": {
+       "ECU": 19,
+       "CU": 45,
+       "MS": 19,
+       "FS": 16
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CONT": 4,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 4,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 0.030555, \"ffmpeg_max_at_s\": 23.9573, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 0, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 0, \"adaptive\": 0, \"threshold\": 0}, \"adjudic…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -12.07,
+      "lra_lu": 2.0,
+      "bpm": "{\"value\": 112.3, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 59, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "voice_provenance": "human (creator narration)",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 5, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)\": 1, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 3, \"pull-back — dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": false, \"…",
+      "gap_ledger": "[{\"gap\": \"What happens as stitches heal, week by week?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"No spoken question; the wound-close premise is …"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 2.35,
+      "dual_channel_share_pct": 0,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "YouTube Short",
+      "completion_design": "full-watch design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.622, \"first_last_deltaE2000\": 17.23, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"AI-assisted 3D (human-authored CGI)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/algorithmicMedia\", \"iptc_term\": \"algorithmicMedia\", \"iptc_basis\": \"analyst-as…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre…",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "255.9M views",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "2-reaction-harvest",
+   "name": "The Reaction Harvest",
+   "representative_slugs": [
+    "13-gartner"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 37.9,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": 0.75,
+       "lognormal_sigma": 0.77,
+       "first_sixth_cut_share_pct": 0
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-oscillating (close/wide alternation)",
+      "share_by_second_pct": {
+       "CU": 16,
+       "MS": 37,
+       "FS": 47
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CUT": 4,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 4,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 0.804967, \"ffmpeg_max_at_s\": 22.6, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 11, \"0.35\": 8, \"0.5\": 8}, \"pyscenedetect_cuts\": {\"content\": 9, \"adaptive\": 10, \"threshold\": 0}, \"adjudica…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -20.06,
+      "lra_lu": 1.3,
+      "bpm": "{\"value\": 95.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 25.0, \"n_beats_detected\": 60, \"n_cuts_detected\": 8, \"tolerance\": \"+/-2 frames of a det…",
+      "voice_provenance": "human",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 15, \"total_words_verbatim\": 44, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"sequential static segments\": 5}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_re…",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 3, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 5}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 11, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.29, \"dost_huang_field_band\": \"mid (around the 0.331 median)…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"claim\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t…",
+      "gap_ledger": "[{\"gap\": \"How is a bad burn actually treated?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Procedure narrated, then corrected against the source fi…"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 3.45,
+      "dual_channel_share_pct": 100,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "YouTube Short",
+      "completion_design": "full-watch design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.335, \"first_last_deltaE2000\": 31.58, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"hybrid (human reaction + CGI source)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/compositeSynthetic\", \"iptc_term\": \"compositeSynthetic\", \"iptc_basis\": \"analy…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "reaction (source inset, picture-in-picture)"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "85.1M views",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "3-prop-table",
+   "name": "The Prop Table",
+   "representative_slugs": [
+    "17-bowring"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 29.363,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": 0.83,
+       "lognormal_sigma": 2.6,
+       "first_sixth_cut_share_pct": 0
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-oscillating (close/wide alternation)",
+      "share_by_second_pct": {
+       "MCU": 48,
+       "FS": 31,
+       "MS": 10,
+       "CU": 10
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CUT": 6,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 6,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 21.4214, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 8, \"0.35\": 5, \"0.5\": 3}, \"pyscenedetect_cuts\": {\"content\": 7, \"adaptive\": 3, \"threshold\": 0}, \"adjudicated_…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -17.28,
+      "lra_lu": 7.0,
+      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": 20.0, \"n_beats_detected\": 52, \"n_cuts_detected\": 5, \"tolerance\": \"+/-2 frames of a de…",
+      "voice_provenance": "human",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 7, \"n_shots\": 7, \"total_segments\": 8, \"total_words_verbatim\": 20, \"shots_word_count_nd\": 1, \"reveal_counts\": {\"static single segment\": 4, \"karaoke (word-by-word, as logged)\": 1, \"sequential static se…",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 5, \"independent text (not the spoken words)\": 2}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 7}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 10, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.341, \"dost_huang_field_band\": \"mid (around the 0.331 median…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"anomaly\", \"text\": \"text-led\"}, \"agreed\": {\"verb…",
+      "gap_ledger": "[{\"gap\": \"What does this poop mean? / ghost poop explained\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Answer delivered in the same speech: ghost…"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 4.07,
+      "dual_channel_share_pct": 100,
+      "pathway": "overload-prone",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "TikTok",
+      "completion_design": "full-watch design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.201, \"first_last_deltaE2000\": 32.99, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py…"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "14.2M plays · 1.1M likes",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "4-decision-tree",
+   "name": "The Decision Tree",
+   "representative_slugs": [
+    "07-perez"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 55.8,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": "n/d (fewer than 3 detected shots)",
+       "lognormal_sigma": "n/d",
+       "first_sixth_cut_share_pct": "n/d"
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-static (one scale throughout)",
+      "share_by_second_pct": {
+       "MCU": 100
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CONT": 5,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 5,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 0.314874, \"ffmpeg_max_at_s\": 35.4, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 6, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 3, \"adaptive\": 6, \"threshold\": 0}, \"adjudicate…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -25.95,
+      "lra_lu": 3.1,
+      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 124, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "voice_provenance": "human",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 6, \"n_shots\": 6, \"total_segments\": 7, \"total_words_verbatim\": 59, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 1, \"embedded UI/document text (…",
+      "text_tier": "{\"class_counts\": {\"caption-of-speech (matches aligned words)\": 1, \"independent text (not the spoken words)\": 5}, \"ocr\": \"n/d (no engine passed R0 feasibility)\"…"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"static\": 6}, \"primitive_mix_per_second_pct\": {\"static\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 0, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.0, \"dost_huang_field_band\": \"low\", \"bands_source\": \"Dost & H…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"question\", \"visual\": \"face\", \"text\": \"text-led\"}, \"agreed\": {\"verbal\": t…",
+      "gap_ledger": "[{\"gap\": \"Which melatonin is best for your sleep problem?\", \"form\": \"explicit\", \"opened_at_s\": 0.0, \"outcome\": \"pays-off\", \"evidence\": \"Two-branch answer: buccal spray for sleep o…"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 3.09,
+      "dual_channel_share_pct": 100,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "TikTok",
+      "completion_design": "replay design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.897, \"first_last_deltaE2000\": 5.46, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) …"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"2 (open captions in the post)\", \"p20_tier\": 1, \"p20_label\": \"captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited …",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "Spanish",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "1.4M plays · 15.1K likes",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "5-scanner-verdict",
+   "name": "The Scanner Verdict",
+   "representative_slugs": [
+    "15-yuka"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 25.367,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": 1.23,
+       "lognormal_sigma": 2.39,
+       "first_sixth_cut_share_pct": 0
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-escalating (moves toward close-up)",
+      "share_by_second_pct": {
+       "CU": 88,
+       "WS": 12
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CUT": 4,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 4,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 1.0, \"ffmpeg_max_at_s\": 24.933, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 10, \"0.35\": 3, \"0.5\": 1}, \"pyscenedetect_cuts\": {\"content\": 10, \"adaptive\": 5, \"threshold\": 0}, \"adjudicated…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -13.35,
+      "lra_lu": 2.2,
+      "bpm": "{\"value\": 136.0, \"bucket\": \"upbeat (120-139)\", \"beat_cut_alignment_pct\": 66.7, \"n_beats_detected\": 57, \"n_cuts_detected\": 3, \"tolerance\": \"+/-2 frames of a det…",
+      "voice_provenance": "none (UI only)",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 5, \"n_shots\": 5, \"total_segments\": 10, \"total_words_verbatim\": 45, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"static single segment\": 2, \"sequential static segments\": 3}, \"shots_exceeding_dwell_upp…",
+      "text_tier": "{\"class_counts\": {\"independent text (not the spoken words)\": 2, \"text over non-speech interval\": 3}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_p…"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 100.0}, \"salt_movement_shots\": 0, \"cut_rate\": {\"adjudicated_cuts\": 9, \"adjudicated_jump_cuts\": 0, \"cuts_per_s\": 0.355, \"dost_huang…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"question\"}, \"agreed\": {\"verbal\": true,…",
+      "gap_ledger": "[{\"gap\": \"What's really in your energy bar?\", \"form\": \"explicit\", \"opened_at_s\": null, \"outcome\": \"pays-off\", \"evidence\": \"On-screen text question; the scan/verdict sequence pays …"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 0.32,
+      "dual_channel_share_pct": 0,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "Facebook Reel",
+      "completion_design": "full-watch design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.0, \"first_last_deltaE2000\": 42.8, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py) — …"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"human-captured (screen recording)\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/screenCapture\", \"iptc_term\": \"screenCapture\", \"iptc_basis\": \"analyst-assigned f…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe…",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "n/d",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "6-ai-anatomy",
+   "name": "The AI Anatomy Template",
+   "representative_slugs": [
+    "14-insidebody",
+    "20-anatomybite",
+    "19-insideyourbody",
+    "08-ihl",
+    "10-smartfood",
+    "18-iybdaily"
+   ],
+   "tier_note": " (recipe tier: replicated — 6 independent boarded swarm posts",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 30.033,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": "n/d (fewer than 3 detected shots)",
+       "lognormal_sigma": "n/d",
+       "first_sixth_cut_share_pct": "n/d"
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-oscillating (close/wide alternation)",
+      "share_by_second_pct": {
+       "CU": 50,
+       "ECU": 30,
+       "MS": 10,
+       "FS": 10
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "CONT": 6,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 6,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 0.347301, \"ffmpeg_max_at_s\": 2.7667, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 3, \"0.35\": 0, \"0.5\": 0}, \"pyscenedetect_cuts\": {\"content\": 4, \"adaptive\": 4, \"threshold\": 0}, \"adjudica…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -22.36,
+      "lra_lu": 13.4,
+      "bpm": "{\"value\": 107.7, \"bucket\": \"moderate (90-119)\", \"beat_cut_alignment_pct\": \"n/d\", \"n_beats_detected\": 44, \"n_cuts_detected\": 0, \"tolerance\": \"+/-2 frames of a d…",
+      "voice_provenance": "none (music only)",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 7, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 7}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"tracking (generator-simulated)\": 1, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 2, \"tracking\": 3, \"pull-back — dolly-out vs zoom-out n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"tr…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"motion\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual…",
+      "gap_ledger": "[{\"gap\": \"What happens when the chili enters the body?\", \"form\": \"implied\", \"opened_at_s\": 0.0, \"outcome\": \"open-at-end\", \"evidence\": \"No speech, no text; the journey premise is v…"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 0.0,
+      "dual_channel_share_pct": 0,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "TikTok",
+      "completion_design": "full-watch design",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": 0.482, \"first_last_deltaE2000\": 14.84, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py)…"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"AI-generated\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia\", \"iptc_term\": \"trainedAlgorithmicMedia\", \"iptc_basis\": \"analyst-assigned fr…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"n/a (no speech)\", \"p20_tier\": \"n/a\", \"p20_label\": \"no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.\", \"spe…",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "7.9M plays · 111.6K likes",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "replicated (≥3 independent swarm posts) — AI Anatomy Template elements only"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  },
+  {
+   "recipe_id": "7-skeleton-escalation",
+   "name": "The Skeleton Escalation",
+   "representative_slugs": [],
+   "sections": {
+    "1 Temporal": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "2 Scale": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "3 Transition": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "4 Sonic": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "5 Text": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "6 Motion": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "7 Hook": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "8 Cognitive": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "9 Platform": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "11 Provenance": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "12 Accessibility": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "13 Audience": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "14 Cultural": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "15 Remix": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "17 Outcome": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    }
+   }
+  },
+  {
+   "recipe_id": "8-single-shot-persona",
+   "name": "The Single-Shot Persona",
+   "representative_slugs": [],
+   "sections": {
+    "1 Temporal": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "2 Scale": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "3 Transition": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "4 Sonic": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "5 Text": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "6 Motion": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "7 Hook": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "8 Cognitive": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "9 Platform": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "11 Provenance": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "12 Accessibility": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "13 Audience": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "14 Cultural": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "15 Remix": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    },
+    "17 Outcome": {
+     "value": "n/d",
+     "reason": "recipe's exemplar (Helix² / Yang Mun) is a wider-corpus card, not one of the 19 boarded posts — no signature, panels or instrument data in boards.json; coding it would require boarding the post first"
+    }
+   }
+  },
+  {
+   "recipe_id": "9-ambient-accident",
+   "name": "The Ambient Accident",
+   "representative_slugs": [
+    "16-parrish"
+   ],
+   "tier_note": " (recipe tier: observed, n=1 boarded post",
+   "sections": {
+    "1 Temporal": {
+     "value": {
+      "duration_s": 59.293,
+      "temporal": {
+       "basis": "detected cuts",
+       "cv": 0.77,
+       "lognormal_sigma": 0.69,
+       "first_sixth_cut_share_pct": 0
+      },
+      "cinemetrics_asl": null
+     },
+     "basis": "V4-1 PTS duration + P4/P6 temporal shape + V4-3 shot table"
+    },
+    "2 Scale": {
+     "value": {
+      "grammar": "scale-escalating (moves toward close-up)",
+      "share_by_second_pct": {
+       "MS": 81,
+       "CU": 19
+      }
+     },
+     "basis": "P11/V4-3 primary-scale coding, per-second shares"
+    },
+    "3 Transition": {
+     "value": {
+      "mix": {
+       "JUMP CUT": 5,
+       "END": 1
+      },
+      "correspondence": {
+       "high": 5,
+       "low": 0
+      },
+      "cut_scores": "{\"ffmpeg_max_score\": 0.526524, \"ffmpeg_max_at_s\": 41.7417, \"ffmpeg_counts_ge_02_035_05\": {\"0.2\": 26, \"0.35\": 16, \"0.5\": 4}, \"pyscenedetect_cuts\": {\"content\": 28, \"adaptive\": 26, \"threshold\": 0}, \"adj…"
+     },
+     "basis": "P12 coding + V4-2 adjudicated boundaries"
+    },
+    "4 Sonic": {
+     "value": {
+      "lufs_i": -19.25,
+      "lra_lu": 16.6,
+      "bpm": "{\"value\": 89.1, \"bucket\": \"slow (<90)\", \"beat_cut_alignment_pct\": 12.5, \"n_beats_detected\": 86, \"n_cuts_detected\": 16, \"tolerance\": \"+/-2 frames of a detected …",
+      "voice_provenance": "none (ambient family audio)",
+      "platform_normalisation": "{\"basis\": \"delta = platform target - measured LUFS-I (ffmpeg loudnorm, board copy); negative = louder than target, positive = quieter than target\", \"youtube_ta…"
+     },
+     "basis": "ffmpeg loudnorm + librosa (default-prior, octave-ambiguous, R0) + coded voice provenance; pitch register n/d — P15 DEEPEN block still open"
+    },
+    "5 Text": {
+     "value": {
+      "typography": "{\"shots_with_text\": 0, \"n_shots\": 6, \"total_segments\": 0, \"total_words_verbatim\": 0, \"shots_word_count_nd\": 0, \"reveal_counts\": {\"none\": 6}, \"shots_exceeding_dwell_upper_bound\": [], \"ui_chrome_reference_bands_pct\": 26.2…",
+      "text_tier": "{\"class_counts\": {}, \"ocr\": \"n/d (no engine passed R0 feasibility)\", \"caption_pop_frames\": 0}"
+     },
+     "basis": "P13 panel-record coding + V4-7 text-vs-speech classification; OCR n/d (no engine passed R0)"
+    },
+    "6 Motion": {
+     "value": "{\"primitive_mix_per_shot\": {\"static + handheld steadiness\": 5, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM instrument)\": 1}, \"primitive_mix_per_second_pct\": {\"static + handheld steadiness\": 81.4, \"push-in — dolly-in vs zoom-in n/d (no parallax/SfM ins…",
+     "basis": "P2/P3 CameraBench-style coding + V4-5 Salt rule"
+    },
+    "7 Hook": {
+     "value": {
+      "codebook": "{\"window_s\": [0, 3], \"coder_a_panel_record\": {\"verbal\": \"none\", \"visual\": \"anomaly\", \"text\": \"none\"}, \"coder_b_aligned_evidence\": {\"verbal\": \"none\", \"visual\": \"face\", \"text\": \"none\"}, \"agreed\": {\"verbal\": true, \"visual\"…",
+      "gap_ledger": "[{\"gap\": \"(no gap)\", \"form\": \"none\", \"opened_at_s\": null, \"outcome\": \"none\", \"evidence\": \"No question, promise or withheld item in the record; charm video — gap ledger entry exist…"
+     },
+     "basis": "V4-8 two-pass codebook (interpretive, alpha reported) + V4-9 gap ledger"
+    },
+    "8 Cognitive": {
+     "value": {
+      "info_density_proxy": 0.42,
+      "dual_channel_share_pct": 0,
+      "pathway": "fluency-optimised",
+      "redundancy_index_proper": "n/d — three-channel same-proposition coding is the open P23-upgrade ledger block"
+     },
+     "basis": "P23 proxy as operationalised; proper redundancy index not yet coded"
+    },
+    "9 Platform": {
+     "value": {
+      "platform": "YouTube Short",
+      "completion_design": "partial-tolerant (hook-front-loaded)",
+      "loop": "{\"type\": \"no visual loop (measured)\", \"first_last_ssim\": -0.008, \"first_last_deltaE2000\": 29.01, \"instrument\": \"P17 re-implementation (tools/loop_all46_pass.py…"
+     },
+     "basis": "coded platform tag + completion class + P17/V4-1 loop metrics"
+    },
+    "10 Discoverability": {
+     "value": "n/d",
+     "reason": "SEO keyword inventory / hashtag tiers / search-intent class are the open Phase 4 P24/P26 ledger block — no section value invented ahead of that pass; search volumes n/d (no instrument)"
+    },
+    "11 Provenance": {
+     "value": {
+      "iptc": "{\"provenance_class_coded\": \"human-captured\", \"iptc_digital_source_type\": \"http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture\", \"iptc_term\": \"digitalCapture\", \"iptc_basis\": \"analyst-assigned from the coded pro…",
+      "c2pa_in_copy": "absent (board copies are re-encodes; platform originals not inspectable from here)"
+     },
+     "basis": "V4-12 manifest-state scan + IPTC source-type coding (analyst-assigned, labelled)"
+    },
+    "12 Accessibility": {
+     "value": "{\"old_phase1_tier\": \"1 (speech, sparse captions)\", \"p20_tier\": 0, \"p20_label\": \"speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)\", \"speech_pre…",
+     "basis": "P20 recode under the proposal's 0–3 definitions (speaker ID + non-speech discriminators)"
+    },
+    "13 Audience": {
+     "value": {
+      "hook_audience": "{\"hook_survival_read\": {\"viewer_retention_or_survival_pct\": \"n/d — no retention curve or audience-retention data in the local files and none publicly readable without login (P10 ships n/d for the sam…",
+      "comment_sentiment": "n/d — P22/P26 pass (2026-12-07): zero verbatim comments readable without login on any tested platform family"
+     },
+     "basis": "descriptive hook-window join only; retention and sentiment n/d, reasons stated"
+    },
+    "14 Cultural": {
+     "value": {
+      "language": "English",
+      "hofstede_hall": "n/d — cultural-dimension tagging is part of the open Phase 4 P16/P18/P21/P24/P25/P27 block"
+     },
+     "basis": "board language record; dimension tags not yet coded"
+    },
+    "15 Remix": {
+     "value": {
+      "remix_class": "original"
+     },
+     "basis": "P28 coded layer; conversational move / source visibility / latency sub-fields n/d where the record does not code them"
+    },
+    "16 Lifecycle": {
+     "value": "n/d",
+     "reason": "trend age / saturation / half-life: no lawful instrument in the local files for these historical posts (P18/P25 ship n/d-with-reason by the framework's own source notes); adaptability coding lands with the open Phase 4 lifecycle block"
+    },
+    "17 Outcome": {
+     "value": {
+      "views_recorded": "2.09B views",
+      "comparability": "{\"post_date\": \"n/d — not in the board record\", \"scrape_date\": \"2026-12-06 (board record date; follower/view counts are dated snapshots as of the December 2026 deep pass)\", \"followers_at_posting\": \"n/d — no dated follower snapshot for this account at posting t…",
+      "element_tiering": "observed (n=1 boarded post); no element of this recipe is tested"
+     },
+     "basis": "V4-14 comparability fields: metric definition per platform, associational only; followers-at-posting / account median / breakout multiple n/d per board"
+    }
+   }
+  }
+ ]
+}
