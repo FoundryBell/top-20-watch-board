@@ -595,7 +595,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 2,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "none (ambient family audio)",
     "voice_engine": "n/d",
@@ -772,7 +773,8 @@
       "speech": "none (ambient family audio)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {},
@@ -1290,7 +1292,13 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "No health claim",
+    "basis": "a toddler baking brownies; zero health content, kept for craft only",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   },
+   "domain_tag": "Cross-Domain Craft Benchmark \u2014 not food-health content"
   },
   {
    "account": "Zack D. Films",
@@ -1801,7 +1809,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "note": "no cuts detected at scene threshold 0.35 \u2014 alignment undefined",
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human (creator narration)",
     "voice_engine": "n/d",
@@ -1972,7 +1981,8 @@
       "speech": "human (creator narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {},
@@ -2500,7 +2510,13 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "No health claim",
+    "basis": "surgical-process animation; medical education, no food-health claim",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   },
+   "domain_tag": "Cross-Domain Craft Benchmark \u2014 not food-health content"
   },
   {
    "account": "Dr. Michael Gartner",
@@ -3011,7 +3027,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 2,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -3192,7 +3209,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -3792,7 +3810,13 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "No health claim",
+    "basis": "surgeon reacting to a surgical animation; no food-health claim",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   },
+   "domain_tag": "Cross-Domain Craft Benchmark \u2014 not food-health content"
   },
   {
    "account": "Dr. Janine Bowring, ND",
@@ -3900,8 +3924,8 @@
      "size": "CU",
      "angle": "Eye level",
      "camera": "Static",
-     "action": "Cutaway insert: a woman grimacing and recoiling \u2014 the \u201cpatient reaction\u201d beat.",
-     "staging": "Insert: a reaction face fills the frame \u2014 the viewer's surrogate, staged between the prop and the explanation.",
+     "action": "Cutaway insert: a young woman reclining with eyes closed and a relaxed, contented smile \u2014 a \u201cfeeling well\u201d stock beat, captioned \u201con the planet\u201d.",
+     "staging": "Insert: a serene face fills the frame \u2014 the promised end-state, staged between the prop and the explanation. (Corrected 2026-12-07: an earlier log called this \u201cgrimacing and recoiling\u201d; the frame shows the opposite.)",
      "dialogue": "you may just be the healthiest person on the planet. And",
      "text": "Word-by-word captions continue.",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
@@ -3987,8 +4011,8 @@
      "size": "MCU",
      "angle": "Eye level",
      "camera": "Static",
-     "action": "Bowring to camera, wide-eyed, hands spread flat on the desk \u2014 the disappearing / \u201cghost\u201d stool idea delivered as a reveal.",
-     "staging": "Bowring centered behind the desk, palms flat and spread on its surface; green-wall studio backdrop. The desk works as a stage; the reveal is played in her face and hands.",
+     "action": "Cutaway gag shot from inside the toilet bowl looking up: a man seated, arm raised to flush \u2014 the \u201cghost stool\u201d idea played as a visual joke, captioned \u201cYou're like,\u201d.",
+     "staging": "Bowl-cam POV: the white bowl rim curves across the lower frame; the man is lit from below by the bathroom light, shelving at frame left. (Corrected 2026-12-07: an earlier log described this panel as Bowring at her desk; it is the toilet-POV insert.)",
      "dialogue": "it is the ghost poop, the poop that you look in the toilet, you're like, I'm sure I pooped, but it's gone. Well, it's",
      "text": "\u201cThe poop\u2026 but it's gone\u2026\u201d",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
@@ -4161,8 +4185,8 @@
      "size": "MCU",
      "angle": "Eye level",
      "camera": "Static",
-     "action": "Back to Bowring at the desk, concerned expression \u2014 the not-enough-fiber diagnosis.",
-     "staging": "Desk staging identical to shot 3 \u2014 the expression, not the set, carries the change to the diagnosis beat.",
+     "action": "Back to Bowring standing behind the counter, both hands raised mid-gesture, explaining \u2014 the not-enough-fiber diagnosis beat, captioned \u201cIt's because\u201d, with a \u201cthank you\u201d heart sticker at lower right.",
+     "staging": "Standing presentation framing against the green plant wall \u2014 not the seated desk framing of shot 3; the change is carried by her gesture and the sticker graphic, not by an expression change alone. (Corrected 2026-12-07.)",
      "dialogue": "and you're like, I thought I pooped. I don't see anything. It's because you've got that fiber. You've got enough of those essential fatty",
      "text": "\u201cI don't\u2026 got enough\u2026\u201d",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
@@ -4248,8 +4272,8 @@
      "size": "FS",
      "angle": "Frontal",
      "camera": "Static",
-     "action": "Graphic card: \u201cYour CIRCADIAN RHYTHMS\u201d clock/head diagram; then a sunrise-over-mountains stock shot.",
-     "staging": "Graphic card centered on white; then a stock sunrise. Two inserts stacked in one beat \u2014 the board notes the join is a cut inside the beat.",
+     "action": "Two inserts stacked in one beat: a graphic card (\u201cYour CIRCADIAN RHYTHMS\u201d clock/head diagram), then a sunrise-over-mountains stock shot (the panel still is the sunrise, captioned \u201cwith a light\u201d).",
+     "staging": "Graphic card centered on white; then a stock sunrise. The board notes the join is a cut inside the beat; the published panel still captures the sunrise half.",
      "dialogue": "acids. Your circadian rhythms are in tune with nature with the light and dark cycle of the day. And you've got that ghost",
      "text": "\u201cYour CIRCADIAN RHYTHMS\u201d \u00b7 \u201cthe day\u201d",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
@@ -4417,7 +4441,7 @@
    "title": "What Does THIS Poop Mean?",
    "views": "14.2M plays \u00b7 1.1M likes",
    "fps": 29.97,
-   "technique": "Direct-address master with two insert classes \u2014 prop and graphic \u2014 plus a surrogate reaction face: classical coverage compressed into one studio set.",
+   "technique": "Direct-address master with three insert classes \u2014 prop, graphic, and stock/gag cutaways (a serene \u201cfeeling well\u201d face, a toilet-bowl POV gag) \u2014 classical coverage compressed into one studio set.",
    "continuity": "One set, one axis: every return to the desk is a matched return.",
    "detection": {
     "discontinuities": 5,
@@ -4479,7 +4503,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 1,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -4645,7 +4670,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -5190,7 +5216,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Overstated",
+    "basis": "stool-shape diagnosis and circadian claims delivered with clinical confidence beyond the evidence",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "InsideBody Lab 1",
@@ -5877,7 +5908,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "note": "no cuts detected at scene threshold 0.35 \u2014 alignment undefined",
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "none (music only)",
     "voice_engine": "n/d",
@@ -6058,7 +6090,8 @@
       "speech": "none (music only)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {},
@@ -6628,7 +6661,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Unsourced",
+    "basis": "ingredient-through-body claims with no source shown or named",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Mar\u00eda & Vicente P\u00e9rez Colmenero",
@@ -7220,7 +7258,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "note": "no cuts detected at scene threshold 0.35 \u2014 alignment undefined",
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -7370,7 +7409,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -7936,7 +7976,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Overstated",
+    "basis": "pharmacist-led supplement guide ending in named products; benefit framing runs ahead of the cited evidence",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Inside Human Lab",
@@ -8444,7 +8489,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 2,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "TTS (synthetic narration)",
     "voice_engine": "n/d",
@@ -8614,7 +8660,8 @@
       "speech": "TTS (synthetic narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -9321,7 +9368,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Misleading",
+    "basis": "\u201cclean arteries naturally\u201d with zero sources shown \u2014 V4-10 presentation audit: JAMA 0/4",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Gil Carvalho / Nutrition Made Simple!",
@@ -10257,7 +10309,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 37,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -10542,7 +10595,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -11112,7 +11166,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "named trials walked through with caveats and funding stated on the post itself",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Tardibabe / Chlo\u00e9 Savard",
@@ -11706,7 +11765,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 3,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "none (music only)",
     "voice_engine": "n/d",
@@ -11884,7 +11944,8 @@
       "speech": "none (music only)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -12328,7 +12389,13 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "No health claim",
+    "basis": "microscopy art of tears drying; no health claim is made",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   },
+   "domain_tag": "Cross-Domain Craft Benchmark \u2014 not food-health content"
   },
   {
    "account": "Inside Your Body",
@@ -12922,7 +12989,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 1,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "TTS (synthetic narration)",
     "voice_engine": "n/d",
@@ -13105,7 +13173,8 @@
       "speech": "TTS (synthetic narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -13799,7 +13868,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "raw-egg absorption (~half vs cooked) and salmonella-risk figures broadly consistent with published data; no source shown on the post itself",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "MassSpecEverything / Ben Katz",
@@ -14213,7 +14287,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 4,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -14369,7 +14444,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -14922,7 +14998,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "the post is itself a measurement \u2014 mass-spectrometry results shown",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "FoodActions",
@@ -15117,7 +15198,7 @@
      "camera": "Static (CGI)",
      "action": "Molecule cards name the chemistry: 'Alliin (Amino Acid)' and 'Alliinase (Enzyme)' combine into the 'Allicin' card; a particle cluster resolves.",
      "staging": "The cards are staged like a chemistry equation \u2014 two labeled molecules in, one named compound out. The explainer's thesis in one composition.",
-     "dialogue": "amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as",
+     "dialogue": "amino acid called alliin and an enzyme called alliinase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as",
      "text": "\u201cAlliin (Amino Acid)\u201d \u00b7 \u201cAlliinase (Enzyme)\u201d \u00b7 \u201cAllicin\u201d",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
      "transition": "CUT",
@@ -15203,7 +15284,7 @@
      "camera": "Static",
      "action": "A woman holds a clove at her lips; hands mince fresh garlic; inside the body, red blood cells carry particles through a vessel.",
      "staging": "KEY POSE: red cells streaming with particles \u2014 ingestion becomes circulation in two cuts; the human beats (lips, hands) are the last people in the video.",
-     "dialogue": "the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes",
+     "dialogue": "the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfides that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes",
      "text": "None.",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
      "transition": "CUT",
@@ -15547,7 +15628,7 @@
      "camera": "Static",
      "action": "Close begins: a clove beside a knife; a temperature diagram ('TEMP', 'Alliin (Precursor)'); an hourglass \u2014 time and preparation as the conditions.",
      "staging": "KEY POSE: the hourglass alone on white \u2014 the video's thesis about consistency given a single object.",
-     "dialogue": "stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely,",
+     "dialogue": "stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alliinase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely,",
      "text": "\u201cTEMP\u201d \u00b7 \u201cAlliin (Precursor)\u201d",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
      "transition": "CUT",
@@ -15719,7 +15800,7 @@
      "camera": "Static",
      "action": "Final beats: a board with garlic; a lifestyle triptych \u2014 trainers, water bottle, pill organizer; a last garlic bulb on a green leaf.",
      "staging": "KEY POSE: the triptych \u2014 trainers, water, pills in a row; garlic takes its place inside an ordinary healthy routine, and the bulb on the leaf is the closing signature.",
-     "dialogue": "people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a",
+     "dialogue": "people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding danger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable bowel syndrome. Cardiologists calculate hypertension control as a",
      "text": "None.",
      "sound": "Speech \u2014 see Dialogue. Music: n/d.",
      "transition": "END",
@@ -15806,7 +15887,7 @@
     "date": "2026-12-06"
    },
    "language": "English",
-   "transcript": "One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if you swallow a whole clove of garlic, you won't get any of those benefits. A completely intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called allion and an enzyme called alliumase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfites that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are forced to relax and widen. Within 15 minutes of eating that crushed clove, you have physically expanded your body's internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process. They bind to the ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alienase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding ginger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable gall syndrome. Cardiologists calculate hypertension control as a",
+   "transcript": "One in three adults lives with hypertension. It is a silent, mechanical strain on the cardiovascular system, and standard medications used to treat it often come with a heavy list of side effects. Humans have looked for natural pressure relief for thousands of years. Garlic was so highly prized by early civilizations for its medicinal properties that archaeologists discovered intact bulbs buried inside Egyptian tombs. But if you swallow a whole clove of garlic, you won't get any of those benefits. A completely intact clove contains zero active medicine. It relies on a dormant biological defense system. To access the pharmacy inside, you have to break it open. When you physically crush, chop, or chew the clove, you are violently rupturing its microscopic plant cell walls. This physical damage forces two separated components, an amino acid called alliin and an enzyme called alliinase, to crash into each other. Within 60 seconds, they synthesize to create a completely new, highly active compound, allicin. This chemical reaction is incredibly brief. Allicin is volatile, meaning it begins degrading and losing its potency almost immediately after it forms. You just cannot simply eat the medicine. You must physically act as the catalyst to synthesize the plant's internal chemistry before it ever enters your mouth. Once you consume that activated garlic, the allicin rapidly breaks down into organic polysulfides that cross directly into your bloodstream. As these sulfur-rich compounds circulate, they are absorbed by red blood cells navigating through your cardiovascular system. Inside the red blood cells, a specific conversion takes place. The cells metabolize the garlic compounds and immediately vent out two distinct gases, hydrogen sulfide and nitric oxide. These gases act as direct signals to the muscle cells lining your blood vessels. They hyperpolarize the surrounding tissue, physically blocking the cells from absorbing calcium. Without that calcium, the smooth muscles in your arterial walls are forced to relax and widen. Within 15 minutes of eating that crushed clove, you have physically expanded your body's internal plumbing, relieving the mechanical pressure inside. As we cross the 15-minute mark, those remaining garlic metabolites filter out of the bloodstream and arrive at the kidneys. Your renal system relies on the ACE enzyme. Its normal job is to generate angiotensin II, a hormone that clamps your blood vessels shut and tells your body to retain sodium. The garlic metabolites actively interfere with this process. They bind to the ACE enzyme, physically jamming its mechanism and stalling the production of that clamping hormone. This chart illustrates the clinical result of this dual-action relief. By comparing blood pressure baselines, we can see that in some clinical trials, systolic blood pressure drops by up to 11.2 mmHg. Blocking the angiotensin-converting enzyme is the exact same biological pathway used by standard pharmaceutical ACE inhibitor medications. The plant compounds actively intercept your organ's natural stress signals, acting as a direct biological analog to modern pharmacology. To actually harvest these benefits, you have to avoid the most common culinary mistake. Most people mince a  clove of garlic and immediately toss it into a high pan. That instant heat permanently destroys the alliinase enzyme before it can synthesize. Without that enzyme, the chemical reaction stops completely, yielding zero cardiovascular benefit. Researchers recommend to 10-minute golden rule. Once you crush or chop your garlic, leave it undisturbed on the cutting board for 10 full minutes before applying heat. Patience is the final necessary ingredient. Respecting this waiting period ensures the biological cascade reaches its maximum synthesis. While whole garlic is safe for most people, consuming highly concentrated doses or extracts introduces potent blood thinning properties. This poses a specific bleeding danger for individuals already taking anticoagulant medications. Concentrated doses can also severely aggravate stomach conditions, like acid reflux and irritable bowel syndrome. Cardiologists calculate hypertension control as a",
    "source": "https://www.youtube.com/watch?v=jpStoAoSS3E",
    "fingerprint": {
     "asl_logged_s": 25.1,
@@ -15858,7 +15939,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 3,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "TTS (synthetic narration)",
     "voice_engine": "n/d",
@@ -16074,7 +16156,8 @@
       "speech": "TTS (synthetic narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -16085,7 +16168,7 @@
      "ocr": "n/d (no engine passed R0 feasibility)",
      "caption_pop_frames": 4
     },
-    "transcript_normalisation": "Whisper-small spellings normalised at source 2026-12-07 (V4-6/V4-7): 'alienase'/'alliumase' -> 'alliinase', 'allion' -> 'alliin' (one enzyme, two Whisper spellings)",
+    "transcript_normalisation": "Whisper-small spellings normalised at source 2026-12-07 (V4-6/V4-7): 'alliinase'/'alliinase' -> 'alliinase', 'allion' -> 'alliin' (one enzyme, two Whisper spellings)",
     "hook_codebook": {
      "window_s": [
       0,
@@ -16137,7 +16220,7 @@
      ],
      "pemat_a_pct": 75.0,
      "claim_type": "mechanistic (alliin/alliinase->allicin, H2S/NO, ACE interference) + quantitative clinical (systolic BP 'up to 11.2 mmHg' 'in some clinical trials') + drug-analogy (same pathway as ACE inhibitors)",
-     "risk_disclosure": "present \u2014 concentrated doses/extracts: blood-thinning/bleeding risk with anticoagulants, aggravation of acid reflux and stomach conditions (board-copy wording 'irritable gall syndrome' as transcribed)",
+     "risk_disclosure": "present \u2014 concentrated doses/extracts: blood-thinning/bleeding risk with anticoagulants, aggravation of acid reflux and stomach conditions (board-copy wording 'irritable bowel syndrome' as transcribed)",
      "source_shown_on_screen": "one evidence card on screen: bar chart 'Clinical Trial: Systolic Blood Pressure \u2014 Baseline vs Post-Trial' (-11.2 mmHg as drawn); no named trial, author, journal or reference list anywhere in the copy",
      "label": "interpretive presentation-quality coding (two raters), NOT a judgement of scientific correctness; health claims reported, never endorsed"
     },
@@ -16714,7 +16797,13 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Unsourced",
+    "basis": "a \u221211.2 mmHg clinical-trial bar chart with no study, author or source named anywhere in the post",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   },
+   "transcript_normalisation": "Whisper-small spellings normalised at source: 'alienase'/'alliumase' -> 'alliinase', 'allion' -> 'alliin' (V4-6/V4-7, 2026-12-07); audit rectification 2026-12-07 additionally corrected three unedited ASR errors the first pass missed: 'irritable gall syndrome' -> 'irritable bowel syndrome', 'organic polysulfites' -> 'organic polysulfides' (the allicin breakdown products are polysulfides), 'bleeding ginger' -> 'bleeding danger'."
   },
   {
    "account": "Inside Your Body Daily",
@@ -17134,7 +17223,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 1,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "TTS (synthetic narration)",
     "voice_engine": "n/d",
@@ -17307,7 +17397,8 @@
       "speech": "TTS (synthetic narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -17977,7 +18068,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Unsourced",
+    "basis": "\u201cresearch suggests\u201d with no source shown on screen or in speech \u2014 V4-10 coded",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "AnatomyBite",
@@ -18256,8 +18352,8 @@
      "size": "CU \u2192 ECU",
      "angle": "Frontal",
      "camera": "Push-in (CGI)",
-     "action": "Heart and vessel map, then a vessel interior with red cells.",
-     "staging": "KEY POSE: red cells streaming through the vessel interior \u2014 distribution staged as circulation, system-wide in one move.",
+     "action": "Head-and-neck profile: the brain glows gold above a stream of light descending the throat into the chest vessel map, captioned \u201cIT ENTERS YOUR BLOOD\u201d \u2014 the blood-entry beat is staged at the brain and neck, not inside a vessel.",
+     "staging": "KEY POSE: the glowing brain over the neck vessels \u2014 distribution is announced at the head while the caption names the blood. (Corrected 2026-12-07: an earlier log described a heart/vessel map and red-cell interior; the panel frame is the brain profile.)",
      "dialogue": "None.",
      "text": "\u201cIT ENTERS YOUR BLOOD\u201d \u00b7 \u201cYOUR IMMUNE CELLS WAKE UP\u201d",
      "sound": "No speech (transcription-verified). Music: n/d.",
@@ -18342,8 +18438,8 @@
      "size": "ECU",
      "angle": "Frontal",
      "camera": "Static (CGI)",
-     "action": "Glowing immune cells in close-up for the closing claim.",
-     "staging": "KEY POSE: the glowing cells fill the frame \u2014 the widest claim ('whole body') delivered on the tightest shot, the template's closing inversion.",
+     "action": "The same head profile, the brain now fully haloed in gold light, captioned \u201cONE CLOVE, YOUR WHOLE BODY\u201d \u2014 the closing claim lands on the glowing brain, the template's widest claim delivered on its signature image.",
+     "staging": "KEY POSE: the haloed brain in profile \u2014 the 'whole body' claim is carried by the head image and the caption, not by immune cells. (Corrected 2026-12-07: an earlier log described glowing immune cells in close-up; no such frame appears in this panel.)",
      "dialogue": "None.",
      "text": "\u201cONE CLOVE, YOUR WHOLE BODY\u201d",
      "sound": "No speech (transcription-verified). Music: n/d.",
@@ -18483,7 +18579,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 2,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "none (music only)",
     "voice_engine": "n/d",
@@ -18662,7 +18759,8 @@
       "speech": "none (music only)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -19305,7 +19403,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Overstated",
+    "basis": "a benefit chain ending in \u201cimmune cells wake up\u201d \u2014 mechanism imagery presented as established effect, no source shown",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Food Science Babe",
@@ -19719,7 +19822,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 3,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human",
     "voice_engine": "n/d",
@@ -19877,7 +19981,8 @@
       "speech": "human",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -20396,7 +20501,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "regulatory and JECFA material shown on screen",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "A Little Bit Yummy",
@@ -21154,7 +21264,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 0,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human (interview)",
     "voice_engine": "n/d",
@@ -21299,7 +21410,8 @@
       "speech": "human (interview)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -21849,7 +21961,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "Monash research dietitian; low-FODMAP guidance matches the published protocol",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Smart Food Speaks AI",
@@ -22441,7 +22558,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 3,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "TTS (character voices)",
     "voice_engine": "n/d",
@@ -22622,7 +22740,8 @@
       "speech": "TTS (character voices)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -23325,7 +23444,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Overstated",
+    "basis": "foods sorted into heroes and villains \u2014 a binary no evidence base supports",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Foodie Fun",
@@ -23685,8 +23809,8 @@
    "title": "Kitchen hacks",
    "views": "n/d",
    "fps": 30.0,
-   "technique": "Overhead master \u2014 the plan view \u2014 for hands-only process coverage: the countertop is the stage, the hands the only cast.",
-   "continuity": "The top-down axis never changes; each hack re-enters the same frame geography, so the cuts read as one continuous counter.",
+   "technique": "Frontal character master \u2014 AI talking-food characters (lemon, pineapple, cucumber, lemon-chef host) played straight to camera at MS/CU in a warm kitchen; each hack is staged as the character's own predicament (the lemon inside the lit microwave, the pineapple waist-deep in the stew pot). No overhead or hands-only coverage exists in this post.",
+   "continuity": "One kitchen, one frontal axis: every hack re-enters the same warm kitchen geography at eye level, so the cuts read as one continuous room. The characters, not a countertop plan view, carry the continuity.",
    "detection": {
     "discontinuities": 3,
     "threshold": 0.35,
@@ -23743,7 +23867,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 1,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "human (music-bed narration)",
     "voice_engine": "n/d",
@@ -23893,7 +24018,8 @@
       "speech": "human (music-bed narration)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -24413,7 +24539,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "No health claim",
+    "basis": "kitchen hacks; practical tips, no health claim",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   },
   {
    "account": "Yuka (official)",
@@ -24916,7 +25047,8 @@
      "tolerance": "+/-2 frames of a detected beat",
      "instrument": "librosa beat_track (librosa-venv) on the board copy's full audio mix \u2014 speech+music, not an isolated music stem; tempo is the tracker's scalar estimate (repeated values are its tempo bins)",
      "cuts_aligned": 2,
-     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation"
+     "qualifier": "librosa default-prior estimate (start_bpm 120, tightness 100); R0 sensitivity re-run 2026-12-07: start_bpm moves all 19 boards (mean |d| 51.8 BPM, octave neighbours), tightness none \u2014 value is octave-ambiguous; beat offsets floor at ~23 ms hop quantisation",
+     "status": "QUARANTINED 2026-12-07 \u2014 full-mix librosa estimate on speech-dominated audio (music provenance n/d on 113/113 panels; R0 sensitivity re-run showed start_bpm shifts all 19 boards, octave ambiguity). Not a music measurement; front-facing copy must read n/d (quarantined) until music stems are separated."
     },
     "voice_provenance": "none (UI only)",
     "voice_engine": "n/d",
@@ -25072,7 +25204,8 @@
       "speech": "none (UI only)",
       "music": "n/d (panel sound log names no music; no detector passed feasibility)",
       "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
-     }
+     },
+     "beat_grid_status": "QUARANTINED 2026-12-07 \u2014 cut-to-beat figures derive from the same speech-contaminated librosa grid; front-facing copy reads n/d (quarantined)."
     },
     "text_tier": {
      "class_counts": {
@@ -25558,7 +25691,12 @@
     "vfr": false,
     "vfrdet_ratio": 0.0
    },
-   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board",
+   "claim_accuracy": {
+    "status": "Evidence-aligned",
+    "basis": "scores come from Yuka's published additive methodology; proprietary but stated",
+    "scope": "scientific accuracy of the post's health claims, coded 2026-12-07 for the audit rectification; distinct from the V4-10 presentation-quality scores, which are NOT scientific correctness"
+   }
   }
  ],
  "standard": "storyboard-standard-2026-12-06.md (v1.0)",
