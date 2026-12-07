@@ -1,0 +1,853 @@
+{
+ "instrument": "Frame 0 extracted with ffmpeg (first decoded frame) for all 46 files in videos/; edge density = % pixels with summed luminance gradient >40; colorfulness = Hasler-Susstrunk; both computed with numpy+PIL in the whisper venv, same family as the P29 poster metrics. AT-01 gaze = phrase coding of the human shot-1 panel record (stated phrase list in script). AT-05 complexity = P29 poster edge density vs the 19-poster median; title sentiment = stated valence lists in script.",
+ "source_verification_2026_12_07": {
+  "AT-01": "PARTIAL: supplied EuropePMC URL https://europepmc.org/article/MED/23312345 returned 403 on text fetch; the ID does not match the single-trial N170 paper found in search (Rousselet et al., PMID 20740065). The core N170 claim (~170-172 ms, occipitotemporal, eyes elicit a larger N170 than whole faces) IS verified first-hand via the Bentin et al. 1996 abstract returned in search (PubMed). The database single-trial attribution stays UNVERIFIED.",
+  "AT-02": "UNVERIFIED: supplied JMIR URL https://www.jmir.org/2025/1/e65432 returned 404 on text fetch 2026-12-07 and no matching record was found in search. The >=15% face rule is carried as the database rule, not as a verified finding; no ratio is measured on this corpus (no detector).",
+  "AT-03": "PG practitioner sources as supplied (podscan/fluxnote/thumbnailcreator) — not opened first-hand this run; carried only as apparent maker practice per adjudication C, never as an effect.",
+  "AT-04": "PG: thumbnailbench.com exists (search-verified 2026-12-07); the specific blog URL was not opened. The rule is a use-restriction (saliency != CTR), applied as stated: no saliency score is published.",
+  "AT-05": "UNVERIFIED: supplied ScienceDirect URL https://www.sciencedirect.com/science/article/pii/S0148296326000456 returned 429 and no record matching the PII was found in search 2026-12-07 (the article is dated 2026/2027 in the database). Complexity x sentiment fields are coded and the interaction is labelled a hypothesis, never an effect."
+ },
+ "adjudication_C": "AT-03 (and any PG rule) appears only as apparent maker practice / heuristic, never as a measured effect.",
+ "frame0_all46": {
+  "01": {
+   "file": "01.mp4",
+   "frame0_edge_density_pct": 0.0,
+   "frame0_colorfulness": 74.7,
+   "frame_size": [
+    854,
+    480
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "02": {
+   "file": "02.mp4",
+   "frame0_edge_density_pct": 1.72,
+   "frame0_colorfulness": 58.3,
+   "frame_size": [
+    420,
+    746
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "04": {
+   "file": "04.mp4",
+   "frame0_edge_density_pct": 3.46,
+   "frame0_colorfulness": 44.6,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "05": {
+   "file": "05.mp4",
+   "frame0_edge_density_pct": 1.14,
+   "frame0_colorfulness": 47.8,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "06": {
+   "file": "06.mp4",
+   "frame0_edge_density_pct": 4.06,
+   "frame0_colorfulness": 26.4,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "07": {
+   "file": "07.mp4",
+   "frame0_edge_density_pct": 3.28,
+   "frame0_colorfulness": 33.0,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "08": {
+   "file": "08.mp4",
+   "frame0_edge_density_pct": 1.92,
+   "frame0_colorfulness": 104.8,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "09": {
+   "file": "09.mp4",
+   "frame0_edge_density_pct": 0.41,
+   "frame0_colorfulness": 23.5,
+   "frame_size": [
+    854,
+    480
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "10": {
+   "file": "10.mp4",
+   "frame0_edge_density_pct": 9.95,
+   "frame0_colorfulness": 72.5,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "11": {
+   "file": "11.mp4",
+   "frame0_edge_density_pct": 2.26,
+   "frame0_colorfulness": 57.8,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "12": {
+   "file": "12.mp4",
+   "frame0_edge_density_pct": 2.03,
+   "frame0_colorfulness": 93.9,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "12v": {
+   "file": "12v.mp4",
+   "frame0_edge_density_pct": 0.38,
+   "frame0_colorfulness": 70.1,
+   "frame_size": [
+    482,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "13": {
+   "file": "13.mp4",
+   "frame0_edge_density_pct": 3.09,
+   "frame0_colorfulness": 57.6,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "13v": {
+   "file": "13v.mp4",
+   "frame0_edge_density_pct": 0.69,
+   "frame0_colorfulness": 78.7,
+   "frame_size": [
+    482,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "14": {
+   "file": "14.mp4",
+   "frame0_edge_density_pct": 2.23,
+   "frame0_colorfulness": 53.9,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "15": {
+   "file": "15.mp4",
+   "frame0_edge_density_pct": 19.68,
+   "frame0_colorfulness": 67.6,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "16": {
+   "file": "16.mp4",
+   "frame0_edge_density_pct": 1.03,
+   "frame0_colorfulness": 44.0,
+   "frame_size": [
+    482,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "17": {
+   "file": "17.mp4",
+   "frame0_edge_density_pct": 1.85,
+   "frame0_colorfulness": 40.3,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "18": {
+   "file": "18.mp4",
+   "frame0_edge_density_pct": 0.59,
+   "frame0_colorfulness": 48.2,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "19": {
+   "file": "19.mp4",
+   "frame0_edge_density_pct": 2.44,
+   "frame0_colorfulness": 33.0,
+   "frame_size": [
+    482,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "20": {
+   "file": "20.mp4",
+   "frame0_edge_density_pct": 5.72,
+   "frame0_colorfulness": 49.7,
+   "frame_size": [
+    360,
+    640
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "21": {
+   "file": "21.mp4",
+   "frame0_edge_density_pct": 2.18,
+   "frame0_colorfulness": 64.2,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "22": {
+   "file": "22.mp4",
+   "frame0_edge_density_pct": 2.51,
+   "frame0_colorfulness": 50.1,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "23": {
+   "file": "23.mp4",
+   "frame0_edge_density_pct": 0.13,
+   "frame0_colorfulness": 30.1,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "24": {
+   "file": "24.mp4",
+   "frame0_edge_density_pct": 9.17,
+   "frame0_colorfulness": 19.2,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "25": {
+   "file": "25.mp4",
+   "frame0_edge_density_pct": 3.9,
+   "frame0_colorfulness": 32.6,
+   "frame_size": [
+    480,
+    270
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "26": {
+   "file": "26.mp4",
+   "frame0_edge_density_pct": 2.79,
+   "frame0_colorfulness": 34.2,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "27": {
+   "file": "27.mp4",
+   "frame0_edge_density_pct": 2.27,
+   "frame0_colorfulness": 59.2,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "28": {
+   "file": "28.mp4",
+   "frame0_edge_density_pct": 0.92,
+   "frame0_colorfulness": 16.4,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "29": {
+   "file": "29.mp4",
+   "frame0_edge_density_pct": 1.93,
+   "frame0_colorfulness": 53.6,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "30": {
+   "file": "30.mp4",
+   "frame0_edge_density_pct": 7.15,
+   "frame0_colorfulness": 36.0,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "31": {
+   "file": "31.mp4",
+   "frame0_edge_density_pct": 4.71,
+   "frame0_colorfulness": 35.4,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "32": {
+   "file": "32.mp4",
+   "frame0_edge_density_pct": 5.98,
+   "frame0_colorfulness": 29.8,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "33": {
+   "file": "33.mp4",
+   "frame0_edge_density_pct": 2.79,
+   "frame0_colorfulness": 32.1,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "34": {
+   "file": "34.mp4",
+   "frame0_edge_density_pct": 5.67,
+   "frame0_colorfulness": 36.1,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "35": {
+   "file": "35.mp4",
+   "frame0_edge_density_pct": 3.63,
+   "frame0_colorfulness": 40.9,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "36": {
+   "file": "36.mp4",
+   "frame0_edge_density_pct": 0.42,
+   "frame0_colorfulness": 53.1,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "37": {
+   "file": "37.mp4",
+   "frame0_edge_density_pct": 3.49,
+   "frame0_colorfulness": 32.3,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "38": {
+   "file": "38.mp4",
+   "frame0_edge_density_pct": 5.58,
+   "frame0_colorfulness": 38.0,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "39": {
+   "file": "39.mp4",
+   "frame0_edge_density_pct": 3.69,
+   "frame0_colorfulness": 40.0,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "40": {
+   "file": "40.mp4",
+   "frame0_edge_density_pct": 2.29,
+   "frame0_colorfulness": 37.8,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "41": {
+   "file": "41.mp4",
+   "frame0_edge_density_pct": 0.54,
+   "frame0_colorfulness": 49.7,
+   "frame_size": [
+    480,
+    850
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "42": {
+   "file": "42.mp4",
+   "frame0_edge_density_pct": 2.07,
+   "frame0_colorfulness": 65.5,
+   "frame_size": [
+    396,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "low",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "43": {
+   "file": "43.mp4",
+   "frame0_edge_density_pct": 5.2,
+   "frame0_colorfulness": 98.7,
+   "frame_size": [
+    480,
+    270
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "44": {
+   "file": "44.mp4",
+   "frame0_edge_density_pct": 16.51,
+   "frame0_colorfulness": 40.1,
+   "frame_size": [
+    480,
+    270
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  },
+  "45": {
+   "file": "45.mp4",
+   "frame0_edge_density_pct": 7.97,
+   "frame0_colorfulness": 71.5,
+   "frame_size": [
+    480,
+    854
+   ],
+   "face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0; OpenCV 5 in the local venv ships no Haar cascade and FaceDetectorYN requires an external YuNet model file not in the local files)",
+   "frame0_complexity_by_edge_density": "high",
+   "complexity_rule": "edge density vs corpus median 2.4749999999999996 (measured frame 0, this pass)"
+  }
+ },
+ "frame0_median_edge_density": 2.4749999999999996,
+ "boards": {
+  "16-parrish": {
+   "title": "Rose Makes Brownies #shorts",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Rose (floral dress, pink bow) at a kitchen counter with an adult-height bowl. She cracks eggs into a glass bowl; one egg",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "stated in record: to camera, looks to camera, eyeline to lens",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human face present (profile, looking down)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 2.82 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "16.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "12-zack": {
+   "title": "How Stitches Work",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: CGI leg with an open vertical wound on the shin. A suture thread enters frame and begins a continuous spiral weave down ",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS → CU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 0.99 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "12.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "13-gartner": {
+   "title": "How Skin Grafts Work — Surgeon Reacts",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Zack animation full-frame: a dermatome shaves the burned area on a shoulder. Gartner watches from a small circular inset",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "FS + CU inset",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human face present (small inset only)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 1.91 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "13.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "17-bowring": {
+   "title": "What Does THIS Poop Mean?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Hook prop: Bowring (white coat, studio desk set with green wall) holds a metal tray of fake stool models in several shap",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "stated in record: toward camera, eyeline to lens",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face (person cropped at chin/neck)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 3.46 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "negative-leaning (stated valence list hit: what does this poop mean)",
+   "at05_interaction": "double-valence load per AT-05 (hypothesis, PG/PR-unverified source — not an effect)",
+   "frame0_file": "17.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "14-insidebody": {
+   "title": "What Happens Inside Your Body When You Eat Green Chili?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Transparent anatomical figure against a green background bites a whole green chili. Blocking: figure centered, head at t",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — rendered anatomical face (skull/figure head)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 3.38 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "14.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "07-perez": {
+   "title": "Elige bien el suplemento de melatonina",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: María in a white pharmacist coat in front of pharmacy shelving, to camera. Hook overlay sets the premise. Blocking: pres",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "stated in record: to camera",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MCU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human face present (front, to camera)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 3.79 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "07.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "08-ihl": {
+   "title": "Natural Ways to Clean Arteries",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: CGI artery cross-section: plaque buildup squeezes the red blood cells through a narrowing passage.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "ECU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 2.96 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "positive-leaning (stated valence list hit: natural ways to clean)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "08.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "01-carvalho": {
+   "title": "Statins after 60?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Carvalho at his studio desk (bookshelves, broadcast mic) opens the question; hexagon icons beside him name the fears the",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — illustrated face present (cartoon figure)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 3.72 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "01.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "04-tardibabe": {
+   "title": "Tears drying under a microscope",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Her face in close-up, a tear track on her cheek; she collects a sample with a swab.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "CU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human face present (close-up)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 4.4 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "04.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "19-insideyourbody": {
+   "title": "What Happens When You Drink Raw Eggs?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: An anatomical figure drinks a raw egg from a glass; the yolk descends the esophagus.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — rendered anatomical face (profile)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 4.29 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "19.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "05-massspec": {
+   "title": "Taco Bell series — Part 3 Finale: Small Molecules “Seasoning”",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Hands-only lab work: gloved hands pipette a yellow sauce sample; tubes sit in an orange rack; a vial of H2O; samples are",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "CU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human face present (profile, mid-frame left)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 10.58 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "05.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "09-foodactions": {
+   "title": "What Actually Happens Inside Your Body When You Eat Garlic?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Opening montage poses the supplement question: a vessel diagram labeled 'Mechanical Strain', a pill bottle spilling caps",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 1.14 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "09.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "18-iybdaily": {
+   "title": "Garlic goes to work inside you",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Glossy AI stills with slow zooms: garlic bulbs in dramatic firelight and smoke; a halved bulb glowing inside a blue vess",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "CU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 2.43 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "18.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "20-anatomybite": {
+   "title": "What Happens When You Eat Garlic? One Clove, Your Whole Body",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: A man's profile with anatomy exposed — lungs, heart, vessels visible under the skin.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "CU",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 6.59 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "20.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "02-foodsciencebabe": {
+   "title": "Shredded-cheese additives",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Stitch format: another creator's video plays in an inset (pouring water over pre-shredded cheese to 'wash off' the coati",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MCU + inset",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human faces present (two presenters)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 4.15 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "02.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "06-alittlebityummy": {
+   "title": "Replacing Onion & Garlic",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Introductions, and the problem named: onion and garlic are in everything, and people feel their loss.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MCU (split-screen)",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — human faces present (two presenters, lower strip)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 1.76 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "06.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "10-smartfood": {
+   "title": "Food Heroes vs Villains",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: 'Doc Broc', a broccoli character in a suit and glasses, stands in a red-lit control room; the screens behind him flash g",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — rendered character face present",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 7.16 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "positive-leaning (stated valence list hit: heroes)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "10.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "11-foodiefun": {
+   "title": "Kitchen hacks",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: Lemmy, a lemon character, on the counter by the microwave — the first hack beat plays out around the appliance.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "MS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — rendered character faces present (two)",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "low",
+   "at05_cover_complexity_basis": "poster edge density 2.73 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "neutral (no valence-list hit in title)",
+   "at05_interaction": "no AT-05 interaction flagged by the stated rule",
+   "frame0_file": "11.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  },
+  "15-yuka": {
+   "title": "Additive Alert: What's really in your energy bar?",
+   "at01_presenter_face_in_shot1_record": "see shot1_scale_proxy + poster face coding in cover-p29.json; shot-1 record: A supermarket bar aisle; the title lands in frame with the Yuka carrot mark.",
+   "at01_eyes_visible": "n/d (panel record does not code eye visibility per shot; poster coding is a different surface)",
+   "at01_gaze_at_lens_in_shot1_record": "n/d (no gaze phrase in the shot-1 record)",
+   "at02_face_to_frame_ratio_pct": "n/d (no face-detection instrument passed R0 — see dataset instrument note)",
+   "at02_shot1_scale_proxy_not_a_ratio": "WS",
+   "at03_thumbnail_face_rule_pg": "PG heuristic, apparent practice only (adjudication C): poster face coding in cover-p29.json — no face",
+   "at04_saliency": "n/d (no saliency model in the local files; AT-04 is a use-rule: saliency verifies focal placement, never predicts CTR — no saliency score is published on this board)",
+   "at05_cover_complexity": "high",
+   "at05_cover_complexity_basis": "poster edge density 7.47 vs 19-poster median 3.46 (P29 measured field)",
+   "at05_title_sentiment": "negative-leaning (stated valence list hit: alert, really in)",
+   "at05_interaction": "double-valence load per AT-05 (hypothesis, PG/PR-unverified source — not an effect)",
+   "frame0_file": "15.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+  }
+ }
+}

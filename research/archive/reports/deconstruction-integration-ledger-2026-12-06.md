@@ -746,7 +746,27 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       decorative burned-in text (adjudication A). CL-02 WMC band = DECLARATION
       in recipes-17.json s.8 x9. boards.json signature.cognitive_load_v5 x19 +
       boards.html line rendered.
-- [ ] V5-2 Attention & first frame (AT-01..05)
+- [x] V5-2 Attention & first frame (AT-01..05)
+      — DONE 2026-12-07 13:36 run: script ~/workspace/tools/v5_2_attention.py;
+      public dataset attention-v5.json; full report
+      reports/deconstruction-v5-2-attention-2026-12-07.md. Sources verified
+      first-hand: AT-01 core N170 verified via Bentin 1996 abstract (faces
+      ~172 ms, eyes > whole faces) but the supplied EuropePMC ID does not
+      match the single-trial paper - attribution UNVERIFIED; AT-02 JMIR URL
+      404 + not found in search - UNVERIFIED; AT-05 ScienceDirect PII 429 +
+      not found - UNVERIFIED; AT-03/AT-04 PG carried as practice/use-rule
+      only (adjudication C). Frame 0 measured on all 46 files (edge density
+      0.0-19.68%, median 2.475%; colorfulness per file). AT-01 gaze-at-lens
+      stated in the shot-1 record on 3/19 (Parrish, Bowring, Perez);
+      eyes-visible n/d x19 (record does not code it). AT-02 face-to-frame
+      ratio n/d x46 with reason (no face detector passed R0; OpenCV 5 has
+      no Haar cascade, YuNet model not in local files); shot-1 scale carried
+      as a labelled proxy. AT-05: cover complexity high x10 / low x9 (P29
+      poster edge density vs median 3.46); title sentiment negative x2 /
+      positive x2 / neutral x15; double-valence combination on exactly
+      2/19 (Bowring, Yuka), optimal combination on 0/19 - hypotheses from
+      an unverified source, not effects. boards.json
+      signature.attention_v5 x19 + boards.html line rendered.
 - [ ] V5-3 Retention & platform (RT-01..05, PL-01..04)
 - [ ] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
 - [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
