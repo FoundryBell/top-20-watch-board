@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0e0e0e">
-<title>Boards — Storyboard Documentation · Top 20 Watch Board</title>
+<title>Boards — Storyboard Documentation · Watch Board</title>
 <style>
   html{color-scheme:dark}
   :root{--ink:#f2f2f2;--mut:#9a9a9a;--line:#262626;--bg:#0e0e0e;--card:#171717}
@@ -29,22 +29,23 @@
   .std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
   .std p{margin:6px 0;color:#d8d8d8;max-width:75ch}
   .std summary{cursor:pointer;font-size:16px;font-weight:600;padding:2px 0}
-  .std summary span{color:var(--mut);font-weight:400;font-size:13px}
+  .std summary span{color:#c9c9c9;font-weight:400;font-size:13.5px}
   #boardgrid{display:flex;flex-wrap:wrap;gap:8px;padding:12px 2px 4px}
-  .bicon{position:relative;width:60px;height:60px;border-radius:10px;overflow:hidden;border:1px solid #2c2c2c;display:block;flex:0 0 auto;touch-action:manipulation}
-  .bicon img{width:100%;height:100%;object-fit:cover;display:block}
+  .bicon{position:relative;width:92px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
+  .bicon img{width:92px;height:92px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
   .bicon .bnum{position:absolute;bottom:0;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 11.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
-  .bicon.cur{outline:2px solid #f2f2f2;outline-offset:1.5px}
+  .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
+  .bname{display:block;font-size:12px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:var(--mut);font-weight:600;white-space:nowrap}
   td code{font:12.5px ui-monospace,Menlo,monospace}
-  .note{font-size:13px;color:var(--mut)}
+  .note{font-size:13.5px;color:#c9c9c9}
   section.vid{margin-top:34px;scroll-margin-top:66px}
   .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
   .vhead h2{margin:0;font-size:20px}
-  .vhead .meta{color:var(--mut);font-size:13.5px;margin-top:2px}
+  .vhead .meta{color:#c9c9c9;font-size:14px;margin-top:2px}
   .vhead .form{margin-top:8px;max-width:85ch;color:#d8d8d8}
   .vhead details.tx{margin-top:8px;max-width:85ch}
   .vhead details.tx summary{cursor:pointer;color:#d8d8d8;font-size:14px}
@@ -52,40 +53,42 @@
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
   .vhead video{width:100%;max-width:400px;border-radius:10px;display:block;background:#000;margin-top:10px}
-  .vhead .hint{color:var(--mut);font-size:12.5px;margin-top:6px}
+  .vhead .hint{color:#c9c9c9;font-size:13px;margin-top:6px}
   .panel{position:relative;cursor:pointer}
-  .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:3px 9px;font-size:11px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
+  .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:12px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
   .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
-  .pbody{padding:8px 10px 10px;font-size:12.8px}
-  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12px ui-monospace,Menlo,monospace;color:#c9c9c9}
+  .pbody{padding:8px 10px 10px;font-size:13.5px;line-height:1.45}
+  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
   .prow b{color:var(--ink)}
   .an{margin-top:8px;border-top:1px solid var(--line);padding-top:7px}
-  .an .k{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin-bottom:4px}
+  .an .k{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
   .pal{display:flex;height:14px;border-radius:3px;overflow:hidden;margin:2px 0 7px}
   .pal span{display:block;height:100%}
   .chiprow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
-  .chip{font-size:10.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
-  .tag{font-size:10.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:var(--mut)}
+  .chip{font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
+  .tag{font-size:11.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
   .tag b{color:var(--txt);font-weight:600}
-  .gapline{font-size:11px;color:#e3c565;margin-top:4px}
-  .mrow{margin:6px 0;font-size:11px;color:var(--mut)}
+  .gapline{font-size:12px;color:#e3c565;margin-top:4px}
+  .mrow{margin:6px 0;font-size:12px;color:#c9c9c9}
   .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:3px}
-  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:10px}
+  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:11px}
   .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
   .mfill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:#8a8a8a}
   .tick{position:absolute;top:-2px;width:1px;height:10px;background:#e3c565}
   .bmark{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#f2f2f2}
   .mrow .mv{color:var(--txt);white-space:nowrap}
   .f{margin:5px 0}
-  .f .k{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin-bottom:1px}
+  .f .k{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
   .err{color:#ff7b72;padding:20px 0}
-  footer{color:var(--mut);font-size:12.5px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
+  footer{color:#c9c9c9;font-size:13px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
+  #recipes p, #recipes li { color: #d8d8d8; font-size: 15px; line-height: 1.55; }
+  .std p { font-size: 15px; }
 </style>
 </head>
 <body>
 <a class="skip" href="#boards">Skip to boards</a>
 <header class="top"><h1 class="ttl">Boards</h1><a class="navbtn" href="index.html">Watch board</a>
-  <a class="navbtn" href="#recipes">Recipes</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
+  <a class="navbtn" href="#recipes">Recipes</a><a class="navbtn" href="megapicture.html">Megapicture</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
 <main>
 <details class="std" id="standard"><summary>The standard — v2.0 <span>framework · fields · vocabulary · sources</span></summary>
   <h2>The standard — v2.0</h2>
@@ -261,7 +264,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
   const host=document.getElementById('boards'); host.innerHTML='';
   const nav=document.getElementById('boardgrid');
   const fidOf=v=>v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0');
-  nav.innerHTML=d.videos.map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span></a>`).join('');
+  nav.innerHTML=d.videos.map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span><span class="bname">${v.account}</span></a>`).join('');
   const markCur=()=>{ const h=location.hash.slice(1); nav.querySelectorAll('.bicon').forEach(a=>a.classList.toggle('cur', a.getAttribute('data-bid')===h)); };
   nav.addEventListener('click',()=>setTimeout(markCur,0));
   markCur();
