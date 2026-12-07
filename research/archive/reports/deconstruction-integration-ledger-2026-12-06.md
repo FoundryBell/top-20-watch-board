@@ -593,8 +593,24 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       (report: deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md):
       Tier 1 x11 / Tier 0 x4 / n/a x4 / Tier 2 x0 / Tier 3 x0; both
       discriminators absent corpus-wide.
-- [ ] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
+- [x] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
       dispersion) per spoken board; fill voice fields computationally.
+      — DONE 2026-12-07 11:06 run: script ~/workspace/tools/p15_pitch.py;
+      public dataset pitch-register.json; full report
+      reports/deconstruction-p15-pitch-2026-12-07.md. librosa pyin
+      (50-500 Hz, ~23.2 ms hop) restricted to V4-6 aligned word intervals;
+      stated gate >=20 aligned words + >=50 voiced in-speech frames:
+      16/19 measured, median F0 89.1 Hz (TardiBabe, low) to 259.4 Hz
+      (Bowring, high); bands low x1 / mid-low x4 / mid-high x5 / high x6.
+      Semitone SD vs own median 2.38 (IHL) to 5.66 (Gartner) on single-voice
+      boards; three wide outliers filed as channel artefacts (Parrish 12.94
+      ambient multi-speaker, TardiBabe 12.07 sung vocals, Smart Food 10.28
+      plural character voices). n/d x3 with counts (InsideBody 13 tokens /
+      0 voiced frames, AnatomyBite 0 words, Yuka 8 words). Human median-of-
+      medians 201.2 Hz (n=9) vs TTS 180.3 Hz (n=5), descriptive only;
+      voice_engine stays n/d (pyin cannot identify an engine). boards.json
+      signature.pitch_register_p15 x19 + boards.html line rendered,
+      DOM-verified locally pre-push.
 - [x] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
       — DONE 2026-12-07 02:36 run with V4-3: signature.cinemetrics.scale_transition_matrix_full
       on all 19 boards (primary-scale pairs over the panel sequence); also in cinemetrics.json.

@@ -1,0 +1,332 @@
+{
+ "instrument": "librosa 1.0.1 pyin (fmin 50 Hz, fmax 500 Hz, frame_length 2048, hop 512 @ 22050 Hz, ~23.2 ms hop), frames restricted to V4-6 faster-whisper aligned word intervals; gate: >=20 aligned words and >=50 voiced in-speech frames",
+ "caveat": "pyin tracks the dominant periodic source in the full mix inside a word interval; a loud accompaniment can be tracked instead of the voice on music-bed boards. Register bands are descriptive bins of the measured median. No speaker attribute or TTS-engine identification is inferred from F0.",
+ "boards": {
+  "16-parrish": {
+   "file": "videos/16.mp4",
+   "slug": "16-parrish",
+   "voice_provenance": "none (ambient family audio)",
+   "n_aligned_words": 35,
+   "n_voiced_frames_in_speech": 321,
+   "n_frames_in_speech": 690,
+   "status": "measured",
+   "f0_median_hz": 154.2,
+   "f0_mean_hz": 193.6,
+   "register_band": "mid-high (145-185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 46.5,
+   "prosodic_variability": {
+    "semitone_sd": 12.94,
+    "semitone_iqr": 25.1,
+    "semitone_p90_p10_range": 32.6
+   },
+   "channel_caution": "Channel caution: ambient family audio, multiple speakers in the copy — register is an aggregate over all aligned voices and dispersion (SD 12.94 st) is inflated by speaker changes, not a single voice's prosody."
+  },
+  "12-zack": {
+   "file": "videos/12v.mp4",
+   "slug": "12-zack",
+   "voice_provenance": "human (creator narration)",
+   "n_aligned_words": 77,
+   "n_voiced_frames_in_speech": 675,
+   "n_frames_in_speech": 1174,
+   "status": "measured",
+   "f0_median_hz": 156.0,
+   "f0_mean_hz": 173.3,
+   "register_band": "mid-high (145-185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 57.5,
+   "prosodic_variability": {
+    "semitone_sd": 5.41,
+    "semitone_iqr": 7.45,
+    "semitone_p90_p10_range": 13.6
+   }
+  },
+  "13-gartner": {
+   "file": "videos/13v.mp4",
+   "slug": "13-gartner",
+   "voice_provenance": "human",
+   "n_aligned_words": 123,
+   "n_voiced_frames_in_speech": 932,
+   "n_frames_in_speech": 1495,
+   "status": "measured",
+   "f0_median_hz": 129.7,
+   "f0_mean_hz": 150.4,
+   "register_band": "mid-low (105-145 Hz median)",
+   "voiced_share_of_speech_frames_pct": 62.3,
+   "prosodic_variability": {
+    "semitone_sd": 5.66,
+    "semitone_iqr": 6.53,
+    "semitone_p90_p10_range": 14.2
+   }
+  },
+  "17-bowring": {
+   "file": "videos/17.mp4",
+   "slug": "17-bowring",
+   "voice_provenance": "human",
+   "n_aligned_words": 112,
+   "n_voiced_frames_in_speech": 804,
+   "n_frames_in_speech": 1067,
+   "status": "measured",
+   "f0_median_hz": 259.4,
+   "f0_mean_hz": 268.3,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 75.4,
+   "prosodic_variability": {
+    "semitone_sd": 4.1,
+    "semitone_iqr": 6.03,
+    "semitone_p90_p10_range": 10.57
+   }
+  },
+  "14-insidebody": {
+   "file": "videos/14.mp4",
+   "slug": "14-insidebody",
+   "voice_provenance": "none (music only)",
+   "n_aligned_words": 13,
+   "n_voiced_frames_in_speech": 0,
+   "n_frames_in_speech": 1,
+   "status": "n/d",
+   "f0_median_hz": "n/d",
+   "reason": "gate not met: 13 aligned words (need >=20), 0 voiced in-speech pyin frames (need >=50) — board is non-spoken or speech is too sparse in the copy for a register estimate"
+  },
+  "07-perez": {
+   "file": "videos/07.mp4",
+   "slug": "07-perez",
+   "voice_provenance": "human",
+   "n_aligned_words": 170,
+   "n_voiced_frames_in_speech": 1933,
+   "n_frames_in_speech": 2289,
+   "status": "measured",
+   "f0_median_hz": 246.2,
+   "f0_mean_hz": 251.0,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 84.4,
+   "prosodic_variability": {
+    "semitone_sd": 4.31,
+    "semitone_iqr": 4.3,
+    "semitone_p90_p10_range": 8.6
+   }
+  },
+  "08-ihl": {
+   "file": "videos/08.mp4",
+   "slug": "08-ihl",
+   "voice_provenance": "TTS (synthetic narration)",
+   "n_aligned_words": 75,
+   "n_voiced_frames_in_speech": 689,
+   "n_frames_in_speech": 983,
+   "status": "measured",
+   "f0_median_hz": 112.9,
+   "f0_mean_hz": 114.7,
+   "register_band": "mid-low (105-145 Hz median)",
+   "voiced_share_of_speech_frames_pct": 70.1,
+   "prosodic_variability": {
+    "semitone_sd": 2.38,
+    "semitone_iqr": 3.0,
+    "semitone_p90_p10_range": 5.5
+   }
+  },
+  "01-carvalho": {
+   "file": "videos/01.mp4",
+   "slug": "01-carvalho",
+   "voice_provenance": "human",
+   "n_aligned_words": 2635,
+   "n_voiced_frames_in_speech": 28865,
+   "n_frames_in_speech": 36699,
+   "status": "measured",
+   "f0_median_hz": 176.1,
+   "f0_mean_hz": 184.1,
+   "register_band": "mid-high (145-185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 78.7,
+   "prosodic_variability": {
+    "semitone_sd": 3.54,
+    "semitone_iqr": 4.0,
+    "semitone_p90_p10_range": 8.2
+   }
+  },
+  "04-tardibabe": {
+   "file": "videos/04.mp4",
+   "slug": "04-tardibabe",
+   "voice_provenance": "none (music only)",
+   "n_aligned_words": 53,
+   "n_voiced_frames_in_speech": 1148,
+   "n_frames_in_speech": 1537,
+   "status": "measured",
+   "f0_median_hz": 89.1,
+   "f0_mean_hz": 166.5,
+   "register_band": "low (<105 Hz median)",
+   "voiced_share_of_speech_frames_pct": 74.7,
+   "prosodic_variability": {
+    "semitone_sd": 12.07,
+    "semitone_iqr": 23.7,
+    "semitone_p90_p10_range": 31.9
+   },
+   "channel_caution": "Channel caution: the aligned words on this board are sung song vocals (shot-analysis discrepancy filed 2026-12-07: panel sound log reads no speech) — register and dispersion describe the sung line in the copy, not spoken prosody."
+  },
+  "19-insideyourbody": {
+   "file": "videos/19.mp4",
+   "slug": "19-insideyourbody",
+   "voice_provenance": "TTS (synthetic narration)",
+   "n_aligned_words": 190,
+   "n_voiced_frames_in_speech": 1847,
+   "n_frames_in_speech": 2681,
+   "status": "measured",
+   "f0_median_hz": 142.2,
+   "f0_mean_hz": 143.9,
+   "register_band": "mid-low (105-145 Hz median)",
+   "voiced_share_of_speech_frames_pct": 68.9,
+   "prosodic_variability": {
+    "semitone_sd": 3.64,
+    "semitone_iqr": 4.3,
+    "semitone_p90_p10_range": 8.3
+   }
+  },
+  "05-massspec": {
+   "file": "videos/05.mp4",
+   "slug": "05-massspec",
+   "voice_provenance": "human",
+   "n_aligned_words": 106,
+   "n_voiced_frames_in_speech": 1018,
+   "n_frames_in_speech": 1984,
+   "status": "measured",
+   "f0_median_hz": 109.7,
+   "f0_mean_hz": 113.7,
+   "register_band": "mid-low (105-145 Hz median)",
+   "voiced_share_of_speech_frames_pct": 51.3,
+   "prosodic_variability": {
+    "semitone_sd": 3.02,
+    "semitone_iqr": 3.9,
+    "semitone_p90_p10_range": 8.5
+   }
+  },
+  "09-foodactions": {
+   "file": "videos/09.mp4",
+   "slug": "09-foodactions",
+   "voice_provenance": "TTS (synthetic narration)",
+   "n_aligned_words": 641,
+   "n_voiced_frames_in_speech": 6359,
+   "n_frames_in_speech": 9234,
+   "status": "measured",
+   "f0_median_hz": 182.3,
+   "f0_mean_hz": 192.4,
+   "register_band": "mid-high (145-185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 68.9,
+   "prosodic_variability": {
+    "semitone_sd": 4.41,
+    "semitone_iqr": 6.8,
+    "semitone_p90_p10_range": 11.6
+   }
+  },
+  "18-iybdaily": {
+   "file": "videos/18.mp4",
+   "slug": "18-iybdaily",
+   "voice_provenance": "TTS (synthetic narration)",
+   "n_aligned_words": 101,
+   "n_voiced_frames_in_speech": 1014,
+   "n_frames_in_speech": 1321,
+   "status": "measured",
+   "f0_median_hz": 180.3,
+   "f0_mean_hz": 185.7,
+   "register_band": "mid-high (145-185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 76.8,
+   "prosodic_variability": {
+    "semitone_sd": 4.87,
+    "semitone_iqr": 5.4,
+    "semitone_p90_p10_range": 13.4
+   }
+  },
+  "20-anatomybite": {
+   "file": "videos/20.mp4",
+   "slug": "20-anatomybite",
+   "voice_provenance": "none (music only)",
+   "n_aligned_words": 0,
+   "n_voiced_frames_in_speech": 0,
+   "n_frames_in_speech": 0,
+   "status": "n/d",
+   "f0_median_hz": "n/d",
+   "reason": "gate not met: 0 aligned words (need >=20), 0 voiced in-speech pyin frames (need >=50) — board is non-spoken or speech is too sparse in the copy for a register estimate"
+  },
+  "02-foodsciencebabe": {
+   "file": "videos/02.mp4",
+   "slug": "02-foodsciencebabe",
+   "voice_provenance": "human",
+   "n_aligned_words": 743,
+   "n_voiced_frames_in_speech": 6747,
+   "n_frames_in_speech": 8501,
+   "status": "measured",
+   "f0_median_hz": 232.4,
+   "f0_mean_hz": 248.5,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 79.4,
+   "prosodic_variability": {
+    "semitone_sd": 2.96,
+    "semitone_iqr": 3.6,
+    "semitone_p90_p10_range": 7.0
+   }
+  },
+  "06-alittlebityummy": {
+   "file": "videos/06.mp4",
+   "slug": "06-alittlebityummy",
+   "voice_provenance": "human (interview)",
+   "n_aligned_words": 1169,
+   "n_voiced_frames_in_speech": 8905,
+   "n_frames_in_speech": 13629,
+   "status": "measured",
+   "f0_median_hz": 201.2,
+   "f0_mean_hz": 216.3,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 65.3,
+   "prosodic_variability": {
+    "semitone_sd": 4.18,
+    "semitone_iqr": 4.7,
+    "semitone_p90_p10_range": 9.2
+   },
+   "channel_caution": "Aggregate note: interview board — register aggregates all aligned speakers in the copy."
+  },
+  "10-smartfood": {
+   "file": "videos/10.mp4",
+   "slug": "10-smartfood",
+   "voice_provenance": "TTS (character voices)",
+   "n_aligned_words": 60,
+   "n_voiced_frames_in_speech": 410,
+   "n_frames_in_speech": 943,
+   "status": "measured",
+   "f0_median_hz": 225.8,
+   "f0_mean_hz": 235.1,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 43.5,
+   "prosodic_variability": {
+    "semitone_sd": 10.28,
+    "semitone_iqr": 9.7,
+    "semitone_p90_p10_range": 32.5
+   },
+   "channel_caution": "Channel caution: TTS character voices (plural) — dispersion (SD 10.28 st) includes between-character pitch differences, not one voice's prosody."
+  },
+  "11-foodiefun": {
+   "file": "videos/11.mp4",
+   "slug": "11-foodiefun",
+   "voice_provenance": "human (music-bed narration)",
+   "n_aligned_words": 133,
+   "n_voiced_frames_in_speech": 1003,
+   "n_frames_in_speech": 1391,
+   "status": "measured",
+   "f0_median_hz": 250.5,
+   "f0_mean_hz": 255.8,
+   "register_band": "high (>=185 Hz median)",
+   "voiced_share_of_speech_frames_pct": 72.1,
+   "prosodic_variability": {
+    "semitone_sd": 3.67,
+    "semitone_iqr": 5.4,
+    "semitone_p90_p10_range": 9.8
+   }
+  },
+  "15-yuka": {
+   "file": "videos/15.mp4",
+   "slug": "15-yuka",
+   "voice_provenance": "none (UI only)",
+   "n_aligned_words": 8,
+   "n_voiced_frames_in_speech": 134,
+   "n_frames_in_speech": 289,
+   "status": "n/d",
+   "f0_median_hz": "n/d",
+   "reason": "gate not met: 8 aligned words (need >=20), 134 voiced in-speech pyin frames (need >=50) — board is non-spoken or speech is too sparse in the copy for a register estimate"
+  }
+ },
+ "aggregate_note": "Every measured register aggregates all aligned voices in the board copy; multi-speaker boards are aggregates, not a single speaker's register."
+}
