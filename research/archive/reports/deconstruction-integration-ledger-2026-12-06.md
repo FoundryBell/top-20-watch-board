@@ -378,7 +378,26 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       signature.drift_v4 ×9; boards.html render line + standard paragraph;
       live dataset verified served + page screenshot this run.
 - [ ] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
-- [ ] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
+- [x] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
+      — DONE 2026-12-07 05:36 run (V4-layer audit; the programme final audit
+      stays with the Phase 4 Final audit block — Phase 3/4, SHOT-ANALYSIS
+      remainder and V5 are still open): scripts ~/workspace/tools/v4_15_megapicture.py
+      + v4_15_page.py; public datasets megapicture.json + megapicture-audit.json;
+      page megapicture.html; full report
+      reports/deconstruction-v4-15-megapicture-2026-12-07.md. 113 panel stills
+      (metadated) + 318 NEW boundary frames at +0.04s after each V4-2 adjudicated
+      cut/jump-cut (314 cuts + 4 jump cuts; 0 extraction failures; Carvalho 126,
+      FoodActions 34, Parrish 28; zero on Zack/Perez/ALBY with reasons —
+      caption-pop/overlay + end-of-file candidates excluded as non-boundaries).
+      Tier lanes: 7 per board with item counts + duration coverage. Hook stack:
+      19 posts at t=0, 0–3s (A/B codes, speech, first boundary 1.001s Parrish
+      to 16.0s FoodActions; none found Zack/Perez). Audit trace: 49 distinct
+      signature keys, 44–48 fields per board, 0 untraced — every field maps to
+      an instrument, a stated rule/codebook, or n/d-with-reason; open items
+      named (P20 accessibility recode, subject-height ratio n/d, OCR n/d,
+      music source n/d, object drift n/d, comparability n/d fields).
+      boards.json signature.megapicture ×19 + boards.html render lines;
+      screenshot-verified locally pre-commit and on the live site post-push.
 - QUADRUPLE-CHECK (2026-12-07 00:48): all fifteen re-read line by line — none missing.
       Corrections filed in the plan's quadruple-check addendum: (a) P17 loop-all-46 in
       fact COMPLETED 00:36 (d055862) under the pre-v4 job — it stands, but V4-1/V4-2 gain
