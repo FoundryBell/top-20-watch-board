@@ -249,3 +249,19 @@ a virality mechanism or as PR in any board line or recipe.
 - JMIR e65432 (AT-02) and Sallam et al. E/I/P/R (NS-01/02):
   extraction attempted through the live browser; cards follow as
   EX-13/EX-14 when those reads land, or stay in EX-6 if they fail.
+
+## EX-13 — JMIR 2025 e65432 (AT-02) ⚠ SOURCE DOES NOT EXIST
+Verified 2026-12-07 through the live browser, six independent ways:
+the article URL returns JMIR's own 404 page; JMIR site search for
+"e65432" returns 0 results; **doi.org/10.2196/65432 returns "DOI Not
+Found"**; Crossref has no record for that DOI; PubMed has no match;
+the PDF variant redirects to the JMIR home page. This is not a
+paywall and not a dead link to a real paper — **no article with this
+identifier exists in JMIR, Crossref or PubMed.**
+**Consequence:** AT-02 ("presenter face + upper body raises
+engagement, social proximity") rests on a citation that cannot be
+produced. The rule is downgraded in our records to **UNVERIFIED —
+citation nonexistent**, and no board line, recipe or claim may cite
+it until a real, opened source replaces it. The PACIS health-video
+studies found nearby (instructor movement, emotional/rational
+appeals) are different papers and were NOT substituted.
