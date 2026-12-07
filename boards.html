@@ -31,12 +31,13 @@
   .std summary{cursor:pointer;font-size:16px;font-weight:600;padding:2px 0}
   .std summary span{color:#d8d8d8;font-weight:400;font-size:14px}
   #boardgrid{display:flex;flex-wrap:wrap;gap:8px;padding:12px 2px 4px}
+  @media (min-width:1100px){#boardgrid{display:grid;grid-template-columns:repeat(10,1fr)} #boardgrid .bicon{width:auto}}
   .bicon{position:relative;width:132px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
   .bicon img{width:132px;height:132px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
   .bicon .bnum{position:absolute;top:106px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 13px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
   .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
-  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em;font-size:12.5px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
+  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em;font-size:13.5px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:#c9c9c9;font-weight:600;white-space:nowrap}
@@ -58,7 +59,7 @@
   .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:13px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
   .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
   .pbody{padding:8px 10px 10px;font-size:13.5px;line-height:1.45}
-  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
+  .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:13.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
   .prow b{color:var(--ink)}
   .an{margin-top:8px;border-top:1px solid var(--line);padding-top:7px}
   .an .k{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
@@ -66,12 +67,12 @@
   .pal span{display:block;height:100%}
   .chiprow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
   .chip{font-size:13px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
-  .tag{font-size:12.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
+  .tag{font-size:13.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
   .tag b{color:var(--txt);font-weight:600}
   .gapline{font-size:13px;color:#e3c565;margin-top:4px}
   .mrow{margin:6px 0;font-size:13px;color:#d8d8d8}
   .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:3px}
-  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:12.5px}
+  .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:13.5px}
   .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
   .mfill{position:absolute;left:0;top:0;height:100%;border-radius:3px;background:#8a8a8a}
   .tick{position:absolute;top:-2px;width:1px;height:10px;background:#e3c565}
@@ -89,6 +90,7 @@
 <a class="skip" href="#boards">Skip to boards</a>
 <header class="top"><h1 class="ttl">Boards</h1><a class="navbtn" href="index.html">Watch board</a>
   <a class="navbtn" href="#recipes">Recipes</a><a class="navbtn" href="megapicture.html">Megapicture</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
+<p style="font-size:14.5px;color:#d8d8d8;margin:10px 2px 2px">19 storyboards, one per post — 113 panels in all. Tap a board to jump straight to it.</p>
 <div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
 <p class="note" style="margin:2px 0 0">Boards are numbered by their watch-board card. There is no Board 3 — card 03 is a web infographic, which has no storyboard.</p>
 <style>@media (max-width:560px){header.top{flex-wrap:wrap}}</style>
