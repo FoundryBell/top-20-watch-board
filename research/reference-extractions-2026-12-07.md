@@ -396,3 +396,57 @@ any rater's scores (including a model's) are trusted. Ad-hoc
   PV-01 (spec re-pull owed). Each stays usable only at the strength
   the integration map already assigns it — PG/OBS rules were never
   load-bearing, and now the PR tier is audited too.
+
+---
+
+# Part 5 — remaining reachable sources (2026-12-07, 04:13 CT)
+
+## EX-22 — caption-style-check, read in full → TX-01 ⚠ now machine-runnable
+The npm page fetch failed, so the package README was read via the
+unpkg CDN mirror instead — full text. Profiles, exactly:
+**Netflix — 42 chars/line, ≤2 lines, ≤20 CPS, min duration 833 ms,
+max 7 s. BBC — 37 chars/line, ≤2 lines, ≤17 CPS, min ~300 ms/word
+floored at 1,000 ms, max 8 s.** It also flags overlapping cues, runs
+from the CLI with `--json`, and exits 0/1 — built for CI.
+**Strategic change:** TX-01 stops being a guideline we cite and
+becomes a check we run: every boarded post's caption file can be
+scored against both profiles mechanically in V5, and the BBC
+profile's 1-second floor is the standards-side twin of Li's ghost
+subtitles (EX-17). Note the BBC numbers are the package's
+"commonly cited middle-ground values", its own caveat — Netflix's
+are from the Timed Text Style Guide directly.
+
+## EX-23 — The JBR thumbnail/title evidence → AT-05
+The database's citation is ambiguous between two Journal of
+Business Research papers; both were read at abstract level, and
+what each establishes is different — recorded separately so neither
+is over-claimed:
+- **Cui, Chung, Peng & Wang (2024), "Clicks for money"** — 16,215
+  YouTube covers, AI sentiment analysis. **Strong sentiment in the
+  thumbnail (either valence) → more views; strong sentiment in
+  captions → the opposite;** positive titles beat negative ones;
+  punctuation, capitals and emoticons in titles → more clicks;
+  faces, vibrant colour and higher thumbnail resolution → more
+  views; question titles and negative-emotion titles → fewer.
+- **Xie & Shan (2027), video-cover features** — 13,037 tourism
+  covers, ML + generative AI. Title readability → more clicks;
+  **thumbnail–title fit is U-shaped** (very low and very high fit
+  both beat the middle); colourfulness, complexity and negative
+  sentiment → more views; within a cover, aesthetic/emotional
+  features condition the cognitive ones via attention transfer.
+**Creator rule (ours, from these):** the thumbnail carries the
+emotion, the title carries the clarity — and the mushy middle of
+thumbnail–title fit is the worst place to be: either match tightly
+or contrast deliberately.
+
+## Coverage ledger — updated after Part 5
+Newly extracted first-hand: TX-01 (EX-22), AT-05 (EX-23, two-paper
+split). Still supplied-not-reread, with the reason on file for each:
+CL-01/CL-05 (Cambridge paywall; CL-05's link a known 404), AT-01
+(403 via this route), PL-03/04 + NS-01/02 (ACM bot-wall, EX-6),
+RT-01/02 (WhisperCUT page did not render), RT-05 (source not
+reached), SD-02's recipe (404 at the cited URL), TX-03, MF-01/02
+(VBench++ itself was verified first-hand by the programme's R0
+gate; the drift-saturation citation was retired there), RM-01/02,
+MC-01…03 (practice-derived by design), PV-01 (spec re-pull owed,
+EX-21).
