@@ -1100,7 +1100,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 5 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "jump-cut fluency (P12/P3)",
+      "measured": "9 jump cuts, all same-setup time ellipses, none seamless-like (aligned-speech gaps 0.8-6.8 s, P2/P3 pass)",
+      "hypothesis": "Because these jump cuts are not seamless-like, the predicted mechanism is fluency-reset (a visible time ellipsis the viewer must re-anchor), not the fluency gain seamless jump cuts are claimed to produce.",
+      "source": "framework P12 jump-cut fluency claim, as supplied; seamlessness measured in the P2/P3 pass 2026-12-07",
+      "source_verification": "claim as supplied; seamlessness measured locally",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM -0.008 / ΔE2000 29.01 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 0.42, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-19.25 LUFS-I; YouTube Δ +5.25 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/16.mp4",
@@ -2136,7 +2193,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 4 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.622 / ΔE2000 17.23 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 2.35, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What happens as stitches heal, week by week?' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-12.07 LUFS-I; YouTube Δ -1.93 dB to ≈−14 LUFS",
+      "hypothesis": "Δ is small, so the file's sonic signature is predicted to reach the listener close to as-mixed; normalisation is not a major mediator for this post.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/12v.mp4",
@@ -3245,7 +3359,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 4 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.335 / ΔE2000 31.58 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.45, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'How is a bad burn actually treated?' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-20.06 LUFS-I; YouTube Δ +6.06 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/13v.mp4",
@@ -4458,7 +4629,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 6 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM -0.201 / ΔE2000 32.99 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 4.07, pathway overload-prone, dual-channel share 100%",
+      "hypothesis": "Overload-prone pathway predicts higher working-memory load from concurrent novel channels, which the density framework links to drop-off risk; fluency-optimised pathway predicts the opposite load profile. Load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What does this poop mean? / ghost poop explained' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-17.28 LUFS-I; YouTube Δ +3.28 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/17.mp4",
@@ -5728,7 +5956,64 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 6 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.482 / ΔE2000 14.84 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 0.0, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What happens when the chili enters the body?' [implied → open-at-end]",
+      "hypothesis": "The gap never closes in the post; the predicted mechanism is unresolved curiosity carried past the end (comment/share speculation is the hypothesised outlet, unmeasured here).",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-22.36 LUFS-I; YouTube Δ +8.36 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window False",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/14.mp4",
@@ -6839,7 +7124,73 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 5 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.897 / ΔE2000 5.46 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.09, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "channel conflict (P23)",
+      "measured": "channel conflict = yes, by design",
+      "hypothesis": "Speech and text carry different propositions by design; the predicted mechanism is split attention — the viewer must choose a channel, and the unchosen channel's content is predicted lost.",
+      "source": "framework P23, as supplied; conflict coded in Phase 1 from the panel record",
+      "source_verification": "as supplied; coding local",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Which melatonin is best for your sleep problem?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-25.95 LUFS-I; YouTube Δ +11.95 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/07.mp4",
@@ -8048,7 +8399,64 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 4 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.0 / ΔE2000 47.72 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 2.55, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'One natural remedy that may help clear atherosclerosis (unnamed at open)' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-19.1 LUFS-I; YouTube Δ +5.1 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/08.mp4",
@@ -9648,7 +10056,73 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 9 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM -0.089 / ΔE2000 44.71 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.04, pathway fluency-optimised, dual-channel share 90%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Does a statin help prevent heart attacks/strokes over 60/70?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Will a statin harm muscles or brain / cause dementia?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-23.56 LUFS-I; YouTube Δ +9.56 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/01.mp4",
@@ -10687,7 +11161,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 5 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.0 / ΔE2000 32.04 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 0.16, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What do tears look like under the microscope?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-14.33 LUFS-I; YouTube Δ +0.33 dB to ≈−14 LUFS",
+      "hypothesis": "Δ is small, so the file's sonic signature is predicted to reach the listener close to as-mixed; normalisation is not a major mediator for this post.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window False",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/04.mp4",
@@ -11984,7 +12515,64 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 5 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.022 / ΔE2000 23.3 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 2.55, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What actually happens inside your body when you swallow a raw egg?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-18.53 LUFS-I; YouTube Δ +4.53 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/19.mp4",
@@ -12928,7 +13516,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 3 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.082 / ΔE2000 18.76 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 1.98, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What is in the meat / seasoning?' [explicit → deflates]",
+      "hypothesis": "The close deflates the gap's premise; predicted effect is the disappointment branch of Loewenstein's account.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-20.61 LUFS-I; YouTube Δ +6.61 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/05.mp4",
@@ -14544,7 +15189,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 9 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.115 / ΔE2000 11.68 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 2.6, pathway fluency-optimised, dual-channel share 50%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Why does swallowing a whole garlic clove give no benefit?' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-17.66 LUFS-I; YouTube Δ +3.66 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/09.mp4",
@@ -15626,7 +16328,73 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 0 / low 3",
+      "hypothesis": "Low-correspondence joins are coded here as dissolves; the framework's cited transition studies predict a low-correspondence dissolve is preferred over a low-correspondence cut, because the dissolve signals the scene change the correspondence lacks.",
+      "source": "framework P12 (J-STAGE / MPI transition studies, as supplied in the framework text)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.139 / ΔE2000 21.84 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 2.24, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Where is last night's garlic right now?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Is garlic a miracle cure? (implied by the journey build)' [implied → closed-but-disappointing]",
+      "hypothesis": "The maker's own framing deflates the close; Loewenstein's disappointment clause predicts this is the weakest closure for retention of the curiosity mechanism.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-24.69 LUFS-I; YouTube Δ +10.69 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/18.mp4",
@@ -16787,7 +17555,64 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 4 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM -0.07 / ΔE2000 36.76 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 0.36, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What happens when you eat garlic?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-13.85 LUFS-I; YouTube Δ -0.15 dB to ≈−14 LUFS",
+      "hypothesis": "Δ is small, so the file's sonic signature is predicted to reach the listener close to as-mixed; normalisation is not a major mediator for this post.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window False",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/20.mp4",
@@ -17701,7 +18526,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 3 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.071 / ΔE2000 24.31 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.37, pathway overload-prone, dual-channel share 100%",
+      "hypothesis": "Overload-prone pathway predicts higher working-memory load from concurrent novel channels, which the density framework links to drop-off risk; fluency-optimised pathway predicts the opposite load profile. Load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Did you know shredded cheese also contains natamycin?' [explicit → reopens]",
+      "hypothesis": "The close reopens a further gap, predicting continued watching by serial curiosity rather than by satisfaction.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-25.04 LUFS-I; YouTube Δ +11.04 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class held-uncut-through-hook-window (first adjudicated boundary after 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/02.mp4",
@@ -18972,7 +19854,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 7 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.906 / ΔE2000 4.41 — seamless candidate",
+      "hypothesis": "A frame-return this close predicts the replay mechanism the framework's loop study describes: the end rejoins the start, so a replay can pass unnoticed. Predicted replay multiplier remains n/d — no SSIM/ΔE-to-replay conversion instrument exists in the local files (P17 completion stays open on that half).",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.16, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'How do you get onion/garlic flavour back on low-FODMAP?' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-21.69 LUFS-I; YouTube Δ +7.69 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/06.mp4",
@@ -20263,7 +21202,64 @@
       }
      },
      "reading": "associational only (V4-14): durations, loudness and caption tiers are reported per platform as recorded; no platform-effect claim is made (n per platform 1-3, outcomes partially n/d, metric definitions differ per platform)"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 5 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.064 / ΔE2000 34.24 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 1.64, pathway fluency-optimised, dual-channel share 100%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Will the villains take the body tonight? (serial premise)' [implied → reopens]",
+      "hypothesis": "The close reopens a further gap, predicting continued watching by serial curiosity rather than by satisfaction.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-14.11 LUFS-I; YouTube Δ +0.11 dB to ≈−14 LUFS",
+      "hypothesis": "Δ is small, so the file's sonic signature is predicted to reach the listener close to as-mixed; normalisation is not a major mediator for this post.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/10.mp4",
@@ -21174,7 +22170,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 3 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM -0.059 / ΔE2000 30.06 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 3.55, pathway overload-prone, dual-channel share 100%",
+      "hypothesis": "Overload-prone pathway predicts higher working-memory load from concurrent novel channels, which the density framework links to drop-off risk; fluency-optimised pathway predicts the opposite load profile. Load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'Want an easier citrus / pickle / stew hack? (imperative series)' [implied → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-16.39 LUFS-I; YouTube Δ +2.39 dB to ≈−14 LUFS",
+      "hypothesis": "The delivered loudness is platform-transformed: a positive Δ predicts the platform raises this post, a large negative Δ that it turns it down — so the file's sonic signature is not the heard signature, and any sound-based mechanism operates on the normalised version.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window True",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/11.mp4",
@@ -22149,7 +23202,64 @@
     "cross_platform_p21": {
      "value": "n/d — this board's format family is boarded on one platform only (n=1 post); a cross-platform parameter split requires the same format on 2+ platforms",
      "only_multiplatform_family": "AI Anatomy Template — see seo-cultural-lifecycle.json"
-    }
+    },
+    "predicted_effects": [
+     {
+      "mechanism": "transition correspondence (P12)",
+      "measured": "high 4 / low 0",
+      "hypothesis": "All coded joins are high-correspondence, so the predicted mechanism is continuity fluency: the viewer is not asked to rebuild the scene at any join.",
+      "source": "framework P12 (transition studies, as supplied)",
+      "source_verification": "as supplied; not re-verified first-hand in the reference audit",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loop replay (P17)",
+      "measured": "SSIM 0.0 / ΔE2000 42.8 — no visual loop measured",
+      "hypothesis": "No loop mechanism is present to predict a replay effect from; any replays of this post would need another explanation.",
+      "source": "framework P17 (Emplifi loop study, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "information density / working memory (P23)",
+      "measured": "density proxy 0.32, pathway fluency-optimised, dual-channel share 0%",
+      "hypothesis": "Fluency-optimised pathway predicts lower concurrent-channel load than the overload-prone boards; load itself is not measured — the P23-upgrade three-channel count is still open.",
+      "source": "framework P23 (dual-pathway / working-memory framing, as supplied)",
+      "source_verification": "as supplied",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "curiosity gap close (V4-9)",
+      "measured": "gap 'What's really in your energy bar?' [explicit → pays-off]",
+      "hypothesis": "The gap closes with a payoff, the closure Loewenstein's account predicts is the reward that sustains curiosity-driven watching — with his caveat that satisfied curiosity tends to disappoint, so a payoff close is not predicted uniformly positive.",
+      "source": "Loewenstein 1994, abstract verified first-hand via mirror at the reference audit (CMU PDF unextractable)",
+      "source_verification": "abstract verified first-hand (mirror)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "loudness normalisation (P1B/P21)",
+      "measured": "-13.35 LUFS-I; YouTube Δ -0.65 dB to ≈−14 LUFS",
+      "hypothesis": "Δ is small, so the file's sonic signature is predicted to reach the listener close to as-mixed; normalisation is not a major mediator for this post.",
+      "source": "ffmpeg loudnorm measurement (Phase 1/2, locally measured); platform targets ≈−14/≈−15 LUFS as recorded in the Phase 2 pass",
+      "source_verification": "measured locally; targets as recorded",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     },
+     {
+      "mechanism": "hook window (P22/V4-8)",
+      "measured": "0-3 s boundary class interrupted-within-hook-window (first adjudicated boundary at or before 3.0s); speech in window False",
+      "hypothesis": "The hook block's added source predicts churn is steepest at the start, so the 0-3 s configuration is where the mechanism concentrates; this board's class is stated as measured, and no survival rate is predicted — retention data is n/d on all 19 boards.",
+      "source": "TikTok-ads churn finding added at V4-8 (proposal-supplied; ACM source returned 403 at the reference audit — NOT first-hand verified)",
+      "source_verification": "NOT first-hand verified (ACM 403)",
+      "scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+      "status": "hypothesis"
+     }
+    ],
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
    },
    "exact_time": {
     "file": "videos/15.mp4",
