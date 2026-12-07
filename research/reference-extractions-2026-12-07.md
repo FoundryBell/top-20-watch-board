@@ -131,3 +131,121 @@ at the viewer who knows roughly a third of the answer.
 4. Safe-zone checks consume `zones.json`; violations are minimums, not facts (EX-4).
 5. "Gap illustration" enters the hook codebook, anchored at 33% (EX-5).
 6. Four citations are marked *supplied, not re-read* wherever they are used (EX-6).
+
+---
+
+# Part 2 — the exhaustive pass (2026-12-07, 01:50 CT order)
+
+## EX-7 — OpenMontage short-form card → RT, PL, TX, SD-03
+Read: the full card at the database's pinned commit. Its stated sources
+include OpusClip retention data and a Shortimize 35B-view Shorts
+analysis — practitioner data, labelled PG throughout.
+**Extracted tables the database didn't carry:**
+- Duration vs average completion: 0–15 s **92%** / 16–30 s **84%** /
+  31–60 s **68%** / 60 s+ **48%**. Sweet spots: TikTok 21–34 s for
+  completion, 60–180 s for total watch time; Shorts bimodal (~13 s or
+  full 60 s). "A 45 s video at 70% completion beats a 15 s video at
+  40% — total watch time is what the algorithm rewards."
+- 3-second retention → view multiplier: <60% **1.0×** / 60–70% **1.6×**
+  / 70–85% **2.2×** / 85%+ **2.8×**. Decision point averages **1.7 s**.
+  Retention checkpoints: 3 s ≥70%, 15 s ≥60%, 30 s ≥50%.
+- Pacing: visual change every 1–3 s; 20–40 cuts/min; no static hold
+  >3 s; pattern interrupts every 2–4 s → 58% average retention vs
+  41% for a static talking head. Script word counts: 15 s = 35–40
+  words, 30 s = 70–80, 60 s = 125–150; voiceover 180–200 WPM.
+- Captions: 80–85% watch muted; captioned videos average **+12%
+  retention**; text 42 px+ bold, ≤30 chars/line, ≤2 lines.
+- Three structure templates (15 s quick tip / 30 s explainer / 60 s
+  tutorial) with second-by-second blocks — direct recipe skeletons
+  for the board's format recipes.
+**Conflict flagged:** this card's safe zones (universal 900×1400;
+TikTok top dead zone 108 px) contradict the vertical-safe-zones repo
+(EX-4: TikTok top 240). The repo is template-derived, dated and
+per-platform — **EX-4 governs TX-04**; this card's zones are recorded
+as the weaker source.
+
+## EX-8 — WCAG 1.2.2 + the caption-quality audit checklist → AC-01/02
+Read: the full W3C Understanding page and the full audit checklist.
+**Extracted:** the standard's own failure list — **F8: captions
+omitting dialogue or important sound effects is a conformance
+failure**; captions "should not obscure or obstruct relevant
+information" (the standards root of caption placement vs TX-04).
+The checklist turns the tiers into an 8-item audit instrument:
+zero substantive errors (numbers, names, technical terms exact);
+speaker ID at every change, consistent labels; every meaningful
+non-speech sound bracketed; reading speed **160–180 WPM**; lines
+**32–42 characters**, broken at phrase boundaries; placement never
+over faces or on-screen text; consistent formatting; closed captions
+preferred (viewer-adjustable) over burned-in. Its sharpest line:
+automated tools "rarely identify speakers or capture non-speech
+audio — always audit the final result", i.e. audit output, not method.
+**Strategic change:** AC tier coding (V5-6) now has a pass/fail
+instrument, not a judgement call — a boarded post's caption tier is
+scored against these 8 items from its transcript + text tier.
+
+## EX-9 — YouTube's AI-disclosure page (primary source) → PV-02
+Read: the full support page.
+**Extracted:** disclosure is required for AI content that *seems
+realistic* — a real person appearing to say/do something they didn't,
+altered footage of a real event or place, a generated realistic
+scene, **AI music that is the main focus**. Not required: non-realistic
+content, minor aesthetic edits, and production assistance explicitly
+including **caption creation, script/thumbnail/title assistance, and
+cloning your own voice**. Labels: in-player for photorealistic/music,
+description for the rest. **Automatic labels** are applied for
+YouTube-tool content, **content containing C2PA metadata**, and
+internally detected content — and C2PA/tool/manual-review labels
+cannot be removed by the creator. Non-disclosure risks manual labels,
+removal, or Partner Program suspension. Disclosure alone does not
+limit audience or monetisation.
+**Strategic change:** PV coding gains the platform's own decision
+list — for the board's AI-persona posts, "realistic AI person giving
+advice" is squarely in the must-disclose class; for fleet uploads,
+the disclosure decision is made at upload from this list, not by feel.
+
+## EX-10 — Hootsuite TikTok SEO guide → SE-01…03
+Read: the full guide.
+**Extracted:** TikTok's three ranking factor groups in weight order —
+**user interactions > content information > user information** — and
+**follower count is not a ranking factor**. Keywords belong in title,
+description, on-screen text, hashtags, **spoken audio, and replies to
+comments** (the comment-reply channel is the piece the database
+missed). Front-load the caption: "TikTok only shows a small amount of
+text." Keyword research method: TikTok search-bar autocomplete =
+live demand data.
+**Strategic change:** SE coding (V5-6) gains a sixth channel
+(comment replies), and the board's keyword check for each post now
+records whether the maker's own replies carry the keyword.
+
+## EX-11 — Drobyshev et al. (2026), short-form review → NS-05 ⚠ reclassified
+Read: the full text (Zenodo deposit, 62 studies synthesised).
+**Provenance catch:** the authors list themselves as "Independent
+Researchers" and the deposit is a self-published Zenodo PDF — **this
+is not journal peer review, and the database's PR label overstates
+it. NS-05's source is reclassified OBS** in our records.
+**Extracted (consumption-side, not creator-side):** heavy use
+(>60 min/day) associates with sustained-attention decrements
+(d = −0.35…−0.58), depressive symptoms r = 0.15–0.24, sleep
+d = −0.31…−0.45 — mostly cross-sectional, causation not established
+(the review says so itself). Its AFRH model separates **passive
+scrolling (the costly pathway) from active engagement** — the one
+creator-relevant distinction, and it maps exactly onto FR-01's
+friction-sensitive vs friction-resistant classes.
+**Strategic change:** NS-05 stays descriptive-only, now with its
+evidence class corrected; nothing from this review may be cited as
+a virality mechanism or as PR in any board line or recipe.
+
+## EX-12 — Dead or unreachable this pass (register additions)
+- OpenMontage `ffmpeg-recipes.md` at `main` → **404 today**. The
+  database cited the sidechain recipe from the unpinned `main` URL;
+  the pinned-commit files (sound-design, short-form) read fine.
+  Lesson filed: pin commits — the database mostly did; this one
+  slipped. SD-02's recipe stands as supplied, source currently
+  unreachable at the cited URL.
+- N170 paper (AT-01) via europepmc → 403 through this route; the
+  abstract was not re-read. AT-01 stands as supplied.
+- `caption-style-check` npm page → fetch failed today; TX-01's
+  Netflix 20 CPS / BBC 17 CPS figures stand as supplied.
+- JMIR e65432 (AT-02) and Sallam et al. E/I/P/R (NS-01/02):
+  extraction attempted through the live browser; cards follow as
+  EX-13/EX-14 when those reads land, or stay in EX-6 if they fail.
