@@ -1,0 +1,878 @@
+{
+ "instrument": "Fielding pass over coded records: P28 remix_class, P24 SEO inventories, V4-6 aligned words, P13 verbatim text (panel-timed), shot functions, P17 loop class, P20 accessibility recode, V4-12 provenance, P19 synthetic inventory. No new measurement.",
+ "source_verification_2026_12_07": {
+  "RM-01": "DEAD at supplied URL: conbersa.ai/blog/tiktok-stitch-and-duet-strategy returned HTTP 404 on text fetch 2026-12-07 (this run). PG text as supplied.",
+  "RM-02": "DEAD at supplied URL: socialk.it/blog/stitch-vs-duet-tiktok-collaboration-strategy returned HTTP 404 on text fetch 2026-12-07 (this run). PG text as supplied.",
+  "SE-01": "VERIFIED first-hand this run (Hootsuite TikTok SEO guide): the Calgary-pizza example ranks highest because it incorporates keywords \"in the caption, on-screen text, hashtags, and in the video's audio\" - the four-layer stack as coded.",
+  "SE-02": "DEAD at supplied URL: skedsocial.com/blog/social-search-tiktok-instagram/ returned HTTP 404 on text fetch 2026-12-07 (this run). PG text as supplied.",
+  "SE-03": "DEAD at supplied URL: podscan.fm/podcasts/tiktok-search-seo returned HTTP 404 on text fetch 2026-12-07 (this run). PG text as supplied.",
+  "FR-01": "UNVERIFIED first-hand: dl.acm.org returned HTTP 403 on text fetch 2026-12-07 (this run), consistent with the standing ACM bot-wall (EX-6). Database text only; classification here uses a stated local rule, not the CHI finding.",
+  "FR-02": "DEAD at primary supplied URL: hangryfeed.com/insights/the-negative-hook returned HTTP 404 on text fetch 2026-12-07 (this run); the second cited URL is a LinkedIn XXXX placeholder (UNVERIFIED). PG pattern coded interpretively only.",
+  "PV-01": "Supplied C2PA 2.1 explainer PDF URL returned HTTP 404 on text fetch 2026-12-07 (this run). Typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12; manifest states per spec 1.3 (binding note).",
+  "PV-02": "VERIFIED first-hand this run at the ST source: support.google.com/youtube/answer/14328491 - YouTube may automatically apply an AI label for content made with its GenAI tools, content containing C2PA metadata, or content its internal systems detect. The thenextweb OBS link was not re-opened; the support page governs.",
+  "AC-01": "VERIFIED first-hand this run: WCAG Understanding 1.2.2 (w3c.github.io) - captions identify who is speaking and include non-speech information conveyed through sound, including meaningful sound effects.",
+  "AC-02": "VERIFIED first-hand this run: accessibility.com caption-quality checklist - \"Captions must identify the speaker when the speaker changes, even if the change is visually obvious. Use consistent labels.\"",
+  "MC-01..03": "Checklist (derived; no external source) - assembled per recipe in recipes-17.json mc_gate."
+ },
+ "boards": {
+  "16-parrish": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "dirty",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 20.6,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Oh, two hands, oh!",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "negative",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 0,
+    "ac01_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "12-zack": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "wound",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 3.92,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "When you get stitches, a doctor threads a needle through your wound and pulls it tight to close the skin.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "algorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 0,
+    "ac01_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "13-gartner": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "reaction (source inset, picture-in-picture)",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "skin",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 5.3,
+    "se01_on_screen_within_5s_panel_timed": "“get a really bad burn” · “will scrape off” · “damaged skin”",
+    "se01_caption_layer": "primary keyword in title keywords",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "If you get a really bad burn, a doctor will scrape off all of the dead damaged skin.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "mixed",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "compositeSynthetic",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "17-bowring": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "poop",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 0.68,
+    "se01_on_screen_within_5s_panel_timed": "“POOP — mean if…”",
+    "se01_caption_layer": "primary keyword in title keywords",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "What does this poop mean?",
+    "se03_long_tail_question_form": true
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "14-insidebody": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": null,
+    "se01_spoken_within_10s": "n/d (no spoken content inventory)",
+    "se01_spoken_first_at_s": null,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "ʁʔა ὁʔა ὓᾱᾱᾶᾶᾱᾶ ᾇᾱᾱᾶᾶ ᾇᾱᾶᾶᾶᾱᾶᾶ ᾝᾱᾱᾷᾸᾱᾱᾘᾱ ᾡᾜᾱᾺ᾽ᾶᾷᾶ᾽ᾱᾷ᾽ʔ ᾜᾱᾱᾱ ᾷ᾽ ᾧᾱᾷᾱᾱᾱ ᾥᾱᾱᾱᾱᾷ ᾡᾱᾱᾸᾱᾱᾱʾᾱᾱ �",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": "n/a",
+    "ac01_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "07-perez": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "melatonina",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 0.0,
+    "se01_on_screen_within_5s_panel_timed": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
+    "se01_caption_layer": "primary keyword in title keywords",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "melatonina para dormir, cuál es la mejor según tu problema de sueño.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "08-ihl": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "may",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 1.7,
+    "se01_on_screen_within_5s_panel_timed": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Here's one natural remedy that may help clear atherosclerosis.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "compositeSynthetic",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "01-carvalho": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "plaque",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 11.06,
+    "se01_on_screen_within_5s_panel_timed": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "you're over 60, your doctor wants you to start a statin, but you're not sure about it.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "negative",
+    "fr02_payoff_valence": "mixed",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "04-tardibabe": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": null,
+    "se01_spoken_within_10s": "n/d (no spoken content inventory)",
+    "se01_spoken_first_at_s": null,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "I used to float, now I just fall down I used to know, but I'm not sure now what I was made for What was I made for?",
+    "se03_long_tail_question_form": true
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": "n/a",
+    "ac01_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "19-insideyourbody": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "body",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 5.74,
+    "se01_on_screen_within_5s_panel_timed": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Most people think eating raw eggs gives you more protein, but what actually happens inside your body when you swallow one?",
+    "se03_long_tail_question_form": true
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "negative",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "05-massspec": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "layer",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 15.12,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "What is in the meat, with some meat in it, add 1 ml of water, going to sonicate the mixture.",
+    "se03_long_tail_question_form": true
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 0,
+    "ac01_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "09-foodactions": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "garlic",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 15.76,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword in title keywords",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "One in three adults lives with hypertension.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "negative",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "18-iybdaily": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "blood",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 20.36,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "You crushed garlic into dinner last night, so where is it right now?",
+    "se03_long_tail_question_form": true
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "positive",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 0,
+    "ac01_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "20-anatomybite": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": null,
+    "se01_spoken_within_10s": "n/d (no spoken content inventory)",
+    "se01_spoken_first_at_s": null,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "n/d (no aligned speech)",
+    "se03_long_tail_question_form": "n/d (no aligned speech)"
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": "n/a",
+    "ac01_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "02-foodsciencebabe": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "milligrams",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": 67.12,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Shredded cheese here, pre -shredded.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "negative",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "06-alittlebityummy": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "onion",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 1.1,
+    "se01_on_screen_within_5s_panel_timed": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
+    "se01_caption_layer": "primary keyword in title keywords",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "going without onion and garlic is a huge pain point on the low -format diet.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-sensitive",
+    "fr01_basis": "seamless-loop class (P17)",
+    "fr02_hook_valence": "mixed",
+    "fr02_payoff_valence": "positive",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "10-smartfood": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "i'll",
+    "se01_spoken_within_10s": false,
+    "se01_spoken_first_at_s": null,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Knock knock!",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "n/a (no PAYOFF shot)",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "trainedAlgorithmicMedia",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "11-foodiefun": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": "stop",
+    "se01_spoken_within_10s": true,
+    "se01_spoken_first_at_s": 0.0,
+    "se01_on_screen_within_5s_panel_timed": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "Stop struggling to squeeze cold stubborn citrus.",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "negative",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "digitalCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": 1,
+    "ac01_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  },
+  "15-yuka": {
+   "label": "V5-6 fielding pass over coded records; PG rules carried as maker practice / heuristic only (adjudication C), never as measured effects",
+   "rm_remix": {
+    "remix_class_coded": "original",
+    "duet_or_stitch_in_corpus": "none coded - remix_class values corpus-wide are original (x18) and reaction PiP (x1); no boarded post is a TikTok duet or stitch (RM-01 distinction carried as fleet guidance, PG source dead at supplied URL)",
+    "rm02_audience_overlap": "n/d (requires the source creators' comment-section vocabulary; verbatim comments are not readable without login - P22/P26 pass, 2026-12-07)"
+   },
+   "se_search": {
+    "primary_keyword_from_p24_spoken_inventory": null,
+    "se01_spoken_within_10s": "n/d (no spoken content inventory)",
+    "se01_spoken_first_at_s": null,
+    "se01_on_screen_within_5s_panel_timed": null,
+    "se01_caption_layer": "primary keyword NOT in title keywords (title is the only caption-layer text in the board record; the original post caption/description is not in the record)",
+    "se02_hashtag_count_in_record": 0,
+    "se02_note": "hashtag discipline (3-5) is evaluable only where the record carries hashtags; corpus record carries exactly 1 hashtag total (Parrish #shorts, P24 pass)",
+    "se03_first_sentence": "[\"Don't wanna see you make you better disappear\"]",
+    "se03_long_tail_question_form": false
+   },
+   "fr_friction": {
+    "fr01_class": "friction-resistant",
+    "fr01_basis": "PAYOFF-function shot present and no seamless loop (stated rule); depends on active continuation to a payoff",
+    "fr02_hook_valence": "neutral/none coded",
+    "fr02_payoff_valence": "neutral/none coded",
+    "fr02_pattern": "other (see per-board valences; FR-02 is a PG heuristic with a dead primary source - not an effect)"
+   },
+   "pv_provenance": {
+    "iptc_digital_source_type_2_1_vocab": "screenCapture",
+    "c2pa_manifest_states_spec_1_3": {
+     "embedded": "no",
+     "external": "unknown — originals not inspectable from here",
+     "redacted_assertions": "n/d — no manifest to inspect",
+     "ingredient_count": "n/d — no manifest to inspect"
+    },
+    "c2pa_2_1_explainer": "supplied PDF URL returned HTTP 404 on 2026-12-07; the typed field uses the IPTC vocabulary verified first-hand at cv.iptc.org in V4-12, and manifest states follow spec 1.3 per the binding note (integration map V5-6)",
+    "platform_ai_label": "n/d (disclosure channel not in the board record - V4-12); YouTube automatic detection verified first-hand this run at support.google.com/youtube/answer/14328491 (labels auto-applied for YouTube GenAI tools, C2PA metadata, or internal detection)",
+    "synthetic_element_inventory": "see signature.synthetic_inventory (9 AI/hybrid boards, P19 deepen pass); human-captured boards carry no synthetic inventory"
+   },
+   "ac_accessibility": {
+    "ac01_caption_tier": "n/a",
+    "ac01_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+    "ac02_speaker_id_in_captions": false,
+    "ac02_note": "AC-01 tiers are the P20 recode tiers (identical 0-3 definitions, WCAG 1.2.2 verified first-hand this run); AC-02 verified verbatim at accessibility.com this run - speaker ID absent corpus-wide, so no board reaches Tier 2"
+   }
+  }
+ },
+ "counts": {
+  "boards": 19,
+  "remix_classes": {
+   "original": 18,
+   "reaction (source inset, picture-in-picture)": 1
+  },
+  "fr01": {
+   "friction-resistant": 18,
+   "friction-sensitive": 1
+  },
+  "fr02_pattern_boards": 0,
+  "se01_spoken_within_10s_true": 8,
+  "se03_question_form_true": 5,
+  "ac01_tiers": {
+   "0": 4,
+   "1": 11,
+   "n/a": 4
+  },
+  "mc_recipes": {
+   "gated": 7,
+   "nd": 2
+  }
+ }
+}

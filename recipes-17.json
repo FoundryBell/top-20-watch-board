@@ -214,6 +214,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (12-zack); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "narrative_pattern": "E+I+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -12.07,
+     "dbtp": 1.59,
+     "cut_rate_per_10s": 0.0,
+     "channel_conflict_per_min": 0.0,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -448,6 +470,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (13-gartner); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "narrative_pattern": "E+I+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -20.06,
+     "dbtp": -5.74,
+     "cut_rate_per_10s": 2.9,
+     "channel_conflict_per_min": 3.17,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -678,6 +722,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (17-bowring); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "narrative_pattern": "E+P+I+R+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -17.28,
+     "dbtp": -4.0,
+     "cut_rate_per_10s": 3.41,
+     "channel_conflict_per_min": 4.09,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -905,6 +971,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (07-perez); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "narrative_pattern": "E+I+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -25.95,
+     "dbtp": -8.09,
+     "cut_rate_per_10s": 0.0,
+     "channel_conflict_per_min": 5.38,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -1112,6 +1200,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (15-yuka); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "narrative_pattern": "E+I+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -13.35,
+     "dbtp": 1.86,
+     "cut_rate_per_10s": 3.55,
+     "channel_conflict_per_min": 0.0,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -1313,6 +1423,28 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (14-insidebody); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "narrative_pattern": "E+I+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -22.36,
+     "dbtp": -0.41,
+     "cut_rate_per_10s": 1.33,
+     "channel_conflict_per_min": 0.0,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   },
   {
@@ -1413,6 +1545,12 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "n/d (exemplar is a wider-corpus card, not a boarded post - no measurements exist to gate)",
+    "mc01": "n/d",
+    "mc02": "n/d",
+    "mc03": "n/d (no retention curve)"
    }
   },
   {
@@ -1518,6 +1656,12 @@
     ],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "n/d (exemplar is a wider-corpus card, not a boarded post - no measurements exist to gate)",
+    "mc01": "n/d",
+    "mc02": "n/d",
+    "mc03": "n/d (no retention curve)"
    }
   },
   {
@@ -1716,6 +1860,28 @@
     "elements": [],
     "tested_count": 0,
     "p16_survival_status": "NOT survival-tested: the P16 method requires parameters that survive across posts with different completion outcomes; this corpus has n=1 boarded post per recipe (swarm: 6 posts, outcomes n/d on 3/6 under 3 metric definitions), so the test cannot run and the elements above are observations, not survival-verified non-negotiables."
+   },
+   "mc_gate": {
+    "status": "standing per-post gate assembled from this recipe's representative board (16-parrish); declarations and measurements are the board's coded values, diagnosis is vocabulary only",
+    "mc01_pre_production_declarations": {
+     "wmc_band": "see s.8 declaration (CL-02, V5-1)",
+     "platform_objective": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "narrative_pattern": "E+P+",
+     "curiosity_gap": "see signature.gap_ledger (V4-9)",
+     "reward_schedule": "n/d at account level (V5-5 NS-05); within-post payoff cadence in narrative_motion_v5",
+     "friction_sensitivity": "friction-resistant"
+    },
+    "mc02_during_production_measurements": {
+     "face_to_frame_ratio_frame0": "n/d (no face detector passed R0 - V5-2 AT-02)",
+     "caption_cps_max": "see cuts_sound_text_v5 TX-01 (corpus: exactly 1 shot over 20 CPS)",
+     "lufs_i": -19.25,
+     "dbtp": -0.57,
+     "cut_rate_per_10s": 4.72,
+     "channel_conflict_per_min": 0.0,
+     "overlapping_cut_frequency": "n/d (ASR cannot represent overlap - V5-4 JC-02)",
+     "safe_zone_violation": "n/d per item (no segmentation instrument - TX-04/P11C)"
+    },
+    "mc03_post_publication_diagnosis": "n/d (no retention curve exists for any boarded post - V5-3 RT-01..03; the six-shape vocabulary is the diagnostic instrument when a curve is supplied)"
    }
   }
  ]
