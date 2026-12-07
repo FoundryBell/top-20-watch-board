@@ -1157,7 +1157,33 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 4,
+     "eyes_face_vertical_coded_shots": 1,
+     "hands_vertical_coded_shots": 2,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 6,
+     "subject_vertical_counts": {
+      "middle": 2,
+      "lower": 2
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/16.mp4",
@@ -2250,7 +2276,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 3,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 5,
+     "subject_vertical_counts": {
+      "middle": 3
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/12v.mp4",
@@ -3416,7 +3467,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 2,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 5,
+     "subject_vertical_counts": {
+      "upper": 2
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/13v.mp4",
@@ -4686,7 +4762,34 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 5,
+     "eyes_face_vertical_coded_shots": 2,
+     "hands_vertical_coded_shots": 1,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 7,
+     "subject_vertical_counts": {
+      "middle": 3,
+      "full-height": 1,
+      "lower": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/17.mp4",
@@ -6013,7 +6116,33 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 3,
+     "eyes_face_vertical_coded_shots": 1,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 7,
+     "subject_vertical_counts": {
+      "middle": 2,
+      "upper": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/14.mp4",
@@ -7190,7 +7319,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 2,
+     "eyes_face_vertical_coded_shots": 1,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 6,
+     "subject_vertical_counts": {
+      "middle": 2
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/07.mp4",
@@ -8456,7 +8610,34 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 4,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 5,
+     "subject_vertical_counts": {
+      "full-height": 1,
+      "middle": 2,
+      "upper": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/08.mp4",
@@ -10122,7 +10303,26 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "n/d (board copy is landscape 854x480; the P11C bands describe 9:16 geometry)"
+     },
+     "subject_vertical_coded_shots": 3,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 10,
+     "subject_vertical_counts": {
+      "middle": 1,
+      "full-height": 1,
+      "lower": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/01.mp4",
@@ -11218,7 +11418,30 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 0,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 6,
+     "subject_vertical_counts": {},
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/04.mp4",
@@ -12572,7 +12795,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 1,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 6,
+     "subject_vertical_counts": {
+      "middle": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/19.mp4",
@@ -13573,7 +13821,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 2,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 1,
+     "text_vertical_coded_shots": 2,
+     "n_shots": 4,
+     "subject_vertical_counts": {
+      "full-height": 2
+     },
+     "text_top_band_intersections_coded": 2,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/05.mp4",
@@ -15246,7 +15519,24 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "n/d (board copy is landscape 854x480; the P11C bands describe 9:16 geometry)"
+     },
+     "subject_vertical_coded_shots": 2,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 10,
+     "subject_vertical_counts": {
+      "middle": 2
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/09.mp4",
@@ -16394,7 +16684,30 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 0,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 4,
+     "subject_vertical_counts": {},
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/18.mp4",
@@ -17612,7 +17925,32 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 1,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 5,
+     "subject_vertical_counts": {
+      "full-height": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/20.mp4",
@@ -18583,7 +18921,30 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 0,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 4,
+     "subject_vertical_counts": {},
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/02.mp4",
@@ -19911,7 +20272,30 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 0,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 8,
+     "subject_vertical_counts": {},
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/06.mp4",
@@ -21259,7 +21643,34 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 3,
+     "eyes_face_vertical_coded_shots": 1,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 6,
+     "subject_vertical_counts": {
+      "middle": 1,
+      "upper": 1,
+      "full-height": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/10.mp4",
@@ -22227,7 +22638,30 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 0,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 0,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 4,
+     "subject_vertical_counts": {},
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/11.mp4",
@@ -23259,7 +23693,33 @@
       "status": "hypothesis"
      }
     ],
-    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading"
+    "predicted_effects_scope": "hypothesis — corpus scope n=19 boards, mechanism description only; no effect claimed, no outcome data in the local files licenses an effect reading",
+    "vertical_axis_p11c": {
+     "bands": {
+      "reference": "P11C ledger bands at 1080x1920: top UI zone 180-220px, side margins 80-100px, scaled to the board copy",
+      "top_band_pct_of_frame_range": [
+       9.4,
+       11.5
+      ],
+      "union_pct_at_range_low_180_80": 22.8,
+      "union_pct_at_midpoints_220_90": 26.2,
+      "union_pct_at_range_high_220_100": 27.9,
+      "basis": "geometric share of the stated reference bands in the copy frame -- not rendered platform chrome (same basis as P13)"
+     },
+     "subject_vertical_coded_shots": 2,
+     "eyes_face_vertical_coded_shots": 0,
+     "hands_vertical_coded_shots": 1,
+     "text_vertical_coded_shots": 0,
+     "n_shots": 5,
+     "subject_vertical_counts": {
+      "full-height": 1,
+      "middle": 1
+     },
+     "text_top_band_intersections_coded": 0,
+     "subject_height_ratio": "n/d (no segmentation instrument in the local files)",
+     "per_item_pixel_position": "n/d (no OCR/segmentation instrument passed R0; panel stills are one frame per shot)",
+     "dataset": "vertical-axis.json"
+    }
    },
    "exact_time": {
     "file": "videos/15.mp4",
