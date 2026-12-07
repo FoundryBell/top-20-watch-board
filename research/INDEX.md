@@ -24,6 +24,14 @@ stated so any future gap is visible at a glance.
 - [Integration map](viral-operational-integration-2026-12-07.md) — Phase
   V5-1…V5-6 for the scheduled deconstruction programme, the three
   adjudications, and the cross-conversation inventory.
+- [Reference extractions](reference-extractions-2026-12-07.md) —
+  the critically helpful content pulled first-hand from the database's
+  key references (jump-cut benchmark bands 0.189/0.331/0.517 cuts/s,
+  the full sound card incl. W3C/BBC ducking rules and the AI-TTS chain,
+  TikTok suppressors + the 1–3-day sound window, the exact safe-zone
+  table + zones.json, curiosity's 33% peak and gap illustration) —
+  each with the strategic change it makes, plus an honest register of
+  the four citations not re-readable this pass.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
