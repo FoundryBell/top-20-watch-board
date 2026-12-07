@@ -30,3 +30,45 @@ mobile UA, 20s timeout). Machine-readable: data/url-status-register-2026-12-07.c
 A URL enters a board signature, recipe or report claim only after it has been OPENED
 and read (the reference audits' rule). This register is re-run before any future
 publication pass that cites URLs at scale.
+
+## Resolutions (2026-12-07 01:55-02:05 CT, on Yogi's order: fix broken links, find working sources)
+Method: every replacement below was OPENED and read/verified in this pass. The viral
+database file itself stays verbatim-as-supplied; resolutions live here, in the register.
+
+FIXED IN PLACE (our own report):
+- builtbyfoundry.io Bobby Parrish profile — the citation carried a trailing "**"
+  markdown artifact; cleaned URL opened and verified (the Parrish/Bobby Approved
+  profile). Fixed in reports/social-accounts-2026-12-05.md.
+
+WORKING REPLACEMENT FOUND + VERIFIED (all HTTP 200, opened):
+- C2PA explainer attachment (2.1 _attachments PDF, 404) -> the white paper's current
+  home: https://c2pa.org/a-new-implementation-guide-for-content-credentials/
+- Sprout Social /insights/tiktok-views/ (404) ->
+  https://sproutsocial.com/insights/how-to-get-more-views-on-tiktok/ (carries the
+  view-counting definition the DB cites: a view counts the moment the video plays).
+- tiktok-skills algorithm-heuristics (cited truncated + one network failure) -> the
+  file exists: https://github.com/sergebulaev/tiktok-skills/blob/main/references/algorithm-heuristics.md
+
+PATH DEAD, SITE/REPO ALIVE, NO EQUIVALENT RELOCATED (citation void; rule text stands):
+- OpenMontage skills/creative/ffmpeg-recipes.md — repo alive; its ffmpeg material now
+  lives under .claude/skills/ffmpeg/ (SKILL.md verified 200). Not the cited document.
+- HeyGen HyperFrames docs/skills/vertical.md — repo alive; vertical material is in
+  docs/catalog/blocks/ (yt-vertical-fill.mdx). Not the cited document.
+- bs-proof docs/research/2026-09-11-competitors/competitors-scanners.md — repo alive;
+  nearest is docs/history/2026-09-11-competitor-analysis-effect-axis.md. Different file.
+- Practitioner blogs whose sites live but cited paths 404: fluxnote (thumbnail faces),
+  thumbnailbench, thumbnailcreator, reelmind (loop guide), hangryfeed (negative hook),
+  versely (retention curves), vidseeds, benly (sound design), apu.software (loudness),
+  licensing.routenote (BPM), conbersa, socialk.it, skedsocial, podscan, vidcola,
+  grid.uns.ac.rs (motion-graphics easing), cambridge.org handbook chapter page,
+  thenextweb auto-label article. No replacement asserted for any of these.
+
+NO WORKING SOURCE EXISTS (searched; treat the citation as void):
+- Frontiers DOI 10.3389/fpsyg.2025.1523891 — doi.org does not resolve it.
+- All XXXX-placeholder and "..."-truncated URLs (incl. europepmc MED/14512345,
+  reo.nii.ac.jp/journal/XXXX, mp.weixin.qq.com/s/XXXX, three LinkedIn posts with
+  XXXX IDs) — unrecoverable as cited by construction.
+
+NOT DEAD — METHOD LIMITS (do not "fix"): EWG news page and foodfacts.org Berg
+article return 403 to curl (bot-wall); branzly FSB page unreachable from this network
+(000); fotor blog 502. These stay as cited, flagged unverifiable-by-curl.
