@@ -75,8 +75,18 @@ boards.json valid, signature.vertical_axis_p11c present on 19/19 boards.
 Local render over HTTP (file:// cannot fetch boards.json — pre-existing):
 page loads, all 19 board sections render; DOM dump contains the "Vertical
 axis (P11C)" line 20 times (19 boards + Standard cross-reference in the
-rendered signature count check). Live-site verification follows the push
-(GitHub Pages lag 1–2 min).
+rendered signature count check). LIVE-VERIFIED after push (public commits
+8a0ab8a, restored report 34872ed): live boards.json carries
+vertical_axis_p11c ×19, live vertical-axis.json returns 200, live
+boards.html contains the line, and the live boards page was screenshot-read
+personally this run (all 19 boards render).
+PAGES BUILD STATUS FLAG: every GitHub Pages build since 16:09Z (8a0ab8a,
+ecc3295, a7ab87e, fd305a0) reports "errored / Page build failed" via the
+API, yet the content deploys and serves correctly (verified above). A
+bisect removing this report's .md did not change the error, so the .md is
+not the cause; the error spans other runs' commits too and looks
+repo/Pages-side. Named here so a later run can re-check whether the status
+clears; the deployed output, not the status field, was verified.
 
 ## Filing note (2026-12-07 10:06 run)
 This run's private-archive (food-health-reference) git operations were
