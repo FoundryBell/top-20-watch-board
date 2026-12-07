@@ -59,6 +59,7 @@ are reported, never endorsed.
 | [deconstruction-p8-colour-drift-2026-12-07.md](archive/reports/deconstruction-p8-colour-drift-2026-12-07.md) | P8 colour drift — panel-level ΔE2000 drift log (2026-12-07) | 7 KB |
 | [deconstruction-r0-gate-2026-12-07.md](archive/reports/deconstruction-r0-gate-2026-12-07.md) | R0 research gate — sources verified first-hand, tool feasibility, 46-file timeline audit (2026-12-07) | 12 KB |
 | [deconstruction-v4-1-exact-time-2026-12-07.md](archive/reports/deconstruction-v4-1-exact-time-2026-12-07.md) | V4-1 exact time — PTS timelines for all 46 files, loop reconciliation (2026-12-07) | 4 KB |
+| [deconstruction-v4-2-cut-scores-2026-12-07.md](archive/reports/deconstruction-v4-2-cut-scores-2026-12-07.md) | V4-2 cut scores — ffmpeg scene-score series + PySceneDetect, 337 candidates adjudicated (2026-12-07) | 9 KB |
 | [deconstruction-standard-2026-12-06.md](archive/reports/deconstruction-standard-2026-12-06.md) | Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06) | 4 KB |
 | [field-guide-62-accounts-2026-12-05.md](archive/reports/field-guide-62-accounts-2026-12-05.md) | Food Health Creator Field Guide — 62 Accounts (supplied material, 2026-12-05) | 42 KB |
 | [film-language-patterns-2026-12-06.md](archive/reports/film-language-patterns-2026-12-06.md) | Film language, editing patterns, and the documentation gaps — Dec 6, 2026 | 11 KB |

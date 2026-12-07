@@ -162,13 +162,78 @@ with videos/21–28.mp4 (slug is the only join key from now on); PySceneDetect,
 WhisperX, inaSpeechSegmenter/inaVAMOS and PaddleOCR are NOT installed on this
 CPU-only box — feasibility is R0's job, with named fallbacks.
 
-- [ ] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
+- [x] R0 RESEARCH GATE (first, ~4 runs): verify all 15 proposals' sources first-hand;
       tool feasibility tests (PySceneDetect / inaVAMOS / WhisperX / videocr-PaddleOCR)
       on one small file each; ffprobe + field-defect audit of all 46 files.
       NOTHING implements before R0 closes.
-- [ ] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
-- [ ] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
+      REFERENCE AUDIT DONE 2026-12-07 00:50-01:00 (reports/reference-audit-2026-12-07.md
+      + supplement): most sources verified first-hand; five fetch failures recorded
+      (Bordwell POV blocked, ACM 403, Loewenstein PDF unextractable — abstract verified
+      via mirror, VBench PDF timeout, IPTC list JS-rendered → use its JSON); ELAN also
+      unverified (fetch failed twice — read the manual via live browser in R0 or cite
+      at one remove). Citation catch: V4-13's second "VBench" link (arXiv 2602.04939)
+      is SynthForensics, a deepfake-detection benchmark — the drift-saturation claim
+      rests on one partially verified source until R0 re-verifies it. R0 also owes:
+      CLOSED 2026-12-07 01:40 run: full report reports/deconstruction-r0-gate-2026-12-07.md.
+      ELAN manual ch.2 + PySceneDetect 0.7 detector docs + VBench++ (2411.13503) verified
+      first-hand this run; SynthForensics fix confirmed (2602.04939 = deepfake-detection
+      benchmark, no drift content — saturation claim retired, rests on zero verified
+      sources). Feasibility: PySceneDetect 0.7.4 PASS (37.mp4 Content 7 / Adaptive 12 /
+      Threshold 0 cuts; ~0.04x realtime); inaSpeechSegmenter FAIL (TensorFlow+CUDA wheels
+      exceed cell disk, two attempts), inaVAMOS FAIL (same family + research-only licence),
+      WhisperX FAIL (install incomplete in 200 s window) -> faster-whisper fallback,
+      videocr-PaddleOCR FAIL (no matching distribution) -> TEXT tier from human-verified
+      panel text, OCR n/d. Corpus audit (46 files, 137,556 PTS frames): 27/46 exactly
+      30/1; 45/46 CFR by vfrdet+PTS, sole VFR = 32.mp4 (0.005699, 15/2617, r!=avg rate).
+      Field defects: Music n/d 113/113 panels; angle strings mix axes; all frames fields
+      are ~30 fps tilde estimates. LIBROSA SENSITIVITY VERDICT: start_bpm moves tempo on
+      19/19 boards (mean |d| 51.8 BPM, octave neighbours), tightness 10/100/400 changes
+      nothing — stored BPM ships only as 'librosa default-prior estimate, octave-ambiguous'.
+      a librosa sensitivity re-run (P14A used defaults start_bpm 120 / tightness 100 —
+      the moderate-bucket clustering may be a prior artefact; beat offsets floor at
+      ~23 ms hop quantisation); an OCR scope decision (videocr is CPU-slow by its own
+      README, conf_threshold discards words silently, default crop is bottom-third —
+      log crop + thresholds per run); C2PA manifest-state fields (embedded / external /
+      redacted / ingredient count, per spec 1.3); OTIO mapping to native objects
+      (Transitions/Markers/Gaps/Stacks) with RationalTime rates inherited from V4-1.
+- [x] V4-1 exact time: per-file rates, VFR flag, PTS timeline; TC/DUR re-derived
+      — DONE 2026-12-07 01:36 run: script ~/workspace/tools/v4_1_exact_time.py;
+      dataset exact-time.json in the public repo; full report
+      reports/deconstruction-v4-1-exact-time-2026-12-07.md. All 46 files:
+      27/46 exactly 30/1 (others 29.97 ×6, 29.97-as-2997/100 ×3, 25 ×3, 24 ×2,
+      23.976 ×2, 29.9954, 29.999, 29.948); 45/46 CFR (vfrdet 0 + ≤2 PTS
+      durations), sole VFR 32.mp4. boards.json: exact_time object + exact fps
+      per board (slug-keyed; 12/13 on 12v/13v), all 113 shot frames fields
+      re-derived as exact integers (tilde retired), duration_s = PTS duration
+      (Parrish 59→59.293 at 29.97; IYB 47→46.542 at 24). BPM qualifier from
+      R0 §5 added to signature.bpm + rendered. SSIM RECONCILIATION CLOSED:
+      stored Phase 1 loop values irreproducible under every tested variant
+      (4 last-frame offsets × 2 grayscale SSIM, ΔE2000/ΔE76, panel pairs;
+      IYB stored ΔE 57.83 vs 21.84 on all frame variants) — corrected on all
+      19 boards to the retained P17 re-implementation, noted in boards.json
+      loop_reconciliation; flips: Perez seamless→no loop (0.897/5.46),
+      ALBY no loop→seamless (0.906/4.41). Loop lengths re-derived from PTS
+      in loop-metrics.json. Live-verified by screenshot this run.
+- [x] V4-2 cut scores: ffmpeg score series (3 thresholds) + PySceneDetect
       Content/Adaptive/Threshold + human verdict per boundary; "zero cuts at 0.35" retired
+      — DONE 2026-12-07 02:06 run: scripts ~/workspace/tools/v4_2_collect.py +
+      v4_2_adjudicate.py; public dataset cut-scores.json; full report
+      reports/deconstruction-v4-2-cut-scores-2026-12-07.md; archive data
+      reports/v4-2-data/ (full per-frame scene-score series + PySceneDetect
+      frame-stats CSVs for all 19 boards). 337 candidates adjudicated by stated
+      rules anchored to the human panel record: cut 314, jump cut 4 (all
+      Parrish), caption pop / overlay change 14, end-of-file 5, dissolve 0,
+      morph 0, flash 0. Findings: only Zack has no boundary found by any
+      detector (max score 0.031/930f); InsideBody is cut-joined (4 cuts, max
+      ffmpeg score 0.347 — 0.003 under the old threshold); Perez's 6 candidates
+      are overlay beats on the locked take (form-record override, evidenced);
+      panel DISS labels NOT corroborated (IYB's 7 joins are single-frame
+      spikes — V4-3/V4-5 recode inherits this); Threshold detector fires on
+      1/19 boards (TardiBabe, 1 fade). Stored 0.35 counts reproduce exactly on
+      17/19 (Gartner 6 vs 8 on the 13v board copy; Foodie Fun 3 vs 4).
+      boards.json signature.cut_scores on all 19 + meta.verification rewritten;
+      boards.html renders the Cut scores line + retired language; live
+      screenshot verification in the run report.
 - [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
       scale shares per shot AND per second) + field redefinitions (SIZE ratio + cut-lines,
       CAMERA split, ANGLE 3 axes, TRANS = 4 relations + join mechanism, Murch ordinal)

@@ -1,0 +1,6642 @@
+{
+ "instrument": "ffmpeg lavfi scene_score series (every frame, select gte(scene,0) + metadata print) + PySceneDetect 0.7.4 Content/Adaptive/Threshold at Python-API defaults (separate passes, r0-venv) + StatsManager content_val export (archive). Adjudication: rule-based, anchored to the human panel record \u2014 see reports/deconstruction-v4-2-cut-scores-2026-12-07.md. Script: tools/v4_2_collect.py + tools/v4_2_adjudicate.py (2026-12-07).",
+ "thresholds_ffmpeg": [
+  0.2,
+  0.35,
+  0.5
+ ],
+ "boards": {
+  "16-parrish": {
+   "file": "videos/16.mp4",
+   "fps": 29.97,
+   "duration_s": 59.293,
+   "ffmpeg": {
+    "max_score": 0.526524,
+    "max_at_s": 41.7417,
+    "counts_ge": {
+     "0.2": 26,
+     "0.35": 16,
+     "0.5": 4
+    },
+    "ge_035": [
+     [
+      11.6783,
+      0.41685
+     ],
+     [
+      18.4518,
+      0.418998
+     ],
+     [
+      19.9199,
+      0.410489
+     ],
+     [
+      20.5539,
+      0.496029
+     ],
+     [
+      22.5225,
+      0.408135
+     ],
+     [
+      24.8582,
+      0.515242
+     ],
+     [
+      26.7934,
+      0.516284
+     ],
+     [
+      32.0654,
+      0.370036
+     ],
+     [
+      35.8692,
+      0.358626
+     ],
+     [
+      38.8388,
+      0.487589
+     ],
+     [
+      41.7417,
+      0.526524
+     ],
+     [
+      43.7437,
+      0.359104
+     ],
+     [
+      45.9793,
+      0.451059
+     ],
+     [
+      50.417,
+      0.47076
+     ],
+     [
+      55.6222,
+      0.360436
+     ],
+     [
+      57.6242,
+      0.517015
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 29,
+     "cuts_s": [
+      3.7037,
+      4.5379,
+      5.9726,
+      8.1415,
+      10.5772,
+      11.6783,
+      14.2476,
+      16.3163,
+      18.4518,
+      19.9199,
+      20.5539,
+      22.5225,
+      24.8582,
+      26.7934,
+      32.0654,
+      35.8692,
+      38.8388,
+      39.7063,
+      41.7417,
+      43.7437,
+      45.9793,
+      50.417,
+      51.8518,
+      52.4524,
+      55.6222,
+      57.6242,
+      58.6586,
+      59.1925
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 27,
+     "cuts_s": [
+      1.001,
+      3.7037,
+      4.5379,
+      5.9726,
+      8.1415,
+      10.5772,
+      11.6783,
+      14.2476,
+      16.3163,
+      18.4518,
+      19.9199,
+      20.5539,
+      22.5225,
+      24.8582,
+      26.7934,
+      32.0654,
+      35.8692,
+      38.8388,
+      39.7063,
+      41.7417,
+      43.7437,
+      45.9793,
+      50.417,
+      52.4524,
+      55.6222,
+      57.6242
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 16,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 1.001,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1344,
+     "changed_frac": 0.212,
+     "ssim_pm030": 0.747,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 3.7037,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2607,
+     "changed_frac": 0.383,
+     "ssim_pm030": 0.504,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 4.5379,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3401,
+     "changed_frac": 0.569,
+     "ssim_pm030": 0.251,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 5.9726,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3096,
+     "changed_frac": 0.473,
+     "ssim_pm030": 0.371,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 8.1415,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3328,
+     "elevated_run_frames": 1,
+     "verdict": "jump cut",
+     "basis": "panel record (JUMP CUT at 9s) + pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 10.5772,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3176,
+     "changed_frac": 0.647,
+     "ssim_pm030": 0.184,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 11.6783,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4168,
+     "changed_frac": 0.652,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 14.2476,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3077,
+     "changed_frac": 0.501,
+     "ssim_pm030": 0.41,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 16.3163,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3408,
+     "changed_frac": 0.489,
+     "ssim_pm030": 0.256,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 18.4518,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.419,
+     "elevated_run_frames": 1,
+     "verdict": "jump cut",
+     "basis": "panel record (JUMP CUT at 18s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 19.9199,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4105,
+     "changed_frac": 0.665,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 20.5539,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.496,
+     "changed_frac": 0.681,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 22.5225,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4081,
+     "changed_frac": 0.628,
+     "ssim_pm030": -0.01,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 24.8582,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5152,
+     "changed_frac": 0.746,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 26.7934,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5163,
+     "elevated_run_frames": 1,
+     "verdict": "jump cut",
+     "basis": "panel record (JUMP CUT at 27s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 32.0654,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.37,
+     "changed_frac": 0.65,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 35.8692,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3586,
+     "elevated_run_frames": 1,
+     "verdict": "jump cut",
+     "basis": "panel record (JUMP CUT at 36s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 38.8388,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4876,
+     "changed_frac": 0.674,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 39.7063,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3449,
+     "changed_frac": 0.611,
+     "ssim_pm030": 0.101,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 41.7417,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5265,
+     "changed_frac": 0.72,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 43.7437,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3591,
+     "changed_frac": 0.516,
+     "ssim_pm030": 0.347,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 45.9793,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4511,
+     "changed_frac": 0.622,
+     "ssim_pm030": 0.009,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 50.417,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4708,
+     "changed_frac": 0.688,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 51.8518,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0296,
+     "changed_frac": 0.671,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 52.4524,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2046,
+     "changed_frac": 0.604,
+     "ssim_pm030": 0.072,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 55.6222,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3604,
+     "changed_frac": 0.572,
+     "ssim_pm030": 0.309,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 57.6242,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.517,
+     "changed_frac": 0.657,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 58.6586,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0533,
+     "changed_frac": 0.677,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 59.1925,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0399,
+     "elevated_run_frames": 0,
+     "verdict": "end-of-file boundary (not a cut)",
+     "basis": "candidate at 59.193s is within 0.5s of PTS duration 59.293s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 24,
+    "jump cut": 4,
+    "end-of-file boundary (not a cut)": 1
+   },
+   "adjudicated_boundary_count": 29
+  },
+  "12-zack": {
+   "file": "videos/12v.mp4",
+   "fps": 29.97,
+   "duration_s": 31.031,
+   "ffmpeg": {
+    "max_score": 0.030555,
+    "max_at_s": 23.9573,
+    "counts_ge": {
+     "0.2": 0,
+     "0.35": 0,
+     "0.5": 0
+    },
+    "ge_035": []
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 0,
+     "cuts_s": []
+    },
+    "adaptive": {
+     "n_scenes": 0,
+     "cuts_s": []
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [],
+   "verdict_counts": {},
+   "adjudicated_boundary_count": 0
+  },
+  "13-gartner": {
+   "file": "videos/13v.mp4",
+   "fps": 30.0,
+   "duration_s": 37.9,
+   "ffmpeg": {
+    "max_score": 0.804967,
+    "max_at_s": 22.6,
+    "counts_ge": {
+     "0.2": 11,
+     "0.35": 8,
+     "0.5": 8
+    },
+    "ge_035": [
+     [
+      10.9333,
+      0.666751
+     ],
+     [
+      12.0667,
+      0.645199
+     ],
+     [
+      17.1667,
+      0.605848
+     ],
+     [
+      18.7,
+      0.655058
+     ],
+     [
+      22.6,
+      0.804967
+     ],
+     [
+      28.7,
+      0.546287
+     ],
+     [
+      30.7667,
+      0.584348
+     ],
+     [
+      32.4,
+      0.560603
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 10,
+     "cuts_s": [
+      10.9333,
+      12.0667,
+      15.7667,
+      17.1667,
+      18.7,
+      22.6,
+      28.7,
+      30.7667,
+      32.4
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 11,
+     "cuts_s": [
+      10.9333,
+      12.0667,
+      17.1667,
+      18.7,
+      19.5,
+      22.6,
+      28.7,
+      30.7667,
+      32.4,
+      36.2667
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 6,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 10.9333,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6668,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 10s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 12.0667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6452,
+     "changed_frac": 0.778,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 15.7667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0868,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 16s) + pyscenedetect-content"
+    },
+    {
+     "t": 17.1667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6058,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 16s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 18.7,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6551,
+     "changed_frac": 0.845,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 19.5,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1751,
+     "changed_frac": 0.241,
+     "ssim_pm030": 0.46,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 22.6,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.805,
+     "changed_frac": 0.86,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 28.7,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5463,
+     "changed_frac": 0.701,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 30.7667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5843,
+     "changed_frac": 0.725,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 32.4,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5606,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 32s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 36.2667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2012,
+     "changed_frac": 0.313,
+     "ssim_pm030": 0.699,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 11
+   },
+   "adjudicated_boundary_count": 11
+  },
+  "17-bowring": {
+   "file": "videos/17.mp4",
+   "fps": 29.97,
+   "duration_s": 29.363,
+   "ffmpeg": {
+    "max_score": 1.0,
+    "max_at_s": 21.4214,
+    "counts_ge": {
+     "0.2": 8,
+     "0.35": 5,
+     "0.5": 3
+    },
+    "ge_035": [
+     [
+      8.7421,
+      0.569853
+     ],
+     [
+      13.1131,
+      0.559463
+     ],
+     [
+      13.1798,
+      0.358809
+     ],
+     [
+      21.4214,
+      1.0
+     ],
+     [
+      21.4548,
+      0.435304
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 8,
+     "cuts_s": [
+      3.9373,
+      5.8058,
+      8.7421,
+      13.1131,
+      14.9816,
+      20.3203,
+      21.8552
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 4,
+     "cuts_s": [
+      8.7421,
+      13.1131,
+      21.4214
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 3.9373,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.3408,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 3s) + pyscenedetect-content"
+    },
+    {
+     "t": 5.8058,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0249,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 6s) + pyscenedetect-content"
+    },
+    {
+     "t": 8.7421,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5699,
+     "changed_frac": 0.79,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 13.1131,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5595,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 12s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 13.1798,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.3588,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 12s) + ffmpeg>=0.35"
+    },
+    {
+     "t": 14.9816,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0305,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 15s) + pyscenedetect-content"
+    },
+    {
+     "t": 20.3203,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0464,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + pyscenedetect-content"
+    },
+    {
+     "t": 21.4214,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + ffmpeg>=0.35,pyscenedetect-adaptive"
+    },
+    {
+     "t": 21.4548,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.4353,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + ffmpeg>=0.35"
+    },
+    {
+     "t": 21.8552,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0863,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + pyscenedetect-content"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 10
+   },
+   "adjudicated_boundary_count": 10
+  },
+  "14-insidebody": {
+   "file": "videos/14.mp4",
+   "fps": 30.0,
+   "duration_s": 30.033,
+   "ffmpeg": {
+    "max_score": 0.347301,
+    "max_at_s": 2.7667,
+    "counts_ge": {
+     "0.2": 3,
+     "0.35": 0,
+     "0.5": 0
+    },
+    "ge_035": []
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 5,
+     "cuts_s": [
+      2.7667,
+      10.0333,
+      20.0333,
+      24.5667
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 5,
+     "cuts_s": [
+      2.7667,
+      10.0333,
+      20.0333,
+      24.5667
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 2.7667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3473,
+     "changed_frac": 0.587,
+     "ssim_pm030": 0.1,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 10.0333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2526,
+     "changed_frac": 0.403,
+     "ssim_pm030": 0.113,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 20.0333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3366,
+     "changed_frac": 0.506,
+     "ssim_pm030": 0.131,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 24.5667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1908,
+     "changed_frac": 0.379,
+     "ssim_pm030": 0.107,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 4
+   },
+   "adjudicated_boundary_count": 4
+  },
+  "07-perez": {
+   "file": "videos/07.mp4",
+   "fps": 30.0,
+   "duration_s": 55.8,
+   "ffmpeg": {
+    "max_score": 0.314874,
+    "max_at_s": 35.4,
+    "counts_ge": {
+     "0.2": 6,
+     "0.35": 0,
+     "0.5": 0
+    },
+    "ge_035": []
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 4,
+     "cuts_s": [
+      24.4,
+      35.4,
+      52.7667
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 7,
+     "cuts_s": [
+      4.5,
+      13.1333,
+      24.4,
+      35.4,
+      45.9333,
+      52.7667
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 4.5,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2029,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    },
+    {
+     "t": 13.1333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2663,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    },
+    {
+     "t": 24.4,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2804,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    },
+    {
+     "t": 35.4,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3149,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    },
+    {
+     "t": 45.9333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2562,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    },
+    {
+     "t": 52.7667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.312,
+     "changed_frac": null,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "board form record: one locked-off take, panels are overlay beats not cuts; candidate sub-0.35 + PSD Content/Adaptive only; frame check 2026-12-07 confirms locked framing, new overlay"
+    }
+   ],
+   "verdict_counts": {
+    "caption pop / overlay change": 6
+   },
+   "adjudicated_boundary_count": 6
+  },
+  "08-ihl": {
+   "file": "videos/08.mp4",
+   "fps": 30.0,
+   "duration_s": 30.667,
+   "ffmpeg": {
+    "max_score": 0.623627,
+    "max_at_s": 4.3,
+    "counts_ge": {
+     "0.2": 7,
+     "0.35": 4,
+     "0.5": 3
+    },
+    "ge_035": [
+     [
+      4.3,
+      0.623627
+     ],
+     [
+      22.0667,
+      0.423654
+     ],
+     [
+      28.8,
+      0.52053
+     ],
+     [
+      30.2667,
+      0.582593
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 6,
+     "cuts_s": [
+      4.3,
+      16.5667,
+      18.6333,
+      22.0667,
+      28.7667
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 6,
+     "cuts_s": [
+      4.3,
+      16.6,
+      22.0667,
+      28.8,
+      30.2667
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 4,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 4.3,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6236,
+     "changed_frac": 0.959,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 16.5667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2278,
+     "changed_frac": 0.652,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 18.6333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0082,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 18s) + pyscenedetect-content"
+    },
+    {
+     "t": 22.0667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4237,
+     "changed_frac": 0.66,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 28.8,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5205,
+     "changed_frac": 0.696,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 30.2667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5826,
+     "elevated_run_frames": 1,
+     "verdict": "end-of-file boundary (not a cut)",
+     "basis": "candidate at 30.267s is within 0.5s of PTS duration 30.667s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 5,
+    "end-of-file boundary (not a cut)": 1
+   },
+   "adjudicated_boundary_count": 6
+  },
+  "01-carvalho": {
+   "file": "videos/01.mp4",
+   "fps": 29.97,
+   "duration_s": 873.339,
+   "ffmpeg": {
+    "max_score": 1.0,
+    "max_at_s": 129.763,
+    "counts_ge": {
+     "0.2": 123,
+     "0.35": 111,
+     "0.5": 93
+    },
+    "ge_035": [
+     [
+      4.8048,
+      0.77652
+     ],
+     [
+      11.4114,
+      0.62866
+     ],
+     [
+      13.4134,
+      0.639796
+     ],
+     [
+      15.8158,
+      0.806794
+     ],
+     [
+      18.5519,
+      0.804452
+     ],
+     [
+      27.0604,
+      0.600031
+     ],
+     [
+      30.4971,
+      0.500678
+     ],
+     [
+      32.0987,
+      0.918447
+     ],
+     [
+      33.667,
+      0.456987
+     ],
+     [
+      36.6032,
+      0.834092
+     ],
+     [
+      52.8194,
+      0.99409
+     ],
+     [
+      57.2572,
+      0.800566
+     ],
+     [
+      59.9933,
+      0.525576
+     ],
+     [
+      63.3299,
+      0.452616
+     ],
+     [
+      66.433,
+      0.402651
+     ],
+     [
+      71.0043,
+      0.670972
+     ],
+     [
+      79.5128,
+      0.773375
+     ],
+     [
+      108.8087,
+      0.81688
+     ],
+     [
+      120.2201,
+      0.621934
+     ],
+     [
+      124.2908,
+      0.645195
+     ],
+     [
+      129.763,
+      1.0
+     ],
+     [
+      131.131,
+      1.0
+     ],
+     [
+      134.9682,
+      0.675566
+     ],
+     [
+      142.5424,
+      0.920562
+     ],
+     [
+      146.4463,
+      1.0
+     ],
+     [
+      172.5057,
+      0.809027
+     ],
+     [
+      179.2457,
+      0.628962
+     ],
+     [
+      181.3812,
+      0.643902
+     ],
+     [
+      183.4166,
+      0.52511
+     ],
+     [
+      202.836,
+      0.829975
+     ],
+     [
+      212.7792,
+      0.638983
+     ],
+     [
+      214.4476,
+      0.585388
+     ],
+     [
+      215.3818,
+      0.62333
+     ],
+     [
+      216.4829,
+      0.678895
+     ],
+     [
+      221.8883,
+      0.662888
+     ],
+     [
+      225.6588,
+      0.494906
+     ],
+     [
+      272.1052,
+      0.868784
+     ],
+     [
+      278.6784,
+      0.874959
+     ],
+     [
+      297.2636,
+      0.793954
+     ],
+     [
+      321.4878,
+      0.6845
+     ],
+     [
+      323.6233,
+      0.494764
+     ],
+     [
+      325.3584,
+      0.447848
+     ],
+     [
+      326.2926,
+      0.925806
+     ],
+     [
+      335.1348,
+      0.547805
+     ],
+     [
+      339.1388,
+      0.431253
+     ],
+     [
+      342.3754,
+      0.677918
+     ],
+     [
+      353.1194,
+      0.371398
+     ],
+     [
+      360.1932,
+      0.731829
+     ],
+     [
+      386.2859,
+      0.70688
+     ],
+     [
+      389.5225,
+      0.610254
+     ],
+     [
+      393.2262,
+      0.792461
+     ],
+     [
+      398.031,
+      0.698747
+     ],
+     [
+      401.6679,
+      0.628993
+     ],
+     [
+      422.8224,
+      0.755562
+     ],
+     [
+      424.7243,
+      0.48354
+     ],
+     [
+      425.8588,
+      0.66002
+     ],
+     [
+      448.6482,
+      0.731652
+     ],
+     [
+      454.9211,
+      0.814531
+     ],
+     [
+      456.8564,
+      0.47401
+     ],
+     [
+      458.7917,
+      0.550773
+     ],
+     [
+      462.2618,
+      0.88296
+     ],
+     [
+      488.3212,
+      0.952193
+     ],
+     [
+      489.5891,
+      0.803857
+     ],
+     [
+      491.9581,
+      0.888305
+     ],
+     [
+      494.1937,
+      0.588799
+     ],
+     [
+      496.2958,
+      1.0
+     ],
+     [
+      497.8307,
+      0.507611
+     ],
+     [
+      501.3342,
+      1.0
+     ],
+     [
+      503.5364,
+      1.0
+     ],
+     [
+      506.4059,
+      0.57406
+     ],
+     [
+      509.6425,
+      0.657178
+     ],
+     [
+      514.2471,
+      0.680697
+     ],
+     [
+      522.9224,
+      0.674133
+     ],
+     [
+      526.6928,
+      0.382967
+     ],
+     [
+      539.1386,
+      0.412262
+     ],
+     [
+      567.1332,
+      0.550724
+     ],
+     [
+      573.6397,
+      0.770123
+     ],
+     [
+      637.2366,
+      0.399609
+     ],
+     [
+      661.294,
+      0.776955
+     ],
+     [
+      666.6326,
+      0.699257
+     ],
+     [
+      668.4011,
+      0.476655
+     ],
+     [
+      672.1715,
+      0.794305
+     ],
+     [
+      675.5415,
+      0.67174
+     ],
+     [
+      677.8105,
+      0.959286
+     ],
+     [
+      681.047,
+      1.0
+     ],
+     [
+      683.1158,
+      0.391111
+     ],
+     [
+      684.9843,
+      0.725508
+     ],
+     [
+      693.6596,
+      0.78439
+     ],
+     [
+      704.6373,
+      1.0
+     ],
+     [
+      707.0063,
+      1.0
+     ],
+     [
+      717.0163,
+      0.789301
+     ],
+     [
+      723.2892,
+      0.761135
+     ],
+     [
+      726.4591,
+      0.513702
+     ],
+     [
+      728.8615,
+      0.393823
+     ],
+     [
+      729.8291,
+      0.69476
+     ],
+     [
+      748.0807,
+      0.701819
+     ],
+     [
+      750.8835,
+      0.826805
+     ],
+     [
+      753.8865,
+      0.771673
+     ],
+     [
+      756.5558,
+      0.610091
+     ],
+     [
+      762.9956,
+      0.610918
+     ],
+     [
+      776.4423,
+      0.373087
+     ],
+     [
+      795.6949,
+      0.400954
+     ],
+     [
+      816.0486,
+      0.673549
+     ],
+     [
+      820.3862,
+      0.719709
+     ],
+     [
+      835.1343,
+      0.61533
+     ],
+     [
+      837.0696,
+      0.758377
+     ],
+     [
+      838.8046,
+      0.891919
+     ],
+     [
+      847.1797,
+      0.685238
+     ],
+     [
+      849.0148,
+      0.706502
+     ],
+     [
+      850.6164,
+      0.618556
+     ],
+     [
+      856.6558,
+      0.633702
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 123,
+     "cuts_s": [
+      4.8048,
+      11.4114,
+      13.4134,
+      15.8158,
+      18.5519,
+      25.5589,
+      27.0604,
+      30.4971,
+      32.0987,
+      33.667,
+      36.6032,
+      52.8194,
+      57.2572,
+      59.9933,
+      63.3299,
+      65.3987,
+      66.433,
+      71.0043,
+      79.5128,
+      108.8087,
+      120.2201,
+      124.2908,
+      129.763,
+      131.131,
+      134.9682,
+      142.5424,
+      146.4463,
+      172.5057,
+      179.2457,
+      181.3812,
+      183.4166,
+      202.836,
+      212.7792,
+      214.4476,
+      215.3818,
+      216.4829,
+      221.8883,
+      225.6588,
+      272.1052,
+      278.6784,
+      297.2636,
+      306.0391,
+      308.9753,
+      321.4878,
+      323.6233,
+      325.3584,
+      326.2926,
+      335.1348,
+      339.1388,
+      342.3754,
+      353.1194,
+      360.1932,
+      386.2859,
+      389.5225,
+      393.2262,
+      398.031,
+      401.6679,
+      422.8224,
+      424.7243,
+      425.8588,
+      448.6482,
+      454.9211,
+      456.8564,
+      458.7917,
+      462.2618,
+      488.3212,
+      489.5891,
+      491.9581,
+      494.1937,
+      496.2958,
+      497.8307,
+      501.3342,
+      503.5364,
+      506.4059,
+      509.6425,
+      512.8123,
+      514.2471,
+      522.9224,
+      526.6928,
+      539.1386,
+      546.5126,
+      567.1332,
+      573.6397,
+      637.2366,
+      661.294,
+      666.6326,
+      668.4011,
+      672.1715,
+      675.5415,
+      677.8105,
+      681.047,
+      683.1158,
+      684.9843,
+      691.4574,
+      693.6596,
+      704.6373,
+      707.0063,
+      717.0163,
+      723.2892,
+      726.4591,
+      728.8615,
+      729.8291,
+      748.0807,
+      750.8835,
+      753.8865,
+      756.5558,
+      762.9956,
+      776.4423,
+      788.4877,
+      795.6949,
+      809.4086,
+      816.0486,
+      820.3862,
+      835.1343,
+      837.0696,
+      838.8046,
+      845.7449,
+      847.1797,
+      849.0148,
+      850.6164,
+      856.6558,
+      866.499
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 127,
+     "cuts_s": [
+      4.8048,
+      11.4114,
+      13.4134,
+      15.8158,
+      18.5519,
+      27.0604,
+      30.4971,
+      32.0987,
+      33.667,
+      36.6032,
+      44.2442,
+      52.8194,
+      57.2572,
+      59.9933,
+      63.3299,
+      65.3987,
+      66.433,
+      71.0043,
+      79.5128,
+      108.8087,
+      111.9118,
+      120.2201,
+      124.2908,
+      129.763,
+      131.131,
+      134.9682,
+      142.5424,
+      146.4463,
+      172.5057,
+      179.2457,
+      181.3812,
+      183.4166,
+      202.836,
+      212.7792,
+      214.4476,
+      215.3818,
+      216.4829,
+      221.8883,
+      225.6588,
+      272.1052,
+      278.6784,
+      297.2636,
+      306.0391,
+      308.9753,
+      321.4878,
+      323.6233,
+      325.3584,
+      326.2926,
+      335.1348,
+      339.1388,
+      342.3754,
+      353.1194,
+      360.1932,
+      386.2859,
+      389.5225,
+      393.2262,
+      398.031,
+      401.6679,
+      422.8224,
+      424.7243,
+      425.8588,
+      434.2004,
+      448.6482,
+      454.9211,
+      456.8564,
+      458.7917,
+      462.2618,
+      488.3212,
+      489.5891,
+      491.9581,
+      494.1937,
+      496.2958,
+      497.8307,
+      501.3342,
+      503.5364,
+      506.4059,
+      509.6425,
+      512.8123,
+      514.2471,
+      522.9224,
+      526.6928,
+      528.5947,
+      530.9304,
+      539.1386,
+      546.5126,
+      567.1332,
+      573.6397,
+      637.2366,
+      661.294,
+      666.6326,
+      668.4011,
+      672.1715,
+      675.5415,
+      677.8105,
+      681.047,
+      683.1158,
+      684.9843,
+      693.6596,
+      704.6373,
+      707.0063,
+      717.0163,
+      723.2892,
+      726.4591,
+      728.8615,
+      729.8291,
+      748.0807,
+      750.8835,
+      753.8865,
+      756.5558,
+      762.9956,
+      776.4423,
+      788.4877,
+      795.6949,
+      803.5027,
+      809.4086,
+      816.0486,
+      820.3862,
+      835.1343,
+      837.0696,
+      838.8046,
+      845.7449,
+      847.1797,
+      849.0148,
+      850.6164,
+      856.6558,
+      859.5921
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 111,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 4.8048,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7765,
+     "changed_frac": 0.838,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 11.4114,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6287,
+     "changed_frac": 0.729,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 13.4134,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6398,
+     "changed_frac": 0.75,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 15.8158,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8068,
+     "changed_frac": 0.801,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 18.5519,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8045,
+     "changed_frac": 0.792,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 25.5589,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1318,
+     "changed_frac": 0.59,
+     "ssim_pm030": 0.432,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 27.0604,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6,
+     "changed_frac": 0.748,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 30.4971,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5007,
+     "changed_frac": 0.663,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 32.0987,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9184,
+     "changed_frac": 0.805,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 33.667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.457,
+     "changed_frac": 0.613,
+     "ssim_pm030": 0.444,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 36.6032,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8341,
+     "changed_frac": 0.812,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 44.2442,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2507,
+     "changed_frac": 0.237,
+     "ssim_pm030": 0.811,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 52.8194,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9941,
+     "changed_frac": 0.847,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 57.2572,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8006,
+     "changed_frac": 0.859,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 59.9933,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5256,
+     "changed_frac": 0.615,
+     "ssim_pm030": 0.172,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 63.3299,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4526,
+     "changed_frac": 0.654,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 65.3987,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3046,
+     "changed_frac": 0.564,
+     "ssim_pm030": 0.045,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 66.433,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4027,
+     "changed_frac": 0.653,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 71.0043,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.671,
+     "changed_frac": 0.672,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 79.5128,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7734,
+     "changed_frac": 0.724,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 108.8087,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8169,
+     "changed_frac": 0.757,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 111.9118,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2563,
+     "changed_frac": 0.253,
+     "ssim_pm030": 0.821,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 120.2201,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6219,
+     "changed_frac": 0.719,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 124.2908,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6452,
+     "changed_frac": 0.747,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 129.763,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.921,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 131.131,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.888,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 134.9682,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6756,
+     "changed_frac": 0.739,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 142.5424,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9206,
+     "changed_frac": 0.816,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 146.4463,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.869,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 172.5057,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.809,
+     "changed_frac": 0.728,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 179.2457,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.629,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 180s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 181.3812,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6439,
+     "changed_frac": 0.739,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 183.4166,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5251,
+     "changed_frac": 0.624,
+     "ssim_pm030": 0.223,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 202.836,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.83,
+     "changed_frac": 0.729,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 212.7792,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.639,
+     "changed_frac": 0.745,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 214.4476,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5854,
+     "changed_frac": 0.72,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 215.3818,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6233,
+     "changed_frac": 0.774,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 216.4829,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6789,
+     "changed_frac": 0.773,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 221.8883,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6629,
+     "changed_frac": 0.727,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 225.6588,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4949,
+     "changed_frac": 0.563,
+     "ssim_pm030": 0.147,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 272.1052,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8688,
+     "changed_frac": 0.881,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 278.6784,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.875,
+     "changed_frac": 0.879,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 297.2636,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.794,
+     "changed_frac": 0.714,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 306.0391,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2942,
+     "changed_frac": 0.343,
+     "ssim_pm030": 0.679,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 308.9753,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2564,
+     "changed_frac": 0.24,
+     "ssim_pm030": 0.88,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 321.4878,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6845,
+     "changed_frac": 0.777,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 323.6233,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4948,
+     "changed_frac": 0.648,
+     "ssim_pm030": 0.262,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 325.3584,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4478,
+     "changed_frac": 0.683,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 326.2926,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9258,
+     "changed_frac": 0.878,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 335.1348,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5478,
+     "changed_frac": 0.713,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 339.1388,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4313,
+     "changed_frac": 0.693,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 342.3754,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6779,
+     "changed_frac": 0.786,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 353.1194,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3714,
+     "changed_frac": 0.396,
+     "ssim_pm030": 0.647,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 360.1932,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7318,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 360s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 386.2859,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7069,
+     "changed_frac": 0.764,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 389.5225,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6103,
+     "changed_frac": 0.756,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 393.2262,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7925,
+     "changed_frac": 0.759,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 398.031,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6987,
+     "changed_frac": 0.731,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 401.6679,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.629,
+     "changed_frac": 0.707,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 422.8224,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7556,
+     "changed_frac": 0.788,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 424.7243,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4835,
+     "changed_frac": 0.632,
+     "ssim_pm030": 0.107,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 425.8588,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.66,
+     "changed_frac": 0.783,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 434.2004,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0471,
+     "changed_frac": 0.083,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.08<0.18 (localized)"
+    },
+    {
+     "t": 448.6482,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7317,
+     "changed_frac": 0.748,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 454.9211,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8145,
+     "changed_frac": 0.813,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 456.8564,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.474,
+     "changed_frac": 0.722,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 458.7917,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5508,
+     "changed_frac": 0.717,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 462.2618,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.883,
+     "changed_frac": 0.847,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 488.3212,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9522,
+     "changed_frac": 0.873,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 489.5891,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8039,
+     "changed_frac": 0.873,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 491.9581,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8883,
+     "changed_frac": 0.92,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 494.1937,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5888,
+     "changed_frac": 0.661,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 496.2958,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.857,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 497.8307,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5076,
+     "changed_frac": 0.736,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 501.3342,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.9,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 503.5364,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.927,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 506.4059,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5741,
+     "changed_frac": 0.813,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 509.6425,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6572,
+     "changed_frac": 0.748,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 512.8123,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3039,
+     "changed_frac": 0.287,
+     "ssim_pm030": 0.842,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 514.2471,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6807,
+     "changed_frac": 0.789,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 522.9224,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6741,
+     "changed_frac": 0.768,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 526.6928,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.383,
+     "changed_frac": 0.412,
+     "ssim_pm030": 0.69,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 528.5947,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1924,
+     "changed_frac": 0.169,
+     "ssim_pm030": 0.886,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.17<0.18 (localized)"
+    },
+    {
+     "t": 530.9304,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.094,
+     "changed_frac": 0.171,
+     "ssim_pm030": 0.774,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.17<0.18 (localized)"
+    },
+    {
+     "t": 539.1386,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4123,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 540s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 546.5126,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2604,
+     "changed_frac": 0.258,
+     "ssim_pm030": 0.739,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 567.1332,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5507,
+     "changed_frac": 0.564,
+     "ssim_pm030": 0.43,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 573.6397,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7701,
+     "changed_frac": 0.741,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 637.2366,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3996,
+     "changed_frac": 0.31,
+     "ssim_pm030": 0.231,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 661.294,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.777,
+     "changed_frac": 0.707,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 666.6326,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6993,
+     "changed_frac": 0.794,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 668.4011,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4767,
+     "changed_frac": 0.604,
+     "ssim_pm030": 0.247,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 672.1715,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7943,
+     "changed_frac": 0.826,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 675.5415,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6717,
+     "changed_frac": 0.788,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 677.8105,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.9593,
+     "changed_frac": 0.902,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 681.047,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.933,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 683.1158,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3911,
+     "changed_frac": 0.546,
+     "ssim_pm030": 0.235,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 684.9843,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7255,
+     "changed_frac": 0.775,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 691.4574,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0794,
+     "changed_frac": 0.62,
+     "ssim_pm030": 0.341,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 693.6596,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7844,
+     "changed_frac": 0.739,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 704.6373,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.893,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 707.0063,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "changed_frac": 0.886,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 717.0163,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7893,
+     "changed_frac": 0.717,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 723.2892,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7611,
+     "changed_frac": 0.773,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 726.4591,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5137,
+     "changed_frac": 0.666,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 728.8615,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3938,
+     "changed_frac": 0.6,
+     "ssim_pm030": 0.422,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 729.8291,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6948,
+     "changed_frac": 0.766,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 748.0807,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7018,
+     "changed_frac": 0.755,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 750.8835,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8268,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 750s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 753.8865,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7717,
+     "changed_frac": 0.814,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 756.5558,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6101,
+     "changed_frac": 0.76,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 762.9956,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6109,
+     "changed_frac": 0.753,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 776.4423,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3731,
+     "changed_frac": 0.414,
+     "ssim_pm030": 0.716,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 788.4877,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.251,
+     "changed_frac": 0.268,
+     "ssim_pm030": 0.86,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 795.6949,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.401,
+     "changed_frac": 0.385,
+     "ssim_pm030": 0.735,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 803.5027,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2267,
+     "changed_frac": 0.22,
+     "ssim_pm030": 0.89,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 809.4086,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3106,
+     "changed_frac": 0.324,
+     "ssim_pm030": 0.77,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 816.0486,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6735,
+     "changed_frac": 0.792,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 820.3862,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7197,
+     "changed_frac": 0.8,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 835.1343,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6153,
+     "changed_frac": 0.715,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 837.0696,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7584,
+     "changed_frac": 0.805,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 838.8046,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8919,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 840s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 845.7449,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3399,
+     "changed_frac": 0.381,
+     "ssim_pm030": 0.771,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 847.1797,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6852,
+     "changed_frac": 0.791,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 849.0148,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7065,
+     "changed_frac": 0.767,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 850.6164,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6186,
+     "changed_frac": 0.7,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 856.6558,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6337,
+     "changed_frac": 0.709,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 859.5921,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.234,
+     "changed_frac": 0.204,
+     "ssim_pm030": 0.893,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 866.499,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0149,
+     "changed_frac": 0.658,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 126,
+    "caption pop / overlay change": 3
+   },
+   "adjudicated_boundary_count": 129
+  },
+  "04-tardibabe": {
+   "file": "videos/04.mp4",
+   "fps": 30.0,
+   "duration_s": 56.433,
+   "ffmpeg": {
+    "max_score": 0.684092,
+    "max_at_s": 52.4333,
+    "counts_ge": {
+     "0.2": 18,
+     "0.35": 7,
+     "0.5": 3
+    },
+    "ge_035": [
+     [
+      4.8667,
+      0.589608
+     ],
+     [
+      7.7667,
+      0.634376
+     ],
+     [
+      11.1,
+      0.379583
+     ],
+     [
+      20.2333,
+      0.350097
+     ],
+     [
+      29.3667,
+      0.359303
+     ],
+     [
+      41.9,
+      0.357452
+     ],
+     [
+      52.4333,
+      0.684092
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 21,
+     "cuts_s": [
+      4.8667,
+      7.7667,
+      11.1,
+      13.8333,
+      15.7333,
+      17.7667,
+      20.2333,
+      21.9,
+      23.2333,
+      28.0333,
+      29.3667,
+      32.5667,
+      34.1667,
+      35.8333,
+      38.7,
+      40.2667,
+      41.9,
+      44.8,
+      46.4,
+      52.4333
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 22,
+     "cuts_s": [
+      4.8667,
+      7.7667,
+      11.1,
+      13.8333,
+      15.7333,
+      17.7667,
+      20.2333,
+      21.9,
+      23.2333,
+      26.4667,
+      28.0333,
+      29.3667,
+      32.5667,
+      34.1667,
+      35.8333,
+      38.7,
+      40.2667,
+      41.9,
+      44.8,
+      46.4,
+      52.4333
+     ]
+    },
+    "threshold": {
+     "n_scenes": 2,
+     "cuts_s": [
+      52.9
+     ]
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 4.8667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5896,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 4s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 7.7667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6344,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 8s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 11.1,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3796,
+     "changed_frac": 0.504,
+     "ssim_pm030": 0.073,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 13.8333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2935,
+     "changed_frac": 0.331,
+     "ssim_pm030": 0.096,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 15.7333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1865,
+     "changed_frac": 0.179,
+     "ssim_pm030": 0.112,
+     "elevated_run_frames": 1,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.18<0.18 (localized)"
+    },
+    {
+     "t": 17.7667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0914,
+     "changed_frac": 0.212,
+     "ssim_pm030": 0.076,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 20.2333,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3501,
+     "changed_frac": 0.431,
+     "ssim_pm030": 0.134,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 21.9,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3447,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 22s) + pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 23.2333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.1848,
+     "changed_frac": 0.193,
+     "ssim_pm030": 0.188,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 26.4667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2121,
+     "changed_frac": 0.22,
+     "ssim_pm030": 0.285,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 28.0333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3037,
+     "changed_frac": 0.46,
+     "ssim_pm030": 0.111,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 29.3667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3593,
+     "changed_frac": 0.426,
+     "ssim_pm030": 0.145,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 32.5667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2768,
+     "changed_frac": 0.334,
+     "ssim_pm030": 0.166,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 34.1667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2459,
+     "changed_frac": 0.234,
+     "ssim_pm030": 0.138,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 35.8333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2432,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 37s) + pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 38.7,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3353,
+     "changed_frac": 0.426,
+     "ssim_pm030": 0.021,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 40.2667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.258,
+     "changed_frac": 0.323,
+     "ssim_pm030": 0.029,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 41.9,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3575,
+     "changed_frac": 0.492,
+     "ssim_pm030": -0.017,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 44.8,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2802,
+     "changed_frac": 0.368,
+     "ssim_pm030": 0.112,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 46.4,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2691,
+     "changed_frac": 0.325,
+     "ssim_pm030": 0.319,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 52.4333,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6841,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 52s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 20,
+    "caption pop / overlay change": 1
+   },
+   "adjudicated_boundary_count": 21
+  },
+  "19-insideyourbody": {
+   "file": "videos/19.mp4",
+   "fps": 30.0,
+   "duration_s": 75.667,
+   "ffmpeg": {
+    "max_score": 0.573769,
+    "max_at_s": 36.2,
+    "counts_ge": {
+     "0.2": 6,
+     "0.35": 5,
+     "0.5": 2
+    },
+    "ge_035": [
+     [
+      7.7667,
+      0.515066
+     ],
+     [
+      20.8667,
+      0.440899
+     ],
+     [
+      36.2,
+      0.573769
+     ],
+     [
+      51.6667,
+      0.460866
+     ],
+     [
+      59.6667,
+      0.381456
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 8,
+     "cuts_s": [
+      7.7667,
+      20.8667,
+      28.2,
+      36.2,
+      51.6667,
+      59.6667,
+      67.6667
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 7,
+     "cuts_s": [
+      7.7667,
+      20.8667,
+      36.2,
+      51.6667,
+      59.6667,
+      67.6667
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 7.7667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5151,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 8s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 20.8667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4409,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 20s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 28.2,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.2154,
+     "changed_frac": 0.541,
+     "ssim_pm030": 0.232,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 36.2,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5738,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 36s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 51.6667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4609,
+     "changed_frac": 0.663,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 59.6667,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3815,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 60s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 67.6667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0518,
+     "changed_frac": 0.563,
+     "ssim_pm030": -0.018,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 7
+   },
+   "adjudicated_boundary_count": 7
+  },
+  "05-massspec": {
+   "file": "videos/05.mp4",
+   "fps": 29.97,
+   "duration_s": 59.993,
+   "ffmpeg": {
+    "max_score": 0.811364,
+    "max_at_s": 18.1512,
+    "counts_ge": {
+     "0.2": 13,
+     "0.35": 8,
+     "0.5": 6
+    },
+    "ge_035": [
+     [
+      5.038,
+      0.396132
+     ],
+     [
+      10.1765,
+      0.509624
+     ],
+     [
+      14.2472,
+      0.689156
+     ],
+     [
+      18.1512,
+      0.811364
+     ],
+     [
+      19.5192,
+      0.629072
+     ],
+     [
+      22.8559,
+      0.412742
+     ],
+     [
+      27.961,
+      0.582402
+     ],
+     [
+      34.2339,
+      0.531105
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 13,
+     "cuts_s": [
+      5.005,
+      6.6066,
+      10.1435,
+      14.2142,
+      18.1181,
+      19.4862,
+      22.8228,
+      26.8936,
+      27.9279,
+      34.2009,
+      46.4464,
+      58.9256
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 16,
+     "cuts_s": [
+      5.005,
+      6.6066,
+      10.1435,
+      14.2142,
+      18.1181,
+      19.4862,
+      22.8228,
+      26.8936,
+      27.9279,
+      34.2009,
+      44.4444,
+      46.4464,
+      52.2856,
+      57.7244,
+      58.9256
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 8,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 5.038,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3961,
+     "changed_frac": 0.629,
+     "ssim_pm030": 0.176,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 6.6066,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0176,
+     "changed_frac": 0.599,
+     "ssim_pm030": 0.04,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 10.1765,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5096,
+     "changed_frac": 0.64,
+     "ssim_pm030": 0.178,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 14.2472,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6892,
+     "changed_frac": 0.814,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 18.1512,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8114,
+     "changed_frac": 0.922,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 19.5192,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6291,
+     "changed_frac": 0.858,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 22.8559,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4127,
+     "changed_frac": 0.701,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 26.8936,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0212,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 28s) + pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 27.961,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5824,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 28s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 34.2339,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5311,
+     "changed_frac": 0.773,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 44.4444,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0137,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 44s) + pyscenedetect-adaptive"
+    },
+    {
+     "t": 46.4464,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0011,
+     "changed_frac": 0.412,
+     "ssim_pm030": 0.244,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 52.2856,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0021,
+     "changed_frac": 0.213,
+     "ssim_pm030": 0.591,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 57.7244,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0096,
+     "changed_frac": 0.272,
+     "ssim_pm030": 0.528,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 58.9256,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0114,
+     "changed_frac": 0.463,
+     "ssim_pm030": 0.542,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 15
+   },
+   "adjudicated_boundary_count": 15
+  },
+  "09-foodactions": {
+   "file": "videos/09.mp4",
+   "fps": 30.0,
+   "duration_s": 251.067,
+   "ffmpeg": {
+    "max_score": 0.786408,
+    "max_at_s": 90.2997,
+    "counts_ge": {
+     "0.2": 30,
+     "0.35": 15,
+     "0.5": 6
+    },
+    "ge_035": [
+     [
+      39.4997,
+      0.565624
+     ],
+     [
+      46.0997,
+      0.360381
+     ],
+     [
+      67.2663,
+      0.355235
+     ],
+     [
+      76.7663,
+      0.733023
+     ],
+     [
+      84.0997,
+      0.675917
+     ],
+     [
+      90.2997,
+      0.786408
+     ],
+     [
+      115.8663,
+      0.521767
+     ],
+     [
+      123.533,
+      0.438371
+     ],
+     [
+      133.7663,
+      0.525204
+     ],
+     [
+      142.1663,
+      0.447616
+     ],
+     [
+      183.3997,
+      0.427208
+     ],
+     [
+      188.8663,
+      0.449236
+     ],
+     [
+      214.0663,
+      0.393299
+     ],
+     [
+      216.9997,
+      0.418028
+     ],
+     [
+      236.3663,
+      0.374944
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 22,
+     "cuts_s": [
+      16.0,
+      23.7,
+      34.3333,
+      35.4333,
+      39.4667,
+      46.0667,
+      67.2333,
+      76.7333,
+      84.0667,
+      90.2667,
+      115.8333,
+      123.5,
+      133.7333,
+      142.1333,
+      171.3333,
+      183.3667,
+      188.8333,
+      214.0333,
+      216.9667,
+      236.3333,
+      244.0333
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 39,
+     "cuts_s": [
+      6.1333,
+      11.9667,
+      16.0,
+      23.7,
+      27.0,
+      29.5667,
+      31.0333,
+      32.5,
+      34.3333,
+      35.4333,
+      39.4667,
+      46.0667,
+      59.2,
+      67.2333,
+      69.8,
+      76.7333,
+      84.0667,
+      90.2667,
+      115.8333,
+      123.5,
+      130.8,
+      133.7333,
+      142.1333,
+      165.1333,
+      171.3333,
+      178.2667,
+      183.3667,
+      188.8333,
+      197.6,
+      207.4333,
+      214.0333,
+      216.9667,
+      220.6333,
+      225.0,
+      230.4667,
+      236.3333,
+      240.3667,
+      244.0333
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 15,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 6.1333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0002,
+     "changed_frac": 0.147,
+     "ssim_pm030": 0.205,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.15<0.18 (localized)"
+    },
+    {
+     "t": 11.9667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.174,
+     "ssim_pm030": 0.56,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.17<0.18 (localized)"
+    },
+    {
+     "t": 16.0,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.303,
+     "ssim_pm030": 0.228,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 23.7,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0009,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 24s) + pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 27.0,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0005,
+     "changed_frac": 0.182,
+     "ssim_pm030": 0.355,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 29.5667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.333,
+     "ssim_pm030": 0.363,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 31.0333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0012,
+     "changed_frac": 0.259,
+     "ssim_pm030": 0.61,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 32.5,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0012,
+     "changed_frac": 0.274,
+     "ssim_pm030": 0.471,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 34.3333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0002,
+     "changed_frac": 0.303,
+     "ssim_pm030": 0.716,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 35.4333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0004,
+     "changed_frac": 0.5,
+     "ssim_pm030": 0.366,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 39.4997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5656,
+     "changed_frac": 0.678,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 46.0997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3604,
+     "changed_frac": 0.466,
+     "ssim_pm030": 0.015,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 59.2,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.142,
+     "ssim_pm030": 0.275,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.14<0.18 (localized)"
+    },
+    {
+     "t": 67.2663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3552,
+     "changed_frac": 0.502,
+     "ssim_pm030": 0.155,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 69.8,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0002,
+     "changed_frac": 0.493,
+     "ssim_pm030": 0.241,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 76.7663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.733,
+     "changed_frac": 0.876,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 84.0997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6759,
+     "changed_frac": 0.888,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 90.2997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7864,
+     "changed_frac": 0.561,
+     "ssim_pm030": 0.036,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 115.8663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5218,
+     "changed_frac": 0.54,
+     "ssim_pm030": 0.066,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 123.533,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4384,
+     "changed_frac": 0.542,
+     "ssim_pm030": 0.491,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 130.8,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.236,
+     "ssim_pm030": 0.548,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 133.7663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5252,
+     "changed_frac": 0.55,
+     "ssim_pm030": 0.086,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 142.1663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4476,
+     "changed_frac": 0.627,
+     "ssim_pm030": 0.026,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 165.1333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.368,
+     "ssim_pm030": 0.011,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 171.3333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.326,
+     "ssim_pm030": 0.163,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 178.2667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.2,
+     "ssim_pm030": 0.323,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 183.3997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4272,
+     "changed_frac": 0.579,
+     "ssim_pm030": 0.124,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 188.8663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4492,
+     "changed_frac": 0.594,
+     "ssim_pm030": 0.128,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 197.6,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.18,
+     "ssim_pm030": 0.373,
+     "elevated_run_frames": 0,
+     "verdict": "caption pop / overlay change",
+     "basis": "changed-pixel fraction 0.18<0.18 (localized)"
+    },
+    {
+     "t": 207.4333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.555,
+     "ssim_pm030": 0.24,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 214.0663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3933,
+     "changed_frac": 0.424,
+     "ssim_pm030": 0.097,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 216.9997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.418,
+     "changed_frac": 0.455,
+     "ssim_pm030": 0.226,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 220.6333,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0008,
+     "changed_frac": 0.424,
+     "ssim_pm030": 0.289,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 225.0,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.264,
+     "ssim_pm030": 0.155,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 230.4667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.24,
+     "ssim_pm030": 0.096,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 236.3663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3749,
+     "changed_frac": 0.353,
+     "ssim_pm030": 0.193,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 240.3667,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.249,
+     "ssim_pm030": 0.46,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 244.0333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.378,
+     "ssim_pm030": -0.148,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "caption pop / overlay change": 4,
+    "cut": 34
+   },
+   "adjudicated_boundary_count": 38
+  },
+  "18-iybdaily": {
+   "file": "videos/18.mp4",
+   "fps": 24.0,
+   "duration_s": 46.542,
+   "ffmpeg": {
+    "max_score": 0.719096,
+    "max_at_s": 6.7913,
+    "counts_ge": {
+     "0.2": 5,
+     "0.35": 3,
+     "0.5": 3
+    },
+    "ge_035": [
+     [
+      6.7913,
+      0.719096
+     ],
+     [
+      16.9163,
+      0.518869
+     ],
+     [
+      38.6663,
+      0.569989
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 8,
+     "cuts_s": [
+      6.7083,
+      16.8333,
+      17.6667,
+      19.5833,
+      24.125,
+      25.1667,
+      38.5833
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 6,
+     "cuts_s": [
+      6.7083,
+      16.8333,
+      24.125,
+      25.1667,
+      38.5833
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 6.7913,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7191,
+     "changed_frac": 0.762,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 16.9163,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5189,
+     "changed_frac": 0.737,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 17.6667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.007,
+     "changed_frac": 0.324,
+     "ssim_pm030": 0.069,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 19.5833,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0002,
+     "changed_frac": 0.316,
+     "ssim_pm030": 0.108,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 24.125,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0073,
+     "changed_frac": 0.464,
+     "ssim_pm030": 0.109,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 25.1667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0003,
+     "changed_frac": 0.35,
+     "ssim_pm030": 0.231,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 38.6663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.57,
+     "changed_frac": 0.776,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 7
+   },
+   "adjudicated_boundary_count": 7
+  },
+  "20-anatomybite": {
+   "file": "videos/20.mp4",
+   "fps": 30.0,
+   "duration_s": 33.1,
+   "ffmpeg": {
+    "max_score": 0.712789,
+    "max_at_s": 21.4663,
+    "counts_ge": {
+     "0.2": 24,
+     "0.35": 7,
+     "0.5": 4
+    },
+    "ge_035": [
+     [
+      1.3997,
+      0.603365
+     ],
+     [
+      7.133,
+      0.487323
+     ],
+     [
+      10.5997,
+      0.413923
+     ],
+     [
+      15.4663,
+      0.481249
+     ],
+     [
+      21.4663,
+      0.712789
+     ],
+     [
+      27.4663,
+      0.579235
+     ],
+     [
+      29.4663,
+      0.694208
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 10,
+     "cuts_s": [
+      1.3667,
+      7.1,
+      10.5667,
+      13.9333,
+      15.4333,
+      21.4333,
+      27.4333,
+      29.4333,
+      30.9
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 10,
+     "cuts_s": [
+      1.3667,
+      7.1,
+      10.5667,
+      13.9333,
+      15.4333,
+      21.4333,
+      27.4333,
+      29.4333,
+      30.9
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 1.3997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6034,
+     "changed_frac": 0.693,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 7.133,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4873,
+     "changed_frac": 0.696,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 10.5997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4139,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 10s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 13.9333,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0143,
+     "changed_frac": 0.568,
+     "ssim_pm030": 0.296,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 15.4663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4812,
+     "changed_frac": 0.681,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 21.4663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7128,
+     "changed_frac": 0.833,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 27.4663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5792,
+     "changed_frac": 0.771,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 29.4663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6942,
+     "changed_frac": 0.723,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 30.9,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.2582,
+     "changed_frac": 0.651,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 9
+   },
+   "adjudicated_boundary_count": 9
+  },
+  "02-foodsciencebabe": {
+   "file": "videos/02.mp4",
+   "fps": 29.9954,
+   "duration_s": 215.467,
+   "ffmpeg": {
+    "max_score": 0.943966,
+    "max_at_s": 215.4663,
+    "counts_ge": {
+     "0.2": 11,
+     "0.35": 7,
+     "0.5": 6
+    },
+    "ge_035": [
+     [
+      32.9047,
+      0.383169
+     ],
+     [
+      54.3747,
+      0.652655
+     ],
+     [
+      74.8446,
+      0.563879
+     ],
+     [
+      100.9486,
+      0.85694
+     ],
+     [
+      111.4502,
+      0.726767
+     ],
+     [
+      156.1238,
+      0.758775
+     ],
+     [
+      215.4663,
+      0.943966
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 10,
+     "cuts_s": [
+      32.8718,
+      54.3417,
+      74.8116,
+      100.9156,
+      111.4172,
+      115.1178,
+      146.656,
+      156.0908,
+      215.4333
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 17,
+     "cuts_s": [
+      32.8718,
+      42.0732,
+      54.3417,
+      63.7099,
+      74.8116,
+      84.5798,
+      90.6474,
+      100.9156,
+      111.4172,
+      115.1178,
+      146.656,
+      156.0908,
+      171.4599,
+      188.9626,
+      202.598,
+      210.5659
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 7,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 32.9047,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.3832,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 33s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 42.0732,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0092,
+     "changed_frac": 0.3,
+     "ssim_pm030": 0.565,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 54.3747,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6527,
+     "changed_frac": 0.735,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 63.7099,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.002,
+     "changed_frac": 0.324,
+     "ssim_pm030": 0.747,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 74.8446,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5639,
+     "changed_frac": 0.691,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 84.5798,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0049,
+     "changed_frac": 0.268,
+     "ssim_pm030": 0.621,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 90.6474,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.004,
+     "changed_frac": 0.288,
+     "ssim_pm030": 0.674,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 100.9486,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.8569,
+     "changed_frac": 0.847,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 111.4502,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7268,
+     "changed_frac": 0.651,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 115.1178,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0007,
+     "changed_frac": 0.402,
+     "ssim_pm030": 0.764,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 146.656,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0,
+     "changed_frac": 0.431,
+     "ssim_pm030": 0.703,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 156.1238,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.7588,
+     "changed_frac": 0.832,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 171.4599,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0002,
+     "changed_frac": 0.257,
+     "ssim_pm030": 0.642,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 188.9626,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0224,
+     "changed_frac": 0.316,
+     "ssim_pm030": 0.568,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 202.598,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0092,
+     "changed_frac": 0.203,
+     "ssim_pm030": 0.743,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 210.5659,
+     "sources": [
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0017,
+     "changed_frac": 0.222,
+     "ssim_pm030": 0.773,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 215.4663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.944,
+     "elevated_run_frames": 1,
+     "verdict": "end-of-file boundary (not a cut)",
+     "basis": "candidate at 215.466s is within 0.5s of PTS duration 215.467s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 16,
+    "end-of-file boundary (not a cut)": 1
+   },
+   "adjudicated_boundary_count": 17
+  },
+  "06-alittlebityummy": {
+   "file": "videos/06.mp4",
+   "fps": 30.0,
+   "duration_s": 366.7,
+   "ffmpeg": {
+    "max_score": 0.395314,
+    "max_at_s": 366.6997,
+    "counts_ge": {
+     "0.2": 1,
+     "0.35": 1,
+     "0.5": 0
+    },
+    "ge_035": [
+     [
+      366.6997,
+      0.395314
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 2,
+     "cuts_s": [
+      366.6667
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 0,
+     "cuts_s": []
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 0,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 366.6997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.3953,
+     "elevated_run_frames": 1,
+     "verdict": "end-of-file boundary (not a cut)",
+     "basis": "candidate at 366.700s is within 0.5s of PTS duration 366.7s"
+    }
+   ],
+   "verdict_counts": {
+    "end-of-file boundary (not a cut)": 1
+   },
+   "adjudicated_boundary_count": 1
+  },
+  "10-smartfood": {
+   "file": "videos/10.mp4",
+   "fps": 30.0,
+   "duration_s": 44.467,
+   "ffmpeg": {
+    "max_score": 0.674628,
+    "max_at_s": 4.033,
+    "counts_ge": {
+     "0.2": 18,
+     "0.35": 5,
+     "0.5": 2
+    },
+    "ge_035": [
+     [
+      0.1663,
+      0.368621
+     ],
+     [
+      2.6663,
+      0.665331
+     ],
+     [
+      4.033,
+      0.674628
+     ],
+     [
+      6.3997,
+      0.425386
+     ],
+     [
+      32.633,
+      0.411935
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 11,
+     "cuts_s": [
+      2.6333,
+      4.0,
+      5.9,
+      6.6667,
+      14.2667,
+      20.7333,
+      26.0333,
+      26.8,
+      32.3667,
+      38.9
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 3,
+     "cuts_s": [
+      2.6333,
+      4.0
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 5,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 0.1663,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.3686,
+     "changed_frac": 0.55,
+     "ssim_pm030": 0.067,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 2.6663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6653,
+     "changed_frac": 0.87,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 4.033,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.6746,
+     "changed_frac": 0.858,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 5.9,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0181,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 6s) + pyscenedetect-content"
+    },
+    {
+     "t": 6.3997,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.4254,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 6s) + ffmpeg>=0.35"
+    },
+    {
+     "t": 6.6667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1299,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 6s) + pyscenedetect-content"
+    },
+    {
+     "t": 14.2667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1944,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 15s) + pyscenedetect-content"
+    },
+    {
+     "t": 20.7333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1237,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + pyscenedetect-content"
+    },
+    {
+     "t": 26.0333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0025,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 27s) + pyscenedetect-content"
+    },
+    {
+     "t": 26.8,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0514,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 27s) + pyscenedetect-content"
+    },
+    {
+     "t": 32.3667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0115,
+     "changed_frac": 0.325,
+     "ssim_pm030": -0.008,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 32.633,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.4119,
+     "changed_frac": 0.447,
+     "ssim_pm030": 0.068,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 38.9,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0007,
+     "changed_frac": 0.547,
+     "ssim_pm030": 0.034,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 13
+   },
+   "adjudicated_boundary_count": 13
+  },
+  "11-foodiefun": {
+   "file": "videos/11.mp4",
+   "fps": 30.0,
+   "duration_s": 37.933,
+   "ffmpeg": {
+    "max_score": 0.612978,
+    "max_at_s": 9.8663,
+    "counts_ge": {
+     "0.2": 6,
+     "0.35": 4,
+     "0.5": 4
+    },
+    "ge_035": [
+     [
+      0.133,
+      0.608614
+     ],
+     [
+      9.8663,
+      0.612978
+     ],
+     [
+      19.5997,
+      0.557783
+     ],
+     [
+      29.6663,
+      0.502611
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 4,
+     "cuts_s": [
+      9.8333,
+      19.5667,
+      29.6333
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 4,
+     "cuts_s": [
+      9.8333,
+      19.5667,
+      29.6333
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 0.133,
+     "sources": [
+      "ffmpeg>=0.35"
+     ],
+     "ffmpeg_score": 0.6086,
+     "changed_frac": 0.735,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 9.8663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.613,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 9s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    },
+    {
+     "t": 19.5997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5578,
+     "changed_frac": 0.793,
+     "ssim_pm030": null,
+     "elevated_run_frames": 2,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 29.6663,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.5026,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 29s) + ffmpeg>=0.35,pyscenedetect-content,pyscenedetect-adaptive"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 4
+   },
+   "adjudicated_boundary_count": 4
+  },
+  "15-yuka": {
+   "file": "videos/15.mp4",
+   "fps": 30.0,
+   "duration_s": 25.367,
+   "ffmpeg": {
+    "max_score": 1.0,
+    "max_at_s": 24.933,
+    "counts_ge": {
+     "0.2": 10,
+     "0.35": 3,
+     "0.5": 1
+    },
+    "ge_035": [
+     [
+      5.0997,
+      0.405604
+     ],
+     [
+      22.433,
+      0.404736
+     ],
+     [
+      24.933,
+      1.0
+     ]
+    ]
+   },
+   "pyscenedetect": {
+    "content": {
+     "n_scenes": 11,
+     "cuts_s": [
+      2.4333,
+      5.0667,
+      7.5333,
+      10.2,
+      12.5667,
+      14.9667,
+      17.4667,
+      19.8333,
+      22.4,
+      24.9
+     ]
+    },
+    "adaptive": {
+     "n_scenes": 6,
+     "cuts_s": [
+      5.0667,
+      12.5667,
+      17.4667,
+      22.4,
+      24.9
+     ]
+    },
+    "threshold": {
+     "n_scenes": 0,
+     "cuts_s": []
+    }
+   },
+   "stored_detection_2026_12_06": {
+    "discontinuities": 3,
+    "threshold": 0.35,
+    "date": "2026-12-06"
+   },
+   "candidates": [
+    {
+     "t": 2.4333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0143,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 3s) + pyscenedetect-content"
+    },
+    {
+     "t": 5.0997,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4056,
+     "changed_frac": 0.736,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 7.5333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0954,
+     "changed_frac": 0.734,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 10.2,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.0031,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 9s) + pyscenedetect-content"
+    },
+    {
+     "t": 12.5667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0149,
+     "changed_frac": 0.686,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 14.9667,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1093,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 15s) + pyscenedetect-content"
+    },
+    {
+     "t": 17.4667,
+     "sources": [
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.0763,
+     "changed_frac": 0.725,
+     "ssim_pm030": null,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 19.8333,
+     "sources": [
+      "pyscenedetect-content"
+     ],
+     "ffmpeg_score": 0.1257,
+     "elevated_run_frames": 0,
+     "verdict": "cut",
+     "basis": "panel record (CUT at 21s) + pyscenedetect-content"
+    },
+    {
+     "t": 22.433,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 0.4047,
+     "changed_frac": 0.733,
+     "ssim_pm030": null,
+     "elevated_run_frames": 1,
+     "verdict": "cut",
+     "basis": "single-frame score spike, no panel counterpart within 1.2s"
+    },
+    {
+     "t": 24.933,
+     "sources": [
+      "ffmpeg>=0.35",
+      "pyscenedetect-content",
+      "pyscenedetect-adaptive"
+     ],
+     "ffmpeg_score": 1.0,
+     "elevated_run_frames": 1,
+     "verdict": "end-of-file boundary (not a cut)",
+     "basis": "candidate at 24.933s is within 0.5s of PTS duration 25.367s"
+    }
+   ],
+   "verdict_counts": {
+    "cut": 9,
+    "end-of-file boundary (not a cut)": 1
+   },
+   "adjudicated_boundary_count": 10
+  }
+ }
+}

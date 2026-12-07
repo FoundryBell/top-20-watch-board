@@ -220,7 +220,28 @@
      "MS": 81,
      "CU": 19
     },
-    "scale_grammar": "scale-escalating (moves toward close-up)"
+    "scale_grammar": "scale-escalating (moves toward close-up)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.526524,
+     "ffmpeg_max_at_s": 41.7417,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 26,
+      "0.35": 16,
+      "0.5": 4
+     },
+     "pyscenedetect_cuts": {
+      "content": 28,
+      "adaptive": 26,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 29,
+     "verdict_counts": {
+      "cut": 24,
+      "jump cut": 4,
+      "end-of-file boundary (not a cut)": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/16.mp4",
@@ -231,7 +252,8 @@
     "duration_pts_s": 59.293,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Zack D. Films",
@@ -455,7 +477,24 @@
      "ECU": 19,
      "FS": 16
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.030555,
+     "ffmpeg_max_at_s": 23.9573,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 0,
+      "0.35": 0,
+      "0.5": 0
+     },
+     "pyscenedetect_cuts": {
+      "content": 0,
+      "adaptive": 0,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 0,
+     "verdict_counts": {},
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/12v.mp4",
@@ -466,7 +505,8 @@
     "duration_pts_s": 31.031,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Dr. Michael Gartner",
@@ -690,7 +730,26 @@
      "MS": 37,
      "FS": 21
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.804967,
+     "ffmpeg_max_at_s": 22.6,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 11,
+      "0.35": 8,
+      "0.5": 8
+     },
+     "pyscenedetect_cuts": {
+      "content": 9,
+      "adaptive": 10,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 11,
+     "verdict_counts": {
+      "cut": 11
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/13v.mp4",
@@ -701,7 +760,8 @@
     "duration_pts_s": 37.9,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Dr. Janine Bowring, ND",
@@ -944,7 +1004,26 @@
      "MS": 10,
      "CU": 10
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 1.0,
+     "ffmpeg_max_at_s": 21.4214,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 8,
+      "0.35": 5,
+      "0.5": 3
+     },
+     "pyscenedetect_cuts": {
+      "content": 7,
+      "adaptive": 3,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 10,
+     "verdict_counts": {
+      "cut": 10
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/17.mp4",
@@ -955,7 +1034,8 @@
     "duration_pts_s": 29.363,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "InsideBody Lab 1",
@@ -1218,7 +1298,26 @@
      "MS": 10,
      "FS": 10
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.347301,
+     "ffmpeg_max_at_s": 2.7667,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 3,
+      "0.35": 0,
+      "0.5": 0
+     },
+     "pyscenedetect_cuts": {
+      "content": 4,
+      "adaptive": 4,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 4,
+     "verdict_counts": {
+      "cut": 4
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/14.mp4",
@@ -1229,7 +1328,8 @@
     "duration_pts_s": 30.033,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "María & Vicente Pérez Colmenero",
@@ -1444,7 +1544,26 @@
     "scale_share_by_second_pct": {
      "MCU": 100
     },
-    "scale_grammar": "scale-static (one scale throughout)"
+    "scale_grammar": "scale-static (one scale throughout)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.314874,
+     "ffmpeg_max_at_s": 35.4,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 6,
+      "0.35": 0,
+      "0.5": 0
+     },
+     "pyscenedetect_cuts": {
+      "content": 3,
+      "adaptive": 6,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 6,
+     "verdict_counts": {
+      "caption pop / overlay change": 6
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/07.mp4",
@@ -1455,7 +1574,8 @@
     "duration_pts_s": 55.8,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Inside Human Lab",
@@ -1675,7 +1795,27 @@
      "CU": 81,
      "ECU": 19
     },
-    "scale_grammar": "scale-widening"
+    "scale_grammar": "scale-widening",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.623627,
+     "ffmpeg_max_at_s": 4.3,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 7,
+      "0.35": 4,
+      "0.5": 3
+     },
+     "pyscenedetect_cuts": {
+      "content": 5,
+      "adaptive": 5,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 6,
+     "verdict_counts": {
+      "cut": 5,
+      "end-of-file boundary (not a cut)": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/08.mp4",
@@ -1686,7 +1826,8 @@
     "duration_pts_s": 30.667,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Gil Carvalho / Nutrition Made Simple!",
@@ -1967,7 +2108,27 @@
      "FS": 45,
      "ECU": 10
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 1.0,
+     "ffmpeg_max_at_s": 129.763,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 123,
+      "0.35": 111,
+      "0.5": 93
+     },
+     "pyscenedetect_cuts": {
+      "content": 122,
+      "adaptive": 126,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 129,
+     "verdict_counts": {
+      "cut": 126,
+      "caption pop / overlay change": 3
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/01.mp4",
@@ -1978,7 +2139,8 @@
     "duration_pts_s": 873.339,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Tardibabe / Chloé Savard",
@@ -2198,7 +2360,27 @@
      "MS": 7,
      "FS": 7
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.684092,
+     "ffmpeg_max_at_s": 52.4333,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 18,
+      "0.35": 7,
+      "0.5": 3
+     },
+     "pyscenedetect_cuts": {
+      "content": 20,
+      "adaptive": 21,
+      "threshold": 1
+     },
+     "adjudicated_boundaries": 21,
+     "verdict_counts": {
+      "cut": 20,
+      "caption pop / overlay change": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/04.mp4",
@@ -2209,7 +2391,8 @@
     "duration_pts_s": 56.433,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Inside Your Body",
@@ -2448,7 +2631,26 @@
      "CU": 16,
      "MS": 11
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.573769,
+     "ffmpeg_max_at_s": 36.2,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 6,
+      "0.35": 5,
+      "0.5": 2
+     },
+     "pyscenedetect_cuts": {
+      "content": 7,
+      "adaptive": 6,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 7,
+     "verdict_counts": {
+      "cut": 7
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/19.mp4",
@@ -2459,7 +2661,8 @@
     "duration_pts_s": 75.667,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "MassSpecEverything / Ben Katz",
@@ -2636,7 +2839,26 @@
     "scale_share_by_second_pct": {
      "CU": 100
     },
-    "scale_grammar": "scale-static (one scale throughout)"
+    "scale_grammar": "scale-static (one scale throughout)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.811364,
+     "ffmpeg_max_at_s": 18.1512,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 13,
+      "0.35": 8,
+      "0.5": 6
+     },
+     "pyscenedetect_cuts": {
+      "content": 12,
+      "adaptive": 15,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 15,
+     "verdict_counts": {
+      "cut": 15
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/05.mp4",
@@ -2647,7 +2869,8 @@
     "duration_pts_s": 59.993,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "FoodActions",
@@ -2951,7 +3174,27 @@
      "MS": 31,
      "ECU": 22
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.786408,
+     "ffmpeg_max_at_s": 90.2997,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 30,
+      "0.35": 15,
+      "0.5": 6
+     },
+     "pyscenedetect_cuts": {
+      "content": 21,
+      "adaptive": 38,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 38,
+     "verdict_counts": {
+      "caption pop / overlay change": 4,
+      "cut": 34
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/09.mp4",
@@ -2962,7 +3205,8 @@
     "duration_pts_s": 251.067,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Inside Your Body Daily",
@@ -3164,7 +3408,26 @@
      "ECU": 34,
      "FS": 6
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.719096,
+     "ffmpeg_max_at_s": 6.7913,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 5,
+      "0.35": 3,
+      "0.5": 3
+     },
+     "pyscenedetect_cuts": {
+      "content": 7,
+      "adaptive": 5,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 7,
+     "verdict_counts": {
+      "cut": 7
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/18.mp4",
@@ -3175,7 +3438,8 @@
     "duration_pts_s": 46.542,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "AnatomyBite",
@@ -3394,7 +3658,26 @@
      "CU": 39,
      "MS": 15
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.712789,
+     "ffmpeg_max_at_s": 21.4663,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 24,
+      "0.35": 7,
+      "0.5": 4
+     },
+     "pyscenedetect_cuts": {
+      "content": 9,
+      "adaptive": 9,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 9,
+     "verdict_counts": {
+      "cut": 9
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/20.mp4",
@@ -3405,7 +3688,8 @@
     "duration_pts_s": 33.1,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Food Science Babe",
@@ -3582,7 +3866,27 @@
     "scale_share_by_second_pct": {
      "MCU": 100
     },
-    "scale_grammar": "scale-static (one scale throughout)"
+    "scale_grammar": "scale-static (one scale throughout)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.943966,
+     "ffmpeg_max_at_s": 215.4663,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 11,
+      "0.35": 7,
+      "0.5": 6
+     },
+     "pyscenedetect_cuts": {
+      "content": 9,
+      "adaptive": 16,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 17,
+     "verdict_counts": {
+      "cut": 16,
+      "end-of-file boundary (not a cut)": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/02.mp4",
@@ -3593,7 +3897,8 @@
     "duration_pts_s": 215.467,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "A Little Bit Yummy",
@@ -3834,7 +4139,26 @@
     "scale_share_by_second_pct": {
      "MCU": 100
     },
-    "scale_grammar": "scale-static (one scale throughout)"
+    "scale_grammar": "scale-static (one scale throughout)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.395314,
+     "ffmpeg_max_at_s": 366.6997,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 1,
+      "0.35": 1,
+      "0.5": 0
+     },
+     "pyscenedetect_cuts": {
+      "content": 1,
+      "adaptive": 0,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 1,
+     "verdict_counts": {
+      "end-of-file boundary (not a cut)": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/06.mp4",
@@ -3845,7 +4169,8 @@
     "duration_pts_s": 366.7,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Smart Food Speaks AI",
@@ -4081,7 +4406,26 @@
      "CU": 40,
      "ECU": 20
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.674628,
+     "ffmpeg_max_at_s": 4.033,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 18,
+      "0.35": 5,
+      "0.5": 2
+     },
+     "pyscenedetect_cuts": {
+      "content": 10,
+      "adaptive": 2,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 13,
+     "verdict_counts": {
+      "cut": 13
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/10.mp4",
@@ -4092,7 +4436,8 @@
     "duration_pts_s": 44.467,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Foodie Fun",
@@ -4274,7 +4619,26 @@
      "MS": 79,
      "CU": 21
     },
-    "scale_grammar": "scale-oscillating (close/wide alternation)"
+    "scale_grammar": "scale-oscillating (close/wide alternation)",
+    "cut_scores": {
+     "ffmpeg_max_score": 0.612978,
+     "ffmpeg_max_at_s": 9.8663,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 6,
+      "0.35": 4,
+      "0.5": 4
+     },
+     "pyscenedetect_cuts": {
+      "content": 3,
+      "adaptive": 3,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 4,
+     "verdict_counts": {
+      "cut": 4
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/11.mp4",
@@ -4285,7 +4649,8 @@
     "duration_pts_s": 37.933,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   },
   {
    "account": "Yuka (official)",
@@ -4482,7 +4847,27 @@
      "CU": 88,
      "WS": 12
     },
-    "scale_grammar": "scale-escalating (moves toward close-up)"
+    "scale_grammar": "scale-escalating (moves toward close-up)",
+    "cut_scores": {
+     "ffmpeg_max_score": 1.0,
+     "ffmpeg_max_at_s": 24.933,
+     "ffmpeg_counts_ge_02_035_05": {
+      "0.2": 10,
+      "0.35": 3,
+      "0.5": 1
+     },
+     "pyscenedetect_cuts": {
+      "content": 10,
+      "adaptive": 5,
+      "threshold": 0
+     },
+     "adjudicated_boundaries": 10,
+     "verdict_counts": {
+      "cut": 9,
+      "end-of-file boundary (not a cut)": 1
+     },
+     "instrument": "V4-2 (2026-12-07): ffmpeg scene_score series + PySceneDetect 0.7.4 Content/Adaptive/Threshold, rule-based adjudication anchored to the panel record; full series + per-candidate verdicts in cut-scores.json"
+    }
    },
    "exact_time": {
     "file": "videos/15.mp4",
@@ -4493,14 +4878,15 @@
     "duration_pts_s": 25.367,
     "vfr": false,
     "vfrdet_ratio": 0.0
-   }
+   },
+   "detection_v42": "superseded by signature.cut_scores + cut-scores.json (V4-2, 2026-12-07); stored 2026-12-06 detection kept in cut-scores.json per board"
   }
  ],
  "standard": "storyboard-standard-2026-12-06.md (v1.0)",
  "meta": {
   "standard": "Storyboard standard v2.0 (archive: reports/storyboard-standard-v2-2026-12-06.md)",
   "workbook": "Practice Workbook (archive: reports/practice-workbook-2026-12-06.md)",
-  "verification": "Transitions detection-verified 2026-12-06 (ffmpeg scene score > 0.35); counts are raw discontinuities — dissolves can double-count, similar-framing cuts can under-count; flagged boundaries were adjudicated visually. Panels frame-verified 2026-12-06.",
+  "verification": "Transitions re-verified 2026-12-07 (V4-2): ffmpeg scene_score series at every frame (counts at 0.2/0.35/0.5) + PySceneDetect 0.7.4 Content/Adaptive/Threshold at Python-API defaults, candidates adjudicated by stated rules anchored to the panel record (cut-scores.json). No board is described as 'zero cuts': a board with no candidate reads 'no boundary found by ffmpeg>=0.35, PySceneDetect Content or Adaptive, adjudicated'. Panels frame-verified 2026-12-06.",
   "audits": [
    "clerical",
    "practice",
