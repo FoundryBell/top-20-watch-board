@@ -59,7 +59,8 @@
   .seg .ts { color: #8a8a8a; font: 11.5px ui-monospace, Menlo, monospace; padding-top: 3px; flex: 0 0 auto; min-width: 34px; }
   .catchips { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 12px; }
   .catchips::-webkit-scrollbar { display: none; }
-  #more .mhead { scroll-margin-top: 118px; }
+  #more .mhead { scroll-margin-top: 148px; }
+  @media (max-width: 699px) { #more .mhead { scroll-margin-top: 282px; } }
   a.navbtn { text-decoration: none; display: inline-block; }
   .navlink { margin-left: auto; }
   main { max-width: 1240px; margin: 0 auto; padding: 18px 16px 56px; }
@@ -103,8 +104,8 @@
   .mr-f { color: #8f8f8f; font-size: 11px; margin-top: 4px; }
   .mrow .src { margin-top: 5px; }
   .mnote { color: #8a8a8a; font-size: 12.5px; padding: 4px 0 8px; }
-  #more, #tablewrap { scroll-margin-top: 70px; }
-  @media (max-width: 699px) { #more, #tablewrap { scroll-margin-top: 118px; } }
+  #more, #tablewrap { scroll-margin-top: 148px; }
+  @media (max-width: 699px) { #more, #tablewrap { scroll-margin-top: 282px; } }
   #tablewrap { background: #141414; border: 1px solid #262626; border-radius: 12px; padding: 14px 16px; overflow-x: auto; }
   #tablewrap h2 { font-size: 13px; font-weight: 600; color: #9a9a9a; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
   table#accounts { border-collapse: collapse; width: 100%; font-size: 12.5px; }
