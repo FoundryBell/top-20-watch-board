@@ -1,0 +1,645 @@
+{
+ "metric": "P17 loop metrics \u2014 all 46 videos (Phase 2 extension, 2026-12-07)",
+ "instrument": "First frame (ffmpeg -frames:v 1 at t=0) vs last frame (ffmpeg -sseof -0.1). Global (single-window) SSIM on luma-mean grayscale, C1=(0.01*255)^2, C2=(0.03*255)^2, population variances. Mean per-pixel CIEDE2000 (Sharma) in CIELAB D65 at native resolution. Loop class rule: seamless candidate iff SSIM>=0.90 AND mean dE2000<=10 (rule derived from Phase 1's own calls: Perez 0.943/5.11 seamless, ALBY 0.881/5.03 not). Script: tools/loop_all46_pass.py (whisper-venv numpy+PIL). NOTE: the Phase 1 generating script was not retained in either repo; this instrument is a stated re-implementation, not a bit-exact reproduction \u2014 boarded entries carry the stored Phase 1 values for comparison and stored signature.loop values are unchanged.",
+ "videos": {
+  "01": {
+   "file": "videos/01.mp4",
+   "duration_s": 873.34,
+   "frame_size": "854x480",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.089,
+   "first_last_mean_deltaE2000": 44.71,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 873.34,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "01-carvalho",
+    "account": "Gil Carvalho / Nutrition Made Simple!",
+    "stored_ssim": -0.15,
+    "stored_deltaE2000": 41.67,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "02": {
+   "file": "videos/02.mp4",
+   "duration_s": 215.5,
+   "frame_size": "420x746",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.071,
+   "first_last_mean_deltaE2000": 24.31,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 215.5,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "02-foodsciencebabe",
+    "account": "Food Science Babe",
+    "stored_ssim": 0.183,
+    "stored_deltaE2000": 31.48,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "04": {
+   "file": "videos/04.mp4",
+   "duration_s": 56.45,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.0,
+   "first_last_mean_deltaE2000": 32.04,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 56.45,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "04-tardibabe",
+    "account": "Tardibabe / Chlo\u00e9 Savard",
+    "stored_ssim": 0.039,
+    "stored_deltaE2000": 30.3,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "05": {
+   "file": "videos/05.mp4",
+   "duration_s": 60.07,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.082,
+   "first_last_mean_deltaE2000": 18.76,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 60.07,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "05-massspec",
+    "account": "MassSpecEverything / Ben Katz",
+    "stored_ssim": 0.428,
+    "stored_deltaE2000": 19.3,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "06": {
+   "file": "videos/06.mp4",
+   "duration_s": 366.73,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.906,
+   "first_last_mean_deltaE2000": 4.41,
+   "loop_class": "seamless candidate (measured)",
+   "loop_length_s": 366.73,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "06-alittlebityummy",
+    "account": "A Little Bit Yummy",
+    "stored_ssim": 0.881,
+    "stored_deltaE2000": 5.03,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "07": {
+   "file": "videos/07.mp4",
+   "duration_s": 55.8,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.897,
+   "first_last_mean_deltaE2000": 5.46,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 55.8,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "07-perez",
+    "account": "Mar\u00eda & Vicente P\u00e9rez Colmenero",
+    "stored_ssim": 0.943,
+    "stored_deltaE2000": 5.11,
+    "stored_type": "seamless candidate (measured)"
+   }
+  },
+  "08": {
+   "file": "videos/08.mp4",
+   "duration_s": 30.68,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.0,
+   "first_last_mean_deltaE2000": 47.72,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 30.68,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "08-ihl",
+    "account": "Inside Human Lab",
+    "stored_ssim": 0.0,
+    "stored_deltaE2000": 47.56,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "09": {
+   "file": "videos/09.mp4",
+   "duration_s": 251.14,
+   "frame_size": "854x480",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.115,
+   "first_last_mean_deltaE2000": 11.68,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 251.14,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "09-foodactions",
+    "account": "FoodActions",
+    "stored_ssim": 0.014,
+    "stored_deltaE2000": 11.83,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "10": {
+   "file": "videos/10.mp4",
+   "duration_s": 44.5,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.064,
+   "first_last_mean_deltaE2000": 34.24,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 44.5,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "10-smartfood",
+    "account": "Smart Food Speaks AI",
+    "stored_ssim": 0.153,
+    "stored_deltaE2000": 28.96,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "11": {
+   "file": "videos/11.mp4",
+   "duration_s": 37.99,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.059,
+   "first_last_mean_deltaE2000": 30.06,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 37.99,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "11-foodiefun",
+    "account": "Foodie Fun",
+    "stored_ssim": 0.21,
+    "stored_deltaE2000": 25.53,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "12": {
+   "file": "videos/12.mp4",
+   "duration_s": 38.08,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.165,
+   "first_last_mean_deltaE2000": 29.22,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 38.08,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "12v": {
+   "file": "videos/12v.mp4",
+   "duration_s": 31.03,
+   "frame_size": "482x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.622,
+   "first_last_mean_deltaE2000": 17.23,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 31.03,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "12-zack",
+    "account": "Zack D. Films",
+    "stored_ssim": 0.552,
+    "stored_deltaE2000": 18.24,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "13": {
+   "file": "videos/13.mp4",
+   "duration_s": 73.24,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.391,
+   "first_last_mean_deltaE2000": 28.51,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 73.24,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "13v": {
+   "file": "videos/13v.mp4",
+   "duration_s": 37.91,
+   "frame_size": "482x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.335,
+   "first_last_mean_deltaE2000": 31.58,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 37.91,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "13-gartner",
+    "account": "Dr. Michael Gartner",
+    "stored_ssim": 0.173,
+    "stored_deltaE2000": 30.99,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "14": {
+   "file": "videos/14.mp4",
+   "duration_s": 30.03,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.482,
+   "first_last_mean_deltaE2000": 14.84,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 30.03,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "14-insidebody",
+    "account": "InsideBody Lab 1",
+    "stored_ssim": 0.637,
+    "stored_deltaE2000": 13.57,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "15": {
+   "file": "videos/15.mp4",
+   "duration_s": 25.41,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.0,
+   "first_last_mean_deltaE2000": 42.8,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 25.41,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "15-yuka",
+    "account": "Yuka (official)",
+    "stored_ssim": 0.105,
+    "stored_deltaE2000": 31.07,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "16": {
+   "file": "videos/16.mp4",
+   "duration_s": 59.3,
+   "frame_size": "482x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.008,
+   "first_last_mean_deltaE2000": 29.01,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 59.3,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "16-parrish",
+    "account": "Bobby Parrish / FlavCity",
+    "stored_ssim": 0.271,
+    "stored_deltaE2000": 23.43,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "17": {
+   "file": "videos/17.mp4",
+   "duration_s": 29.37,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.201,
+   "first_last_mean_deltaE2000": 32.99,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 29.37,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "17-bowring",
+    "account": "Dr. Janine Bowring, ND",
+    "stored_ssim": -0.155,
+    "stored_deltaE2000": 32.49,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "18": {
+   "file": "videos/18.mp4",
+   "duration_s": 46.64,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.139,
+   "first_last_mean_deltaE2000": 21.84,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 46.64,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "18-iybdaily",
+    "account": "Inside Your Body Daily",
+    "stored_ssim": 0.092,
+    "stored_deltaE2000": 57.83,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "19": {
+   "file": "videos/19.mp4",
+   "duration_s": 75.69,
+   "frame_size": "482x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.022,
+   "first_last_mean_deltaE2000": 23.3,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 75.69,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "19-insideyourbody",
+    "account": "Inside Your Body",
+    "stored_ssim": 0.029,
+    "stored_deltaE2000": 22.95,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "20": {
+   "file": "videos/20.mp4",
+   "duration_s": 33.15,
+   "frame_size": "360x640",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.07,
+   "first_last_mean_deltaE2000": 36.76,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 33.15,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)",
+   "board": {
+    "board_id": "20-anatomybite",
+    "account": "AnatomyBite",
+    "stored_ssim": 0.085,
+    "stored_deltaE2000": 33.86,
+    "stored_type": "no visual loop (measured)"
+   }
+  },
+  "21": {
+   "file": "videos/21.mp4",
+   "duration_s": 94.04,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.057,
+   "first_last_mean_deltaE2000": 31.52,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 94.04,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "22": {
+   "file": "videos/22.mp4",
+   "duration_s": 51.97,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.711,
+   "first_last_mean_deltaE2000": 10.79,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 51.97,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "23": {
+   "file": "videos/23.mp4",
+   "duration_s": 59.98,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.001,
+   "first_last_mean_deltaE2000": 33.25,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 59.98,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "24": {
+   "file": "videos/24.mp4",
+   "duration_s": 154.82,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.402,
+   "first_last_mean_deltaE2000": 15.18,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 154.82,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "25": {
+   "file": "videos/25.mp4",
+   "duration_s": 120.0,
+   "frame_size": "480x270",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.041,
+   "first_last_mean_deltaE2000": 15.73,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 120.0,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "26": {
+   "file": "videos/26.mp4",
+   "duration_s": 75.46,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.346,
+   "first_last_mean_deltaE2000": 21.11,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 75.46,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "27": {
+   "file": "videos/27.mp4",
+   "duration_s": 44.03,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.057,
+   "first_last_mean_deltaE2000": 25.67,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 44.03,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "28": {
+   "file": "videos/28.mp4",
+   "duration_s": 79.79,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.473,
+   "first_last_mean_deltaE2000": 11.18,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 79.79,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "29": {
+   "file": "videos/29.mp4",
+   "duration_s": 103.57,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.069,
+   "first_last_mean_deltaE2000": 30.32,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 103.57,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "30": {
+   "file": "videos/30.mp4",
+   "duration_s": 88.74,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.29,
+   "first_last_mean_deltaE2000": 22.35,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 88.74,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "31": {
+   "file": "videos/31.mp4",
+   "duration_s": 39.42,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.71,
+   "first_last_mean_deltaE2000": 3.37,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 39.42,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "32": {
+   "file": "videos/32.mp4",
+   "duration_s": 88.05,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.507,
+   "first_last_mean_deltaE2000": 21.78,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 88.05,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "33": {
+   "file": "videos/33.mp4",
+   "duration_s": 79.51,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.642,
+   "first_last_mean_deltaE2000": 14.68,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 79.51,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "34": {
+   "file": "videos/34.mp4",
+   "duration_s": 103.56,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.246,
+   "first_last_mean_deltaE2000": 34.46,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 103.56,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "35": {
+   "file": "videos/35.mp4",
+   "duration_s": 55.64,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.446,
+   "first_last_mean_deltaE2000": 19.72,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 55.64,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "36": {
+   "file": "videos/36.mp4",
+   "duration_s": 71.33,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.195,
+   "first_last_mean_deltaE2000": 24.02,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 71.33,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "37": {
+   "file": "videos/37.mp4",
+   "duration_s": 11.42,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.132,
+   "first_last_mean_deltaE2000": 24.24,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 11.42,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "38": {
+   "file": "videos/38.mp4",
+   "duration_s": 99.8,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.21,
+   "first_last_mean_deltaE2000": 28.15,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 99.8,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "39": {
+   "file": "videos/39.mp4",
+   "duration_s": 60.03,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.509,
+   "first_last_mean_deltaE2000": 18.74,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 60.03,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "40": {
+   "file": "videos/40.mp4",
+   "duration_s": 38.55,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.239,
+   "first_last_mean_deltaE2000": 27.16,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 38.55,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "41": {
+   "file": "videos/41.mp4",
+   "duration_s": 107.54,
+   "frame_size": "480x850",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.182,
+   "first_last_mean_deltaE2000": 28.56,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 107.54,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "42": {
+   "file": "videos/42.mp4",
+   "duration_s": 81.69,
+   "frame_size": "396x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.667,
+   "first_last_mean_deltaE2000": 14.39,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 81.69,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "43": {
+   "file": "videos/43.mp4",
+   "duration_s": 180.01,
+   "frame_size": "480x270",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": -0.164,
+   "first_last_mean_deltaE2000": 30.32,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 180.01,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "44": {
+   "file": "videos/44.mp4",
+   "duration_s": 295.73,
+   "frame_size": "480x270",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.9,
+   "first_last_mean_deltaE2000": 5.05,
+   "loop_class": "seamless candidate (measured)",
+   "loop_length_s": 295.73,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  },
+  "45": {
+   "file": "videos/45.mp4",
+   "duration_s": 61.71,
+   "frame_size": "480x854",
+   "last_frame_resized_to_first": false,
+   "first_last_ssim": 0.172,
+   "first_last_mean_deltaE2000": 19.37,
+   "loop_class": "no visual loop (measured)",
+   "loop_length_s": 61.71,
+   "predicted_replay_multiplier": "n/d \u2014 no conversion instrument in the local files (see report)"
+  }
+ }
+}
