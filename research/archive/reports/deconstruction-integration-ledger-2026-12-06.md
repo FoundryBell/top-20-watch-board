@@ -271,8 +271,35 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       adjudicated 0 dissolves and cuts are clip boundaries, recorded in metadata.
       All 19 exports read back and count-verified against tiers.json.
       boards.json signature.tiers on all 19 + boards.html Tiers line rendered.
-- [ ] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
+- [x] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
       offset, audio-source field) + OCR text tier aligned to speech, human-verified
+      — DONE 2026-12-07 03:36 run: scripts ~/workspace/tools/v4_6_word_align.py +
+      v4_6_audio.py + v4_6_7_combine.py; public datasets word-align.json,
+      sound-tier.json, text-tier.json; full report
+      reports/deconstruction-v4-6-v4-7-sound-text-2026-12-07.md. ONE alignment
+      pass (faster-whisper small word_timestamps, the R0 fallback) feeds all
+      four consumers: 6,421 aligned words on 19 boards; 13 zero-duration
+      hallucinated InsideBody tokens excluded and counted as unaligned_tokens.
+      Segmentation transcript-derived (inaSpeechSegmenter/inaVAMOS FAIL at R0):
+      coverage 0.0% AnatomyBite to 98.6% Carvalho; no-speech wording binding
+      ("no speech transcribed; independent detector n/d"). Ducking = full-mix
+      ebur128 short-term contrast on 17 boards, −2.11 (IYB Daily) to +1.06 dB
+      (MassSpec) — no large systematic drop; stem-level ducking n/d.
+      Cut-to-beat median |offset| 10.9 ms (IHL) to 226.1 ms (FoodieFun) on the
+      librosa default-prior grid (octave-ambiguous, ~23 ms floor, R0 caveat
+      carried). Audio-source typed: speech = voice provenance; music n/d on
+      all 19 (no panel log names it, no detector passed) — gap now a stated
+      field. SPEECH tier re-exported at word level in tiers.json + all 19
+      OTIO exports (read-back: 6,421 word clips). V4-7: OCR n/d (no engine
+      passed R0); sampling plan filed from the 14 V4-2 caption-pop frames,
+      fps-aware stride floor, crop/conf n/d until an engine passes. TEXT 82
+      items classified vs aligned speech: 36 caption-of-speech / 33
+      independent / 12 over non-speech / 1 no codable tokens. Transcript
+      normalisations at source: "Jack Fah"→JECFA (02), alienase/alliumase→
+      alliinase + allion→alliin (09), noted per board. Incident: a service
+      restart killed the first alignment attempt pre-write; rebuilt
+      resume-safe (per-board files), no partial values published.
+      boards.html Sound & text tiers line rendered, live-verified.
 - [ ] V4-8/V4-9 hook codebook (3 channels, 0–3 s, two coders, alpha reported) +
       curiosity gap ledger (opened/closed/payoff; spoken-form test for "explicit")
 - [ ] V4-10/V4-11 claim instruments on the garlic set (mDISCERN/GQS/JAMA/PEMAT,

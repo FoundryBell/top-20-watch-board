@@ -61,6 +61,7 @@ are reported, never endorsed.
 | [deconstruction-v4-1-exact-time-2026-12-07.md](archive/reports/deconstruction-v4-1-exact-time-2026-12-07.md) | V4-1 exact time — PTS timelines for all 46 files, loop reconciliation (2026-12-07) | 4 KB |
 | [deconstruction-v4-2-cut-scores-2026-12-07.md](archive/reports/deconstruction-v4-2-cut-scores-2026-12-07.md) | V4-2 cut scores — ffmpeg scene-score series + PySceneDetect, 337 candidates adjudicated (2026-12-07) | 9 KB |
 | [deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md](archive/reports/deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md) | V4-3/V4-5 Cinemetrics — shots/beats/events tables, scale shares per shot + per second, SIZE/ANGLE/CAMERA/TRANS redefinitions, Murch ordinal (2026-12-07) | 5 KB |
+| [deconstruction-v4-6-v4-7-sound-text-2026-12-07.md](archive/reports/deconstruction-v4-6-v4-7-sound-text-2026-12-07.md) | V4-6/V4-7 sound + text tiers — 6,421 word-aligned words, ebur128 ducking proxy, cut-to-beat offsets, TEXT 82 classified vs speech, OCR n/d + sampling plan (2026-12-07) | 5 KB |
 | [deconstruction-v4-4-tiers-otio-2026-12-07.md](archive/reports/deconstruction-v4-4-tiers-otio-2026-12-07.md) | V4-4 tier timelines + OTIO — seven ELAN-typed tiers per board (SHOT 113 / BEAT 337 / SPEECH 107 / TEXT 82 / MUSIC-SFX 113 / INSET 25 / CTA 1), OTIO exports read-back verified (2026-12-07) | 6 KB |
 | [deconstruction-standard-2026-12-06.md](archive/reports/deconstruction-standard-2026-12-06.md) | Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06) | 4 KB |
 | [field-guide-62-accounts-2026-12-05.md](archive/reports/field-guide-62-accounts-2026-12-05.md) | Food Health Creator Field Guide — 62 Accounts (supplied material, 2026-12-05) | 42 KB |
@@ -110,7 +111,7 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
 - The 12-hour deconstruction programme (every ~30 min to ~10:30 CT
   2026-12-07) commits each run's reports to the private archive's
   main; the mirror is re-synced as they land (last sync 2026-12-07
-  03:06 CT: V4-4 report + updated ledger mirrored).
+  03:06 CT: V4-4 report + updated ledger mirrored; 03:36 CT: V4-6/V4-7 report + updated ledger mirrored).
 - All archive PRs from this work (#1–#5) are merged or closed as
   superseded; no finished report sits branch-only.
 - The food/product UPC database and the ingredient-lookup app stay in
