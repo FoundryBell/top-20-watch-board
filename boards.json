@@ -865,6 +865,23 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 0,
+     "n_shots": 6,
+     "total_segments": 0,
+     "total_words_verbatim": 0,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "none": 6
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -1660,6 +1677,23 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 0,
+     "n_shots": 5,
+     "total_segments": 0,
+     "total_words_verbatim": 0,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "none": 5
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -2468,6 +2502,23 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 5,
+     "n_shots": 5,
+     "total_segments": 15,
+     "total_words_verbatim": 44,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "sequential static segments": 5
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -3429,6 +3480,26 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 7,
+     "n_shots": 7,
+     "total_segments": 8,
+     "total_words_verbatim": 20,
+     "shots_word_count_nd": 1,
+     "reveal_counts": {
+      "static single segment": 4,
+      "karaoke (word-by-word, as logged)": 1,
+      "sequential static segments": 1,
+      "embedded UI/document text (static in shot)": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -4410,6 +4481,23 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 0,
+     "n_shots": 7,
+     "total_segments": 0,
+     "total_words_verbatim": 0,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "none": 7
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -5260,6 +5348,25 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 6,
+     "n_shots": 6,
+     "total_segments": 7,
+     "total_words_verbatim": 59,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 2,
+      "sequential static segments": 1,
+      "embedded UI/document text (static in shot)": 3
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -6073,6 +6180,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 5,
+     "n_shots": 5,
+     "total_segments": 6,
+     "total_words_verbatim": 27,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 4,
+      "sequential static segments": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -7410,6 +7535,26 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 9,
+     "n_shots": 10,
+     "total_segments": 21,
+     "total_words_verbatim": 83,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 5,
+      "sequential static segments": 3,
+      "embedded UI/document text (static in shot)": 1,
+      "none": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": "n/d (board copy is landscape 854x480; the P11C bands describe 9:16 geometry)",
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -8289,6 +8434,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 2,
+     "n_shots": 6,
+     "total_segments": 2,
+     "total_words_verbatim": 9,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 2,
+      "none": 4
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -9181,6 +9344,23 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 6,
+     "n_shots": 6,
+     "total_segments": 21,
+     "total_words_verbatim": 80,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "sequential static segments": 6
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -9858,6 +10038,25 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 4,
+     "n_shots": 4,
+     "total_segments": 4,
+     "total_words_verbatim": 27,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "persistent static": 2,
+      "embedded UI/document text (static in shot)": 1,
+      "static single segment": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -11148,6 +11347,25 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 5,
+     "n_shots": 10,
+     "total_segments": 9,
+     "total_words_verbatim": 21,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 2,
+      "none": 5,
+      "sequential static segments": 3
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": "n/d (board copy is landscape 854x480; the P11C bands describe 9:16 geometry)",
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -11884,6 +12102,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 1,
+     "n_shots": 4,
+     "total_segments": 1,
+     "total_words_verbatim": 4,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "none": 3,
+      "static single segment": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -12704,6 +12940,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 5,
+     "n_shots": 5,
+     "total_segments": 6,
+     "total_words_verbatim": 28,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 4,
+      "sequential static segments": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -13384,6 +13638,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 4,
+     "n_shots": 4,
+     "total_segments": 3,
+     "total_words_verbatim": 20,
+     "shots_word_count_nd": 3,
+     "reveal_counts": {
+      "karaoke (word-by-word, as logged)": 3,
+      "embedded UI/document text (static in shot)": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -14395,6 +14667,25 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 8,
+     "n_shots": 8,
+     "total_segments": 8,
+     "total_words_verbatim": 72,
+     "shots_word_count_nd": 1,
+     "reveal_counts": {
+      "persistent static": 1,
+      "static line caption": 6,
+      "embedded UI/document text (static in shot)": 1
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -15285,6 +15576,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 6,
+     "n_shots": 6,
+     "total_segments": 9,
+     "total_words_verbatim": 21,
+     "shots_word_count_nd": 1,
+     "reveal_counts": {
+      "static line caption": 4,
+      "karaoke (word-by-word, as logged)": 2
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -15962,6 +16271,24 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 4,
+     "n_shots": 4,
+     "total_segments": 6,
+     "total_words_verbatim": 12,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "karaoke (word-by-word, as logged)": 1,
+      "static line caption": 3
+     },
+     "shots_exceeding_dwell_upper_bound": [],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {
@@ -16729,6 +17056,26 @@
      "tier_lanes": 7,
      "hook_window_s": 3,
      "audit": "megapicture-audit.json"
+    },
+    "typography": {
+     "shots_with_text": 5,
+     "n_shots": 5,
+     "total_segments": 10,
+     "total_words_verbatim": 45,
+     "shots_word_count_nd": 0,
+     "reveal_counts": {
+      "static single segment": 2,
+      "sequential static segments": 3
+     },
+     "shots_exceeding_dwell_upper_bound": [
+      2
+     ],
+     "ui_chrome_reference_bands_pct": 26.2,
+     "line_count": "n/d (panel record does not log line breaks)",
+     "contrast": "n/d (no OCR/segmentation instrument passed R0)",
+     "stroke_presence": "n/d (not logged; no segmentation instrument)",
+     "safe_zone_violation": "n/d (text position per item not in the panel record)",
+     "dataset": "typography.json"
     }
    },
    "exact_time": {

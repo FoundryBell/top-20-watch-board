@@ -55,6 +55,7 @@ are reported, never endorsed.
 | [deconstruction-framework-v3-2026-12-06.md](archive/reports/deconstruction-framework-v3-2026-12-06.md) | Deconstruction framework v3 — the 30-proposal integration (2026-12-06) | 14 KB |
 | [deconstruction-integration-ledger-2026-12-06.md](archive/reports/deconstruction-integration-ledger-2026-12-06.md) | Deconstruction integration ledger — 30-proposal framework (opened 2026-12-06, 22:30 CT) | 26 KB |
 | [deconstruction-v4-15-megapicture-2026-12-07.md](archive/reports/deconstruction-v4-15-megapicture-2026-12-07.md) | V4-15 megapicture — 113 panel stills + 318 boundary frames, tier lanes, t=0 hook stack + V4 field trace (2026-12-07) | 4 KB |
+| [deconstruction-p13-typography-2026-12-07.md](archive/reports/deconstruction-p13-typography-2026-12-07.md) | P13 typography — all 113 shots coded from the panel text record (82 with text, 136 segments, 572 words; karaoke 7; 1 shot exceeds the 20 cps dwell bound; line count/contrast/stroke/violation n/d with reasons) | 4 KB |
 | [deconstruction-p14a-bpm-2026-12-06.md](archive/reports/deconstruction-p14a-bpm-2026-12-06.md) | P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06) | 3 KB |
 | [deconstruction-p17-loop-all46-2026-12-07.md](archive/reports/deconstruction-p17-loop-all46-2026-12-07.md) | P17 loop extension — loop metrics for all 46 videos (2026-12-07) | 7 KB |
 | [deconstruction-p8-colour-drift-2026-12-07.md](archive/reports/deconstruction-p8-colour-drift-2026-12-07.md) | P8 colour drift — panel-level ΔE2000 drift log (2026-12-07) | 7 KB |
@@ -112,7 +113,7 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
 - The 12-hour deconstruction programme (every ~30 min to ~10:30 CT
   2026-12-07) commits each run's reports to the private archive's
   main; the mirror is re-synced as they land (last sync 2026-12-07
-  03:06 CT: V4-4 report + updated ledger mirrored; 03:36 CT: V4-6/V4-7 report + updated ledger mirrored; 04:06 CT: V4-8/V4-9 report mirrored; 04:36 CT: V4-10/V4-11 report + updated ledger mirrored; 05:06 CT: V4-12/13/14 report mirrored; 05:36 CT: V4-15 report + updated ledger + master-integration-index mirrored — all V4 blocks complete; Phase 3/4, SHOT-ANALYSIS remainder and V5 remain open).
+  03:06 CT: V4-4 report + updated ledger mirrored; 03:36 CT: V4-6/V4-7 report + updated ledger mirrored; 04:06 CT: V4-8/V4-9 report mirrored; 04:36 CT: V4-10/V4-11 report + updated ledger mirrored; 05:06 CT: V4-12/13/14 report mirrored; 05:36 CT: V4-15 report + updated ledger + master-integration-index mirrored — all V4 blocks complete; 06:06 CT: shot-analysis remainder landed in the archive; 06:36 CT: P13 typography report + updated ledger + master index mirrored, and the shot-analysis-remaining report mirrored (it had landed archive-only at 06:06) — Phase 3/4 remainder and V5 remain open).
 - All archive PRs from this work (#1–#5) are merged or closed as
   superseded; no finished report sits branch-only.
 - The food/product UPC database and the ingredient-lookup app stay in

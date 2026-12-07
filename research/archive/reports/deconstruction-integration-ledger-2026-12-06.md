@@ -92,8 +92,25 @@ every live change screenshot-verified by Muse personally before it is reported.
       the P17-completion amendment below is half-closed by this run.
 
 ## Phase 3 — annotation-protocol passes (scheduled runs)
-- [ ] P13 typography: per-board text-event coding from frames (word count, reveal mode,
+- [x] P13 typography: per-board text-event coding from frames (word count, reveal mode,
       line count, karaoke vs static) for the flagship boards first, then all 19
+      — DONE 2026-12-07 06:36 run: script ~/workspace/tools/p13_typography.py;
+      public dataset typography.json; full report
+      reports/deconstruction-p13-typography-2026-12-07.md. All 113 shots coded
+      from the human panel text record under stated rules (flagship-first order
+      superseded by coding all 19 in one pass): 82 shots carry text, 31 none;
+      136 verbatim segments, 572 verbatim words; word count n/d on 6 shots whose
+      record is a caption-process note only. Reveal (shots): sequential static
+      segments 24, static single segment 27, static line caption 13, embedded
+      UI/document 8, karaoke word-by-word 7 (all stated in the record), persistent
+      static 3. Reading time at a stated 20 cps vs the V4-1 dwell upper bound:
+      exactly 1 shot exceeds it (Yuka shot 2: 142 chars, 7.1 s needed vs 6.0 s).
+      P11C reference bands = 26.2% of frame on every vertical copy (geometric
+      share, not rendered chrome); landscape copies (Carvalho, FoodActions) n/d.
+      Line count / contrast / stroke / per-item safe-zone violation ship n/d
+      with reasons (no line breaks or text positions in the panel record; no
+      OCR/segmentation instrument passed R0). boards.json signature.typography
+      x19 + boards.html Typography line rendered, screenshot-verified.
 - [ ] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
       primitives for flagship boards; jump-cut sub-typing where present
 - [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
@@ -127,8 +144,14 @@ now every 30 minutes (Yogi's order, same message).
       satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
 - [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
       frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
-- [ ] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
+- [x] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
       safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
+      — DONE 2026-12-07 06:36 run with the Phase 3 P13 block above: word count,
+      reveal mode and karaoke-vs-static coded on all 113 shots; % frame under
+      the P11C reference bands computed geometrically (26.2% vertical copies,
+      n/d landscape); line count, contrast, stroke presence and the per-item
+      safe-zone violation flag ship n/d with reasons stated in typography.json
+      and the P13 report (the amendment's fields are answered, not skipped).
 - [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
       (original / licensed library / trending original sound), cross-domain spread flag —
       with the Phase 2 BPM pass.
@@ -377,7 +400,20 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       boards.json signature.provenance_v4 + signature.comparability ×19,
       signature.drift_v4 ×9; boards.html render line + standard paragraph;
       live dataset verified served + page screenshot this run.
-- [ ] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
+- [x] SHOT-ANALYSIS v3 hand-coding, remaining boards (added 2026-12-07 04:45 CT on Yogi's order): function / Murch / Block / gap coding for the 72 shots of the 12 non-flagship boards, same codebook as reports/shot-analysis-v3-2026-12-07.md, plus speaker-visibility coverage notation (straight/wavy) per speech shot. Measured layer (palette, speech coverage, boundary score, text items) is already live on all 113 panels.
+      — DONE 2026-12-07 06:06 run: script ~/workspace/tools/shot_analysis_remaining.py;
+      public dataset shot-analysis-remaining.json; full report
+      reports/deconstruction-shot-analysis-remaining-2026-12-07.md. All 72 coded:
+      DEMONSTRATE 21, HOOK 11, PAYOFF 11, INSTRUCT 9, EVIDENCE 7, REVEAL 5,
+      ESTABLISH 4, REACT 2, AMBIENT 2; Murch STORY 35 / first frame 12 /
+      EMOTION 11 / RHYTHM 7 / CONT 7. Coverage added for ALL 113 shots
+      (flagship 41 included): straight 53, wavy 42, none 18; boards.html
+      renders a Coverage row per panel. Discrepancies filed, not hidden:
+      TardiBabe (4 shots) + Yuka (2) carry aligned song vocals where panel
+      sound reads "No speech" — coverage follows the aligned record (wavy);
+      Smart Food SH6 panel dialogue with 0 aligned words in span — coverage
+      from the dialogue record. Swarm DEMONSTRATE share: 14/21 shots across
+      InsideYourBody / AnatomyBite / FoodActions.
 - [x] V4-15 megapicture outputs (shot strip + tier lanes + t=0 hook stack) + final audit
       — DONE 2026-12-07 05:36 run (V4-layer audit; the programme final audit
       stays with the Phase 4 Final audit block — Phase 3/4, SHOT-ANALYSIS
