@@ -174,12 +174,50 @@ every live change screenshot-verified by Muse personally before it is reported.
       screenshot-verified.
 
 ## Phase 4 — structural + outcome layer (scheduled runs)
-- [ ] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
+- [x] P30 unified schema: extend all nine recipes on boards.html to the 17-section schema,
       populated from signatures (n/d where a section has no instrument yet)
-- [ ] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
+      — DONE 2026-12-07 08:36 run: script ~/workspace/tools/p30_recipes.py; public
+      dataset recipes-17.json; full report
+      reports/deconstruction-p30-recipes-17-2026-12-07.md. All 9 recipes x all 17
+      sections (Addendum 1 enumeration) = 153 sections, none absent. The 7 boarded
+      recipes populate 15/17 from their representative board's signature; §10
+      Discoverability n/d (SEO inventory is the still-open Phase 4 P24/P26 block)
+      and §16 Lifecycle n/d (no lawful instrument for historical posts), reasons
+      stated per section; sub-field n/ds carried inside populated sections (pitch
+      §4 / OCR §5 / redundancy-proper §8 / Hofstede-Hall §14 / comparability §17).
+      Recipes 7 (Helix²) and 8 (Yang Mun) exemplars are wider-corpus cards, not
+      boarded posts: all 17 sections n/d with that reason. Zack recipe honesty
+      corrections landed with this pass (scale oscillation + within-stage
+      escalation, V4-3; gaps implied, zero explicit interrogatives, V4-9) — the
+      RECIPE HONESTY block stays open on Murch-ordinal rendering + full tiering
+      display. boards.html recipe lines + Standard paragraph rendered,
+      screenshot-verified.
+- [x] P16/P18/P21/P24/P25/P27: completion-design targets per recipe; lifecycle fields
       (trend age/saturation as n/d-with-reason where no instrument exists); cross-platform
       parameter split where the same format exists on 2+ platforms; SEO keyword inventories
       from transcripts + on-screen text; cultural tags per board
+      — DONE 2026-12-07 09:06 run: script ~/workspace/tools/p16_p18_p21_p24_p25_p27.py;
+      public dataset seo-cultural-lifecycle.json; full report
+      reports/deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md. P24 counted:
+      spoken + on-screen (136 verbatim P13 segments) + title inventories x19;
+      semantic density 0.387 (Carvalho) to 0.949 (FoodieFun), n/d on the 4
+      no-speech boards; exactly ONE hashtag in the entire board record (Parrish
+      #shorts — an unrestricted first pass caught palette hex codes and was
+      corrected to text fields only); hashtag tier mix / search volume /
+      description SEO n/d with reasons; search-intent class by stated title rule.
+      P27: language + format-localisation coded x19 (Perez = Spanish instance of
+      an English-boarded family; swarm = transnational template); Hofstede/Hall
+      n/d x19 (ecological-fallacy reason stated). P18/P25: trend age / saturation /
+      half-life / Creative Center state n/d x19 with missing instruments named;
+      counted lifecycle fact = swarm replication 6 posts / 4 platforms. P21:
+      split exists for exactly 1 family (AI Anatomy: TikTok 2, YouTube Short 2,
+      Facebook 1, Instagram 1; durations/LUFS-I/P20/loop per platform,
+      associational only). P16: completion_target_p16 per recipe in
+      recipes-17.json (labelled hypotheses); the P16 survival method test cannot
+      run as specified (n=1 per recipe; swarm outcomes n/d on 3/6, 3 metric
+      definitions) — stated per recipe, not faked. recipes-17 §§9/10/14/16
+      refreshed; boards.html SEO/culture/lifecycle line rendered x19,
+      DOM-verified locally pre-push.
 - [ ] Final audit: every signature field on every board traced to an instrument or a stated
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
@@ -192,13 +230,39 @@ now every 30 minutes (Yogi's order, same message).
       detected cuts — computed + rendered 2026-12-06 22:40. (Smart Food: 80% of cuts in the
       first sixth; Bowring sigma 2.6, Yuka 2.39 — extreme skew; Parrish/Gartner/Bowring/Yuka
       first-sixth share 0% — long first shots.)
-- [ ] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
+- [x] CAUSAL LAYER (the framework's stated core absence): every signature must gain a
       "predicted effect" reading — why the measured choice works, per the cited studies
       (e.g. P12: low-correspondence dissolve predicted preferred over low-correspondence cut;
       seamless jump cuts raise fluency). Measurements without predicted effects do not
       satisfy the framework. Add per-board predicted-effect lines in Phase 3, sourced.
-- [ ] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
+      — DONE 2026-12-07 09:36 run with the CAUSAL-LAYER SCOPE RULE below: script
+      ~/workspace/tools/causal_layer.py; public dataset predicted-effects.json; full
+      report reports/deconstruction-causal-layer-2026-12-07.md. 117 hypothesis lines
+      on 19 boards (6-7 per board), rule-derived from measured fields only:
+      transition correspondence x19 (low-correspondence case exists on exactly 1
+      board — IYB Daily, 3 dissolves), loop replay x19 (mechanism present 1/19,
+      ALBY), density/working-memory x19 (overload-prone x3), loudness normalisation
+      x19, hook window x19 (churn source labelled NOT first-hand verified, ACM 403),
+      gap closes x20, jump-cut fluency x1 (Parrish — reset, not gain), channel
+      conflict x1 (Perez). Every line labelled hypothesis + corpus scope; rendered
+      on boards.html, live-verified (live boards.json serves all 117).
+- [x] P11C vertical-axis position code: per board, where eyes/hands/text sit in the 9:16
       frame against safe-zone bands (top 180-220px UI zone, 80-100px side margins) — Phase 3.
+      — DONE 2026-12-07 10:06 run: script ~/workspace/tools/p11c_vertical_axis.py;
+      public dataset vertical-axis.json; full report
+      reports/deconstruction-p11c-vertical-axis-2026-12-07.md. Bands: top
+      180–220px = 9.4–11.5% of frame height; union with 80–100px sides =
+      22.8–27.9% (26.2% at 220/90 midpoints) on all 17 vertical copies; landscape
+      ×2 n/d. Adjacency-rule coding (zone word ≤60 chars from element word, same
+      sentence; v1 pattern-order pass produced 3 adjudicated false positives,
+      corrected, filed in the report): subject vertical coded 37/113 (middle 20,
+      full-height 8, upper 5, lower 4), horizontal 23/113 (center 22, both 1);
+      eyes/face 6/113, hands 5/113, text 2/82 — both MassSpec header shots, both
+      upper, both intersecting the top UI band as coded. Per-item pixel position
+      + subject-height ratio n/d (no segmentation instrument passed R0).
+      boards.json signature.vertical_axis_p11c ×19 + boards.html line rendered,
+      DOM-verified locally pre-push. (Ledger check-off applied by main session
+      2026-12-07 after the run's git access was blocked by an execution-risk check.)
 - [x] P13 full text coding: word count, reveal mode, line count, contrast, stroke presence,
       safe-zone violation flag + % frame under UI chrome — Phase 3 (flagship first).
       — DONE 2026-12-07 06:36 run with the Phase 3 P13 block above: word count,
@@ -207,9 +271,25 @@ now every 30 minutes (Yogi's order, same message).
       n/d landscape); line count, contrast, stroke presence and the per-item
       safe-zone violation flag ship n/d with reasons stated in typography.json
       and the P13 report (the amendment's fields are answered, not skipped).
-- [ ] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
+- [x] P14B structural fit: hook's musical section (intro/drop/chorus), sound provenance
       (original / licensed library / trending original sound), cross-domain spread flag —
       with the Phase 2 BPM pass.
+      — DONE 2026-12-07 10:36 run: script ~/workspace/tools/p14b_sound_structure.py;
+      public dataset sound-structure.json; full report
+      reports/deconstruction-p14b-sound-structure-2026-12-07.md. Sources verified
+      first-hand this run (Chartmetric via TTSVibes, opened: ~340d 2020 -> 48d 2025
+      to 100k TikTok posts, 299 tracks, context only; "waiting for the sound" stays
+      UNRESOLVED per the framework reference audit). Measured: ffprobe tags 9-10 per
+      copy, track-identifying tags 0/19; decoded-audio streamhash 19 unique MD5s
+      (no exact whole-track reuse; same track under different speech NOT excluded);
+      panel sound log names music 0/113 (re-counted). Hook descriptors (librosa
+      full mix, 0-3s): onsets 3 (TardiBabe) to 19 (Bowring); hook RMS vs rest
+      -17.27 dB (InsideBody) to +3.40 dB (IHL); first beat 0.070-1.741 s. All three
+      proposal fields ship n/d x19 with reasons: hook musical section (no
+      music-structure/stem instrument passed R0), music provenance (no panel, tag
+      or sound-page record names a track), cross-domain spread (no sound identity;
+      single-domain corpus). Speech provenance carried from V4-6. boards.json
+      signature.sound_structure_p14b x19 + boards.html line rendered.
 - [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
       PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
       all 46 videos in loop-metrics.json; predicted replay multiplier remains
@@ -223,8 +303,13 @@ now every 30 minutes (Yogi's order, same message).
       grid/search safe-zone compliance — Phase 3.
 - [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
       with different completion outcomes, not merely correlate with high views — Phase 4.
-- [ ] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
+- [x] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
       class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
+      — DONE 2026-12-07 09:06 run with the Phase 4 block above: semantic density
+      counted x15 (n/d no-speech x4), search-intent class coded by title rule x19,
+      hashtag tier mix n/d (record carries exactly 1 hashtag; tiers are
+      platform-wide volumes); comment-derived format signal closed n/d by the
+      08:06 P22/P26 pass (no verbatim comments readable without login).
 - [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
       not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
 
@@ -536,9 +621,12 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       — DONE 2026-12-07 04:06 run with V4-9: payoff set pays-off / deflates /
       reopens / closed-but-disappointing / open-at-end coded on all 21 gaps
       (counts in the V4-8/V4-9 check-off above).
-- [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
+- [x] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus
       scope; n=19 supports mechanism description only (Estonian-study humility clause,
       from the first-hand read).
+      — DONE 2026-12-07 09:36 run with the CAUSAL LAYER above: scope string carried
+      on every one of the 117 lines and in signature.predicted_effects_scope x19;
+      the render states the rule in full.
 - [x] METRIC REGIME field: each outcome number carries its metric definition + whether
       it predates/postdates the 2025-03-31 YouTube change; breakout multiples computed
       only within one regime.
