@@ -23,7 +23,7 @@
   .icobtn.active img { box-shadow: 0 0 0 2px #111, 0 0 0 3.5px #f2f2f2; }
   .navrow.top #search { min-width: 0; max-width: none; }
   .brand { font-size: 17px; font-weight: 600; margin-right: 12px; }
-  .navbtn { background: #1b1b1b; color: #c9c9c9; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; }
+  .navbtn { background: #1b1b1b; color: #d8d8d8; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 13.5px; cursor: pointer; }
   .navbtn.active { background: #f2f2f2; color: #111; border-color: #f2f2f2; font-weight: 600; }
   .navbtn { min-height: 38px; display: inline-flex; align-items: center; touch-action: manipulation; }
   .navbtn:hover { background: #262626; color: #f2f2f2; }
@@ -42,6 +42,7 @@
   .hero .stats { display: flex; gap: 4px 14px; flex-wrap: wrap; margin-top: 10px; }
   .hero .stat { font-size: 13px; color: #c9c9c9; padding: 2px 10px 2px 0; }
   .hero .stat b { display: inline; color: #f2f2f2; font-size: 14px; margin-right: 5px; }
+  .jumprow { margin-top: 10px; font-size: 13.5px; color: #c9c9c9; } .jumprow a { color: #f2f2f2; }
   .watchbtn { display: inline-flex; align-items: center; min-height: 38px; margin-top: 9px; margin-right: 6px; background: #f2f2f2; color: #111; border: 1px solid #f2f2f2; border-radius: 999px; padding: 5px 14px; font-size: 13px; font-weight: 600; cursor: pointer; touch-action: manipulation; font-family: inherit; }
   .watchbtn:hover { background: #d8d8d8; }
   #theater { position: fixed; inset: 0; z-index: 60; background: rgba(8,8,8,.97); display: none; overflow-y: auto; padding: calc(14px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom)); }
@@ -53,11 +54,11 @@
   .th-bar { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
   #theater video { width: 100%; max-height: 62vh; border-radius: 12px; background: #000; }
   .th-tx { border-top: 1px solid #262626; margin-top: 6px; padding-top: 10px; }
-  .th-tx h3 { font-size: 12.5px; text-transform: uppercase; letter-spacing: .12em; color: #c9c9c9; margin-bottom: 8px; }
+  .th-tx h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: #c9c9c9; margin-bottom: 8px; }
   .seg { display: flex; gap: 10px; padding: 5px 8px; border-radius: 8px; cursor: pointer; font-size: 14px; line-height: 1.5; color: #c9c9c9; background: none; border: none; width: 100%; text-align: left; font-family: inherit; touch-action: manipulation; }
   .seg:hover { background: #1b1b1b; }
   .seg.now { background: #262626; color: #f2f2f2; }
-  .seg .ts { color: #c9c9c9; font: 12.5px ui-monospace, Menlo, monospace; padding-top: 3px; flex: 0 0 auto; min-width: 34px; }
+  .seg .ts { color: #c9c9c9; font: 13px ui-monospace, Menlo, monospace; padding-top: 3px; flex: 0 0 auto; min-width: 34px; }
   .catchips { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 12px; }
   .catchips::-webkit-scrollbar { display: none; }
   #more .mhead { scroll-margin-top: 148px; }
@@ -77,7 +78,7 @@
   .platform { color: #c9c9c9; font-size: 13px; text-transform: uppercase; letter-spacing: .12em; }
   .name { font-size: 16px; font-weight: 600; margin-bottom: 2px; line-height: 1.25; }
   .title { color: #e6e6e6; font-size: 13.5px; margin-bottom: 8px; line-height: 1.3; }
-  .tx { margin-top: 8px; }
+  .tx { margin-top: 9px; display: inline-block; vertical-align: top; }
   .tx summary { color: #f2f2f2; font-size: 13px; cursor: pointer; display: inline-block; border: 1px solid #2c2c2c; background: #1b1b1b; border-radius: 999px; padding: 5px 12px; min-height: 30px; }
   .tx p { color: #d8d8d8; font-size: 13.5px; line-height: 1.55; margin: 6px 0 2px; }
   .metric { color: #b5b5b5; font-size: 12.5px; line-height: 1.4; margin-top: 8px; }
@@ -90,7 +91,7 @@
   #leaderboard { display: none; background: #141414; border: 1px solid #262626; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
   #leaderboard.show { display: block; }
   #leaderboard h2 { font-size: 15px; font-weight: 700; color: #f2f2f2; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
-  #search { background: #1b1b1b; color: #f2f2f2; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 16px; min-width: 170px; flex: 1; max-width: 280px; }
+  #search { background: #1b1b1b; color: #f2f2f2; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 16px; min-width: 170px; flex: 1; max-width: 460px; }
   #search::placeholder { color: #b5b5b5; }
   #more .mgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; align-items: start; }
   @media (max-width: 1099px) { #more .mgrid { grid-template-columns: repeat(3, 1fr); } }
@@ -100,9 +101,9 @@
   #more .mhead:first-child { margin-top: 0; }
   .mrow { background: #141414; border: 1px solid #222; border-radius: 10px; padding: 9px 12px; margin-top: 8px; }
   .mr-name { font-weight: 600; font-size: 13.5px; }
-  .mr-h, .mr-p, .mr-s { color: #b5b5b5; font-size: 12.5px; margin-left: 6px; }
-  .mr-d { color: #c9c9c9; font-size: 12.5px; margin-top: 3px; line-height: 1.35; }
-  .mr-f { color: #b5b5b5; font-size: 12.5px; margin-top: 4px; }
+  .mr-h, .mr-p, .mr-s { color: #c9c9c9; font-size: 13.5px; margin-left: 6px; }
+  .mr-d { color: #d8d8d8; font-size: 13.5px; margin-top: 3px; line-height: 1.4; }
+  .mr-f { color: #c9c9c9; font-size: 13.5px; margin-top: 4px; }
   .mrow .src { margin-top: 5px; }
   .mnote { color: #c9c9c9; font-size: 13px; padding: 4px 0 8px; }
   #more, #tablewrap { scroll-margin-top: 148px; }
@@ -219,7 +220,7 @@
   <div class="lb-row" data-goto="24"><img class="lb-thumb" loading="lazy" src="ai-posters/ken.jpg" alt=""><span class="lb-rank">10</span><span class="lb-name">Ken Remedie (AI)</span><span class="lb-title">“Comment ‘GUT’…”</span><span class="lb-views">4.3M views</span></div>
   <div class="lb-row" data-goto="15"><img class="lb-thumb" loading="lazy" src="posters/15.jpg" alt=""><span class="lb-rank">11</span><span class="lb-name">Yuka</span><span class="lb-title">“The Dangers of Aspartame”</span><span class="lb-views">2M views</span></div>
   <div class="lb-row" data-goto="1"><img class="lb-thumb" loading="lazy" src="posters/01.jpg" alt=""><span class="lb-rank">12</span><span class="lb-name">Gil Carvalho</span><span class="lb-title">“Statins after 60?”</span><span class="lb-views">1.54M views</span></div>
-</div>
+<p class="jumprow">On this page: <a href="#board">Top cards</a> · <a href="#ai-index">AI personas</a> · <a href="#tablewrap">All accounts table</a> · <a href="#more">More accounts</a> · <a href="boards.html">Storyboards</a> · <a href="megapicture.html">Megapicture</a></p></div>
 
 <div id="board">
 
@@ -1363,5 +1364,15 @@
   })();
 </script>
 <style>@media (max-width:560px){ .card .name{ -webkit-line-clamp:3 !important; font-size:15px; } }</style>
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+  var t=c.querySelector('.title'), mt=c.querySelector('.metric');
+  if(!t||!mt) return;
+  var q=mt.textContent.match(/\u201c([^\u201d]+)\u201d/);
+  if(q && (t.textContent.includes(q[1]) || q[1].includes(t.textContent.trim()))) {
+    mt.innerHTML=mt.innerHTML.replace(/\u201c[^\u201d]+\u201d\s*\u2014\s*/,'');
+  }
+});
+</script>
 </body>
 </html>
