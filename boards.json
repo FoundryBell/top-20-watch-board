@@ -1233,6 +1233,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "person-in-scene (child at counter, action still)",
+     "face_presence": "human face present (profile, looking down)",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 45.1,
+     "poster_edge_density": 2.82
     }
    },
    "exact_time": {
@@ -2399,6 +2411,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "body-part render (CGI leg with wound)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 70.8,
+     "poster_edge_density": 0.99
     }
    },
    "exact_time": {
@@ -3640,6 +3664,18 @@
      "shots_load_ge3": 3,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "body render with presenter inset (circular, top-left)",
+     "face_presence": "human face present (small inset only)",
+     "poster_text_transcribed": "get a really bad burn",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "negative (valence word in text)",
+     "text_zone": "lower",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 77.1,
+     "poster_edge_density": 1.91
     }
    },
    "exact_time": {
@@ -4987,6 +5023,18 @@
      "shots_load_ge3": 4,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "object close-up (tray of stool models)",
+     "face_presence": "no face (person cropped at chin/neck)",
+     "poster_text_transcribed": "POOP mean if",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "middle",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 43.8,
+     "poster_edge_density": 3.46
     }
    },
    "exact_time": {
@@ -6381,6 +6429,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "anatomy render (full transparent figure)",
+     "face_presence": "rendered anatomical face (skull/figure head)",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 55.9,
+     "poster_edge_density": 3.38
     }
    },
    "exact_time": {
@@ -7633,6 +7693,18 @@
      "shots_load_ge3": 5,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "presenter to camera (pharmacist, pharmacy backdrop)",
+     "face_presence": "human face present (front, to camera)",
+     "poster_text_transcribed": "MELATONINA — Cuál es la mejor según tu problema de sueño",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "positive-leaning (valence word in text)",
+     "text_zone": "lower-middle",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 33.2,
+     "poster_edge_density": 3.79
     }
    },
    "exact_time": {
@@ -8974,6 +9046,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "anatomy render (artery cross-section)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "HERE'S ONE NATURAL",
+     "text_concreteness": "abstract (no tangible object noun in the cover text)",
+     "cover_text_sentiment": "positive-leaning (valence word in text)",
+     "text_zone": "lower",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 104.7,
+     "poster_edge_density": 2.96
     }
    },
    "exact_time": {
@@ -10709,6 +10793,18 @@
      "shots_load_ge3": 7,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "title graphic with illustrated figure (blue field, 'OVER 60')",
+     "face_presence": "illustrated face present (cartoon figure)",
+     "poster_text_transcribed": "OVER 60",
+     "text_concreteness": "abstract (no tangible object noun in the cover text)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "centre",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 127.3,
+     "poster_edge_density": 3.72
     }
    },
    "exact_time": {
@@ -11879,6 +11975,18 @@
      "shots_load_ge3": 1,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "presenter close-up (face, tear track, swab)",
+     "face_presence": "human face present (close-up)",
+     "poster_text_transcribed": "What do tears look like under the microscope?",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "middle-lower",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 44.7,
+     "poster_edge_density": 4.4
     }
    },
    "exact_time": {
@@ -13306,6 +13414,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "anatomy render (figure drinking, profile)",
+     "face_presence": "rendered anatomical face (profile)",
+     "poster_text_transcribed": "MOST PEOPLE THINK EATING",
+     "text_concreteness": "abstract (no tangible object noun in the cover text)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "lower",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 34.1,
+     "poster_edge_density": 4.29
     }
    },
    "exact_time": {
@@ -14380,6 +14500,18 @@
      "shots_load_ge3": 4,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "lab scene (operator at instrument bench)",
+     "face_presence": "human face present (profile, mid-frame left)",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 26.9,
+     "poster_edge_density": 10.58
     }
    },
    "exact_time": {
@@ -16120,6 +16252,18 @@
      "shots_load_ge3": 6,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "object still (mortar bowl on white)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 17.7,
+     "poster_edge_density": 1.14
     }
    },
    "exact_time": {
@@ -17339,6 +17483,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "food render (garlic cloves in vessel-like space)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 85.4,
+     "poster_edge_density": 2.43
     }
    },
    "exact_time": {
@@ -18623,6 +18779,18 @@
      "shots_load_ge3": 0,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "anatomy render (GI tract interior)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "CRUSHING GARLIC RELEASES ALLICIN",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "lower",
+     "top_ui_band_text": "no cover text intersects the top UI band (human coding)",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 70.8,
+     "poster_edge_density": 6.59
     }
    },
    "exact_time": {
@@ -19665,6 +19833,18 @@
      "shots_load_ge3": 4,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "split presenter composite (inset + main presenter)",
+     "face_presence": "human faces present (two presenters)",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 58.3,
+     "poster_edge_density": 4.15
     }
    },
    "exact_time": {
@@ -21067,6 +21247,18 @@
      "shots_load_ge3": 3,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "title card over split presenter strip",
+     "face_presence": "human faces present (two presenters, lower strip)",
+     "poster_text_transcribed": "Replacing Onion & Garlic — Low FODMAP Diet Tips",
+     "text_concreteness": "concrete (names a tangible substance / body matter / instrument)",
+     "cover_text_sentiment": "neutral (no valence word in the stated lists)",
+     "text_zone": "upper (title card occupies the top half by design)",
+     "top_ui_band_text": "title-card design: text block is the poster's top half, not an overlay on content",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 30.8,
+     "poster_edge_density": 1.76
     }
    },
    "exact_time": {
@@ -22492,6 +22684,18 @@
      "shots_load_ge3": 5,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "character scene (animated figure on throne)",
+     "face_presence": "rendered character face present",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 68.6,
+     "poster_edge_density": 7.16
     }
    },
    "exact_time": {
@@ -23532,6 +23736,18 @@
      "shots_load_ge3": 3,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "character scene (food characters in a pot)",
+     "face_presence": "rendered character faces present (two)",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 62.5,
+     "poster_edge_density": 2.73
     }
    },
    "exact_time": {
@@ -24632,6 +24848,18 @@
      "shots_load_ge3": 1,
      "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
      "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only"
+    },
+    "cover_p29": {
+     "cover_type": "place/aisle photograph (supermarket shelves, product packaging)",
+     "face_presence": "no face",
+     "poster_text_transcribed": "none visible",
+     "text_concreteness": "n/a — no cover text on the poster",
+     "cover_text_sentiment": "n/a — no cover text",
+     "text_zone": "n/a — no cover text",
+     "top_ui_band_text": "n/a — no cover text",
+     "grid_search_safe_zone_subject": "n/d (no segmentation instrument in the local files; subject pixel bounds not measured)",
+     "poster_colorfulness": 73.8,
+     "poster_edge_density": 7.47
     }
    },
    "exact_time": {
