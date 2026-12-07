@@ -1295,6 +1295,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "16.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 59.293,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 1.001,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": -0.008,
+      "first_last_deltaE2000": 29.01,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 59.293s is outside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -2528,6 +2556,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "12.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 31.031,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+      "first_adjudicated_boundary_s": null,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last FS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.622,
+      "first_last_deltaE2000": 17.23,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 31.031s is inside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -3843,6 +3899,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "13.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 37.9,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 10.9333,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale FS vs last CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.335,
+      "first_last_deltaE2000": 31.58,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 37.9s is inside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -5264,6 +5348,34 @@
      "at05_title_sentiment": "negative-leaning (stated valence list hit: what does this poop mean)",
      "at05_interaction": "double-valence load per AT-05 (hypothesis, PG/PR-unverified source — not an effect)",
      "frame0_file": "17.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "TikTok",
+     "duration_s": 29.363,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 3.9373,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last MCU",
+     "rt05_loop_measured": {
+      "first_last_ssim": -0.201,
+      "first_last_deltaE2000": 32.99,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "pl_objective_note": "TikTok/Douyin objective per PL-03/PL-04: completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -6724,6 +6836,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "14.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "TikTok",
+     "duration_s": 30.033,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 2.7667,
+      "n_channels_active_0_3s": 3,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last FS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.482,
+      "first_last_deltaE2000": 14.84,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "pl_objective_note": "TikTok/Douyin objective per PL-03/PL-04: completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -8054,6 +8194,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "07.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "TikTok",
+     "duration_s": 55.8,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+      "first_adjudicated_boundary_s": null,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MCU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.897,
+      "first_last_deltaE2000": 5.46,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "pl_objective_note": "TikTok/Douyin objective per PL-03/PL-04: completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -9461,6 +9629,34 @@
      "at05_title_sentiment": "positive-leaning (stated valence list hit: natural ways to clean)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "08.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "TikTok",
+     "duration_s": 30.667,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 4.3,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale ECU vs last CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.0,
+      "first_last_deltaE2000": 47.72,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "completion rate (PL-01 PG / PL-03-04 PR-unverified ACM source)",
+     "pl_objective_note": "TikTok/Douyin objective per PL-03/PL-04: completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -11274,6 +11470,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "01.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube",
+     "duration_s": 873.339,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 4.8048,
+      "n_channels_active_0_3s": 6,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MS",
+     "rt05_loop_measured": {
+      "first_last_ssim": -0.089,
+      "first_last_deltaE2000": 44.71,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -12512,6 +12736,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "04.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Instagram Reel",
+     "duration_s": 56.433,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 4.8667,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale CU vs last FS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.0,
+      "first_last_deltaE2000": 32.04,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -14006,6 +14258,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "19.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 75.667,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 7.7667,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last FS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.022,
+      "first_last_deltaE2000": 23.3,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 75.667s is outside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -15151,6 +15431,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "05.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 59.993,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 5.038,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.082,
+      "first_last_deltaE2000": 18.76,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 59.993s is outside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -16965,6 +17273,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "09.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube",
+     "duration_s": 251.067,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 16.0,
+      "n_channels_active_0_3s": 6,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.115,
+      "first_last_deltaE2000": 11.68,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -18251,6 +18587,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "18.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Facebook Reel",
+     "duration_s": 46.542,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 6.7913,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale CU vs last FS",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.139,
+      "first_last_deltaE2000": 21.84,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -19601,6 +19965,31 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "20.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "YouTube Short",
+     "duration_s": 33.1,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 1.3997,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": null,
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale CU vs last ECU",
+     "rt05_loop_measured": {
+      "first_last_ssim": -0.07,
+      "first_last_deltaE2000": 36.76,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "watch time + engagement (PL-03, PR-unverified ACM source)",
+     "pl_objective_note": "YouTube Shorts objective per PL-03: watch time, not completion",
+     "pl03_shorts_duration_band": "duration 33.1s is inside the PL-03 30-45s Shorts band (rule application, not an effect)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -20714,6 +21103,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "02.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Facebook",
+     "duration_s": 215.467,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "held-uncut-through-hook-window (first adjudicated boundary after 3.0s)",
+      "first_adjudicated_boundary_s": 32.9047,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MCU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.071,
+      "first_last_deltaE2000": 24.31,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -22189,6 +22606,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "06.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Facebook",
+     "duration_s": 366.7,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "no-boundary-found (no adjudicated cut/jump cut in the file by V4-2 detectors, adjudicated)",
+      "first_adjudicated_boundary_s": null,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MCU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.906,
+      "first_last_deltaE2000": 4.41,
+      "loop_class": "seamless candidate (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -23687,6 +24132,34 @@
      "at05_title_sentiment": "positive-leaning (stated valence list hit: heroes)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "10.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Instagram Reel",
+     "duration_s": 44.467,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 0.1663,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale MS vs last CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.064,
+      "first_last_deltaE2000": 34.24,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -24797,6 +25270,34 @@
      "at05_title_sentiment": "neutral (no valence-list hit in title)",
      "at05_interaction": "no AT-05 interaction flagged by the stated rule",
      "frame0_file": "11.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Facebook Reel",
+     "duration_s": 37.933,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 0.133,
+      "n_channels_active_0_3s": 5,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "scale rhyme: first and last panel primary scale both MS",
+     "rt05_loop_measured": {
+      "first_last_ssim": -0.059,
+      "first_last_deltaE2000": 30.06,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {
@@ -25964,6 +26465,34 @@
      "at05_title_sentiment": "negative-leaning (stated valence list hit: alert, really in)",
      "at05_interaction": "double-valence load per AT-05 (hypothesis, PG/PR-unverified source — not an effect)",
      "frame0_file": "15.mp4 (board copy may be the v-variant for 12/13 — see exact-time.json)"
+    },
+    "retention_platform_v5": {
+     "platform": "Facebook Reel",
+     "duration_s": 25.367,
+     "rt01_curve_shape": "n/d (no retention curve for this post in the local files; RT-01 ships as diagnostic vocabulary only - see dataset rt01_vocabulary)",
+     "rt02_drop_point_fix": "n/d (no curve, so no drop point; RT-02 fix mapping ships as vocabulary only - see dataset rt02_vocabulary)",
+     "rt03_first3s_proxies_measured": {
+      "hook_window_boundary_class": "interrupted-within-hook-window (first adjudicated boundary at or before 3.0s)",
+      "first_adjudicated_boundary_s": 2.4333,
+      "n_channels_active_0_3s": 4,
+      "first_aligned_word": {
+       "word": null,
+       "start_s": null
+      },
+      "retention_at_3s_pct": "n/d (no retention curve; the RT-03 80%-at-3s threshold cannot be evaluated on this corpus)"
+     },
+     "rt04_loop_point_within_3s_of_final_payoff": "n/d (gap ledger stores outcome, not payoff close timestamps; no payoff time exists to measure the 3s window against)",
+     "rt05_composition_rhyme": "no scale rhyme: first panel primary scale WS vs last CU",
+     "rt05_loop_measured": {
+      "first_last_ssim": 0.0,
+      "first_last_deltaE2000": 42.8,
+      "loop_class": "no visual loop (measured)"
+     },
+     "rt05_audio_seam_match": "n/d (no seam waveform comparison instrument in the local files; RT-05 audio criterion is not evaluated)",
+     "pl_objective_declaration": "n/d (PL-01..04 state no objective for this platform family; no objective is inferred)",
+     "pl_objective_note": "no PL objective stated for this platform",
+     "pl03_shorts_duration_band": "n/a (not a YouTube Short)",
+     "pl01_pl02_status": "PG practitioner rules (adjudication C): carried as apparent maker practice / heuristic only, never as a measured effect on this board"
     }
    },
    "exact_time": {

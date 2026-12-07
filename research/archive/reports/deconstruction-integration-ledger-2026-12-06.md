@@ -767,7 +767,27 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       2/19 (Bowring, Yuka), optimal combination on 0/19 - hypotheses from
       an unverified source, not effects. boards.json
       signature.attention_v5 x19 + boards.html line rendered.
-- [ ] V5-3 Retention & platform (RT-01..05, PL-01..04)
+- [x] V5-3 Retention & platform (RT-01..05, PL-01..04)
+      — DONE 2026-12-07 14:06 run: script ~/workspace/tools/v5_3_retention_platform.py;
+      public dataset retention-platform-v5.json; full report
+      reports/deconstruction-v5-3-retention-platform-2026-12-07.md. Sources:
+      TikTok heuristics page VERIFIED first-hand in full (completion heaviest,
+      PL-02 signal order exact, no-intro line, rewatch line; PG by its own
+      note); WhisperCUT Glama page exists but blob content did not load +
+      not found in search (RT-01/02 carried as database text); ReelMind
+      supplied URL 404 (a different ReelMind loop article exists — supplied
+      source stays UNVERIFIED); ACM PL-03/04 403 + not surfaced in search
+      (UNVERIFIED, objectives ship as declarations). RT-01/02: curve shapes
+      coded 0/19 — no retention curve exists for any post; vocabulary only.
+      RT-03 proxies carried (hook-window class, channels 0-3s, first aligned
+      word); retention-at-3s n/d x19. RT-04 n/d x19 (gap ledger stores no
+      payoff close timestamps). RT-05 composition rhyme by stated scale-token
+      rule on 7/19, alongside measured P17 SSIM/ΔE; audio seam n/d. PL
+      objective declarations x19 + recipes-17 §9 x9 (TikTok completion x5,
+      YouTube watch time x8, IG/Facebook n/d x6 — no objective stated in
+      PL-01..04, none inferred); PL-03 30-45s band: 3/6 Shorts inside
+      (Zack/Gartner/AnatomyBite). boards.json
+      signature.retention_platform_v5 x19 + boards.html line rendered.
 - [ ] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
 - [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
 - [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
