@@ -26,21 +26,21 @@
   main{max-width:1180px;margin:0 auto;padding:8px 16px 64px}
   .std{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:18px 0 8px}
   .std h2{margin:0 0 4px;font-size:17px}
-  .std h3{margin:18px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:#c9c9c9}
+  .std h3{margin:18px 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#c9c9c9}
   .std p{margin:6px 0;color:#d8d8d8;max-width:75ch}
   .std summary{cursor:pointer;font-size:16px;font-weight:600;padding:2px 0}
   .std summary span{color:#d8d8d8;font-weight:400;font-size:14px}
   #boardgrid{display:flex;flex-wrap:wrap;gap:8px;padding:12px 2px 4px}
-  .bicon{position:relative;width:104px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
-  .bicon img{width:104px;height:104px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
-  .bicon .bnum{position:absolute;top:80px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 12.5px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
+  .bicon{position:relative;width:132px;display:block;flex:0 0 auto;touch-action:manipulation;text-decoration:none}
+  .bicon img{width:132px;height:132px;object-fit:cover;display:block;border-radius:10px;border:1px solid #2c2c2c}
+  .bicon .bnum{position:absolute;top:106px;left:0;background:rgba(0,0,0,.78);color:#f2f2f2;font:600 13px ui-monospace,Menlo,monospace;padding:2px 6px;border-top-right-radius:6px}
   .bicon:hover{border-color:#8a8a8a}
   .bicon.cur img{outline:2px solid #f2f2f2;outline-offset:1.5px}
-  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.75em;font-size:13px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
+  .bname{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em;font-size:12.5px;color:#e6e6e6;text-align:center;margin-top:4px;line-height:1.25;overflow-wrap:break-word;word-break:normal}
   table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
   th,td{border-top:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
   th{color:#c9c9c9;font-weight:600;white-space:nowrap}
-  td code{font:12.5px ui-monospace,Menlo,monospace}
+  td code{font:13px ui-monospace,Menlo,monospace}
   .note{font-size:13.5px;color:#c9c9c9}
   section.vid{margin-top:34px;scroll-margin-top:66px}
   .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
@@ -53,7 +53,7 @@
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
   .panel{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
   .vhead video{width:100%;max-width:560px;border-radius:10px;display:block;background:#000;margin-top:10px}
-  .vhead .hint{color:#c9c9c9;font-size:13px;margin-top:6px}
+  .vhead .hint{color:#d8d8d8;font-size:13.5px;margin-top:6px}
   .panel{position:relative;cursor:pointer}
   .seek{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.74);color:#f2f2f2;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:13px;font-family:ui-monospace,Menlo,monospace;z-index:2;cursor:pointer;touch-action:manipulation}
   .panel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
@@ -61,15 +61,15 @@
   .prow{display:flex;flex-wrap:wrap;gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:6px;font:12.5px ui-monospace,Menlo,monospace;color:#e6e6e6}
   .prow b{color:var(--ink)}
   .an{margin-top:8px;border-top:1px solid var(--line);padding-top:7px}
-  .an .k{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
+  .an .k{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:4px}
   .pal{display:flex;height:14px;border-radius:3px;overflow:hidden;margin:2px 0 7px}
   .pal span{display:block;height:100%}
   .chiprow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 2px}
-  .chip{font-size:12.5px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
+  .chip{font-size:13px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border-radius:20px;border:1px solid}
   .tag{font-size:12.5px;padding:2px 7px;border-radius:20px;border:1px solid var(--line);color:#c9c9c9}
   .tag b{color:var(--txt);font-weight:600}
-  .gapline{font-size:12.5px;color:#e3c565;margin-top:4px}
-  .mrow{margin:6px 0;font-size:12.5px;color:#d8d8d8}
+  .gapline{font-size:13px;color:#e3c565;margin-top:4px}
+  .mrow{margin:6px 0;font-size:13px;color:#d8d8d8}
   .mhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:3px}
   .mrow .ml{text-transform:uppercase;letter-spacing:.07em;font-size:12.5px}
   .mtrack{position:relative;height:6px;background:#262626;border-radius:3px}
@@ -78,7 +78,7 @@
   .bmark{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:#f2f2f2}
   .mrow .mv{color:var(--txt);white-space:nowrap}
   .f{margin:5px 0}
-  .f .k{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
+  .f .k{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#c9c9c9;margin-bottom:1px}
   .err{color:#ff7b72;padding:20px 0}
   footer{color:#c9c9c9;font-size:13px;margin-top:48px;border-top:1px solid var(--line);padding-top:12px}
   #recipes p, #recipes li { color: #d8d8d8; font-size: 15px; line-height: 1.55; }
@@ -282,7 +282,7 @@ fetch('boards.json').then(r=>r.json()).then(d=>{
     let topfh='';
     if(bidx>0) topfh+=`<a class="navbtn" href="#${sorted[bidx-1].id}">← Board ${sorted[bidx-1].board} · ${sorted[bidx-1].account.split(' /')[0]}</a> `;
     if(bidx<sorted.length-1) topfh+=`<a class="navbtn" href="#${sorted[bidx+1].id}">Board ${sorted[bidx+1].board} · ${sorted[bidx+1].account.split(' /')[0]} →</a>`;
-    sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>
+    sec.innerHTML=`<div class="vhead"><h2>Board ${v.board} · ${v.account} — ${v.title}</h2>
       <div class="meta">Card ${String(v.board).padStart(2,'0')} on the watch board · ${v.platform} · ${v.duration} · ${fmtViews(v.views)} · ${v.shots.length} shots</div>
       <p class="form">${topfh}</p>
       <video controls preload="none" playsinline src="videos/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.mp4" poster="posters/${v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0')}.jpg"></video>
@@ -333,7 +333,7 @@ ${v.signature.color_drift ? `<b>Colour drift (P8, AI boards).</b> Panel-mean ΔE
       p.addEventListener('click',()=>{ const vid=sec.querySelector('video'); if(!vid) return; const parts=s.tc_in.split(':'); vid.currentTime=(+parts[0])*60+(+parts[1]); vid.play(); const r=vid.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) vid.scrollIntoView({block:'center',behavior:'smooth'}); });
       g.appendChild(p);
     });
-    sec.appendChild(g);
+    const hintEl=sec.querySelector('.vhead .hint'); if(hintEl){ hintEl.after(g); } else { sec.appendChild(g); }
     const foot=document.createElement('div'); foot.className='boardfoot';
     const idx=sorted.indexOf(v);
     let fh='';

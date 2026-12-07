@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (42 files)
+## Layer 3 — The research archive, mirrored in full (59 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -96,6 +96,17 @@ are reported, never endorsed.
 | [viral-operational-integration-2026-12-07.md](archive/reports/viral-operational-integration-2026-12-07.md) | Viral operational integration map — Phase V5 blocks + adjudications (2026-12-07) | 9 KB |
 | [wave2-expansion-2026-12-06.md](archive/reports/wave2-expansion-2026-12-06.md) | Wave 2 expansion — most-followed accounts (2026-12-06, evening) | 3 KB |
 
+| [deconstruction-shot-analysis-remaining-2026-12-07.md](archive/reports/deconstruction-shot-analysis-remaining-2026-12-07.md) | Shot analysis v3 — the remaining boards' hand-coding (function, Murch priority, Block component, gaps), completing the 19-board set | 4 KB |
+| [deconstruction-v4-8-v4-9-hooks-gaps-2026-12-07.md](archive/reports/deconstruction-v4-8-v4-9-hooks-gaps-2026-12-07.md) | V4-8/V4-9 — the 10-type hook codebook (two coders, agreement scores) + the 21-entry curiosity-gap ledger | 3 KB |
+| [deconstruction-v4-10-v4-11-claims-cta-2026-12-07.md](archive/reports/deconstruction-v4-10-v4-11-claims-cta-2026-12-07.md) | V4-10/V4-11 — claim instruments (garlic set) + the call-to-action coded as fields | 5 KB |
+| [deconstruction-v4-12-v4-14-provenance-drift-comparability-2026-12-07.md](archive/reports/deconstruction-v4-12-v4-14-provenance-drift-comparability-2026-12-07.md) | V4-12/V4-13/V4-14 — provenance (C2PA states, IPTC classes), frame-drift seams and comparability rules per board | 7 KB |
+| [reference-extractions-2026-12-07.md](archive/reports/reference-extractions-2026-12-07.md) | Reference extractions — the usable rules pulled first-hand from the operational database's sources, with the coverage ledger and its downgrades | 8 KB |
+| [shot-analysis-v3-2026-12-07.md](archive/reports/shot-analysis-v3-2026-12-07.md) | Shot analysis v3 — every panel joined with measured palette, speech coverage, boundary score and text count from the researched systems | 4 KB |
+| [r0-ffprobe-audit-2026-12-07.json](archive/reports/r0-ffprobe-audit-2026-12-07.json) | R0 audit (JSON) — ffprobe record for every board video file: codec, frame rate, frame count, duration | 19 KB |
+| [r0-librosa-sensitivity-2026-12-07.json](archive/reports/r0-librosa-sensitivity-2026-12-07.json) | R0 audit (JSON) — librosa tempo sensitivity: the stored BPM against window and prior variants, per board | 3 KB |
+| [r0-vfrdet-2026-12-07.json](archive/reports/r0-vfrdet-2026-12-07.json) | R0 audit (JSON) — vfrdet variable-frame-rate readings per board video file | 2 KB |
+| [v4-2-data/](archive/reports/v4-2-data/) | Folder — V4-2 cut-detection supporting data (frame stats, scene scores, raw collection) | — |
+
 ## Layer 4 — The datasets (10 CSV indexes)
 Extracted from the reports; where a CSV and a report disagree, the
 report wins.
@@ -135,3 +146,7 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
    source blob — 39/39 identical.
 3. Reachability: this index and the database page were opened on
    GitHub after push and render publicly.
+4. Addendum (2026-12-07, nav-UX round 7): the mirror has since grown to
+   59 files + the v4-2-data folder in reports/; every file is now listed
+   in the Layer 3 table above (the 02:05 CT counts in item 1 are the
+   record of that sync, kept as written).

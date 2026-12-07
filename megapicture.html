@@ -2,13 +2,13 @@
 <title>Megapicture — every post side by side · Watch Board</title><style>
 body{font-family:system-ui,sans-serif;margin:0 auto;padding:0 20px 40px;max-width:1200px;background:#0e0e0e;color:#f2f2f2} a{color:#9ecbff} .topnav{position:sticky;top:0;background:rgba(14,14,14,.96);border-bottom:1px solid #262626;padding:10px 0;display:flex;gap:8px;align-items:center;z-index:5} .topnav b{font-size:17px;margin-right:8px} .topnav a{background:#1b1b1b;color:#e6e6e6;border:1px solid #2c2c2c;border-radius:999px;padding:7px 14px;font-size:13.5px;text-decoration:none;display:inline-block} figure{display:inline-block;margin:4px;vertical-align:top}
 figure img{width:130px;display:block} .strip figure img[src*="megapicture"]{width:104px}
-figcaption{font-size:13px;max-width:150px;color:#c9c9c9;line-height:1.35} table{border-collapse:collapse} td,th{border:1px solid #333;padding:7px;font-size:14px;vertical-align:top} th{background:#1b1b1b}
-.lane{display:flex;gap:8px;align-items:center;margin:3px 0} .lname{width:230px;font-size:13px;color:#e6e6e6}
+figcaption{font-size:13.5px;max-width:150px;color:#c9c9c9;line-height:1.35} table{border-collapse:collapse} td,th{border:1px solid #333;padding:7px;font-size:14px;vertical-align:top} th{background:#1b1b1b}
+.lane{display:flex;gap:8px;align-items:center;margin:3px 0} .lname{width:230px;font-size:13.5px;color:#e6e6e6}
 .track{position:relative;flex:1;height:14px;background:#262626} .bar{position:absolute;top:2px;height:10px;background:#356}
-section{border-top:2px solid #444;margin-top:28px;padding-top:8px}.skip{position:absolute;left:-999px;top:0;background:#f2f2f2;color:#111;padding:10px 16px;z-index:50;font-size:14px}.skip:focus{left:8px;top:8px} th{position:sticky;top:54px;background:#1b1b1b;z-index:3} .tablewrap{overflow-x:auto} @media (min-width:700px){.tablewrap{overflow:visible}} @media (max-width:699px){.tablewrap th{position:static}}
+section{border-top:2px solid #444;margin-top:28px;padding-top:8px}.skip{position:absolute;left:-999px;top:0;background:#f2f2f2;color:#111;padding:10px 16px;z-index:50;font-size:14px}.skip:focus{left:8px;top:8px} #hooktable td img{width:84px;height:118px;object-fit:cover;display:block} #hooktable td:nth-child(3),#hooktable td:nth-child(4),#hooktable td:nth-child(5){white-space:nowrap} th{position:sticky;top:54px;background:#1b1b1b;z-index:3} .tablewrap{overflow-x:auto} @media (min-width:700px){.tablewrap{overflow:visible}} @media (max-width:699px){.tablewrap th{position:static}}
 nav[aria-label="Jump to a post"] a{display:inline-block;border:1px solid #2c2c2c;background:#1b1b1b;border-radius:999px;padding:5px 11px;text-decoration:none}
 .seclink{margin:2px 0 8px;font-size:13.5px} .seclink a{color:#f2f2f2}
-@media (max-width:700px){ nav[aria-label="Jump to a post"]{flex-wrap:nowrap !important;overflow-x:auto;white-space:nowrap;padding-bottom:6px} }
+nav[aria-label="Jump to a post"]{flex-wrap:nowrap !important;overflow-x:auto;white-space:nowrap;padding-bottom:6px} nav[aria-label="Jump to a post"] a{flex:0 0 auto}
 </style></head><body>
 <a class="skip" href="#hooktable">Skip to the hook table</a>
 <div class="topnav"><b>Megapicture</b><a href="index.html">Watch board</a><a href="boards.html">Boards</a></div>
@@ -16,6 +16,7 @@ nav[aria-label="Jump to a post"] a{display:inline-block;border:1px solid #2c2c2c
 <p style="font-size:16px;line-height:1.5">All 19 storyboarded posts laid out together: each one's first frames, its timing lanes, and how its first three seconds hook a viewer — so the posts can be compared at a glance instead of opened one by one.</p>
 <p>Below the table, each post gets its own strip: its shot frames, the frame right after each cut, and lanes showing when its speech, on-screen text and sound happen — so posts can be compared without opening them one by one. Every picture is labelled with its time in the post. The hook words in the table are two readers’ judgements, not measurements. Full data: <a href="megapicture.json">data file (JSON)</a> · <a href="megapicture-audit.json">field-by-field audit (JSON)</a> · <a href="boards.html">the 19 boards, one by one</a></p>
 <p>Corpus: 19 boards · 113 panel stills · 318 boundary frames · 0 extraction failures.</p>
+<p style="margin:10px 0 2px"><input id="mfilter" type="search" placeholder="Filter posts — account or topic…" aria-label="Filter posts" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="mcount" style="font-size:13.5px;color:#c9c9c9"></span> <button id="mclear" type="button" style="display:none;font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid #6a6a6a;background:#262626;color:#f2f2f2;cursor:pointer">Clear filter</button></p>
 <nav aria-label="Jump to a post" style="font-size:13.5px;line-height:1.5;margin:10px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><b>Jump to a post:</b> <a href="#01-carvalho">01 · Carvalho</a><a href="#02-foodsciencebabe">02 · Food Science Babe</a><a href="#04-tardibabe">04 · Tardibabe</a><a href="#05-massspec">05 · MassSpecEverything</a><a href="#06-alittlebityummy">06 · A Little Bit Yummy</a><a href="#07-perez">07 · Pérez Colmenero</a><a href="#08-ihl">08 · Inside Human Lab</a><a href="#09-foodactions">09 · FoodActions</a><a href="#10-smartfood">10 · Smart Food</a><a href="#11-foodiefun">11 · Foodie Fun</a><a href="#12-zack">12 · Zack D. Films</a><a href="#13-gartner">13 · Dr. Gartner</a><a href="#14-insidebody">14 · InsideBody Lab 1</a><a href="#15-yuka">15 · Yuka</a><a href="#16-parrish">16 · Parrish / FlavCity</a><a href="#17-bowring">17 · Dr. Bowring</a><a href="#18-iybdaily">18 · Inside Your Body Daily</a><a href="#19-insideyourbody">19 · Inside Your Body</a><a href="#20-anatomybite">20 · AnatomyBite</a></nav>
 <details><summary style="font-size:15px;cursor:pointer;padding:6px 0"><b>How to read this page</b> — the lanes and the A / B columns, in plain words</summary><p><b>The lanes under each post below:</b> SHOT — the camera shots · SPEECH — words spoken · TEXT · words on screen · MUSIC-SFX — music and sound effects · INSET-GRAPHIC — a picture inside the picture · CTA — a call to action (“follow”, “comment”…). Each bar’s length shows how much of the post that lane covers.</p><p><b>How to read the A / B columns:</b> two readers coded each post’s first three seconds independently — A from the storyboard, B from the transcript and on-screen text. <i>claim</i> = opens with a claim · <i>question</i> = opens with a question · <i>face</i> = a face fills the frame · <i>anomaly</i> = something looks strange · <i>motion</i> = camera or subject moving · <i>text-led</i> = big on-screen words carry the hook · <i>contrast</i> = a before/after or side-by-side · <i>none</i> = that channel does nothing in the first three seconds.</p></details>
 <h2>Hook stack — all 19 posts aligned at t=0 (0–3 s window)</h2>
@@ -54,6 +55,29 @@ nav[aria-label="Jump to a post"] a{display:inline-block;border:1px solid #2c2c2c
     if (/^[\d.]+$/.test(t)) last.textContent = parseFloat(t).toFixed(1) + ' s';
     else if (t === 'none found') last.textContent = 'no cut in first 3 s';
   });
+</script>
+<script>
+(function(){
+  var box=document.getElementById('mfilter'), cnt=document.getElementById('mcount'), clr=document.getElementById('mclear');
+  if(!box) return;
+  var chips=[...document.querySelectorAll('nav[aria-label="Jump to a post"] a')];
+  var secs=[...document.querySelectorAll('section[id]')];
+  var rows=[...document.querySelectorAll('#hooktable tr')].slice(1);
+  function apply(){
+    var q=box.value.trim().toLowerCase(), n=0;
+    secs.forEach(function(sec){
+      var hit=!q||sec.textContent.toLowerCase().includes(q);
+      sec.style.display=hit?'':'none'; if(hit)n++;
+      chips.forEach(function(a){ if(a.getAttribute('href')==='#'+sec.id) a.style.display=hit?'':'none'; });
+      rows.forEach(function(r){ var a=r.querySelector('td:nth-child(2) a'); if(a && a.getAttribute('href').split('#')[1]===sec.id) r.style.display=hit?'':'none'; });
+    });
+    cnt.textContent=q? n+' of '+secs.length+' posts':'';
+    clr.style.display=q?'':'none';
+    if(q && n===0) cnt.textContent='No posts match — try another word, or clear the filter.';
+  }
+  box.addEventListener('input',apply);
+  clr.addEventListener('click',function(){ box.value=''; apply(); box.focus(); });
+})();
 </script>
 </body></html>
 <a href="#top" id="mtotop" style="position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:#f2f2f2;color:#111;display:flex;align-items:center;justify-content:center;font-size:19px;text-decoration:none;z-index:9" aria-label="Back to top">↑</a>
