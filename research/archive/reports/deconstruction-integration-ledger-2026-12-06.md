@@ -234,9 +234,23 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       boards.json signature.cut_scores on all 19 + meta.verification rewritten;
       boards.html renders the Cut scores line + retired language; live
       screenshot verification in the run report.
-- [ ] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
+- [x] V4-3/V4-5 Cinemetrics tables (shots/beats/events separate; n/ASL/median/SD/sequence;
       scale shares per shot AND per second) + field redefinitions (SIZE ratio + cut-lines,
       CAMERA split, ANGLE 3 axes, TRANS = 4 relations + join mechanism, Murch ordinal)
+      — DONE 2026-12-07 02:36 run: script ~/workspace/tools/v4_3_5_cinemetrics.py;
+      public dataset cinemetrics.json; full report
+      reports/deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md. Shots (113 panels),
+      beats (V4-2 intervals; Carvalho 127 intervals ASL 6.877 vs panel ASL 87.3) and
+      events (stored counts + timed overlay candidates; text timing n/d to V4-7) are
+      separate tables. Per-second scale shares recomputed under a stated primary-scale
+      rule — stored triple-check values (method not retained) differ on 7/19 boards and
+      are superseded with per-board reconciliation notes. SIZE: cut-line anchors +
+      subject-height ratio n/d (no segmentation instrument). ANGLE: viewpoint stated
+      75/113 (frontal 71), height 41/113 (eye level 32) — axes separated, old combined
+      tally retired. CAMERA Salt rule: 18/113 count as movement, 95 excluded.
+      TRANS: join mechanism (cut 64 / continuous 22 / end 19 / jump 5 / dissolve-label 3)
+      + graphic/rhythmic relations coded, spatial/temporal n/d where prose does not
+      code them. Murch ordinal only. Rendered on boards.html, screenshot-verified.
 - [ ] V4-4 tiers SHOT/BEAT/SPEECH/TEXT/MUSIC-SFX/INSET/CTA, ELAN-typed; OTIO export
       with namespaced metadata; slug-keyed throughout
 - [ ] V4-6/V4-7 sound tier (segmentation, word alignment, ebur128 ducking, cut-to-beat
@@ -267,7 +281,9 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
       (speaker ID + non-speech info as discriminators) from panel evidence.
 - [ ] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
       dispersion) per spoken board; fill voice fields computationally.
-- [ ] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
+- [x] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
+      — DONE 2026-12-07 02:36 run with V4-3: signature.cinemetrics.scale_transition_matrix_full
+      on all 19 boards (primary-scale pairs over the panel sequence); also in cinemetrics.json.
 - [ ] RECIPE HONESTY (Phase 4, pulled forward as a note): element tiering
       (observed n=1 / replicated >=3 / tested) on all nine recipes; Zack recipe reworded
       (scale oscillation within stages; gaps implied, per the gap ledger); Murch reframed
@@ -277,9 +293,12 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
 
 
 ## Reference-audit amendments (2026-12-07 01:05, from reports/reference-audit-2026-12-07.md)
-- [ ] CAMERA recode under Salt's rule: movement counts only >10deg pan/tilt or true
+- [x] CAMERA recode under Salt's rule: movement counts only >10deg pan/tilt or true
       translation; reframing excluded; scale fields gain "relative to copy framing"
       qualifier (Phase 3 / V4-5 pass).
+      — DONE 2026-12-07 02:36 run with V4-5: per-shot camera_structured (movement /
+      mechanism / salt_counts_as_movement) on all 113 panels; corpus 18/113 count,
+      95 excluded; every size_structured carries the relative-to-copy qualifier.
 - [ ] GAP LEDGER payoff field: every gap coded pays-off / deflates / reopens
       (Loewenstein disappointment clause), alongside explicit/implied + open/close times.
 - [ ] CAUSAL-LAYER SCOPE RULE: predicted effects are labelled hypotheses with corpus

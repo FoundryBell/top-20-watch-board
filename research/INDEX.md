@@ -60,6 +60,7 @@ are reported, never endorsed.
 | [deconstruction-r0-gate-2026-12-07.md](archive/reports/deconstruction-r0-gate-2026-12-07.md) | R0 research gate — sources verified first-hand, tool feasibility, 46-file timeline audit (2026-12-07) | 12 KB |
 | [deconstruction-v4-1-exact-time-2026-12-07.md](archive/reports/deconstruction-v4-1-exact-time-2026-12-07.md) | V4-1 exact time — PTS timelines for all 46 files, loop reconciliation (2026-12-07) | 4 KB |
 | [deconstruction-v4-2-cut-scores-2026-12-07.md](archive/reports/deconstruction-v4-2-cut-scores-2026-12-07.md) | V4-2 cut scores — ffmpeg scene-score series + PySceneDetect, 337 candidates adjudicated (2026-12-07) | 9 KB |
+| [deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md](archive/reports/deconstruction-v4-3-v4-5-cinemetrics-2026-12-07.md) | V4-3/V4-5 Cinemetrics — shots/beats/events tables, scale shares per shot + per second, SIZE/ANGLE/CAMERA/TRANS redefinitions, Murch ordinal (2026-12-07) | 5 KB |
 | [deconstruction-standard-2026-12-06.md](archive/reports/deconstruction-standard-2026-12-06.md) | Deconstruction standard — how the top posts were made, documented to remake them (2026-12-06) | 4 KB |
 | [field-guide-62-accounts-2026-12-05.md](archive/reports/field-guide-62-accounts-2026-12-05.md) | Food Health Creator Field Guide — 62 Accounts (supplied material, 2026-12-05) | 42 KB |
 | [film-language-patterns-2026-12-06.md](archive/reports/film-language-patterns-2026-12-06.md) | Film language, editing patterns, and the documentation gaps — Dec 6, 2026 | 11 KB |

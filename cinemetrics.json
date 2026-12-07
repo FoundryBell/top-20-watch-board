@@ -1,0 +1,1366 @@
+{
+ "instrument": "V4-3/V4-5 (2026-12-07): shots table = human logged panels (durations are the panel dur strings, whole seconds, as published); beats table = intervals between V4-2 adjudicated cut/jump-cut candidate timestamps in cut-scores.json (0 and PTS duration as outer bounds); events table = V4-2 caption-pop/overlay candidates (timed) + signature.text_events count (untimed, timing n/d until V4-7 OCR tier). Scale shares: per-shot = count share of primary scale; per-second = duration-weighted primary scale (multi-scale panels coded by their first/primary scale; the secondary scale's dwell is n/d). Subject-height ratio: n/d on every shot \u2014 no segmentation/tracking instrument in the local files; panel stills are one frame, not the shot. SIZE ships with its anatomical cut-line anchor (definition, not measurement) and the 'relative to copy framing' qualifier (Salt). Script: tools/v4_3_5_cinemetrics.py.",
+ "boards": {
+  "16-parrish": {
+   "shots_table": {
+    "n": 6,
+    "asl_mean_s": 9.833,
+    "median_s": 9.0,
+    "sd_s": 1.213,
+    "min_s": 9.0,
+    "max_s": 12.0,
+    "sequence_s": [
+     9.0,
+     9.0,
+     9.0,
+     9.0,
+     12.0,
+     11.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 29,
+    "asl_mean_s": 2.045,
+    "median_s": 2.002,
+    "sd_s": 1.105,
+    "min_s": 0.601,
+    "max_s": 5.272,
+    "sequence_s": [
+     1.001,
+     2.703,
+     0.834,
+     1.435,
+     2.169,
+     2.436,
+     1.101,
+     2.569,
+     2.069,
+     2.136,
+     1.468,
+     0.634,
+     1.969,
+     2.336,
+     1.935,
+     5.272,
+     3.804,
+     2.97,
+     0.867,
+     2.035,
+     2.002,
+     2.236,
+     4.438,
+     1.435,
+     0.601,
+     3.17,
+     2.002,
+     1.034,
+     0.634
+    ],
+    "n_boundaries": 28,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 0,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 17,
+    "MS": 83
+   },
+   "scale_share_per_second_pct": {
+    "CU": 19,
+    "MS": 81
+   },
+   "scale_transition_matrix_full": {
+    "MS>MS": 4,
+    "MS>CU": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "12-zack": {
+   "shots_table": {
+    "n": 5,
+    "asl_mean_s": 6.2,
+    "median_s": 6.0,
+    "sd_s": 0.98,
+    "min_s": 5.0,
+    "max_s": 8.0,
+    "sequence_s": [
+     6.0,
+     6.0,
+     8.0,
+     6.0,
+     5.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 1,
+    "asl_mean_s": 31.031,
+    "median_s": 31.031,
+    "sd_s": 0.0,
+    "min_s": 31.031,
+    "max_s": 31.031,
+    "sequence_s": [
+     31.031
+    ],
+    "n_boundaries": 0,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 0,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 20,
+    "CU": 40,
+    "MS": 20,
+    "FS": 20
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 19,
+    "CU": 45,
+    "MS": 19,
+    "FS": 16
+   },
+   "scale_transition_matrix_full": {
+    "MS>CU": 1,
+    "CU>CU": 1,
+    "CU>ECU": 1,
+    "ECU>FS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'CU': 65, 'ECU': 19, 'FS': 16}, recomputed {'ECU': 19, 'CU': 45, 'MS': 19, 'FS': 16}"
+  },
+  "13-gartner": {
+   "shots_table": {
+    "n": 5,
+    "asl_mean_s": 7.6,
+    "median_s": 8.0,
+    "sd_s": 1.497,
+    "min_s": 6.0,
+    "max_s": 10.0,
+    "sequence_s": [
+     10.0,
+     6.0,
+     8.0,
+     8.0,
+     6.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 12,
+    "asl_mean_s": 3.158,
+    "median_s": 1.85,
+    "sd_s": 2.756,
+    "min_s": 0.8,
+    "max_s": 10.933,
+    "sequence_s": [
+     10.933,
+     1.133,
+     3.7,
+     1.4,
+     1.533,
+     0.8,
+     3.1,
+     6.1,
+     2.067,
+     1.633,
+     3.867,
+     1.633
+    ],
+    "n_boundaries": 11,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 5,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 20,
+    "MS": 40,
+    "FS": 40
+   },
+   "scale_share_per_second_pct": {
+    "CU": 16,
+    "MS": 37,
+    "FS": 47
+   },
+   "scale_transition_matrix_full": {
+    "FS>MS": 1,
+    "MS>MS": 1,
+    "MS>FS": 1,
+    "FS>CU": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'CU': 42, 'MS': 37, 'FS': 21}, recomputed {'CU': 16, 'MS': 37, 'FS': 47}"
+  },
+  "17-bowring": {
+   "shots_table": {
+    "n": 7,
+    "asl_mean_s": 4.143,
+    "median_s": 3.0,
+    "sd_s": 1.641,
+    "min_s": 2.0,
+    "max_s": 6.0,
+    "sequence_s": [
+     3.0,
+     3.0,
+     6.0,
+     3.0,
+     6.0,
+     6.0,
+     2.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 11,
+    "asl_mean_s": 2.669,
+    "median_s": 1.868,
+    "sd_s": 2.293,
+    "min_s": 0.033,
+    "max_s": 7.508,
+    "sequence_s": [
+     3.937,
+     1.868,
+     2.936,
+     4.371,
+     0.067,
+     1.802,
+     5.339,
+     1.101,
+     0.033,
+     0.4,
+     7.508
+    ],
+    "n_boundaries": 10,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 7,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 14,
+    "MCU": 43,
+    "MS": 14,
+    "FS": 29
+   },
+   "scale_share_per_second_pct": {
+    "CU": 10,
+    "MCU": 48,
+    "MS": 10,
+    "FS": 31
+   },
+   "scale_transition_matrix_full": {
+    "MS>CU": 1,
+    "CU>MCU": 1,
+    "MCU>FS": 2,
+    "FS>MCU": 2
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "14-insidebody": {
+   "shots_table": {
+    "n": 7,
+    "asl_mean_s": 4.286,
+    "median_s": 3.0,
+    "sd_s": 1.485,
+    "min_s": 3.0,
+    "max_s": 6.0,
+    "sequence_s": [
+     3.0,
+     3.0,
+     6.0,
+     6.0,
+     6.0,
+     3.0,
+     3.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 5,
+    "asl_mean_s": 6.007,
+    "median_s": 5.466,
+    "sd_s": 2.47,
+    "min_s": 2.767,
+    "max_s": 10.0,
+    "sequence_s": [
+     2.767,
+     7.267,
+     10.0,
+     4.533,
+     5.466
+    ],
+    "n_boundaries": 4,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 0,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 29,
+    "CU": 43,
+    "MS": 14,
+    "FS": 14
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 30,
+    "CU": 50,
+    "MS": 10,
+    "FS": 10
+   },
+   "scale_transition_matrix_full": {
+    "MS>ECU": 1,
+    "ECU>CU": 2,
+    "CU>CU": 1,
+    "CU>ECU": 1,
+    "CU>FS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "07-perez": {
+   "shots_table": {
+    "n": 6,
+    "asl_mean_s": 9.333,
+    "median_s": 10.0,
+    "sd_s": 2.749,
+    "min_s": 6.0,
+    "max_s": 12.0,
+    "sequence_s": [
+     6.0,
+     6.0,
+     12.0,
+     12.0,
+     12.0,
+     8.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 1,
+    "asl_mean_s": 55.8,
+    "median_s": 55.8,
+    "sd_s": 0.0,
+    "min_s": 55.8,
+    "max_s": 55.8,
+    "sequence_s": [
+     55.8
+    ],
+    "n_boundaries": 0,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 6,
+    "n_timed_overlay_events": 6,
+    "timed_overlay_events_s": [
+     4.5,
+     13.1333,
+     24.4,
+     35.4,
+     45.9333,
+     52.7667
+    ],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "MCU": 100
+   },
+   "scale_share_per_second_pct": {
+    "MCU": 100
+   },
+   "scale_transition_matrix_full": {
+    "MCU>MCU": 5
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "08-ihl": {
+   "shots_table": {
+    "n": 5,
+    "asl_mean_s": 6.2,
+    "median_s": 6.0,
+    "sd_s": 0.4,
+    "min_s": 6.0,
+    "max_s": 7.0,
+    "sequence_s": [
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     7.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 6,
+    "asl_mean_s": 5.111,
+    "median_s": 3.866,
+    "sd_s": 3.585,
+    "min_s": 1.867,
+    "max_s": 12.267,
+    "sequence_s": [
+     4.3,
+     12.267,
+     2.067,
+     3.433,
+     6.733,
+     1.867
+    ],
+    "n_boundaries": 5,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 5,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 20,
+    "CU": 80
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 19,
+    "CU": 81
+   },
+   "scale_transition_matrix_full": {
+    "ECU>CU": 1,
+    "CU>CU": 3
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "01-carvalho": {
+   "shots_table": {
+    "n": 10,
+    "asl_mean_s": 87.3,
+    "median_s": 90.0,
+    "sd_s": 20.189,
+    "min_s": 33.0,
+    "max_s": 120.0,
+    "sequence_s": [
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     90.0,
+     120.0,
+     90.0,
+     90.0,
+     33.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 127,
+    "asl_mean_s": 6.877,
+    "median_s": 3.77,
+    "sd_s": 8.646,
+    "min_s": 0.934,
+    "max_s": 63.597,
+    "sequence_s": [
+     4.805,
+     6.607,
+     2.002,
+     2.402,
+     2.736,
+     7.007,
+     1.502,
+     3.437,
+     1.602,
+     1.568,
+     2.936,
+     7.641,
+     8.575,
+     4.438,
+     2.736,
+     3.337,
+     2.069,
+     1.034,
+     4.571,
+     8.508,
+     29.296,
+     3.103,
+     8.308,
+     4.071,
+     5.472,
+     1.368,
+     3.837,
+     7.574,
+     3.904,
+     26.059,
+     6.74,
+     2.136,
+     2.035,
+     19.419,
+     9.943,
+     1.668,
+     0.934,
+     1.101,
+     5.405,
+     3.771,
+     46.446,
+     6.573,
+     18.585,
+     8.776,
+     2.936,
+     12.512,
+     2.135,
+     1.735,
+     0.934,
+     8.842,
+     4.004,
+     3.237,
+     10.744,
+     7.074,
+     26.093,
+     3.237,
+     3.704,
+     4.805,
+     3.637,
+     21.155,
+     1.902,
+     1.134,
+     22.789,
+     6.273,
+     1.935,
+     1.935,
+     3.47,
+     26.059,
+     1.268,
+     2.369,
+     2.236,
+     2.102,
+     1.535,
+     3.504,
+     2.202,
+     2.869,
+     3.237,
+     3.17,
+     1.435,
+     8.675,
+     3.77,
+     12.446,
+     7.374,
+     20.621,
+     6.506,
+     63.597,
+     24.057,
+     5.339,
+     1.769,
+     3.77,
+     3.37,
+     2.269,
+     3.236,
+     2.069,
+     1.868,
+     6.473,
+     2.202,
+     10.978,
+     2.369,
+     10.01,
+     6.273,
+     3.17,
+     2.402,
+     0.968,
+     18.252,
+     2.803,
+     3.003,
+     2.669,
+     6.44,
+     13.447,
+     12.045,
+     7.207,
+     7.808,
+     5.906,
+     6.64,
+     4.338,
+     14.748,
+     1.935,
+     1.735,
+     6.94,
+     1.435,
+     1.835,
+     1.602,
+     6.039,
+     2.936,
+     6.907,
+     6.84
+    ],
+    "n_boundaries": 126,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 9,
+    "n_timed_overlay_events": 3,
+    "timed_overlay_events_s": [
+     434.2004,
+     528.5947,
+     530.9304
+    ],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "MS": 40,
+    "FS": 60
+   },
+   "scale_share_per_second_pct": {
+    "MS": 35,
+    "FS": 65
+   },
+   "scale_transition_matrix_full": {
+    "MS>FS": 1,
+    "FS>FS": 5,
+    "FS>MS": 1,
+    "MS>MS": 2
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'MS': 45, 'FS': 45, 'ECU': 10}, recomputed {'MS': 35, 'FS': 65}"
+  },
+  "04-tardibabe": {
+   "shots_table": {
+    "n": 6,
+    "asl_mean_s": 9.333,
+    "median_s": 9.0,
+    "sd_s": 5.344,
+    "min_s": 4.0,
+    "max_s": 15.0,
+    "sequence_s": [
+     4.0,
+     4.0,
+     14.0,
+     15.0,
+     15.0,
+     4.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 21,
+    "asl_mean_s": 2.687,
+    "median_s": 2.733,
+    "sd_s": 1.236,
+    "min_s": 1.333,
+    "max_s": 6.033,
+    "sequence_s": [
+     4.867,
+     2.9,
+     3.333,
+     2.733,
+     3.933,
+     2.467,
+     1.667,
+     1.333,
+     3.233,
+     1.567,
+     1.333,
+     3.2,
+     1.6,
+     1.667,
+     2.867,
+     1.567,
+     1.633,
+     2.9,
+     1.6,
+     6.033,
+     4.0
+    ],
+    "n_boundaries": 20,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 2,
+    "n_timed_overlay_events": 1,
+    "timed_overlay_events_s": [
+     15.7333
+    ],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 50,
+    "CU": 17,
+    "MS": 17,
+    "FS": 17
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 79,
+    "CU": 7,
+    "MS": 7,
+    "FS": 7
+   },
+   "scale_transition_matrix_full": {
+    "CU>MS": 1,
+    "MS>ECU": 1,
+    "ECU>ECU": 2,
+    "ECU>FS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "19-insideyourbody": {
+   "shots_table": {
+    "n": 6,
+    "asl_mean_s": 12.667,
+    "median_s": 14.0,
+    "sd_s": 3.59,
+    "min_s": 8.0,
+    "max_s": 16.0,
+    "sequence_s": [
+     8.0,
+     12.0,
+     16.0,
+     8.0,
+     16.0,
+     16.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 8,
+    "asl_mean_s": 9.458,
+    "median_s": 8.0,
+    "sd_s": 2.856,
+    "min_s": 7.333,
+    "max_s": 15.467,
+    "sequence_s": [
+     7.767,
+     13.1,
+     7.333,
+     8.0,
+     15.467,
+     8.0,
+     8.0,
+     8.0
+    ],
+    "n_boundaries": 7,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 6,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 33,
+    "CU": 33,
+    "MS": 17,
+    "FS": 17
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 32,
+    "CU": 37,
+    "MS": 11,
+    "FS": 21
+   },
+   "scale_transition_matrix_full": {
+    "MS>CU": 1,
+    "CU>CU": 1,
+    "CU>ECU": 1,
+    "ECU>ECU": 1,
+    "ECU>FS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'ECU': 53, 'FS': 21, 'CU': 16, 'MS': 11}, recomputed {'ECU': 32, 'CU': 37, 'MS': 11, 'FS': 21}"
+  },
+  "05-massspec": {
+   "shots_table": {
+    "n": 4,
+    "asl_mean_s": 15.0,
+    "median_s": 16.0,
+    "sd_s": 1.732,
+    "min_s": 12.0,
+    "max_s": 16.0,
+    "sequence_s": [
+     16.0,
+     12.0,
+     16.0,
+     16.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 16,
+    "asl_mean_s": 3.75,
+    "median_s": 3.737,
+    "sd_s": 2.395,
+    "min_s": 1.067,
+    "max_s": 10.211,
+    "sequence_s": [
+     5.038,
+     1.569,
+     3.57,
+     4.071,
+     3.904,
+     1.368,
+     3.337,
+     4.038,
+     1.067,
+     6.273,
+     10.211,
+     2.002,
+     5.839,
+     5.439,
+     1.201,
+     1.067
+    ],
+    "n_boundaries": 15,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 4,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 100
+   },
+   "scale_share_per_second_pct": {
+    "CU": 100
+   },
+   "scale_transition_matrix_full": {
+    "CU>CU": 3
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "09-foodactions": {
+   "shots_table": {
+    "n": 10,
+    "asl_mean_s": 25.1,
+    "median_s": 24.0,
+    "sd_s": 2.468,
+    "min_s": 23.0,
+    "max_s": 30.0,
+    "sequence_s": [
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     24.0,
+     30.0,
+     30.0,
+     24.0,
+     24.0,
+     23.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 35,
+    "asl_mean_s": 7.173,
+    "median_s": 5.9,
+    "sd_s": 6.057,
+    "min_s": 1.1,
+    "max_s": 25.567,
+    "sequence_s": [
+     16.0,
+     7.7,
+     3.3,
+     2.567,
+     1.467,
+     1.467,
+     1.833,
+     1.1,
+     4.066,
+     6.6,
+     21.167,
+     2.534,
+     6.966,
+     7.333,
+     6.2,
+     25.567,
+     7.667,
+     7.267,
+     2.966,
+     8.4,
+     22.967,
+     6.2,
+     6.933,
+     5.133,
+     5.467,
+     18.567,
+     6.633,
+     2.933,
+     3.634,
+     4.367,
+     5.467,
+     5.9,
+     4.0,
+     3.667,
+     7.034
+    ],
+    "n_boundaries": 34,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 5,
+    "n_timed_overlay_events": 4,
+    "timed_overlay_events_s": [
+     6.1333,
+     11.9667,
+     59.2,
+     197.6
+    ],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 70,
+    "MS": 30
+   },
+   "scale_share_per_second_pct": {
+    "CU": 69,
+    "MS": 31
+   },
+   "scale_transition_matrix_full": {
+    "MS>CU": 2,
+    "CU>CU": 5,
+    "CU>MS": 2
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'CU': 48, 'MS': 31, 'ECU': 22}, recomputed {'CU': 69, 'MS': 31}"
+  },
+  "18-iybdaily": {
+   "shots_table": {
+    "n": 4,
+    "asl_mean_s": 11.75,
+    "median_s": 14.0,
+    "sd_s": 5.309,
+    "min_s": 3.0,
+    "max_s": 16.0,
+    "sequence_s": [
+     12.0,
+     16.0,
+     16.0,
+     3.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 8,
+    "asl_mean_s": 5.818,
+    "median_s": 5.667,
+    "sd_s": 4.302,
+    "min_s": 0.75,
+    "max_s": 13.5,
+    "sequence_s": [
+     6.791,
+     10.125,
+     0.75,
+     1.917,
+     4.542,
+     1.042,
+     13.5,
+     7.876
+    ],
+    "n_boundaries": 7,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 1,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 25,
+    "CU": 50,
+    "FS": 25
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 34,
+    "CU": 60,
+    "FS": 6
+   },
+   "scale_transition_matrix_full": {
+    "CU>ECU": 1,
+    "ECU>CU": 1,
+    "CU>FS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "20-anatomybite": {
+   "shots_table": {
+    "n": 5,
+    "asl_mean_s": 6.6,
+    "median_s": 6.0,
+    "sd_s": 1.625,
+    "min_s": 5.0,
+    "max_s": 9.0,
+    "sequence_s": [
+     5.0,
+     5.0,
+     8.0,
+     6.0,
+     9.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 10,
+    "asl_mean_s": 3.31,
+    "median_s": 2.767,
+    "sd_s": 1.834,
+    "min_s": 1.4,
+    "max_s": 6.0,
+    "sequence_s": [
+     1.4,
+     5.733,
+     3.467,
+     3.334,
+     1.533,
+     6.0,
+     6.0,
+     2.0,
+     1.434,
+     2.2
+    ],
+    "n_boundaries": 9,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 5,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "ECU": 20,
+    "CU": 60,
+    "MS": 20
+   },
+   "scale_share_per_second_pct": {
+    "ECU": 27,
+    "CU": 58,
+    "MS": 15
+   },
+   "scale_transition_matrix_full": {
+    "CU>MS": 1,
+    "MS>CU": 1,
+    "CU>CU": 1,
+    "CU>ECU": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'ECU': 45, 'CU': 39, 'MS': 15}, recomputed {'ECU': 27, 'CU': 58, 'MS': 15}"
+  },
+  "02-foodsciencebabe": {
+   "shots_table": {
+    "n": 4,
+    "asl_mean_s": 54.0,
+    "median_s": 46.5,
+    "sd_s": 22.528,
+    "min_s": 33.0,
+    "max_s": 90.0,
+    "sequence_s": [
+     33.0,
+     37.0,
+     90.0,
+     56.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 17,
+    "asl_mean_s": 12.675,
+    "median_s": 10.301,
+    "sd_s": 7.893,
+    "min_s": 3.668,
+    "max_s": 32.905,
+    "sequence_s": [
+     32.905,
+     9.169,
+     12.301,
+     9.335,
+     11.135,
+     9.735,
+     6.068,
+     10.301,
+     10.502,
+     3.668,
+     31.538,
+     9.468,
+     15.336,
+     17.503,
+     13.635,
+     7.968,
+     4.901
+    ],
+    "n_boundaries": 16,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 4,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "MCU": 100
+   },
+   "scale_share_per_second_pct": {
+    "MCU": 100
+   },
+   "scale_transition_matrix_full": {
+    "MCU>MCU": 3
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "06-alittlebityummy": {
+   "shots_table": {
+    "n": 8,
+    "asl_mean_s": 45.875,
+    "median_s": 46.0,
+    "sd_s": 0.331,
+    "min_s": 45.0,
+    "max_s": 46.0,
+    "sequence_s": [
+     46.0,
+     46.0,
+     46.0,
+     46.0,
+     46.0,
+     46.0,
+     46.0,
+     45.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 1,
+    "asl_mean_s": 366.7,
+    "median_s": 366.7,
+    "sd_s": 0.0,
+    "min_s": 366.7,
+    "max_s": 366.7,
+    "sequence_s": [
+     366.7
+    ],
+    "n_boundaries": 0,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 8,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "MCU": 100
+   },
+   "scale_share_per_second_pct": {
+    "MCU": 100
+   },
+   "scale_transition_matrix_full": {
+    "MCU>MCU": 7
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "10-smartfood": {
+   "shots_table": {
+    "n": 6,
+    "asl_mean_s": 7.5,
+    "median_s": 7.5,
+    "sd_s": 1.5,
+    "min_s": 6.0,
+    "max_s": 9.0,
+    "sequence_s": [
+     6.0,
+     9.0,
+     6.0,
+     6.0,
+     9.0,
+     9.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 14,
+    "asl_mean_s": 3.176,
+    "median_s": 2.183,
+    "sd_s": 2.677,
+    "min_s": 0.166,
+    "max_s": 7.6,
+    "sequence_s": [
+     0.166,
+     2.5,
+     1.367,
+     1.867,
+     0.5,
+     0.267,
+     7.6,
+     6.467,
+     5.3,
+     0.767,
+     5.567,
+     0.266,
+     6.267,
+     5.567
+    ],
+    "n_boundaries": 13,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 6,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 33,
+    "MS": 67
+   },
+   "scale_share_per_second_pct": {
+    "CU": 40,
+    "MS": 60
+   },
+   "scale_transition_matrix_full": {
+    "MS>MS": 3,
+    "MS>CU": 1,
+    "CU>CU": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share",
+   "scale_share_reconciliation": "stored triple-check per-second shares (commit 0b9b4f9, generating method not retained in either repo) differ on this board; the stated primary-scale duration-weighted rule in this script governs from 2026-12-07 V4-3 \u2014 stored was {'MS': 40, 'CU': 40, 'ECU': 20}, recomputed {'CU': 40, 'MS': 60}"
+  },
+  "11-foodiefun": {
+   "shots_table": {
+    "n": 4,
+    "asl_mean_s": 9.5,
+    "median_s": 9.0,
+    "sd_s": 1.5,
+    "min_s": 8.0,
+    "max_s": 12.0,
+    "sequence_s": [
+     9.0,
+     12.0,
+     8.0,
+     9.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 5,
+    "asl_mean_s": 7.587,
+    "median_s": 9.733,
+    "sd_s": 3.779,
+    "min_s": 0.133,
+    "max_s": 10.067,
+    "sequence_s": [
+     0.133,
+     9.733,
+     9.733,
+     10.067,
+     8.267
+    ],
+    "n_boundaries": 4,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 4,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 25,
+    "MS": 75
+   },
+   "scale_share_per_second_pct": {
+    "CU": 21,
+    "MS": 79
+   },
+   "scale_transition_matrix_full": {
+    "MS>MS": 1,
+    "MS>CU": 1,
+    "CU>MS": 1
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  },
+  "15-yuka": {
+   "shots_table": {
+    "n": 5,
+    "asl_mean_s": 5.0,
+    "median_s": 6.0,
+    "sd_s": 1.265,
+    "min_s": 3.0,
+    "max_s": 6.0,
+    "sequence_s": [
+     3.0,
+     6.0,
+     6.0,
+     6.0,
+     4.0
+    ]
+   },
+   "beats_table_detected": {
+    "n": 10,
+    "asl_mean_s": 2.537,
+    "median_s": 2.467,
+    "sd_s": 0.172,
+    "min_s": 2.367,
+    "max_s": 2.934,
+    "sequence_s": [
+     2.433,
+     2.666,
+     2.434,
+     2.667,
+     2.367,
+     2.4,
+     2.5,
+     2.367,
+     2.6,
+     2.934
+    ],
+    "n_boundaries": 9,
+    "note": "detected-shot intervals from V4-2 adjudicated cuts; these are detector shots, not the human panels above"
+   },
+   "events_table": {
+    "n_text_events_stored": 5,
+    "n_timed_overlay_events": 0,
+    "timed_overlay_events_s": [],
+    "text_event_timing": "n/d (text events are counted in the signature but not timestamped until the V4-7 OCR tier)"
+   },
+   "scale_share_per_shot_pct": {
+    "CU": 80,
+    "WS": 20
+   },
+   "scale_share_per_second_pct": {
+    "CU": 88,
+    "WS": 12
+   },
+   "scale_transition_matrix_full": {
+    "WS>CU": 1,
+    "CU>CU": 3
+   },
+   "panel_share_note": "fingerprint.scale_mix_pct is a PANEL (per-shot count) share, relabelled as such; it is not a per-second share"
+  }
+ },
+ "corpus": {
+  "angle_axes": {
+   "viewpoint_counts": {
+    "n/d": 38,
+    "frontal": 71,
+    "overhead": 3,
+    "profile": 1
+   },
+   "height_counts": {
+    "child-height eye level": 6,
+    "n/d (angle string states no height)": 72,
+    "eye level": 32,
+    "overhead / bench level": 3
+   },
+   "n_panels": 113,
+   "note": "viewpoint and height are SEPARATE axes (113 panels). The old combined tally conflated them: frontal is a viewpoint, eye level is a height, and a panel can be both."
+  },
+  "camera_salt": {
+   "counts": {
+    "salt_excluded": 95,
+    "salt_counts": 18
+   },
+   "movement_classes": {
+    "handheld (micro-motion; reframing excluded under Salt rule)": 14,
+    "push-in": 13,
+    "pull-back": 3,
+    "static": 74,
+    "tracking": 6,
+    "zoom (digital punch-in on still/graphic)": 3
+   },
+   "note": "Under Salt's rule only push-in/pull-back/tracking on a physical or generator-simulated scene count as movement; handheld micro-motion, static, locked-off and digital punch-in on stills are excluded \u2014 so the old per-board camera_moving_pct (which counted handheld) is not a Salt movement share."
+  }
+ }
+}
