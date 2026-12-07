@@ -130,8 +130,27 @@ every live change screenshot-verified by Muse personally before it is reported.
       high >0.517 cuts/s): 11 low, 8 mid, 0 high; Parrish highest 0.472.
       boards.json signature.motion_jumpcut x19 + boards.html line rendered,
       screenshot-verified.
-- [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
+- [x] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
       accessibility tier review with speaker-ID and non-speech-info fields
+      — DONE 2026-12-07 07:36 run with the P20 RECODE block below: script
+      ~/workspace/tools/p19_p20_deepen.py; public datasets accessibility-p20.json +
+      synthetic-inventory.json; full report
+      reports/deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md.
+      P20 recode under the proposal's 0-3 definitions (Tier 2 = edited captions
+      WITH speaker ID AND non-speech info, WCAG 1.2.2): Tier 1 x11, Tier 0 x4
+      (Parrish, Zack, MassSpec, IYB Daily), n/a x4 (no speech), Tier 2 x0,
+      Tier 3 x0. Speaker ID in captions 0/19 (17 candidate label hits adjudicated:
+      record labels, segment tag, chart title, brand names); non-speech caption
+      info 0/19; AD/sign 0/19; auto-vs-edited caption origin n/d from copies.
+      Two Phase 1 tiers corrected with reasons: MassSpec 2->0 (its text is
+      headers/UI, 0 caption-of-speech items), IYB Daily 1->0 (form record: no
+      captions in any sampled frame). P19: visual synthetic all shots on the 6
+      trainedAlgorithmic boards; IHL 2/5 (3/5 stock photos); Gartner 5/5 mixed
+      (CGI 5/5 + human head 3/5 + stock insert 1/5); Zack 5/5 human-authored CGI.
+      TTS voice 5/9, human 2/9, none 2/9; music synthetic n/d x9 (no log names
+      a music source, no detector passed R0). boards.json
+      signature.accessibility_p20 x19 + signature.synthetic_inventory x9 +
+      boards.html line rendered, screenshot-verified.
 - [ ] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
       ONLY where comments are publicly readable without login; otherwise n/d, stated
 
@@ -464,8 +483,12 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
 
 
 ## Triple-check blocks (added 2026-12-07 00:45, from Addendum 2 of the v3 standard)
-- [ ] P20 RECODE: accessibility tiers recomputed to the proposal's 0-3 definitions
+- [x] P20 RECODE: accessibility tiers recomputed to the proposal's 0-3 definitions
       (speaker ID + non-speech info as discriminators) from panel evidence.
+      — DONE 2026-12-07 07:36 run with the Phase 3 P19/P20 block above
+      (report: deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md):
+      Tier 1 x11 / Tier 0 x4 / n/a x4 / Tier 2 x0 / Tier 3 x0; both
+      discriminators absent corpus-wide.
 - [ ] P15 DEEPEN: pitch register (librosa pyin F0 median) + prosodic variability (F0
       dispersion) per spoken board; fill voice fields computationally.
 - [x] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
