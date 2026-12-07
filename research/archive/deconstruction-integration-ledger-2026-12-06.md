@@ -810,5 +810,25 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       142 chars, CPS-min 23.7). TX-02/TX-03/TX-04 per-item fields n/d with
       reasons. boards.json signature.cuts_sound_text_v5 x19 + boards.html line
       rendered.
-- [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
+- [x] V5-5 Narrative & motion (NS-01..05, MF-01..03)
+      — DONE 2026-12-07 15:06 run: script ~/workspace/tools/v5_5_narrative_motion.py;
+      public dataset narrative-motion-v5.json; full report
+      reports/deconstruction-v5-5-narrative-motion-2026-12-07.md. Sources:
+      NS-01/02 ACM bot-walled (EX-6, supplied definitions only); NS-03 EX-19;
+      NS-04 EX-5 (Frede, 33% peak); NS-05 OBS (EX-11); MF-01 + MF-02 cited
+      URLs both returned HTTP 404 first-hand this run (PG text as supplied);
+      MF-03 method EX-20. NS-01 stated mapping (E=HOOK/ESTABLISH, I=INSTRUCT/
+      DEMONSTRATE/EVIDENCE, P=PAYOFF/REVEAL, R=post-P PAYOFF/AMBIENT/REACT):
+      full arc E+I+P+R+ 2/19 (InsideYourBody, IYB Daily), E+I+P+ 15/19 (R
+      absent - PAYOFF is the final shot), E+P+I+R+ 3/19 counted within the
+      partial set (Bowring/IHL/TardiBabe), Parrish E+P+, Smart Food E+P+R+;
+      E+I+R+ 0, chain 0. Linker 1/19 (FoodieFun CTA). NS-03 audience
+      awareness A 13/19 / B 14/19, alpha 0.471 (gaze-vs-speech disagreements
+      filed). NS-04: 21 gaps, 11 opened <=3s where timed; close-by-80%
+      evaluable on 4/21 only (ledger stores no close timestamps - n/d rest).
+      NS-05: PAYOFF shots 1 on 18/19, 0 Smart Food; account schedule n/d x19.
+      MF-01 easing n/d x19; MF-02 proxy = 0 Salt-counted movement shots on
+      AMBIENT shots corpus-wide; MF-03 exact fps carried (24.0-30.0).
+      boards.json signature.narrative_motion_v5 x19 + boards.html line
+      rendered, DOM-verified locally pre-push.
 - [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe

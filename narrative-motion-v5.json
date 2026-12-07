@@ -1,0 +1,1102 @@
+{
+ "instrument": "Fielding pass over existing coded records: shot functions (analysis_data, shot-analysis v3 + remaining-boards pass), V4-9 gap ledger (hooks-gaps.json), V4-11 CTA fields, V4-2/V4-5 Salt movement coding (motion-jumpcut.json), V4-6 aligned words, V4-1 exact fps. No new measurement.",
+ "source_verification_2026_12_07": {
+  "NS-01_NS-02": "UNVERIFIED first-hand: ACM bot-walled across 9 attempts (EX-6); the database text (32.5% E+I+P+R+ / 30% E+I+R+ / Linker 20%/17%) stands as supplied. Coding uses only the component definitions, not the shares.",
+  "NS-03": "VERIFIED at abstract+response level in EX-19 (Georgakopoulou, Narrative Works 13(2):11-34, formatted authenticity); the database ScienceDirect URL itself was not re-opened this run.",
+  "NS-04": "VERIFIED first-hand in EX-5 (Frede et al. 2026, DOI 10.5334/joc.501): illustrating the gap is the active ingredient; reading probability peaks at 33% prior knowledge (inverted-U).",
+  "NS-05": "Source READ in full in EX-11 and RECLASSIFIED PR->OBS (self-published Zenodo review, independent researchers). Descriptive coding only.",
+  "MF-01": "DEAD at cited URL: https://www.grid.uns.ac.rs/learning/motion-graphics-easing returned HTTP 404 on text fetch 2026-12-07 (this run). PG text stands as supplied.",
+  "MF-02": "DEAD at cited URL: https://www.fotor.com/blog/do-you-need-motion-graphics/ returned HTTP 404 on text fetch 2026-12-07 (this run). PG text stands as supplied.",
+  "MF-03": "Method verified in EX-20 (SAMVIQ / ITU-R BT.1788 read via standards descriptions and test plans); the Zenodo record itself was not re-opened this run."
+ },
+ "ns03_audience_awareness_alpha_nominal_two_pass": 0.471,
+ "boards": {
+  "16-parrish": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "P": 5
+    },
+    "pattern": "E+P+",
+    "pattern_class": "other / partial (components present: E,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": false,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "(no gap)",
+     "form": "none",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "small (explicit but generic - stated rule)",
+     "outcome": "none",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     48
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 0,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.97,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "12-zack": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 4
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [
+     "stitch"
+    ],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What happens as stitches heal, week by week?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     26
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.97,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "13-gartner": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 2,
+     "P": 4
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [
+     "stitch"
+    ],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "How is a bad burn actually treated?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     32
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "17-bowring": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 3,
+     "P": 2,
+     "R": 6
+    },
+    "pattern": "E+P+I+R+",
+    "pattern_class": "other / partial (components present: E,P,I,R)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What does this poop mean? / ghost poop explained",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": 25.0,
+     "close_by_80pct_deadline": 0.851
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     27
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.97,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "14-insidebody": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 6
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": false,
+    "audience_awareness_passB_aligned_speech": false,
+    "temporal_openness_from_gap_ledger": "open (a gap is open-at-end or reopens)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What happens when the chili enters the body?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "open-at-end",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     27
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 0,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "07-perez": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 5
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": false,
+    "audience_awareness_passB_aligned_speech": false,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Which melatonin is best for your sleep problem?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     48
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "08-ihl": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 3,
+     "P": 2,
+     "R": 4
+    },
+    "pattern": "E+P+I+R+",
+    "pattern_class": "other / partial (components present: E,P,I,R)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "One natural remedy that may help clear atherosclerosis (unnamed at open)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     24
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "01-carvalho": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 9
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Does a statin help prevent heart attacks/strokes over 60/70?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": 873.0,
+     "close_by_80pct_deadline": 1.0
+    },
+    {
+     "gap": "Will a statin harm muscles or brain / cause dementia?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     840
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 2,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.97,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "04-tardibabe": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 3,
+     "P": 2,
+     "R": 4
+    },
+    "pattern": "E+P+I+R+",
+    "pattern_class": "other / partial (components present: E,P,I,R)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": false,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What do tears look like under the microscope?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": 3.0,
+     "close_by_80pct_deadline": 0.053
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     37
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "19-insideyourbody": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 2,
+     "P": 3,
+     "R": 5
+    },
+    "pattern": "E+I+P+R+",
+    "pattern_class": "E+I+P+R+ (full arc, NS-01 dominant pattern 1 in the supplied source)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What actually happens inside your body when you swallow a raw egg?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     60
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "05-massspec": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 3
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What is in the meat / seasoning?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "deflates",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     44
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 0,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.97,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "09-foodactions": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 9
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Why does swallowing a whole garlic clove give no benefit?",
+     "form": "implied",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     228
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "18-iybdaily": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 2,
+     "R": 3
+    },
+    "pattern": "E+I+P+R+",
+    "pattern_class": "E+I+P+R+ (full arc, NS-01 dominant pattern 1 in the supplied source)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Where is last night's garlic right now?",
+     "form": "explicit",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    },
+    {
+     "gap": "Is garlic a miracle cure? (implied by the journey build)",
+     "form": "implied",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "closed-but-disappointing",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     28
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 24.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "20-anatomybite": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 4
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": false,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What happens when you eat garlic?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     24
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "02-foodsciencebabe": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 3
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [
+     "stitch"
+    ],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "open (a gap is open-at-end or reopens)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Did you know shredded cheese also contains natamycin?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "reopens",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     160
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 0,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 29.9954,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "06-alittlebityummy": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 7
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "How do you get onion/garlic flavour back on low-FODMAP?",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     322
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "10-smartfood": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "P": 1,
+     "R": 5
+    },
+    "pattern": "E+P+R+",
+    "pattern_class": "other / partial (components present: E,P,R)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": false,
+    "audience_awareness_passB_aligned_speech": false,
+    "temporal_openness_from_gap_ledger": "open (a gap is open-at-end or reopens)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Will the villains take the body tonight? (serial premise)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "reopens",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 0,
+    "payoff_shot_start_s": [],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 0,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "11-foodiefun": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 3
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": true,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": true,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "Want an easier citrus / pickle / stew hack? (imperative series)",
+     "form": "implied",
+     "opened_at_s": 0.0,
+     "opened_within_3s": true,
+     "specific_number_or_named_entity": false,
+     "size_class_interpretive": "large (implied, no specific spoken question - stated rule)",
+     "outcome": "pays-off",
+     "close_at_s": 10.0,
+     "close_by_80pct_deadline": 0.264
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     29
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  },
+  "15-yuka": {
+   "label": "interpretive (codebook-coded from the shot-function record; not a measurement) - NS-01..05",
+   "ns01_eipr": {
+    "components_first_shot_index": {
+     "E": 0,
+     "I": 1,
+     "P": 4
+    },
+    "pattern": "E+I+P+",
+    "pattern_class": "other / partial (components present: E,I,P)",
+    "mapping_rule": "E = first HOOK/ESTABLISH shot; I = first INSTRUCT/DEMONSTRATE/EVIDENCE shot; P = first PAYOFF/REVEAL shot; R = first PAYOFF/AMBIENT/REACT shot after P. Source (Sallam et al., ACM) is bot-walled - supplied-not-reread (EX-6); its 32.5%/30% shares and decay predictions are NOT carried as findings."
+   },
+   "ns02_linker": {
+    "linker_flag": false,
+    "basis": "V4-11 CTA fields (signature.cta / claims-cta.json); Linker = a coded CTA directing viewers to follow/subscribe/external resource"
+   },
+   "ns03_small_stories": {
+    "situational_embeddedness_passA_keywords": [],
+    "audience_awareness_passA_panel_record": false,
+    "audience_awareness_passB_aligned_speech": true,
+    "temporal_openness_from_gap_ledger": "resolved (every coded gap closes)",
+    "label": "interpretive; template note (EX-19): the unit that travels is the format template the post instantiates - coded in the recipe layer, not per segment here"
+   },
+   "ns04_curiosity_gaps": [
+    {
+     "gap": "What's really in your energy bar?",
+     "form": "explicit",
+     "opened_at_s": null,
+     "opened_within_3s": false,
+     "specific_number_or_named_entity": true,
+     "size_class_interpretive": "moderate-solvable (explicit form naming one entity/question - stated rule, anchored at the Frede 33% peak per EX-5)",
+     "outcome": "pays-off",
+     "close_at_s": null,
+     "close_by_80pct_deadline": "n/d (gap ledger stores outcome, not close timestamps; a close time is coded only where the ledger evidence itself states one)"
+    }
+   ],
+   "ns05_reward_schedule": {
+    "within_post_payoff_shots": 1,
+    "payoff_shot_start_s": [
+     21
+    ],
+    "payoff_intervals_s": [],
+    "gap_payoffs": 1,
+    "account_level_schedule": "n/d (a reward schedule is a property of a post series; n=1 boarded post per account). Descriptive only - source reclassified OBS (EX-11); no virality mechanism is claimed."
+   },
+   "mf01_easing": "n/d (no animation-track or optical-flow instrument in the local files and the panel record does not code easing type per animated element; MF-01 source URL returned 404 on 2026-12-07 - supplied PG text only)",
+   "mf02_decorative_motion": {
+    "proxy_salt_counted_movement_on_ambient_shots": 0,
+    "status": "stated proxy only; the MF-02 retention claim is PG (source URL 404 on 2026-12-07) and is NOT evaluated as an effect on this corpus"
+   },
+   "mf03_frame_rate": {
+    "fps_exact_from_v4_1": 30.0,
+    "production_rule_carry": "MF-03 lines (60 fps motion-critical / 30 fps talking-head) are production rules for future fleet content per the integration map, not judgements on these copies; SAMVIQ method verified in EX-20"
+   }
+  }
+ },
+ "counts": {
+  "boards": 19,
+  "pattern_classes": {
+   "other / partial": 17,
+   "E+I+P+R+": 2
+  },
+  "linker_boards": 1,
+  "gaps_coded": 21,
+  "gaps_opened_within_3s": 11,
+  "gap_close_deadline_evaluable": 4,
+  "mf02_proxy_boards_with_any": 0
+ }
+}
