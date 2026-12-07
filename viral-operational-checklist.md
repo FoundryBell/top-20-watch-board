@@ -1,7 +1,7 @@
 # Viral operational checklist — the board's measurement gate
 
 Derived 2026-12-07 from the Viral Informational Content Operational Database
-(52 coded rules, 150-source index), archived in full in the private
+(52 coded rules, 150-source index), archived in full in the public
 food-health-reference repo:
 `reports/viral-informational-content-operational-database-2026-12-07.md`,
 integration map in `reports/viral-operational-integration-2026-12-07.md`.
