@@ -347,3 +347,48 @@ positioning. Creator rule for the board's story coding: code the
 **template** a post instantiates (and its variation), not just the
 teller's authenticity performance — templates are the unit that
 travels.
+
+## EX-20 — SAMVIQ / ITU-R BT.1788 → MF-03
+Method read via the standards' own descriptions and test plans that
+implement it. SAMVIQ = multi-stimulus subjective assessment: the
+rater sees all variants of a scene together with a **hidden
+reference** and anchors, may **re-view freely** before scoring, and
+rates each on a **0–100 continuous scale** (Bad/Poor/Fair/Good/
+Excellent bands). Raters are **screened**: anyone whose scores don't
+correlate with the panel (Pearson + Spearman criteria in BT.1788
+Annex 2) is rejected. Designed for short clips (10–20 s in the 3D
+test plans) — exactly our format's duration.
+**Strategic change:** this is the defensible way to run the board's
+own quality judgements (storyboard variants, recipe candidates):
+blind multi-stimulus presentation with a reference hidden in the
+set, free re-viewing, 0–100 scores, and a correlation screen before
+any rater's scores (including a model's) are trusted. Ad-hoc
+"rate this 1–10" panels are retired by this standard.
+
+## EX-21 — Two more cited URLs dead at the cited address
+- C2PA 1.3 spec at the database's spec.c2pa.org path → **404 today**
+  (the spec site has restructured; the sibling register's "1.3 is
+  the verified text" was established against a working copy — I did
+  not re-read the spec text itself this pass, and PV-01's manifest
+  vocabulary should be re-pulled from the current spec site before
+  any implementation use).
+- RouteNote "best BPM for virality" at the cited URL → **404
+  today**. SD-04's tempo claims rest on it plus the TikTok
+  heuristics file (EX-3, alive); the RouteNote half is now
+  source-less and SD-04 drops to the heuristics file alone.
+
+## Coverage ledger — where the 52 rules stand after Parts 1–3
+- **Extracted first-hand (operative content in this file):**
+  CL-02, CL-03, CL-04 (+boundary), JC-01…03, SD-01…03, PL-01/02,
+  RT-03/04 (heuristics), SE-01…03, TX-02, TX-04, NS-03, NS-04,
+  NS-05 (reclassified), FR-01/02, PV-02, AC-01/02, MF-03.
+- **Downgraded on evidence:** AT-02 (citation nonexistent, EX-13);
+  NS-05 PR→OBS (EX-11); SD-04 (RouteNote dead, EX-21).
+- **Still supplied-not-reread:** CL-01/CL-05 (Cambridge paywalled;
+  CL-05's link a known 404), AT-01 (403 via this route), AT-05,
+  PL-03/04, RT-01/02/05, SD-02's recipe (source 404 at main),
+  TX-01 (npm fetch failed), TX-03, NS-01/02 (ACM read in flight),
+  MF-01/02, RM-01/02, MC-01…03 (practice-derived, no single source),
+  PV-01 (spec re-pull owed). Each stays usable only at the strength
+  the integration map already assigns it — PG/OBS rules were never
+  load-bearing, and now the PR tier is audited too.
