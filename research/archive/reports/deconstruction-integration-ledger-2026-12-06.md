@@ -330,8 +330,17 @@ now every 30 minutes (Yogi's order, same message).
       coded. Subject grid/search safe-zone compliance n/d with reason (no
       segmentation instrument passed R0). boards.json signature.cover_p29
       x19 + boards.html line rendered, screenshot-verified.
-- [ ] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
+- [x] P16 method: recipe non-negotiables must be the parameters that SURVIVE across posts
       with different completion outcomes, not merely correlate with high views — Phase 4.
+      — DONE 2026-12-07 12:36 run with RECIPE HONESTY above (report:
+      deconstruction-recipe-honesty-p16-2026-12-07.md): the method was
+      applied and its verdict is negative, stated on the board: the survival
+      test cannot run on this corpus (n=1 boarded post per recipe; swarm
+      outcomes n/d on 3/6 under 3 metric definitions), so NO element is a
+      survival-tested non-negotiable and none is promoted on view counts —
+      the rendered "Non-negotiables" lists are re-read as tiered
+      observations (per-element tiers in recipe-honesty.json +
+      p16_survival_status per recipe in recipes-17.json).
 - [x] P24/P26 specifics: hashtag tier mix (big/mid/niche), semantic density, search-intent
       class; comment-derived format signal (sequel / tutorial / rebuttal asks) — Phase 4.
       — DONE 2026-12-07 09:06 run with the Phase 4 block above: semantic density
@@ -339,8 +348,15 @@ now every 30 minutes (Yogi's order, same message).
       hashtag tier mix n/d (record carries exactly 1 hashtag; tiers are
       platform-wide volumes); comment-derived format signal closed n/d by the
       08:06 P22/P26 pass (no verbatim comments readable without login).
-- [ ] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
+- [x] P30: the 17 schema sections are enumerated in the standard v3 addendum; recipes are
       not "extended" until all 17 exist per recipe (n/d allowed, absence is not) — Phase 4.
+      — DONE 2026-12-07 08:36 run with the Phase 4 P30 block above (this
+      amendment checkbox was its duplicate): all 9 recipes x all 17 sections
+      exist in recipes-17.json (153 sections, none absent; boarded recipes
+      populated 15/17 at that pass, §§10/16 completed by the 09:06 pass;
+      recipes 7/8 all-n/d with reason). Re-verified 2026-12-07 12:36 run;
+      the stale "§10 awaits the SEO pass" wording in the Standard paragraph
+      was corrected in the recipe-honesty pass.
 
 ## V4 amendment — fifteen proposals, dependency order (Yogi, 2026-12-07 00:39 CT)
 
@@ -643,10 +659,28 @@ CPU-only box — feasibility is R0's job, with named fallbacks.
 - [x] P11 MATRIX: full scale transition matrices per board (not top-3) in boards.json.
       — DONE 2026-12-07 02:36 run with V4-3: signature.cinemetrics.scale_transition_matrix_full
       on all 19 boards (primary-scale pairs over the panel sequence); also in cinemetrics.json.
-- [ ] RECIPE HONESTY (Phase 4, pulled forward as a note): element tiering
+- [x] RECIPE HONESTY (Phase 4, pulled forward as a note): element tiering
       (observed n=1 / replicated >=3 / tested) on all nine recipes; Zack recipe reworded
       (scale oscillation within stages; gaps implied, per the gap ledger); Murch reframed
       as ordinal; metric-definition field per boarded post (V4-14).
+      — DONE 2026-12-07 12:36 run: script ~/workspace/tools/recipe_honesty.py;
+      public dataset recipe-honesty.json; full report
+      reports/deconstruction-recipe-honesty-p16-2026-12-07.md. Per-element
+      tiering (was a single recipe-level string; recipes 7/8 carried no tier
+      note at all): 20 elements — observed x12, replicated x3 (AI Anatomy:
+      same body / same route / same order across the 6 swarm posts), n/d x5
+      (Skeleton Escalation + Single-Shot Persona exemplars not boarded),
+      tested x0 (no corpus variant lacks any element; Ambient Accident states
+      no element list). recipes-17.json gains per-recipe element_tiering +
+      tier notes x9 + §17 mirrors; boards.html renders a tiering line on all
+      9 recipes. MURCH ORDINAL: the two remaining weight presentations
+      (Standard framework paragraph + sources table, "Emotion 51% ...")
+      reframed to priority order 1-6 with the percentages recorded as
+      Murch's own shorthand — grep confirms zero weight presentations left;
+      shot-level Murch was already ordinal labels. Zack rewording and the
+      V4-14 metric-definition field verified in place (landed in the P30 /
+      V4-14 runs). Screenshot-verified locally pre-push (recipes + Standard
+      sections read personally; one missing-space defect caught and fixed).
 - [x] P22 RELIABILITY LABEL: hook_trigger rendered as interpretive until the V4-8
       codebook pass lands; align classes with the Estonian-study types where they map.
       — DONE 2026-12-07 04:06 run with V4-8: boards.html now labels hook_trigger
