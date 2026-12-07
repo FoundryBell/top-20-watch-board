@@ -1,0 +1,406 @@
+{
+ "instrument": "P19 synthetic-element inventory for the 9 AI-involved boards (V4-12 IPTC class != digitalCapture/screenCapture). Per-shot visual class by stated rules over the panel action record + form record; voice from coded voice provenance; music synthetic n/d with reason.",
+ "boards": {
+  "12-zack": {
+   "provenance_class": "AI-assisted 3D (human-authored CGI)",
+   "iptc_digital_source_type": "algorithmicMedia",
+   "n_shots": 5,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (human-authored CGI, all shots)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (human-authored CGI, all shots)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (human-authored CGI, all shots)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (human-authored CGI, all shots)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (human-authored CGI, all shots)"
+    }
+   ],
+   "voice": {
+    "class": "human (creator narration)",
+    "synthetic": false,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "13-gartner": {
+   "provenance_class": "hybrid (human reaction + CGI source)",
+   "iptc_digital_source_type": "compositeSynthetic",
+   "n_shots": 5,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "mixed: synthetic CGI animation + human talking head"
+    },
+    {
+     "shot": 2,
+     "visual_class": "mixed: synthetic CGI animation + human talking head"
+    },
+    {
+     "shot": 3,
+     "visual_class": "mixed: synthetic CGI animation + human talking head + stock/diagram insert"
+    },
+    {
+     "shot": 4,
+     "visual_class": "mixed: synthetic CGI animation"
+    },
+    {
+     "shot": 5,
+     "visual_class": "mixed: synthetic CGI animation + human talking head"
+    }
+   ],
+   "voice": {
+    "class": "human",
+    "synthetic": false,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 2,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "14-insidebody": {
+   "provenance_class": "AI-generated",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 7,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 6,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 7,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "none (music only)",
+    "synthetic": false,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "08-ihl": {
+   "provenance_class": "AI-generated (stock + animation)",
+   "iptc_digital_source_type": "compositeSynthetic",
+   "n_shots": 5,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (CGI/stylised vessel)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (CGI/stylised vessel)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "human-captured stock photo (per form record: stock photos + one CGI insert)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "human-captured stock photo (per form record: stock photos + one CGI insert)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "human-captured stock photo (per form record: stock photos + one CGI insert)"
+    }
+   ],
+   "voice": {
+    "class": "TTS (synthetic narration)",
+    "synthetic": true,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "19-insideyourbody": {
+   "provenance_class": "AI-generated",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 6,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 6,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "TTS (synthetic narration)",
+    "synthetic": true,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "09-foodactions": {
+   "provenance_class": "AI-generated (3D)",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 10,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 6,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 7,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 8,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 9,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 10,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "TTS (synthetic narration)",
+    "synthetic": true,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 6,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "18-iybdaily": {
+   "provenance_class": "AI-generated",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 4,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "TTS (synthetic narration)",
+    "synthetic": true,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "20-anatomybite": {
+   "provenance_class": "AI-generated",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 5,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "none (music only)",
+    "synthetic": false,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  },
+  "10-smartfood": {
+   "provenance_class": "AI-generated",
+   "iptc_digital_source_type": "trainedAlgorithmicMedia",
+   "n_shots": 6,
+   "shots": [
+    {
+     "shot": 1,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 2,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 3,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 4,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 5,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    },
+    {
+     "shot": 6,
+     "visual_class": "synthetic (AI-generated visual, all shots per coded provenance class)"
+    }
+   ],
+   "voice": {
+    "class": "TTS (character voices)",
+    "synthetic": true,
+    "engine": "n/d"
+   },
+   "music": {
+    "synthetic": "n/d",
+    "reason": "panel sound log names no music source on any shot (Music: n/d, 113/113 corpus-wide at Phase 1); no music detector passed R0 feasibility — synthetic-vs-library-vs-original is not codable from the files"
+   },
+   "graphics_insets": {
+    "inset_graphic_items_tiers": 0,
+    "note": "INSET-GRAPHIC items from the V4-4 stated keyword rule; whether each inset is itself synthetic is n/d per item (no per-item provenance instrument)"
+   },
+   "on_screen_text_synthetic": "n/d (text is rendered graphics by construction; its generation pipeline is not in the record)"
+  }
+ }
+}

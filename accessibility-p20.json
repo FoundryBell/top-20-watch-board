@@ -1,0 +1,478 @@
+{
+ "instrument": "P20 recode to proposal 0-3 definitions (viral DB AC family; WCAG 1.2.2 discriminators: speaker ID + non-speech information). Evidence: text-tier.json caption-of-speech counts, typography.json caption reveal shots, stated regex scans of panel TEXT+DIALOGUE+form. Auto-vs-edited caption origin n/d from board copies.",
+ "definitions": {
+  "0": "none (speech present, no captions of speech in copy)",
+  "1": "captions of speech present, neither Tier-2 discriminator in the record (proposal wording: auto-captions only — origin n/d from copy, see per-board label)",
+  "2": "edited captions with speaker IDs AND non-speech information",
+  "3": "captions + audio description or sign language",
+  "n/a": "no speech in copy"
+ },
+ "boards": {
+  "16-parrish": {
+   "old_phase1_tier": "1 (speech, sparse captions)",
+   "p20_tier": 0,
+   "p20_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "none (ambient family audio)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "12-zack": {
+   "old_phase1_tier": "1 (speech, sparse captions)",
+   "p20_tier": 0,
+   "p20_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human (creator narration)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "13-gartner": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 3,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "17-bowring": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 5,
+   "caption_reveal_shots_typography": 1,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "14-insidebody": {
+   "old_phase1_tier": "n/a (no speech)",
+   "p20_tier": "n/a",
+   "p20_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+   "speech_present_by_voice_provenance": false,
+   "voice_provenance": "none (music only)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "07-perez": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 1,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "08-ihl": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "TTS (synthetic narration)",
+   "caption_of_speech_items_text_tier": 5,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "01-carvalho": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 4,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [
+     "Coming up",
+     "Coming up"
+    ],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "04-tardibabe": {
+   "old_phase1_tier": "n/a (no speech)",
+   "p20_tier": "n/a",
+   "p20_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+   "speech_present_by_voice_provenance": false,
+   "voice_provenance": "none (music only)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "19-insideyourbody": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "TTS (synthetic narration)",
+   "caption_of_speech_items_text_tier": 6,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "05-massspec": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 0,
+   "p20_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "09-foodactions": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "TTS (synthetic narration)",
+   "caption_of_speech_items_text_tier": 3,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [
+     "Clinical Trial"
+    ],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "18-iybdaily": {
+   "old_phase1_tier": "1 (speech, sparse captions)",
+   "p20_tier": 0,
+   "p20_label": "speech present; no captions of speech in the copy record (on-screen text, where present, is independent text / headers / UI, not speech captions)",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "TTS (synthetic narration)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "20-anatomybite": {
+   "old_phase1_tier": "n/a (no speech)",
+   "p20_tier": "n/a",
+   "p20_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+   "speech_present_by_voice_provenance": false,
+   "voice_provenance": "none (music only)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "02-foodsciencebabe": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 3,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "06-alittlebityummy": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human (interview)",
+   "caption_of_speech_items_text_tier": 6,
+   "caption_reveal_shots_typography": 6,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "10-smartfood": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "TTS (character voices)",
+   "caption_of_speech_items_text_tier": 1,
+   "caption_reveal_shots_typography": 6,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "11-foodiefun": {
+   "old_phase1_tier": "2 (open captions in the post)",
+   "p20_tier": 1,
+   "p20_label": "captions of speech present in the copy, but NEITHER Tier-2 discriminator (speaker ID / non-speech information) appears in the caption record; auto-vs-edited origin n/d from the copy (burned-in captions are in the file, platform auto-caption tracks are not in the record) — Tier 1 is therefore 'caption presence only', not a proof the captions are auto-generated",
+   "speech_present_by_voice_provenance": true,
+   "voice_provenance": "human (music-bed narration)",
+   "caption_of_speech_items_text_tier": 2,
+   "caption_reveal_shots_typography": 4,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  },
+  "15-yuka": {
+   "old_phase1_tier": "n/a (no speech)",
+   "p20_tier": "n/a",
+   "p20_label": "no speech in copy (coded voice provenance 'none'); proposal tiers grade speech captioning. Non-speech audio captioning: no caption of music/sound in the record.",
+   "speech_present_by_voice_provenance": false,
+   "voice_provenance": "none (UI only)",
+   "caption_of_speech_items_text_tier": 0,
+   "caption_reveal_shots_typography": 0,
+   "speaker_id_in_captions": {
+    "present_in_record": false,
+    "candidate_hits_adjudicated_not_speaker_ids": [
+     "Made Good",
+     "David",
+     "Barebells",
+     "GoMacro"
+    ],
+    "rule": "scan of panel TEXT+DIALOGUE for bracketed speaker tags, '>>' or a capitalised person/role label + colon heading caption text; the panel record's own field labels (Caption:, Screen:, CFR text:, brand names in UI text...) are enumerated and excluded — the first-pass scan's 12 hits were all such labels, none was a speaker ID. An in-dialogue introduction of a guest (ALBY shot 1) is dialogue, not a caption speaker label"
+   },
+   "non_speech_info_in_captions": {
+    "present_in_record": false,
+    "hits": [],
+    "rule": "scan for bracketed/parenthesised sound descriptions ([music], [applause], (laughter)...) in panel TEXT+DIALOGUE"
+   },
+   "audio_description_or_sign_language": {
+    "present_in_record": false,
+    "rule": "scan of form+panel record for audio description / sign language / ASL interpreter; none found corpus-wide"
+   },
+   "platform_auto_captions": "n/d (platform caption tracks are not part of the board copy record)"
+  }
+ }
+}
