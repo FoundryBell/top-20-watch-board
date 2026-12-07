@@ -1,0 +1,1666 @@
+{
+ "instrument": "P2/P3 pass 2026-12-07: stated-rule mapping of V4-5 camera_structured onto the CameraBench primitive taxonomy (verified first-hand at linzhiqiu.github.io/papers/camerabench, Lin et al. NeurIPS 2025) + jump-cut sub-typing per Dost & Huang (2026) JC-03 operational distinction; script tools/p2_p3_motion_jumpcut.py",
+ "taxonomy_note": "CameraBench groups: translation (dolly/pedestal/truck), rotation (pan/tilt/roll), intrinsic change (zoom), circular (arc), steadiness, tracking. The panel record codes NO pan/tilt/roll/truck/pedestal/arc primitive on any of the 113 shots: count 0 stated, with the caveat that a sub-Salt-threshold pan/tilt is reframing and was excluded at V4-5, so absence is a record property, not a frame-measured negative.",
+ "boards": {
+  "16-parrish": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "static + handheld steadiness": 5,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "static + handheld steadiness": 81.4,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 18.6
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 9.0
+    },
+    {
+     "n": 2,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 9.0
+    },
+    {
+     "n": 3,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 9.0
+    },
+    {
+     "n": 4,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 9.0
+    },
+    {
+     "n": 5,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 12.0
+    },
+    {
+     "n": 6,
+     "raw": "Handheld push-in",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 11.0
+    }
+   ],
+   "salt_movement_shots": 1,
+   "cut_rate": {
+    "adjudicated_cuts": 24,
+    "adjudicated_jump_cuts": 4,
+    "cuts_per_s": 0.472,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [
+    {
+     "join": "panel transition out of shot 1",
+     "t_s": 9.0,
+     "visual_subtype": "same-setup scale-held time ellipsis",
+     "audio_subtype": "speech gap 0.800s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 0.8,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "panel transition out of shot 2",
+     "t_s": 18.0,
+     "visual_subtype": "same-setup scale-held time ellipsis",
+     "audio_subtype": "speech gap 3.720s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 3.72,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "panel transition out of shot 3",
+     "t_s": 27.0,
+     "visual_subtype": "same-setup scale-held time ellipsis",
+     "audio_subtype": "speech gap 4.940s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 4.94,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "panel transition out of shot 4",
+     "t_s": 36.0,
+     "visual_subtype": "same-setup scale-held time ellipsis",
+     "audio_subtype": "speech gap 6.800s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 6.8,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "panel transition out of shot 5",
+     "t_s": 48.0,
+     "visual_subtype": "same-setup scale-change time ellipsis (scale changes MS>CU)",
+     "audio_subtype": "speech gap 4.920s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 4.92,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "V4-2 adjudicated candidate",
+     "t_s": 8.1415,
+     "visual_subtype": "same-setup time ellipsis (panel-anchored V4-2 verdict)",
+     "audio_subtype": "speech gap 2.680s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 2.68,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "V4-2 adjudicated candidate",
+     "t_s": 18.4518,
+     "visual_subtype": "same-setup time ellipsis (panel-anchored V4-2 verdict)",
+     "audio_subtype": "speech gap 3.720s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 3.72,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "V4-2 adjudicated candidate",
+     "t_s": 26.7934,
+     "visual_subtype": "same-setup time ellipsis (panel-anchored V4-2 verdict)",
+     "audio_subtype": "speech gap 4.940s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 4.94,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    },
+    {
+     "join": "V4-2 adjudicated candidate",
+     "t_s": 35.8692,
+     "visual_subtype": "same-setup time ellipsis (panel-anchored V4-2 verdict)",
+     "audio_subtype": "speech gap 6.800s across the join \u2014 neither seamless-pause-removal nor overlap is evidenced",
+     "speech_gap_s": 6.8,
+     "overlapping": "n/d (an ASR word stream cannot represent audio overlap; no waveform cross-correlation instrument in the local files)"
+    }
+   ],
+   "jump_cut_count": 9
+  },
+  "12-zack": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 1,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 3,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 19.4,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 64.5,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)": 16.1
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Slow push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 2,
+     "raw": "Push-in continues",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 3,
+     "raw": "Push-in continues",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 8.0
+    },
+    {
+     "n": 4,
+     "raw": "Push-in to macro",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Pull-back",
+     "primitive": "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 5.0
+    }
+   ],
+   "salt_movement_shots": 5,
+   "cut_rate": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "13-gartner": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "static": 5
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static composite",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 10.0
+    },
+    {
+     "n": 2,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 3,
+     "raw": "Static composite",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 8.0
+    },
+    {
+     "n": 4,
+     "raw": "Static composite",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 8.0
+    },
+    {
+     "n": 5,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 11,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.29,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "17-bowring": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "static": 7
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 2,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 3,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (top-down)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 5,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 6,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 7,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 2.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 10,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.341,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "14-insidebody": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "tracking (generator-simulated)": 1,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 2,
+    "tracking": 3,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "tracking (generator-simulated)": 10.0,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 30.0,
+    "tracking": 50.0,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)": 10.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Tracking (CGI)",
+     "primitive": "tracking (generator-simulated)",
+     "group": "object-centric tracking",
+     "note": "tail/lead/side n/d (record states tracking only)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 2,
+     "raw": "Push-in",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 3,
+     "raw": "Tracking down",
+     "primitive": "tracking",
+     "group": "object-centric tracking",
+     "note": "downward component stated in record",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 4,
+     "raw": "Tracking",
+     "primitive": "tracking",
+     "group": "object-centric tracking",
+     "note": "tail/lead/side n/d (record states tracking only)",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Push-in to cross-section",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 6,
+     "raw": "Tracking",
+     "primitive": "tracking",
+     "group": "object-centric tracking",
+     "note": "tail/lead/side n/d (record states tracking only)",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 3.0
+    },
+    {
+     "n": 7,
+     "raw": "Pull-back",
+     "primitive": "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": true,
+     "dur_s": 3.0
+    }
+   ],
+   "salt_movement_shots": 6,
+   "cut_rate": {
+    "adjudicated_cuts": 4,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.133,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "07-perez": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "static": 6
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Locked-off (single take)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 2,
+     "raw": "Locked-off",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 3,
+     "raw": "Locked-off",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 12.0
+    },
+    {
+     "n": 4,
+     "raw": "Locked-off",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 12.0
+    },
+    {
+     "n": 5,
+     "raw": "Locked-off",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 12.0
+    },
+    {
+     "n": 6,
+     "raw": "Locked-off",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 8.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "08-ihl": {
+   "flagship": true,
+   "primitive_mix_per_shot": {
+    "static": 5
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (CGI insert)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (stylized render)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (still)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (still)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (still)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": true,
+     "dur_s": 7.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 5,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.163,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "01-carvalho": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 10
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (studio)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (graphic)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (graphic / CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 4,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (graphic)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 6,
+     "raw": "Static (graphic)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 7,
+     "raw": "Static (graphic)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 120.0
+    },
+    {
+     "n": 8,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 9,
+     "raw": "Static (studio)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 10,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 33.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 126,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.144,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "04-tardibabe": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static + handheld steadiness": 2,
+    "static": 4
+   },
+   "primitive_mix_per_second_pct": {
+    "static + handheld steadiness": 14.3,
+    "static": 85.7
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Handheld (selfie)",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 4.0
+    },
+    {
+     "n": 2,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 4.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (microscope camera)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 14.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (microscope camera)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 15.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (microscope camera)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 15.0
+    },
+    {
+     "n": 6,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 4.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 20,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.354,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "19-insideyourbody": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "tracking (generator-simulated)": 1,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 3,
+    "static": 1,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument) (generator-simulated)": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "tracking (generator-simulated)": 10.5,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 57.9,
+    "static": 10.5,
+    "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument) (generator-simulated)": 21.1
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Tracking (CGI descent)",
+     "primitive": "tracking (generator-simulated)",
+     "group": "object-centric tracking",
+     "note": "downward component stated in record",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 8.0
+    },
+    {
+     "n": 2,
+     "raw": "Push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 12.0
+    },
+    {
+     "n": 3,
+     "raw": "Push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 8.0
+    },
+    {
+     "n": 5,
+     "raw": "Push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 6,
+     "raw": "Pull-back (CGI)",
+     "primitive": "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    }
+   ],
+   "salt_movement_shots": 3,
+   "cut_rate": {
+    "adjudicated_cuts": 7,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.093,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "05-massspec": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static + handheld steadiness": 2,
+    "static": 2
+   },
+   "primitive_mix_per_second_pct": {
+    "static + handheld steadiness": 46.7,
+    "static": 53.3
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 2,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 12.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (screen recording)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 4,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 15,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.25,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "09-foodactions": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 10
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 4,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 6,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 30.0
+    },
+    {
+     "n": 7,
+     "raw": "Static (graphic)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 30.0
+    },
+    {
+     "n": 8,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 9,
+     "raw": "Static (still)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 24.0
+    },
+    {
+     "n": 10,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 23.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 34,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.135,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "18-iybdaily": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)": 3,
+    "static": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)": 93.6,
+    "static": 6.4
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Slow zoom (on AI stills)",
+     "primitive": "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)",
+     "group": "intrinsic change",
+     "note": "n/d",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 12.0
+    },
+    {
+     "n": 2,
+     "raw": "Slow zoom (on AI stills)",
+     "primitive": "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)",
+     "group": "intrinsic change",
+     "note": "n/d",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 3,
+     "raw": "Slow zoom (on AI stills)",
+     "primitive": "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)",
+     "group": "intrinsic change",
+     "note": "n/d",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 16.0
+    },
+    {
+     "n": 4,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 3.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 7,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.15,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "20-anatomybite": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 2,
+    "tracking (generator-simulated)": 1,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 2
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 42.4,
+    "tracking (generator-simulated)": 15.2,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 42.4
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 5.0
+    },
+    {
+     "n": 2,
+     "raw": "Tracking (CGI descent)",
+     "primitive": "tracking (generator-simulated)",
+     "group": "object-centric tracking",
+     "note": "downward component stated in record",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 5.0
+    },
+    {
+     "n": 3,
+     "raw": "Push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 8.0
+    },
+    {
+     "n": 4,
+     "raw": "Push-in (CGI)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (CGI)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 9.0
+    }
+   ],
+   "salt_movement_shots": 2,
+   "cut_rate": {
+    "adjudicated_cuts": 9,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.272,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "02-foodsciencebabe": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 4
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 33.0
+    },
+    {
+     "n": 2,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 37.0
+    },
+    {
+     "n": 3,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 90.0
+    },
+    {
+     "n": 4,
+     "raw": "Static",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 56.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 16,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.074,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "06-alittlebityummy": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 8
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 5,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 6,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 7,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 46.0
+    },
+    {
+     "n": 8,
+     "raw": "Static (video call)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 45.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 0,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.0,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "10-smartfood": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 5,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 1
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 80.0,
+    "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 20.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 9.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Push-in (AI animation)",
+     "primitive": "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)",
+     "group": "translation-or-intrinsic (unresolved)",
+     "note": "n/d",
+     "salt_counts_as_movement": true,
+     "flagship": false,
+     "dur_s": 9.0
+    },
+    {
+     "n": 6,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 9.0
+    }
+   ],
+   "salt_movement_shots": 1,
+   "cut_rate": {
+    "adjudicated_cuts": 13,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.292,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "11-foodiefun": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static": 4
+   },
+   "primitive_mix_per_second_pct": {
+    "static": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 9.0
+    },
+    {
+     "n": 2,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 12.0
+    },
+    {
+     "n": 3,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 8.0
+    },
+    {
+     "n": 4,
+     "raw": "Static (AI animation)",
+     "primitive": "static",
+     "group": "static",
+     "note": "steady per record (no motion coded)",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 9.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 4,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.105,
+    "dost_huang_field_band": "low",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  },
+  "15-yuka": {
+   "flagship": false,
+   "primitive_mix_per_shot": {
+    "static + handheld steadiness": 5
+   },
+   "primitive_mix_per_second_pct": {
+    "static + handheld steadiness": 100.0
+   },
+   "shots": [
+    {
+     "n": 1,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 3.0
+    },
+    {
+     "n": 2,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 3,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 4,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 6.0
+    },
+    {
+     "n": 5,
+     "raw": "Handheld",
+     "primitive": "static + handheld steadiness",
+     "group": "steadiness",
+     "note": "handheld/shaky axis (CameraBench steadiness); no translation/rotation primitive coded",
+     "salt_counts_as_movement": false,
+     "flagship": false,
+     "dur_s": 4.0
+    }
+   ],
+   "salt_movement_shots": 0,
+   "cut_rate": {
+    "adjudicated_cuts": 9,
+    "adjudicated_jump_cuts": 0,
+    "cuts_per_s": 0.355,
+    "dost_huang_field_band": "mid (around the 0.331 median)",
+    "bands_source": "Dost & Huang (2026) 50 best-practice TikToks: low <0.189 / median 0.331 / high >0.517 cuts/s (reference-extractions EX-1)"
+   },
+   "jump_cuts": [],
+   "jump_cut_count": 0
+  }
+ },
+ "corpus": {
+  "primitive_mix_per_shot": {
+   "static + handheld steadiness": 14,
+   "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument)": 6,
+   "push-in \u2014 dolly-in vs zoom-in n/d (no parallax/SfM instrument) (generator-simulated)": 7,
+   "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument)": 2,
+   "static": 74,
+   "tracking (generator-simulated)": 3,
+   "tracking": 3,
+   "pull-back \u2014 dolly-out vs zoom-out n/d (no parallax/SfM instrument) (generator-simulated)": 1,
+   "zoom-in (intrinsic, digital punch-in on still/graphic) (generator-simulated)": 3
+  },
+  "group_mix_per_shot": {
+   "steadiness": 14,
+   "translation-or-intrinsic (unresolved)": 16,
+   "static": 74,
+   "object-centric tracking": 6,
+   "intrinsic change": 3
+  },
+  "jump_cut_joins_total": 9,
+  "jump_cut_boards": [
+   "16-parrish"
+  ],
+  "bands": {
+   "mid": 8,
+   "low": 11
+  }
+ }
+}

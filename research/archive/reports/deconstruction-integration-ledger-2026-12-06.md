@@ -111,8 +111,25 @@ every live change screenshot-verified by Muse personally before it is reported.
       with reasons (no line breaks or text positions in the panel record; no
       OCR/segmentation instrument passed R0). boards.json signature.typography
       x19 + boards.html Typography line rendered, screenshot-verified.
-- [ ] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
+- [x] P2/P3 motion + jump-cut: camera-primitive coding review against CameraBench-style
       primitives for flagship boards; jump-cut sub-typing where present
+      — DONE 2026-12-07 07:06 run: script ~/workspace/tools/p2_p3_motion_jumpcut.py;
+      public dataset motion-jumpcut.json; full report
+      reports/deconstruction-p2-p3-motion-jumpcut-2026-12-07.md. CameraBench
+      taxonomy verified first-hand this run (project page, Lin et al. NeurIPS
+      2025). All 113 shots coded (flagship 41 flagged): static 74, static +
+      handheld steadiness 14, push-in 13, pull-back 3, tracking 6, zoom-in 3;
+      push/pull ship as dolly-vs-zoom n/d (no parallax/SfM instrument — the
+      confusion CameraBench itself warns about); zero pan/tilt/roll/truck/
+      pedestal/arc primitives in the record (record property, sub-Salt
+      reframing excluded at V4-5). Jump cuts on exactly 1/19 boards: Parrish,
+      9 joins (5 panel + 4 V4-2 adjudicated), all same-setup time ellipses;
+      none seamless-like (aligned-speech gaps 0.8-6.8 s); overlapping subtype
+      n/d on all joins (ASR word stream cannot represent audio overlap).
+      Cut rates vs Dost & Huang field bands (low <0.189 / median 0.331 /
+      high >0.517 cuts/s): 11 low, 8 mid, 0 high; Parrish highest 0.472.
+      boards.json signature.motion_jumpcut x19 + boards.html line rendered,
+      screenshot-verified.
 - [ ] P19/P20 deepen: synthetic-element inventory per AI board (shots/voice/music),
       accessibility tier review with speaker-ID and non-speech-info fields
 - [ ] P22/P26 hooks + audience: hook survival read per board; comment-sentiment sampling
