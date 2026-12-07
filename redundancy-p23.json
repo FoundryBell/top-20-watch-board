@@ -1,0 +1,1497 @@
+{
+ "instrument": "P23 upgrade: Pass A measured speech-text token overlap (V4-7 text tier); Pass B manual visual-proposition coding by Muse 2026-12-07 under the stated depiction rule; WM load by stated channel-count rule",
+ "codebook": {
+  "candidate": "text item classed caption-of-speech in text-tier.json (speech and text carry the same wording/proposition)",
+  "visual_same": "panel action record states the visual depicts or enacts the central object/process named in the shot's speech (object shown, process animated, evidence document/chart shown). Talking-head reaction, credential backdrop, decorative render, and in-world dramatic dialogue do NOT count.",
+  "redundant_shot": "candidate AND visual_same",
+  "wm_load": "1 (visual scene) + 1 if dialogue present + 1 if any text item in shot is independent / over-non-speech / no-codable-tokens (novel text) + 1 if an INSET-GRAPHIC tier item overlaps the shot; caption-of-speech text adds 0",
+  "caption_channel_note": "V5 adjudication A: this redundancy coding is about proposition duplication across channels; accessibility captions are a separate CAPTION channel (P20) and are not penalised by this index"
+ },
+ "boards": {
+  "16-parrish": {
+   "n_shots": 6,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 1.5,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "1": 3,
+    "2": 3
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "12-zack": {
+   "n_shots": 5,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 2.0,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "2": 5
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "13-gartner": {
+   "n_shots": 5,
+   "candidate_shots_speech_text_same": 3,
+   "redundant_three_channel_shots": 3,
+   "redundancy_index_pct_of_all_shots": 60.0,
+   "redundancy_pct_of_candidates": 100.0,
+   "wm_load_mean_channels": 2.8,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 2,
+    "3": 2,
+    "4": 1
+   },
+   "shots_load_ge3": 3,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "17-bowring": {
+   "n_shots": 7,
+   "candidate_shots_speech_text_same": 5,
+   "redundant_three_channel_shots": 3,
+   "redundancy_index_pct_of_all_shots": 42.9,
+   "redundancy_pct_of_candidates": 60.0,
+   "wm_load_mean_channels": 2.71,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 3,
+    "3": 3,
+    "4": 1
+   },
+   "shots_load_ge3": 4,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 7,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    }
+   ]
+  },
+  "14-insidebody": {
+   "n_shots": 7,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 1.0,
+   "wm_load_max_channels": 1,
+   "wm_load_distribution": {
+    "1": 7
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 7,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "07-perez": {
+   "n_shots": 6,
+   "candidate_shots_speech_text_same": 1,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": 0.0,
+   "wm_load_mean_channels": 3.33,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 1,
+    "3": 2,
+    "4": 3
+   },
+   "shots_load_ge3": 5,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "08-ihl": {
+   "n_shots": 5,
+   "candidate_shots_speech_text_same": 5,
+   "redundant_three_channel_shots": 5,
+   "redundancy_index_pct_of_all_shots": 100.0,
+   "redundancy_pct_of_candidates": 100.0,
+   "wm_load_mean_channels": 2.0,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "2": 5
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "01-carvalho": {
+   "n_shots": 10,
+   "candidate_shots_speech_text_same": 4,
+   "redundant_three_channel_shots": 2,
+   "redundancy_index_pct_of_all_shots": 20.0,
+   "redundancy_pct_of_candidates": 50.0,
+   "wm_load_mean_channels": 3.0,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 3,
+    "3": 4,
+    "4": 3
+   },
+   "shots_load_ge3": 7,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 7,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 8,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 9,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 10,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "04-tardibabe": {
+   "n_shots": 6,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 1.67,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "1": 3,
+    "2": 2,
+    "3": 1
+   },
+   "shots_load_ge3": 1,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 1,
+     "speech": false,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": true
+    }
+   ]
+  },
+  "19-insideyourbody": {
+   "n_shots": 6,
+   "candidate_shots_speech_text_same": 6,
+   "redundant_three_channel_shots": 6,
+   "redundancy_index_pct_of_all_shots": 100.0,
+   "redundancy_pct_of_candidates": 100.0,
+   "wm_load_mean_channels": 2.0,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "2": 6
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "05-massspec": {
+   "n_shots": 4,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 3.0,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "3": 4
+   },
+   "shots_load_ge3": 4,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "09-foodactions": {
+   "n_shots": 10,
+   "candidate_shots_speech_text_same": 3,
+   "redundant_three_channel_shots": 3,
+   "redundancy_index_pct_of_all_shots": 30.0,
+   "redundancy_pct_of_candidates": 100.0,
+   "wm_load_mean_channels": 2.8,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 4,
+    "3": 4,
+    "4": 2
+   },
+   "shots_load_ge3": 6,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 7,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 8,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 9,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 10,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "18-iybdaily": {
+   "n_shots": 4,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 2.0,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "2": 4
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "20-anatomybite": {
+   "n_shots": 5,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 2.0,
+   "wm_load_max_channels": 2,
+   "wm_load_distribution": {
+    "2": 5
+   },
+   "shots_load_ge3": 0,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "02-foodsciencebabe": {
+   "n_shots": 4,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 3.0,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "3": 4
+   },
+   "shots_load_ge3": 4,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "06-alittlebityummy": {
+   "n_shots": 8,
+   "candidate_shots_speech_text_same": 6,
+   "redundant_three_channel_shots": 1,
+   "redundancy_index_pct_of_all_shots": 12.5,
+   "redundancy_pct_of_candidates": 16.7,
+   "wm_load_mean_channels": 2.5,
+   "wm_load_max_channels": 4,
+   "wm_load_distribution": {
+    "2": 5,
+    "3": 2,
+    "4": 1
+   },
+   "shots_load_ge3": 3,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 7,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 8,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 4,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": true
+    }
+   ]
+  },
+  "10-smartfood": {
+   "n_shots": 6,
+   "candidate_shots_speech_text_same": 1,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": 0.0,
+   "wm_load_mean_channels": 2.83,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "2": 1,
+    "3": 5
+   },
+   "shots_load_ge3": 5,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 6,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  },
+  "11-foodiefun": {
+   "n_shots": 4,
+   "candidate_shots_speech_text_same": 2,
+   "redundant_three_channel_shots": 1,
+   "redundancy_index_pct_of_all_shots": 25.0,
+   "redundancy_pct_of_candidates": 50.0,
+   "wm_load_mean_channels": 2.75,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "2": 1,
+    "3": 3
+   },
+   "shots_load_ge3": 3,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": true,
+     "redundant_three_channel": true,
+     "wm_load_channels": 2,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": false
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": true,
+     "visual_same_proposition": false,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": true,
+     "novel_text": false,
+     "inset_graphic": true
+    }
+   ]
+  },
+  "15-yuka": {
+   "n_shots": 5,
+   "candidate_shots_speech_text_same": 0,
+   "redundant_three_channel_shots": 0,
+   "redundancy_index_pct_of_all_shots": 0.0,
+   "redundancy_pct_of_candidates": null,
+   "wm_load_mean_channels": 2.2,
+   "wm_load_max_channels": 3,
+   "wm_load_distribution": {
+    "2": 4,
+    "3": 1
+   },
+   "shots_load_ge3": 1,
+   "status": "coded (Pass A measured + Pass B manual, codebook in redundancy-p23.json)",
+   "old_proxy_note": "supersedes dual_channel_share_pct as the redundancy reading; the Phase 1 proxy counted speech+text co-presence only",
+   "shots": [
+    {
+     "shot": 1,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 2,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 3,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": true
+    },
+    {
+     "shot": 3,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 4,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    },
+    {
+     "shot": 5,
+     "candidate_speech_text_same": false,
+     "visual_same_proposition": null,
+     "redundant_three_channel": false,
+     "wm_load_channels": 2,
+     "speech": false,
+     "novel_text": true,
+     "inset_graphic": false
+    }
+   ]
+  }
+ },
+ "corpus": {
+  "n_shots": 113,
+  "candidate_shots": 36,
+  "redundant_three_channel_shots": 24,
+  "redundancy_index_pct_of_all_shots": 21.2,
+  "redundancy_pct_of_candidates": 66.7,
+  "wm_load_distribution": {
+   "1": 13,
+   "2": 54,
+   "3": 35,
+   "4": 11
+  },
+  "wm_load_mean_channels": 2.39
+ }
+}
