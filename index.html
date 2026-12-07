@@ -173,6 +173,17 @@
   footer.sitefoot a{color:#e6e6e6}
   @media (max-width:560px){ .actions{flex-wrap:wrap;gap:4px} .actions .watchbtn{flex:1 1 42%;min-height:32px;padding:4px 10px} .actions details{flex:1 1 42%} .actions .tx summary{padding:4px 10px} .actions .cardbtn{flex:1 1 100%;text-align:center;min-height:32px;padding:4px 10px} .card .title{ -webkit-line-clamp:3; min-height:3.9em; } .icobtn span{font-size:12px;letter-spacing:-.2px;padding:0 2px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em} }
   .src a { white-space: nowrap; }
+
+/* R12: tap targets + jump-row targets + anchor offset */
+.navbtn,.watchbtn,.cardbtn{min-height:44px}
+.tx summary{min-height:44px;display:inline-flex;align-items:center}
+.jumprow a{display:inline-block;padding:10px 6px;margin:-6px 0}
+#ai-index,.tier{scroll-margin-top:148px}
+@media (max-width:699px){#ai-index,.tier{scroll-margin-top:282px}}
+@media (max-width:560px){.actions .watchbtn,.actions .cardbtn{min-height:44px}.actions .tx summary{min-height:44px}}
+.vwrap{position:relative}
+.playbadge{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.78);color:#f2f2f2;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:600;pointer-events:none;z-index:2}
+.lb-row:focus-visible{outline:2px solid #f2f2f2;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -1172,7 +1183,7 @@
   btns.forEach(function(b){
     b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
   });
-  document.querySelectorAll('.lb-row').forEach(function(row){
+  document.querySelectorAll('.lb-row').forEach(function(row){ row.setAttribute('tabindex','0'); row.setAttribute('role','button'); row.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); row.click(); } });
     row.addEventListener('click', function(){
       var target = cards.filter(function(c){ return c.getAttribute('data-order') === row.getAttribute('data-goto'); })[0];
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1327,7 +1338,7 @@
     if (!/^https?:\/\//.test(url)) return;
     var host = url.replace(/^https?:\/\//,'').replace(/^www\./,'').split('/')[0];
     var a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = 'Source: ' + host + ' ↗'; el.textContent = ''; el.appendChild(a);
+    a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Source: ' + host + ' ↗'; el.textContent = ''; el.appendChild(a);
   });
   // One play path: tapping a card video opens the viewer (its Watch button)
   document.querySelectorAll('#board .card video, #more .mcard video').forEach(function(v){
@@ -1390,6 +1401,16 @@ document.querySelectorAll('.card').forEach(function(c){
   w.parentNode.insertBefore(d,w);
   d.appendChild(w); if(t) d.appendChild(t); if(b) d.appendChild(b);
 });
+</script>
+
+<script>
+document.querySelectorAll('#board .card video, #more .mcard video').forEach(function(v){
+  if(v.parentElement.classList.contains('vwrap')) return;
+  var w=document.createElement('div'); w.className='vwrap';
+  v.parentElement.insertBefore(w, v); w.appendChild(v);
+  var b=document.createElement('span'); b.className='playbadge'; b.textContent='\u25B6 Watch'; w.appendChild(b);
+});
+document.querySelectorAll('a[href^="https://"], a[href^="http://"]').forEach(function(a){ a.target='_blank'; a.rel='noopener'; });
 </script>
 </body>
 </html>

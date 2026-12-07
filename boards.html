@@ -87,6 +87,13 @@
   .std p { font-size: 15px; }
 @media (min-width:1100px){.bname{font-size:13.5px;letter-spacing:-.3px}}
 @media (max-width:560px){#boardgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px} #boardgrid .bicon{width:auto;min-width:0} #boardgrid .bicon img{width:100%;height:auto;aspect-ratio:1} #boardgrid .bname{font-size:12.5px;min-height:3.9em} #boardgrid .bnum{top:52px}}
+
+/* R12: tap targets, seek size, mobile anchor offset, disclosure targets, current-board ring */
+.navbtn{min-height:44px}
+.seek{min-height:36px;padding:8px 12px;display:inline-flex;align-items:center}
+.std summary,#recipes summary{min-height:44px;display:flex;align-items:center}
+.bicon.current{outline:3px solid #f2f2f2;outline-offset:2px;border-radius:10px}
+@media (max-width:560px){section.vid{scroll-margin-top:118px}#recipes{scroll-margin-top:118px !important}}
 </style>
 </head>
 <body>
@@ -94,10 +101,10 @@
 <header class="top"><h1 class="ttl"><a href="index.html" style="color:inherit;text-decoration:none">Boards</a></h1><a class="navbtn" href="index.html">Watch board</a>
   <a class="navbtn" href="#recipes">Recipes</a><a class="navbtn" href="megapicture.html">Megapicture</a><button class="navbtn" id="stdbtn" type="button">Standard</button></header>
 <p style="font-size:14.5px;color:#d8d8d8;margin:10px 2px 2px">19 storyboards, one per post — 113 panels in all. Tap a board to jump straight to it. <a class="navbtn" href="#01-carvalho" style="margin-left:8px">↓ Jump to Board 1</a></p>
+<p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:14px;color:#c9c9c9"></span> <button id="bclear" type="button" class="navbtn" style="display:none">Clear filter ✕</button></p>
 <div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
 <p class="note" style="margin:2px 0 0">Boards are numbered by their watch-board card. There is no Board 3 — card 03 is a web infographic, which has no storyboard.</p>
 <style>@media (max-width:560px){header.top{flex-wrap:wrap}}</style>
-<p style="margin:10px 0 2px"><input id="bfilter" type="search" placeholder="Filter boards — account or topic…" aria-label="Filter boards" style="width:100%;max-width:520px;font-size:16px;padding:9px 14px;border-radius:999px;border:1px solid #2c2c2c;background:#161616;color:#f2f2f2"> <span id="bcount" style="font-size:14px;color:#c9c9c9"></span> <button id="bclear" type="button" class="navbtn" style="display:none">Clear filter ✕</button></p>
 <main>
 
 
@@ -372,5 +379,19 @@ ${v.signature.color_drift ? `<b>Colour drift (P8, AI boards).</b> Panel-mean ΔE
   tt2.addEventListener('click',function(){ scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); });
 </script>
 <script>if(location.hash==='#recipes'){var r=document.getElementById('recipes'); if(r) r.open=true;} addEventListener('hashchange',function(){if(location.hash==='#recipes'){var r=document.getElementById('recipes'); if(r) r.open=true;}});</script>
+
+<script>
+(function(){
+  function mark(){
+    var h = location.hash.replace('#','');
+    document.querySelectorAll('.bicon').forEach(function(a){
+      a.classList.toggle('current', !!h && a.getAttribute('href') === '#'+h);
+    });
+  }
+  window.addEventListener('hashchange', mark);
+  document.addEventListener('click', function(){ setTimeout(mark, 50); });
+  setTimeout(mark, 800);
+})();
+</script>
 </body>
 </html>
