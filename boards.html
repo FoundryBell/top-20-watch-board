@@ -40,7 +40,7 @@
   th{color:var(--mut);font-weight:600;white-space:nowrap}
   td code{font:12.5px ui-monospace,Menlo,monospace}
   .note{font-size:13px;color:var(--mut)}
-  section.vid{margin-top:34px;scroll-margin-top:110px}
+  section.vid{margin-top:34px;scroll-margin-top:66px}
   .vhead{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
   .vhead h2{margin:0;font-size:20px}
   .vhead .meta{color:var(--mut);font-size:13.5px;margin-top:2px}
@@ -139,7 +139,7 @@
   </table>
   <p class="note">Panels are frames from the actual video files: exact shot midpoints on shot-level boards (verified frame-for-frame, 2026-12-06), representative frames from within the section on beat boards. Breakdowns were logged by direct viewing of the files, 2026-12-06.</p>
 </details>
-<nav id="boardnav" aria-label="Jump to a board"></nav>
+<div id="boardgrid" role="navigation" aria-label="Jump to a board"></div>
 <div id="boards"><p class="note">Loading boards…</p></div>
 <footer>Boards v2.0 · 2026-12-06 · Standard: storyboard-standard-v2-2026-12-06.md · Dialogue transcribed 2026-12-06 (Whisper small, local) · Data: boards.json — new videos slot in as data, no restructuring.</footer>
 </main>
@@ -147,8 +147,12 @@
 const F=[["action","Action"],["staging","Staging"],["cont","Continuity"],["dialogue","Dialogue"],["text","Text"],["sound","Sound"]];
 fetch('boards.json').then(r=>r.json()).then(d=>{
   const host=document.getElementById('boards'); host.innerHTML='';
-  const nav=document.getElementById('boardnav');
-  nav.innerHTML=d.videos.map(v=>`<a href="#${v.id}">${String(v.board).padStart(2,'0')} ${v.account.split(' /')[0].split(' — ')[0]}</a>`).join('');
+  const nav=document.getElementById('boardgrid');
+  const fidOf=v=>v.board===12?'12v':v.board===13?'13v':String(v.board).padStart(2,'0');
+  nav.innerHTML=d.videos.map(v=>`<a class="bicon" href="#${v.id}" data-bid="${v.id}" aria-label="Board ${v.board} — ${v.account}"><img src="icons/ic-b-${fidOf(v)}.jpg" alt=""><span class="bnum">${v.board}</span></a>`).join('');
+  const markCur=()=>{ const h=location.hash.slice(1); nav.querySelectorAll('.bicon').forEach(a=>a.classList.toggle('cur', a.getAttribute('data-bid')===h)); };
+  nav.addEventListener('click',()=>setTimeout(markCur,0));
+  markCur();
   d.videos.forEach(v=>{
     const sec=document.createElement('section'); sec.className='vid'; sec.id=v.id;
     sec.innerHTML=`<div class="vhead"><h2>${v.account} — ${v.title}</h2>

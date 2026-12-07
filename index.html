@@ -12,9 +12,12 @@
   nav { position: sticky; top: 0; z-index: 10; background: rgba(14,14,14,.96); border-bottom: 1px solid #262626; padding: 10px 16px; }
   .nav-in { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   .navrow { display: flex; align-items: center; gap: 6px; width: 100%; }
-  .navrow.views { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-top: 6px; margin-top: 6px; border-top: 1px solid #1e1e1e; }
-  .navrow.views::-webkit-scrollbar { display: none; }
-  .navrow.views .navbtn { flex: 0 0 auto; }
+  .navrow.views { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding-top: 8px; margin-top: 8px; border-top: 1px solid #1e1e1e; }
+  @media (min-width: 900px) { .navrow.views { grid-template-columns: repeat(12, 1fr); } }
+  .icobtn { flex-direction: column; justify-content: center; gap: 3px; padding: 6px 2px 5px; border-radius: 12px; min-height: 56px; width: 100%; }
+  .icobtn img { width: 30px; height: 30px; border-radius: 8px; object-fit: cover; display: block; }
+  .icobtn span { font-size: 9.5px; line-height: 1.05; text-align: center; }
+  .icobtn.active img { box-shadow: 0 0 0 2px #111, 0 0 0 3.5px #f2f2f2; }
   .navrow.top #search { min-width: 0; max-width: none; }
   .brand { font-size: 17px; font-weight: 600; margin-right: 12px; }
   .navbtn { background: #1b1b1b; color: #c9c9c9; border: 1px solid #2c2c2c; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; }
@@ -124,18 +127,18 @@
       <input id="search" type="search" aria-label="Search accounts, foods, spoken words" placeholder="Search accounts, foods, spoken words…" autocomplete="off">
     </div>
     <div class="navrow views">
-      <button class="navbtn active" data-view="all">All</button>
-      <button class="navbtn" data-view="viral">Most Viral</button>
-      <button class="navbtn" data-view="evidence">Evidence</button>
-      <button class="navbtn" data-view="non-english">Non-English</button>
-      <button class="navbtn" data-view="transparent-ai">Transparent AI</button>
-      <button class="navbtn" data-view="craft">Craft</button>
-      <button class="navbtn" data-view="scanner">Scanner</button>
-      <button class="navbtn" data-view="persona">Persona</button>
-      <button class="navbtn" data-view="swarm">Swarm</button>
-      <button class="navbtn" data-view="more">More</button>
-      <button class="navbtn" data-view="table">Table</button>
-      <a class="navbtn" href="boards.html">Boards</a>
+      <button class="navbtn icobtn active" data-view="all" type="button"><img src="icons/ic-all.jpg" alt=""><span>All</span></button>
+      <button class="navbtn icobtn" data-view="viral" type="button"><img src="icons/ic-viral.jpg" alt=""><span>Most Viral</span></button>
+      <button class="navbtn icobtn" data-view="evidence" type="button"><img src="icons/ic-evidence.jpg" alt=""><span>Evidence</span></button>
+      <button class="navbtn icobtn" data-view="non-english" type="button"><img src="icons/ic-non-english.jpg" alt=""><span>Non-English</span></button>
+      <button class="navbtn icobtn" data-view="transparent-ai" type="button"><img src="icons/ic-transparent-ai.jpg" alt=""><span>Transparent AI</span></button>
+      <button class="navbtn icobtn" data-view="craft" type="button"><img src="icons/ic-craft.jpg" alt=""><span>Craft</span></button>
+      <button class="navbtn icobtn" data-view="scanner" type="button"><img src="icons/ic-scanner.jpg" alt=""><span>Scanner</span></button>
+      <button class="navbtn icobtn" data-view="persona" type="button"><img src="icons/ic-persona.jpg" alt=""><span>Persona</span></button>
+      <button class="navbtn icobtn" data-view="swarm" type="button"><img src="icons/ic-swarm.jpg" alt=""><span>Swarm</span></button>
+      <button class="navbtn icobtn" data-view="more" type="button"><img src="icons/ic-more.jpg" alt=""><span>More</span></button>
+      <button class="navbtn icobtn" data-view="table" type="button"><img src="icons/ic-table.jpg" alt=""><span>Table</span></button>
+      <a class="navbtn icobtn" href="boards.html"><img src="icons/ic-boards.jpg" alt=""><span>Boards</span></a>
     </div>
   </div>
 </nav>
