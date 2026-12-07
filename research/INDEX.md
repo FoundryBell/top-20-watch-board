@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (59 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (61 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -62,6 +62,8 @@ are reported, never endorsed.
 | [deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md](archive/reports/deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md) | P19/P20 deepen + P20 recode — accessibility tiers under proposal 0–3 definitions: T1 ×11 / T0 ×4 / n/a ×4 / T2 ×0 / T3 ×0; speaker ID + non-speech caption info absent on all 19; synthetic-element inventory for the 9 AI boards (TTS voice 5/9, music synthetic n/d) | 5 KB |
 | [deconstruction-p2-p3-motion-jumpcut-2026-12-07.md](archive/reports/deconstruction-p2-p3-motion-jumpcut-2026-12-07.md) | P2/P3 motion + jump cuts — CameraBench-style primitives for all 113 shots (static 74, handheld steadiness 14, push/pull 16 as dolly-vs-zoom n/d, tracking 6, zoom-in 3); jump cuts Parrish only (9 joins, none seamless-like, overlapping n/d); cut rates vs Dost & Huang bands 11 low / 8 mid / 0 high | 5 KB |
 | [deconstruction-p14a-bpm-2026-12-06.md](archive/reports/deconstruction-p14a-bpm-2026-12-06.md) | P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06) | 3 KB |
+| [deconstruction-p14b-sound-structure-2026-12-07.md](archive/reports/deconstruction-p14b-sound-structure-2026-12-07.md) | P14B structural fit — audio tags, stream fingerprints and measured hook descriptors for the 19 storyboarded posts (2026-12-07) | 4 KB |
+| [deconstruction-p15-pitch-2026-12-07.md](archive/reports/deconstruction-p15-pitch-2026-12-07.md) | P15 DEEPEN — pitch register + prosodic variability, measured voice pitch for 16 of the 19 storyboarded posts, 3 n/d (2026-12-07) | 4 KB |
 | [deconstruction-p17-loop-all46-2026-12-07.md](archive/reports/deconstruction-p17-loop-all46-2026-12-07.md) | P17 loop extension — loop metrics for all 46 videos (2026-12-07) | 7 KB |
 | [deconstruction-p8-colour-drift-2026-12-07.md](archive/reports/deconstruction-p8-colour-drift-2026-12-07.md) | P8 colour drift — panel-level ΔE2000 drift log (2026-12-07) | 7 KB |
 | [deconstruction-r0-gate-2026-12-07.md](archive/reports/deconstruction-r0-gate-2026-12-07.md) | R0 research gate — sources verified first-hand, tool feasibility, 46-file timeline audit (2026-12-07) | 12 KB |
@@ -150,3 +152,5 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
    59 files + the v4-2-data folder in reports/; every file is now listed
    in the Layer 3 table above (the 02:05 CT counts in item 1 are the
    record of that sync, kept as written).
+
+*Addendum (2026-12-07, nav-UX round 9): Layer 3 now lists 61 files + the v4-2-data folder — the P14B and P15 reports, mirrored earlier, were missing from the table and are now listed; the header count is corrected to match.*

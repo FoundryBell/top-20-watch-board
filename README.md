@@ -31,6 +31,7 @@ The pages are built from these files. None of them needs opening by hand — thi
 | `loop-metrics.json` | How each post loops (end-to-start fit) and its measured loop stats. |
 | `sound-tier.json` · `text-tier.json` · `typography.json` | Sound layer · on-screen text layer · caption/typography analysis, per post. |
 | `sound-structure.json` | P14B sound structure per post: audio tags, stream fingerprints and measured hook descriptors for the 19 storyboarded posts. |
+| `pitch-register.json` | P15 pitch register per post: measured voice pitch (median F0) and prosodic variability for the 19 storyboarded posts — 16 measured, 3 n/d with reasons. |
 | `vertical-axis.json` | Where subjects, eyes, hands and text sit vertically in each shot (P11C position coding against the platform UI bands). |
 | `claims-cta.json` | The health claim and the call-to-action in each post, extracted. |
 | `predicted-effects.json` | Per-board predicted effects: 117 rule-derived hypothesis lines drawn from the measured signature fields, scope-labelled. |
