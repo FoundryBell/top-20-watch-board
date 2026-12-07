@@ -1,0 +1,1123 @@
+{
+ "instrument": "V4-7 text tier: panel text classified against V4-6 word-aligned speech by stated token-overlap rule; OCR n/d with filed sampling plan",
+ "boards": {
+  "16-parrish": {
+   "items": [],
+   "class_counts": {},
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "12-zack": {
+   "items": [],
+   "class_counts": {},
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "13-gartner": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 10.0,
+     "name": "text-shot-01",
+     "text": "“get a really bad burn” · “will scrape off” · “damaged skin”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 10.0,
+     "end_s": 16.0,
+     "name": "text-shot-02",
+     "text": "“they will cut off … of healthy skin” · “THEY MIX…”",
+     "timing": "panel interval",
+     "speech_overlap": 0.29,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 16.0,
+     "end_s": 24.0,
+     "name": "text-shot-03",
+     "text": "“DONE ACTUALLY” · “SKIN REMOVAL” · “Dermatome / DERMATOME” · “Split thickness — PARTIAL”",
+     "timing": "panel interval",
+     "speech_overlap": 0.75,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 24.0,
+     "end_s": 32.0,
+     "name": "text-shot-04",
+     "text": "“SO THEN THAT … IS PLACED … the burned area” · “THAT'S REMOVE…” · “SO THIS”",
+     "timing": "panel interval",
+     "speech_overlap": 0.44,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 32.0,
+     "end_s": 38.0,
+     "name": "text-shot-05",
+     "text": "“epithelialization” · “THICKNESS GRAFT” · “DEEPER”",
+     "timing": "panel interval",
+     "speech_overlap": 0.75,
+     "class": "caption-of-speech (matches aligned words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 3,
+    "independent text (not the spoken words)": 2
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "17-bowring": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 3.0,
+     "name": "text-shot-01",
+     "text": "“POOP — mean if…”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 3.0,
+     "end_s": 6.0,
+     "name": "text-shot-02",
+     "text": "Word-by-word captions continue.",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 6.0,
+     "end_s": 12.0,
+     "name": "text-shot-03",
+     "text": "“The poop… but it's gone…”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 12.0,
+     "end_s": 15.0,
+     "name": "text-shot-04",
+     "text": "“FIBER”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 15.0,
+     "end_s": 21.0,
+     "name": "text-shot-05",
+     "text": "“I don't… got enough…”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 21.0,
+     "end_s": 27.0,
+     "name": "text-shot-06",
+     "text": "“Your CIRCADIAN RHYTHMS” · “the day”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 27.0,
+     "end_s": 29.0,
+     "name": "text-shot-07",
+     "text": "“natural” · “Following” (UI graphic)",
+     "timing": "panel interval",
+     "speech_overlap": 0.33,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 5,
+    "independent text (not the spoken words)": 2
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "14-insidebody": {
+   "items": [],
+   "class_counts": {},
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "07-perez": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 6.0,
+     "name": "text-shot-01",
+     "text": "“MELATONINA 😴 — Cuál es la mejor según tu problema de sueño”",
+     "timing": "panel interval",
+     "speech_overlap": 0.6,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 6.0,
+     "end_s": 12.0,
+     "name": "text-shot-02",
+     "text": "“El efecto de la melatonina dura menos de 1:30h desde que se libera” · “El suplemento adecuado depende de tu problema de sueño”",
+     "timing": "panel interval",
+     "speech_overlap": 0.31,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 12.0,
+     "end_s": 24.0,
+     "name": "text-shot-03",
+     "text": "“No me duermo cuando voy a la cama 🛏” + Chronobiane (instant) box + curve peaking ~2h",
+     "timing": "panel interval",
+     "speech_overlap": 0.22,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 24.0,
+     "end_s": 36.0,
+     "name": "text-shot-04",
+     "text": "“Me despierto varias veces por la noche” + prolonged-release box + flatter curve",
+     "timing": "panel interval",
+     "speech_overlap": 0.3,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 36.0,
+     "end_s": 48.0,
+     "name": "text-shot-05",
+     "text": "“Me despierto muy pronto 🥱” + delayed-release (diferida) box + late curve",
+     "timing": "panel interval",
+     "speech_overlap": 0.33,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 48.0,
+     "end_s": 56.0,
+     "name": "text-shot-06",
+     "text": "“Para dormir, ¡No todo es Melatonina! — MAGNESIO”",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 1,
+    "independent text (not the spoken words)": 5
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [
+     {
+      "t_s": 4.5,
+      "frame": 135,
+      "ffmpeg_score": 0.2029
+     },
+     {
+      "t_s": 13.1333,
+      "frame": 394,
+      "ffmpeg_score": 0.2663
+     },
+     {
+      "t_s": 24.4,
+      "frame": 732,
+      "ffmpeg_score": 0.2804
+     },
+     {
+      "t_s": 35.4,
+      "frame": 1062,
+      "ffmpeg_score": 0.3149
+     },
+     {
+      "t_s": 45.9333,
+      "frame": 1378,
+      "ffmpeg_score": 0.2562
+     },
+     {
+      "t_s": 52.7667,
+      "frame": 1583,
+      "ffmpeg_score": 0.312
+     }
+    ],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "08-ihl": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 6.0,
+     "name": "text-shot-01",
+     "text": "“REMEDY THAT MAY…” (keyword highlighted yellow)",
+     "timing": "panel interval",
+     "speech_overlap": 0.5,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 6.0,
+     "end_s": 12.0,
+     "name": "text-shot-02",
+     "text": "“WHERE FAT AND… MAKING IT HARDER”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 12.0,
+     "end_s": 18.0,
+     "name": "text-shot-03",
+     "text": "“GARLIC IS KNOWN… LOWER BLOOD PRESSURE”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 18.0,
+     "end_s": 24.0,
+     "name": "text-shot-04",
+     "text": "“YOU CAN EAT” · “BUT ALWAYS CHECK”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 24.0,
+     "end_s": 31.0,
+     "name": "text-shot-05",
+     "text": "“ADDING GARLIC TO… MAY SUPPORT CLEANER…”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 5
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "01-carvalho": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 90.0,
+     "name": "text-shot-01",
+     "text": "Hexagon icons: “BRAIN EFFECTS?” (muscle and dementia icons in the same row)",
+     "timing": "panel interval",
+     "speech_overlap": 0.5,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 90.0,
+     "end_s": 180.0,
+     "name": "text-shot-02",
+     "text": "“Ezetimibe Tablets USP 10 mg” · “BASELINE LDL: ~120 mg/dL” · 69.5 / 42.5 · “Coming up: Surprising plaque effects”",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 180.0,
+     "end_s": 270.0,
+     "name": "text-shot-03",
+     "text": "38% / 65% · 13.6% (outcome rows as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 270.0,
+     "end_s": 360.0,
+     "name": "text-shot-04",
+     "text": "21.1% · 20% / 41.7% / 28.2% (outcome rows as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 360.0,
+     "end_s": 450.0,
+     "name": "text-shot-05",
+     "text": "“LDL REDUCTION” (pictogram arrays as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.2,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 450.0,
+     "end_s": 540.0,
+     "name": "text-shot-06",
+     "text": "“STATIN” / “PLACEBO” · “LDL REDUCTION ↓48 mg/dL” / “↓16 mg/dL” · “Coming up: Side effects”",
+     "timing": "panel interval",
+     "speech_overlap": 0.43,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 540.0,
+     "end_s": 660.0,
+     "name": "text-shot-07",
+     "text": "“Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults” (paper as shown) · “PLACEBO” / “STATIN” · “DEMENTIA — No significant difference” · “MUSCLE, BONE & JOINT COMPLAINTS 29.4%” · “SERIOUS 0.2%”",
+     "timing": "panel interval",
+     "speech_overlap": 0.57,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 750.0,
+     "end_s": 840.0,
+     "name": "text-shot-09",
+     "text": "“Systolic BP > 128 mmHg → Statin Benefit” · “Systolic BP < 128 mmHg → No Significant Benefit”",
+     "timing": "panel interval",
+     "speech_overlap": 0.83,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 840.0,
+     "end_s": 873.0,
+     "name": "text-shot-10",
+     "text": "“LOWER RISK”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 4,
+    "independent text (not the spoken words)": 5
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [
+     {
+      "t_s": 434.2004,
+      "frame": 13013,
+      "ffmpeg_score": 0.0471
+     },
+     {
+      "t_s": 528.5947,
+      "frame": 15842,
+      "ffmpeg_score": 0.1924
+     },
+     {
+      "t_s": 530.9304,
+      "frame": 15912,
+      "ffmpeg_score": 0.094
+     }
+    ],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "04-tardibabe": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 4.0,
+     "name": "text-shot-01",
+     "text": "“What do tears look like under the microscope?”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 52.0,
+     "end_s": 56.0,
+     "name": "text-shot-06",
+     "text": "“@tardibabe”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    }
+   ],
+   "class_counts": {
+    "text over non-speech interval": 2
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [
+     {
+      "t_s": 15.7333,
+      "frame": 472,
+      "ffmpeg_score": 0.1865
+     }
+    ],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "19-insideyourbody": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 8.0,
+     "name": "text-shot-01",
+     "text": "“RAW EGGS” · “INSIDE YOUR BODY” · “BUT WHAT ACTUALLY HAPPENS”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 8.0,
+     "end_s": 20.0,
+     "name": "text-shot-02",
+     "text": "“THE RAW EGG SLIDES…” · “YOUR STOMACH…” · “YOUR BODY TREATS IT…”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 20.0,
+     "end_s": 36.0,
+     "name": "text-shot-03",
+     "text": "“YOUR STOMACH ACID IMMEDIATELY…” · “AND STARTING TO BREAK…” · “THEN DIGESTIVE ENZYMES STEP…” · “INTO SMALLER PIECES”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 36.0,
+     "end_s": 44.0,
+     "name": "text-shot-04",
+     "text": "“TIME THERE'S A HIDDEN RISK…” · “CAN SURVIVE AND MOVE”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 44.0,
+     "end_s": 60.0,
+     "name": "text-shot-05",
+     "text": "“INTO YOUR SMALL INTESTINE…” · “INTO AMINO ACIDS…” · “CALLED VILLI…” · “PULLING THEM INTO YOUR BLOODSTREAM”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 60.0,
+     "end_s": 76.0,
+     "name": "text-shot-06",
+     "text": "“BUT HERE'S THE CATCH” · “DELIVERS THEM TO YOUR MUSCLES…” · “FROM DAILY MOVEMENT OR EXERCISE” · “YOUR BODY ABSORBS ONLY…” · “MEANING MORE EFFORT LESS BENEFIT”",
+     "timing": "panel interval",
+     "speech_overlap": 1.0,
+     "class": "caption-of-speech (matches aligned words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 6
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "05-massspec": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 16.0,
+     "name": "text-shot-01",
+     "text": "“Part 3 Finale — Small molecules 'Seasoning'” (header, throughout)",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 16.0,
+     "end_s": 28.0,
+     "name": "text-shot-02",
+     "text": "Header continues: “Part 3 Finale — Small molecules 'Seasoning'”",
+     "timing": "panel interval",
+     "speech_overlap": 0.14,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 28.0,
+     "end_s": 44.0,
+     "name": "text-shot-03",
+     "text": "Instrument software UI: method settings, chromatogram, compound tables (as displayed).",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 44.0,
+     "end_s": 60.0,
+     "name": "text-shot-04",
+     "text": "“Carnosine 🥩, Theobromine 🍫, Carnitine 🥩, Cholesterol 🧈, Citric acid 🍋, Putrescine 🤢”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "independent text (not the spoken words)": 4
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "09-foodactions": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 24.0,
+     "name": "text-shot-01",
+     "text": "“Mechanical Strain” (vessel diagram)",
+     "timing": "panel interval",
+     "speech_overlap": 0.5,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 48.0,
+     "end_s": 72.0,
+     "name": "text-shot-03",
+     "text": "“Alliin (Amino Acid)” · “Alliinase (Enzyme)” · “Allicin”",
+     "timing": "panel interval",
+     "speech_overlap": 0.67,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 96.0,
+     "end_s": 120.0,
+     "name": "text-shot-05",
+     "text": "“H₂S” · “NO”",
+     "timing": "panel interval",
+     "speech_overlap": null,
+     "class": "n/d (no codable tokens in panel text)"
+    },
+    {
+     "start_s": 150.0,
+     "end_s": 180.0,
+     "name": "text-shot-07",
+     "text": "“Clinical Trial: Systolic Blood Pressure — Baseline vs Post-Trial” (−11.2 mmHg as drawn)",
+     "timing": "panel interval",
+     "speech_overlap": 0.56,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 180.0,
+     "end_s": 204.0,
+     "name": "text-shot-08",
+     "text": "“TEMP” · “Alliin (Precursor)”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 3,
+    "independent text (not the spoken words)": 1,
+    "n/d (no codable tokens in panel text)": 1
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [
+     {
+      "t_s": 6.1333,
+      "frame": 184,
+      "ffmpeg_score": 0.0002
+     },
+     {
+      "t_s": 11.9667,
+      "frame": 359,
+      "ffmpeg_score": 0.0
+     },
+     {
+      "t_s": 59.2,
+      "frame": 1776,
+      "ffmpeg_score": 0.0
+     },
+     {
+      "t_s": 197.6,
+      "frame": 5928,
+      "ffmpeg_score": 0.0
+     }
+    ],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "18-iybdaily": {
+   "items": [
+    {
+     "start_s": 44.0,
+     "end_s": 47.0,
+     "name": "text-shot-04",
+     "text": "“Inside Your Body — Daily”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    }
+   ],
+   "class_counts": {
+    "text over non-speech interval": 1
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 12 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "20-anatomybite": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 5.0,
+     "name": "text-shot-01",
+     "text": "“WHAT HAPPENS WHEN YOU EAT GARLIC?”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 5.0,
+     "end_s": 10.0,
+     "name": "text-shot-02",
+     "text": "“CRUSHING GARLIC RELEASES ALLICIN”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 10.0,
+     "end_s": 18.0,
+     "name": "text-shot-03",
+     "text": "“IT REACHES YOUR GUT”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 18.0,
+     "end_s": 24.0,
+     "name": "text-shot-04",
+     "text": "“IT ENTERS YOUR BLOOD” · “YOUR IMMUNE CELLS WAKE UP”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 24.0,
+     "end_s": 33.0,
+     "name": "text-shot-05",
+     "text": "“ONE CLOVE, YOUR WHOLE BODY”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    }
+   ],
+   "class_counts": {
+    "text over non-speech interval": 5
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "02-foodsciencebabe": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 33.0,
+     "name": "text-shot-01",
+     "text": "Word-by-word captions throughout (incl. the stitched clip's own line about pouring filtered water over the cheese).",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 33.0,
+     "end_s": 70.0,
+     "name": "text-shot-02",
+     "text": "Word-by-word captions throughout.",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 70.0,
+     "end_s": 160.0,
+     "name": "text-shot-03",
+     "text": "CFR text: “approved for use on cheese” · JECFA document (as displayed): “3.3 Estimates of dietary exposure to natamycin” · “mean estimates range up to 0.12”",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 160.0,
+     "end_s": 216.0,
+     "name": "text-shot-04",
+     "text": "Word-by-word captions throughout.",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "independent text (not the spoken words)": 4
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "06-alittlebityummy": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 46.0,
+     "name": "text-shot-01",
+     "text": "Title card (persistent): “Replacing Onion & Garlic — Low FODMAP Diet Tips” · Caption: “Today I'm talking to Chloe Valentine”",
+     "timing": "panel interval",
+     "speech_overlap": 0.56,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 46.0,
+     "end_s": 92.0,
+     "name": "text-shot-02",
+     "text": "Caption: “So no fresh onion and garlic”",
+     "timing": "panel interval",
+     "speech_overlap": 0.8,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 92.0,
+     "end_s": 138.0,
+     "name": "text-shot-03",
+     "text": "Caption: “…if you put your garlic and onion in oil the flavour from the…” (as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.75,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 138.0,
+     "end_s": 184.0,
+     "name": "text-shot-04",
+     "text": "Caption: “So even though it feels like it's a bit of an investment these products do…” (as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.73,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 184.0,
+     "end_s": 230.0,
+     "name": "text-shot-05",
+     "text": "Caption: “That way you've got a lot more control”",
+     "timing": "panel interval",
+     "speech_overlap": 0.88,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 230.0,
+     "end_s": 276.0,
+     "name": "text-shot-06",
+     "text": "Caption: “…we want to be avoiding the bulb that looks you know a bit like an onion” (as displayed)",
+     "timing": "panel interval",
+     "speech_overlap": 0.77,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 276.0,
+     "end_s": 322.0,
+     "name": "text-shot-07",
+     "text": "Captions throughout (no single line documented for this section).",
+     "timing": "panel interval",
+     "speech_overlap": 0.12,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 322.0,
+     "end_s": 367.0,
+     "name": "text-shot-08",
+     "text": "Caption: “Awesome” (closing beat)",
+     "timing": "panel interval",
+     "speech_overlap": 0.25,
+     "class": "independent text (not the spoken words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 6,
+    "independent text (not the spoken words)": 2
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "10-smartfood": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 6.0,
+     "name": "text-shot-01",
+     "text": "Screens: “CRITICAL GLUCOSE LEVELS” · “ON AIR” · captions: “KNOCK… IT'S… RISING”",
+     "timing": "panel interval",
+     "speech_overlap": 0.33,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 6.0,
+     "end_s": 15.0,
+     "name": "text-shot-02",
+     "text": "Captions: “TONIGHT… BELONGS… WE…” (threat, word-by-word)",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 15.0,
+     "end_s": 21.0,
+     "name": "text-shot-03",
+     "text": "Captions: “…CRUSH”",
+     "timing": "panel interval",
+     "speech_overlap": 0.5,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 21.0,
+     "end_s": 27.0,
+     "name": "text-shot-04",
+     "text": "Word-by-word captions throughout.",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 27.0,
+     "end_s": 36.0,
+     "name": "text-shot-05",
+     "text": "Screen: “ALERT: SUGAR KING INFILTRATION” · captions: “DETECTED… COLLAPSE… TOMORROW”",
+     "timing": "panel interval",
+     "speech_overlap": 0.22,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 36.0,
+     "end_s": 45.0,
+     "name": "text-shot-06",
+     "text": "Captions: “READY” · “EPISODE” (fragment)",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 1,
+    "independent text (not the spoken words)": 4,
+    "text over non-speech interval": 1
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "11-foodiefun": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 9.0,
+     "name": "text-shot-01",
+     "text": "Captions: “STUBBORN… COUNTER” (fragments, word-by-word)",
+     "timing": "panel interval",
+     "speech_overlap": 0.4,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 9.0,
+     "end_s": 21.0,
+     "name": "text-shot-02",
+     "text": "Captions: “STOP… CUTS… INTO” · “NATURAL” (fragments)",
+     "timing": "panel interval",
+     "speech_overlap": 0.67,
+     "class": "caption-of-speech (matches aligned words)"
+    },
+    {
+     "start_s": 21.0,
+     "end_s": 29.0,
+     "name": "text-shot-03",
+     "text": "Captions: “EQUAL… IN” (fragments)",
+     "timing": "panel interval",
+     "speech_overlap": 0.33,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 29.0,
+     "end_s": 38.0,
+     "name": "text-shot-04",
+     "text": "Captions: “COOK… KITCHEN… THAT” (fragments) · “FOLLOW” (button graphic)",
+     "timing": "panel interval",
+     "speech_overlap": 0.62,
+     "class": "caption-of-speech (matches aligned words)"
+    }
+   ],
+   "class_counts": {
+    "caption-of-speech (matches aligned words)": 2,
+    "independent text (not the spoken words)": 2
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  },
+  "15-yuka": {
+   "items": [
+    {
+     "start_s": 0.0,
+     "end_s": 3.0,
+     "name": "text-shot-01",
+     "text": "“ADDITIVE ALERT! What's really in your energy bar?”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 3.0,
+     "end_s": 9.0,
+     "name": "text-shot-02",
+     "text": "FITCRUNCH: “Silicon dioxide · Propylene glycol esters · Mono- & diglycerides · Sucralose · Acetylated monoglycerides · Potassium sorbate” · KIND: “No risky additives”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    },
+    {
+     "start_s": 9.0,
+     "end_s": 15.0,
+     "name": "text-shot-03",
+     "text": "Nutri-Grain: “Mono- & diglycerides · Calcium phosphate · Carrageenan · Cellulose” · Made Good: “No risky additives” · David: “Sucralose · Acesulfame K”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 15.0,
+     "end_s": 21.0,
+     "name": "text-shot-04",
+     "text": "RXBAR: “No risky additives” · Barebells: “Sucralose” · GoMacro: “No risky additives”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "independent text (not the spoken words)"
+    },
+    {
+     "start_s": 21.0,
+     "end_s": 25.0,
+     "name": "text-shot-05",
+     "text": "ALOHA: “No risky additives”",
+     "timing": "panel interval",
+     "speech_overlap": 0.0,
+     "class": "text over non-speech interval"
+    }
+   ],
+   "class_counts": {
+    "independent text (not the spoken words)": 2,
+    "text over non-speech interval": 3
+   },
+   "ocr": "n/d (no OCR engine passed R0 feasibility: videocr-PaddleOCR no distribution, Tesseract absent)",
+   "ocr_sampling_plan": {
+    "driven_by": "V4-2 caption-pop / overlay-change candidates (caption pops are boundaries)",
+    "caption_pop_frames": [],
+    "stride_floor": "fps-aware: 1 frame per 15 frames (0.5 s) where no candidate exists",
+    "crop": "n/d until an engine passes (per-board caption placement decides full-frame vs bottom-third)",
+    "conf_threshold": "n/d until an engine passes (videocr default 75 discards words silently -- must be logged per run)"
+   },
+   "human_verification": "panel text is the human-verified record (logged from the files); classification above is measured against the V4-6 word alignment"
+  }
+ }
+}

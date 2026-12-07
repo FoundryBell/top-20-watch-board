@@ -603,10 +603,28 @@
      },
      "otio": "otio/16-parrish.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 24,
+     "words": 35,
+     "speech_coverage_pct": 26.7,
+     "ducking_proxy_db": 0.91,
+     "cut_to_beat_median_abs_ms": 182.9,
+     "cuts_within_50ms_of_beat_pct": 3.6,
+     "audio_source": {
+      "speech": "none (ambient family audio)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {},
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -1156,10 +1174,28 @@
      },
      "otio": "otio/12-zack.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 5,
+     "words": 77,
+     "speech_coverage_pct": 96.8,
+     "ducking_proxy_db": -1.0,
+     "cut_to_beat_median_abs_ms": null,
+     "cuts_within_50ms_of_beat_pct": null,
+     "audio_source": {
+      "speech": "human (creator narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {},
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -1719,10 +1755,31 @@
      },
      "otio": "otio/13-gartner.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 19,
+     "words": 123,
+     "speech_coverage_pct": 91.9,
+     "ducking_proxy_db": -0.03,
+     "cut_to_beat_median_abs_ms": 186.1,
+     "cuts_within_50ms_of_beat_pct": 18.2,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 3,
+      "independent text (not the spoken words)": 2
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -2393,10 +2450,31 @@
      },
      "otio": "otio/17-bowring.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 17,
+     "words": 112,
+     "speech_coverage_pct": 86.7,
+     "ducking_proxy_db": -0.44,
+     "cut_to_beat_median_abs_ms": 139.9,
+     "cuts_within_50ms_of_beat_pct": 30.0,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 5,
+      "independent text (not the spoken words)": 2
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -3082,10 +3160,28 @@
      },
      "otio": "otio/14-insidebody.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 1,
+     "words": 1,
+     "speech_coverage_pct": 0.1,
+     "ducking_proxy_db": null,
+     "cut_to_beat_median_abs_ms": 59.0,
+     "cuts_within_50ms_of_beat_pct": 25.0,
+     "audio_source": {
+      "speech": "none (music only)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {},
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -3670,10 +3766,31 @@
      },
      "otio": "otio/07-perez.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 12,
+     "words": 170,
+     "speech_coverage_pct": 98.3,
+     "ducking_proxy_db": 0.75,
+     "cut_to_beat_median_abs_ms": null,
+     "cuts_within_50ms_of_beat_pct": null,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 1,
+      "independent text (not the spoken words)": 5
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 6
     }
    },
    "exact_time": {
@@ -4219,10 +4336,30 @@
      },
      "otio": "otio/08-ihl.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 6,
+     "words": 75,
+     "speech_coverage_pct": 86.6,
+     "ducking_proxy_db": -0.13,
+     "cut_to_beat_median_abs_ms": 10.9,
+     "cuts_within_50ms_of_beat_pct": 60.0,
+     "audio_source": {
+      "speech": "TTS (synthetic narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 5
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -5186,10 +5323,31 @@
      },
      "otio": "otio/01-carvalho.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 154,
+     "words": 2634,
+     "speech_coverage_pct": 98.6,
+     "ducking_proxy_db": -1.13,
+     "cut_to_beat_median_abs_ms": 88.8,
+     "cuts_within_50ms_of_beat_pct": 18.3,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 4,
+      "independent text (not the spoken words)": 5
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 3
     }
    },
    "exact_time": {
@@ -5804,10 +5962,30 @@
      },
      "otio": "otio/04-tardibabe.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 3,
+     "words": 53,
+     "speech_coverage_pct": 72.9,
+     "ducking_proxy_db": -1.57,
+     "cut_to_beat_median_abs_ms": 87.4,
+     "cuts_within_50ms_of_beat_pct": 35.0,
+     "audio_source": {
+      "speech": "none (music only)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "text over non-speech interval": 2
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 1
     }
    },
    "exact_time": {
@@ -6427,10 +6605,30 @@
      },
      "otio": "otio/19-insideyourbody.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 13,
+     "words": 190,
+     "speech_coverage_pct": 96.1,
+     "ducking_proxy_db": -0.15,
+     "cut_to_beat_median_abs_ms": 183.5,
+     "cuts_within_50ms_of_beat_pct": 14.3,
+     "audio_source": {
+      "speech": "TTS (synthetic narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 6
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -6893,10 +7091,30 @@
      },
      "otio": "otio/05-massspec.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 8,
+     "words": 105,
+     "speech_coverage_pct": 95.6,
+     "ducking_proxy_db": 1.06,
+     "cut_to_beat_median_abs_ms": 146.0,
+     "cuts_within_50ms_of_beat_pct": 33.3,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "independent text (not the spoken words)": 4
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -7791,11 +8009,34 @@
      },
      "otio": "otio/09-foodactions.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
-    }
+    },
+    "sound_tier": {
+     "speech_segments": 46,
+     "words": 641,
+     "speech_coverage_pct": 90.3,
+     "ducking_proxy_db": -0.51,
+     "cut_to_beat_median_abs_ms": 111.6,
+     "cuts_within_50ms_of_beat_pct": 14.7,
+     "audio_source": {
+      "speech": "TTS (synthetic narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 3,
+      "independent text (not the spoken words)": 1,
+      "n/d (no codable tokens in panel text)": 1
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 4
+    },
+    "transcript_normalisation": "Whisper-small spellings normalised at source 2026-12-07 (V4-6/V4-7): 'alienase'/'alliumase' -> 'alliinase', 'allion' -> 'alliin' (one enzyme, two Whisper spellings)"
    },
    "exact_time": {
     "file": "videos/09.mp4",
@@ -8280,10 +8521,30 @@
      },
      "otio": "otio/18-iybdaily.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 9,
+     "words": 101,
+     "speech_coverage_pct": 71.0,
+     "ducking_proxy_db": -2.11,
+     "cut_to_beat_median_abs_ms": 125.0,
+     "cuts_within_50ms_of_beat_pct": 14.3,
+     "audio_source": {
+      "speech": "TTS (synthetic narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "text over non-speech interval": 1
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -8836,10 +9097,30 @@
      },
      "otio": "otio/20-anatomybite.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 0,
+     "words": 0,
+     "speech_coverage_pct": 0.0,
+     "ducking_proxy_db": null,
+     "cut_to_beat_median_abs_ms": 104.7,
+     "cuts_within_50ms_of_beat_pct": 33.3,
+     "audio_source": {
+      "speech": "none (music only)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "text over non-speech interval": 5
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -9304,11 +9585,32 @@
      },
      "otio": "otio/02-foodsciencebabe.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
-    }
+    },
+    "sound_tier": {
+     "speech_segments": 42,
+     "words": 741,
+     "speech_coverage_pct": 96.2,
+     "ducking_proxy_db": -0.38,
+     "cut_to_beat_median_abs_ms": 73.8,
+     "cuts_within_50ms_of_beat_pct": 31.2,
+     "audio_source": {
+      "speech": "human",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "independent text (not the spoken words)": 4
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
+    },
+    "transcript_normalisation": "Whisper-small spellings normalised at source 2026-12-07 (V4-6/V4-7): 'Jack Fah' -> 'JECFA' (the additives committee named in the segment)"
    },
    "exact_time": {
     "file": "videos/02.mp4",
@@ -10003,10 +10305,31 @@
      },
      "otio": "otio/06-alittlebityummy.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 157,
+     "words": 1162,
+     "speech_coverage_pct": 88.5,
+     "ducking_proxy_db": -0.87,
+     "cut_to_beat_median_abs_ms": null,
+     "cuts_within_50ms_of_beat_pct": null,
+     "audio_source": {
+      "speech": "human (interview)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 6,
+      "independent text (not the spoken words)": 2
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -10622,10 +10945,32 @@
      },
      "otio": "otio/10-smartfood.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 12,
+     "words": 60,
+     "speech_coverage_pct": 53.0,
+     "ducking_proxy_db": -0.74,
+     "cut_to_beat_median_abs_ms": 125.7,
+     "cuts_within_50ms_of_beat_pct": 15.4,
+     "audio_source": {
+      "speech": "TTS (character voices)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 1,
+      "independent text (not the spoken words)": 4,
+      "text over non-speech interval": 1
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -11086,10 +11431,31 @@
      },
      "otio": "otio/11-foodiefun.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "1 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 12,
+     "words": 133,
+     "speech_coverage_pct": 88.0,
+     "ducking_proxy_db": -0.4,
+     "cut_to_beat_median_abs_ms": 226.1,
+     "cuts_within_50ms_of_beat_pct": 25.0,
+     "audio_source": {
+      "speech": "human (music-bed narration)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "caption-of-speech (matches aligned words)": 2,
+      "independent text (not the spoken words)": 2
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {
@@ -11616,10 +11982,31 @@
      },
      "otio": "otio/15-yuka.otio",
      "dataset": "tiers.json",
-     "speech_level": "segment; word level n/d until V4-6 re-export",
+     "speech_level": "word (V4-6 re-export; word-align.json + tiers.json words)",
      "text_timing": "panel-timed; OCR timing V4-7",
      "cta": "0 candidate(s) by keyword scan; field coding V4-11",
      "music": "tier carries the panel sound log verbatim; identified music remains n/d where the panels log it n/d"
+    },
+    "sound_tier": {
+     "speech_segments": 1,
+     "words": 8,
+     "speech_coverage_pct": 26.5,
+     "ducking_proxy_db": -0.91,
+     "cut_to_beat_median_abs_ms": 144.1,
+     "cuts_within_50ms_of_beat_pct": 22.2,
+     "audio_source": {
+      "speech": "none (UI only)",
+      "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+      "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+     }
+    },
+    "text_tier": {
+     "class_counts": {
+      "independent text (not the spoken words)": 2,
+      "text over non-speech interval": 3
+     },
+     "ocr": "n/d (no engine passed R0 feasibility)",
+     "caption_pop_frames": 0
     }
    },
    "exact_time": {

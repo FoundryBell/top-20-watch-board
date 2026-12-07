@@ -1,0 +1,404 @@
+{
+ "instrument": "V4-6 sound tier: faster-whisper word alignment + ffmpeg ebur128 short-term series + librosa beat grid (defaults, octave-ambiguous per R0)",
+ "boards": {
+  "16-parrish": {
+   "speech_segments": 24,
+   "words": 35,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 26.7,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": 0.91,
+   "shortterm_mean_speech_lufs": -26.2,
+   "shortterm_mean_nonspeech_lufs": -25.29,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 89.1,
+   "n_beats": 86,
+   "cut_to_beat_median_abs_ms": 182.9,
+   "cuts_within_50ms_of_beat_pct": 3.6,
+   "audio_source": {
+    "speech": "none (ambient family audio)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "12-zack": {
+   "speech_segments": 5,
+   "words": 77,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 96.8,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -1.0,
+   "shortterm_mean_speech_lufs": -11.99,
+   "shortterm_mean_nonspeech_lufs": -12.99,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 112.3,
+   "n_beats": 59,
+   "cut_to_beat_median_abs_ms": null,
+   "cuts_within_50ms_of_beat_pct": null,
+   "audio_source": {
+    "speech": "human (creator narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "13-gartner": {
+   "speech_segments": 19,
+   "words": 123,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 91.9,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.03,
+   "shortterm_mean_speech_lufs": -20.07,
+   "shortterm_mean_nonspeech_lufs": -20.1,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 95.7,
+   "n_beats": 60,
+   "cut_to_beat_median_abs_ms": 186.1,
+   "cuts_within_50ms_of_beat_pct": 18.2,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "17-bowring": {
+   "speech_segments": 17,
+   "words": 112,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 86.7,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.44,
+   "shortterm_mean_speech_lufs": -17.76,
+   "shortterm_mean_nonspeech_lufs": -18.19,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 107.7,
+   "n_beats": 52,
+   "cut_to_beat_median_abs_ms": 139.9,
+   "cuts_within_50ms_of_beat_pct": 30.0,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "14-insidebody": {
+   "speech_segments": 1,
+   "words": 1,
+   "unaligned_tokens": 12,
+   "speech_coverage_pct": 0.1,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": null,
+   "shortterm_mean_speech_lufs": null,
+   "shortterm_mean_nonspeech_lufs": -27.81,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 107.7,
+   "n_beats": 44,
+   "cut_to_beat_median_abs_ms": 59.0,
+   "cuts_within_50ms_of_beat_pct": 25.0,
+   "audio_source": {
+    "speech": "none (music only)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "07-perez": {
+   "speech_segments": 12,
+   "words": 170,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 98.3,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": 0.75,
+   "shortterm_mean_speech_lufs": -26.58,
+   "shortterm_mean_nonspeech_lufs": -25.83,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 136.0,
+   "n_beats": 124,
+   "cut_to_beat_median_abs_ms": null,
+   "cuts_within_50ms_of_beat_pct": null,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "08-ihl": {
+   "speech_segments": 6,
+   "words": 75,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 86.6,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.13,
+   "shortterm_mean_speech_lufs": -19.78,
+   "shortterm_mean_nonspeech_lufs": -19.92,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 184.6,
+   "n_beats": 95,
+   "cut_to_beat_median_abs_ms": 10.9,
+   "cuts_within_50ms_of_beat_pct": 60.0,
+   "audio_source": {
+    "speech": "TTS (synthetic narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "01-carvalho": {
+   "speech_segments": 154,
+   "words": 2634,
+   "unaligned_tokens": 1,
+   "speech_coverage_pct": 98.6,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -1.13,
+   "shortterm_mean_speech_lufs": -24.12,
+   "shortterm_mean_nonspeech_lufs": -25.24,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 103.4,
+   "n_beats": 1506,
+   "cut_to_beat_median_abs_ms": 88.8,
+   "cuts_within_50ms_of_beat_pct": 18.3,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "04-tardibabe": {
+   "speech_segments": 3,
+   "words": 53,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 72.9,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -1.57,
+   "shortterm_mean_speech_lufs": -14.57,
+   "shortterm_mean_nonspeech_lufs": -16.14,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 99.4,
+   "n_beats": 92,
+   "cut_to_beat_median_abs_ms": 87.4,
+   "cuts_within_50ms_of_beat_pct": 35.0,
+   "audio_source": {
+    "speech": "none (music only)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "19-insideyourbody": {
+   "speech_segments": 13,
+   "words": 190,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 96.1,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.15,
+   "shortterm_mean_speech_lufs": -19.14,
+   "shortterm_mean_nonspeech_lufs": -19.29,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 123.0,
+   "n_beats": 152,
+   "cut_to_beat_median_abs_ms": 183.5,
+   "cuts_within_50ms_of_beat_pct": 14.3,
+   "audio_source": {
+    "speech": "TTS (synthetic narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "05-massspec": {
+   "speech_segments": 8,
+   "words": 105,
+   "unaligned_tokens": 1,
+   "speech_coverage_pct": 95.6,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": 1.06,
+   "shortterm_mean_speech_lufs": -23.45,
+   "shortterm_mean_nonspeech_lufs": -22.39,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 112.3,
+   "n_beats": 113,
+   "cut_to_beat_median_abs_ms": 146.0,
+   "cuts_within_50ms_of_beat_pct": 33.3,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "09-foodactions": {
+   "speech_segments": 46,
+   "words": 641,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 90.3,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.51,
+   "shortterm_mean_speech_lufs": -18.01,
+   "shortterm_mean_nonspeech_lufs": -18.52,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 117.5,
+   "n_beats": 488,
+   "cut_to_beat_median_abs_ms": 111.6,
+   "cuts_within_50ms_of_beat_pct": 14.7,
+   "audio_source": {
+    "speech": "TTS (synthetic narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "18-iybdaily": {
+   "speech_segments": 9,
+   "words": 101,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 71.0,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -2.11,
+   "shortterm_mean_speech_lufs": -25.42,
+   "shortterm_mean_nonspeech_lufs": -27.53,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 112.3,
+   "n_beats": 81,
+   "cut_to_beat_median_abs_ms": 125.0,
+   "cuts_within_50ms_of_beat_pct": 14.3,
+   "audio_source": {
+    "speech": "TTS (synthetic narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "20-anatomybite": {
+   "speech_segments": 0,
+   "words": 0,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 0.0,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "no aligned speech (faster-whisper word pass; zero-duration hallucinated tokens excluded and counted as unaligned); independent detector n/d",
+   "ducking_proxy_db": null,
+   "shortterm_mean_speech_lufs": null,
+   "shortterm_mean_nonspeech_lufs": null,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 112.3,
+   "n_beats": 59,
+   "cut_to_beat_median_abs_ms": 104.7,
+   "cuts_within_50ms_of_beat_pct": 33.3,
+   "audio_source": {
+    "speech": "none (music only)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "02-foodsciencebabe": {
+   "speech_segments": 42,
+   "words": 741,
+   "unaligned_tokens": 2,
+   "speech_coverage_pct": 96.2,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.38,
+   "shortterm_mean_speech_lufs": -25.59,
+   "shortterm_mean_nonspeech_lufs": -25.97,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 123.0,
+   "n_beats": 440,
+   "cut_to_beat_median_abs_ms": 73.8,
+   "cuts_within_50ms_of_beat_pct": 31.2,
+   "audio_source": {
+    "speech": "human",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "06-alittlebityummy": {
+   "speech_segments": 157,
+   "words": 1162,
+   "unaligned_tokens": 7,
+   "speech_coverage_pct": 88.5,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.87,
+   "shortterm_mean_speech_lufs": -24.34,
+   "shortterm_mean_nonspeech_lufs": -25.21,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 136.0,
+   "n_beats": 832,
+   "cut_to_beat_median_abs_ms": null,
+   "cuts_within_50ms_of_beat_pct": null,
+   "audio_source": {
+    "speech": "human (interview)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "10-smartfood": {
+   "speech_segments": 12,
+   "words": 60,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 53.0,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.74,
+   "shortterm_mean_speech_lufs": -13.94,
+   "shortterm_mean_nonspeech_lufs": -14.68,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 136.0,
+   "n_beats": 98,
+   "cut_to_beat_median_abs_ms": 125.7,
+   "cuts_within_50ms_of_beat_pct": 15.4,
+   "audio_source": {
+    "speech": "TTS (character voices)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "11-foodiefun": {
+   "speech_segments": 12,
+   "words": 133,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 88.0,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.4,
+   "shortterm_mean_speech_lufs": -16.62,
+   "shortterm_mean_nonspeech_lufs": -17.03,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 103.4,
+   "n_beats": 65,
+   "cut_to_beat_median_abs_ms": 226.1,
+   "cuts_within_50ms_of_beat_pct": 25.0,
+   "audio_source": {
+    "speech": "human (music-bed narration)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  },
+  "15-yuka": {
+   "speech_segments": 1,
+   "words": 8,
+   "unaligned_tokens": 0,
+   "speech_coverage_pct": 26.5,
+   "segmentation": "faster-whisper segment timing (transcript-derived; no independent speech/music detector passed R0 feasibility -- inaSpeechSegmenter/inaVAMOS FAIL)",
+   "no_speech_status": "speech present (word-aligned)",
+   "ducking_proxy_db": -0.91,
+   "shortterm_mean_speech_lufs": -12.81,
+   "shortterm_mean_nonspeech_lufs": -13.71,
+   "ducking_status": "full-mix short-term loudness contrast (speech vs non-speech intervals); stem-level music ducking n/d",
+   "beat_grid_bpm_librosa_default_prior": 136.0,
+   "n_beats": 57,
+   "cut_to_beat_median_abs_ms": 144.1,
+   "cuts_within_50ms_of_beat_pct": 22.2,
+   "audio_source": {
+    "speech": "none (UI only)",
+    "music": "n/d (panel sound log names no music; no detector passed feasibility)",
+    "typing_rule": "speech from the board's coded voice provenance; music only where the panel sound log names it, else n/d"
+   }
+  }
+ }
+}
