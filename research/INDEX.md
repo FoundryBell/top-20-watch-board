@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (61 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (62 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -59,6 +59,7 @@ are reported, never endorsed.
 | [deconstruction-p11c-vertical-axis-2026-12-07.md](archive/reports/deconstruction-p11c-vertical-axis-2026-12-07.md) | P11C vertical axis — adjacency-rule position coding ×113 (subject vertical 37, eyes 6, hands 5, text 2/82 — both MassSpec headers, upper, intersecting the top UI band); bands union 22.8–27.9% (26.2% at midpoints); per-item pixel position n/d | 6 KB |
 | [deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md](archive/reports/deconstruction-p16-p18-p21-p24-p25-p27-2026-12-07.md) | Phase 4 — counted SEO inventories ×19 (density 0.387–0.949; exactly 1 hashtag in the record), cultural coding (Hofstede/Hall n/d), lifecycle fielded n/d (swarm replication 6 posts/4 platforms counted), P21 split for the swarm family, P16 targets as hypotheses | 5 KB |
 | [deconstruction-p22-p26-hooks-audience-2026-12-07.md](archive/reports/deconstruction-p22-p26-hooks-audience-2026-12-07.md) | P22/P26 hooks + audience — hook survival read (held-uncut ×10 / interrupted ×6 / no boundary ×3; retention n/d ×19) + comment-readability test: 0 verbatim comment texts on 4 platform families, sentiment n/d ×19 | 3 KB |
+| [deconstruction-p23-redundancy-2026-12-07.md](archive/reports/deconstruction-p23-redundancy-2026-12-07.md) | P23 upgrade — three-channel redundancy + working-memory load, two-pass coding over the 113 boarded shots (2026-12-07) | 3 KB |
 | [deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md](archive/reports/deconstruction-p19-p20-accessibility-synthetic-2026-12-07.md) | P19/P20 deepen + P20 recode — accessibility tiers under proposal 0–3 definitions: T1 ×11 / T0 ×4 / n/a ×4 / T2 ×0 / T3 ×0; speaker ID + non-speech caption info absent on all 19; synthetic-element inventory for the 9 AI boards (TTS voice 5/9, music synthetic n/d) | 5 KB |
 | [deconstruction-p2-p3-motion-jumpcut-2026-12-07.md](archive/reports/deconstruction-p2-p3-motion-jumpcut-2026-12-07.md) | P2/P3 motion + jump cuts — CameraBench-style primitives for all 113 shots (static 74, handheld steadiness 14, push/pull 16 as dolly-vs-zoom n/d, tracking 6, zoom-in 3); jump cuts Parrish only (9 joins, none seamless-like, overlapping n/d); cut rates vs Dost & Huang bands 11 low / 8 mid / 0 high | 5 KB |
 | [deconstruction-p14a-bpm-2026-12-06.md](archive/reports/deconstruction-p14a-bpm-2026-12-06.md) | P14A BPM pass — librosa tempo + beat-cut alignment (2026-12-06) | 3 KB |
@@ -153,4 +154,4 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
    in the Layer 3 table above (the 02:05 CT counts in item 1 are the
    record of that sync, kept as written).
 
-*Addendum (2026-12-07, nav-UX round 9): Layer 3 now lists 61 files + the v4-2-data folder — the P14B and P15 reports, mirrored earlier, were missing from the table and are now listed; the header count is corrected to match.*
+*Addendum (2026-12-07, nav-UX round 9): Layer 3 now lists 62 files + the v4-2-data folder — the P14B and P15 reports, mirrored earlier, were missing from the table and are now listed; the header count is corrected to match.*
