@@ -277,6 +277,19 @@ every live change screenshot-verified by Muse personally before it is reported.
       unavailable. Block stays OPEN on (a)-verification for 15
       rows, the branch-to-main merge of passes 1–5, and GitHub-side
       PR state listing.
+      — 2026-12-07 21:06 run: URL queue item (a) verification pass 7
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify7-2026-12-07.md):
+      1 of the remaining 9 searchable rows resolved — Alyona Hangri
+      (TikTok page opened first-hand: author_name "алёна хангри",
+      @alena_hungry, bio names Instagram verycoolalena, recipe/ПП
+      hashtags — matches the guide on name, platform and role).
+      Verified URLs 49 -> 50/63, URL-less 14 -> 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after seven passes). GitHub-side PR listing re-checked
+      via git protocol: refs/pull heads for PRs #1-#6 only — no
+      new PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
       — 2026-12-07 20:36 run: URL queue item (a) verification pass 6
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify6-2026-12-07.md):
