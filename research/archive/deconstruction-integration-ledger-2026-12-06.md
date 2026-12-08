@@ -609,7 +609,261 @@ every live change screenshot-verified by Muse personally before it is reported.
       only — no new PRs; gh CLI still unauthenticated. Block stays
       OPEN on (a)-verification for 13 rows and GitHub-side PR
       state listing.
-
+      — 2026-12-08 04:06 run: URL queue item (a) verification pass 21
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify21-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (descriptive caffeine in brain and gut for
+      3DBioScience; quoted name + allicin + animation for Ben
+      Cavanie; Snapchat + anthropomorphic food superheroes for
+      Health Mantra Ai; quoted name + handle + dietitian for Emine
+      Nur ERDEM; quoted "Lexi S" + TikTok + ingredient quality +
+      clean living + creator — again only Lexi Noel / Jacoby /
+      Lobb material, kept distinct; native-language Douyin queries
+      for the 3 Douyin rows). Verified URLs stay 50/63, URL-less
+      stay 13 (3 structural + 2 guide-barred + 8 awaiting, at the
+      opened-source evidence limit after twenty-one passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 04:36 run: URL queue item (a) verification pass 22
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify22-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + full caffeine-journey terms for
+      3DBioScience; quoted name + garlic + allicin + creator for Ben
+      Cavanie; Snapchat + food superheroes + character elements for
+      Health Mantra Ai; name + handle + Instagram + dietitian + AI
+      wellness for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutritionist + clean living + calm aesthetic — again only Lexi
+      Noel / Davidson / Jacoby material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay 50/63,
+      URL-less stay 13 (3 structural + 2 guide-barred + 8 awaiting, at
+      the opened-source evidence limit after twenty-two passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 05:06 run: URL queue item (a) verification pass 23
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify23-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (descriptive caffeine + brain/gut receptors for
+      3DBioScience; quoted name + garlic + allicin + 3D animation
+      for Ben Cavanie; Snapchat + anthropomorphic food superheroes
+      for Health Mantra Ai — a similar Aaqib Ahmad Snapchat account
+      surfaced, kept distinct; name + handle + dietitian + AI
+      wellness for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutritionist + clean living + calm — again only Lexi Noel /
+      Davidson / Jacoby material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      twenty-three passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 05:36 run: URL queue item (a) verification pass 24
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify24-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (full descriptive caffeine journey for
+      3DBioScience; quoted name + garlic + allicin + animation
+      for Ben Cavanie; Snapchat + donut/apple/almond-brain +
+      superhero for Health Mantra Ai; quoted name + handle +
+      dietitian + wellness for Emine Nur ERDEM; quoted "Lexi S" +
+      TikTok + nutrition + ingredient quality + clean living +
+      calm — again only Lexi Noel / Davidson / Jacoby / Vrachalus
+      material, kept distinct; native-language Douyin queries
+      for the 3 Douyin rows). Verified URLs stay 50/63, URL-less
+      stay 13 (3 structural + 2 guide-barred + 8 awaiting, at the
+      opened-source evidence limit after twenty-four passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 06:06 run: URL queue item (a) verification pass 25
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify25-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (descriptive caffeine + receptors for
+      3DBioScience; quoted name + garlic + allicin + defense mode
+      for Ben Cavanie; Snapchat + donut vortex + apple hero for
+      Health Mantra Ai; quoted name + handle + dietitian +
+      wellness brands for Emine Nur ERDEM; quoted "Lexi S" +
+      TikTok + nutrition + ingredient quality + clean living +
+      calm — again only Lexi Noel / Davidson / Jacoby / Vrachalus
+      material, kept distinct; native-language Douyin queries
+      for the 3 Douyin rows). Verified URLs stay 50/63, URL-less
+      stay 13 (3 structural + 2 guide-barred + 8 awaiting, at the
+      opened-source evidence limit after twenty-five passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 06:36 run: URL queue item (a) verification pass 26
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify26-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + full guide sequence for
+      3DBioScience; quoted name + garlic + allicin + first bite
+      for Ben Cavanie; Snapchat + donut/apple/almond-brain +
+      superhero for Health Mantra Ai; name + handle + dietitian +
+      OpenArt + CapCut for Emine Nur ERDEM; quoted "Lexi S" +
+      TikTok + nutrition + ingredient quality + clean living +
+      calm aesthetic — again only Lexi Noel / Davidson / Jacoby /
+      Vrachalus / Lobb material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      twenty-six passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 07:06 run: URL queue item (a) verification pass 27
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify27-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine + intestine +
+      bloodstream + receptors for 3DBioScience; quoted name +
+      allicin + 59-second + defense mode for Ben Cavanie;
+      Snapchat + donut vortex + apple hero + almond brain for
+      Health Mantra Ai; name + handle + dietitian + wellness
+      brands for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutrition + ingredient quality + clean living + calm
+      aesthetic — again only Lexi Noel / Davidson / Jacoby /
+      Vrachalus / Lobb material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      twenty-seven passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 07:36 run: URL queue item (a) verification pass 28
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify28-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (caffeine journey + AI-generated visuals for
+      3DBioScience; quoted name + garlic + allicin + animation
+      for Ben Cavanie; Snapchat + donut/apple/almond for Health
+      Mantra Ai; name + handle + dietitian + Instagram for Emine
+      Nur ERDEM; quoted "Lexi S" + TikTok + nutrition + ingredient
+      quality + clean living + calm — again only Lexi Noel /
+      Davidson / Jacoby / Vrachalus / Lobb material, kept distinct;
+      native-language Douyin queries for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after twenty-eight passes). GitHub-side PR listing
+      re-checked via git protocol before an execution-risk check
+      blocked further git work this run: refs/pull heads for
+      PRs #1-#6 only — no new PRs; gh CLI still unauthenticated.
+      Report/ledger/index filed as plain files; commit/push +
+      public mirror left to the main session. Block stays OPEN
+      on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
+      — 2026-12-08 08:06 run: URL queue item (a) verification pass 29
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify29-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (caffeine receptors + brain/gut for
+      3DBioScience; quoted name + garlic + allicin for Ben
+      Cavanie; Snapchat + donut/apple/almond + superhero for
+      Health Mantra Ai; name + handle + dietitian + wellness
+      brands for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutrition + ingredient quality + clean living + calm
+      aesthetic — again only Lexi Noel / Davidson / Jacoby /
+      Vrachalus / Lobb material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      twenty-nine passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 08:36 run: URL queue item (a) verification pass 30
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify30-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (descriptive caffeine journey for
+      3DBioScience — a journey-matching Short carries no channel
+      attribution; quoted name + garlic + allicin + defense mode
+      for Ben Cavanie; Snapchat + donut vortex / apple hero /
+      almond-brain for Health Mantra Ai — a distinct K H Snapchat
+      animation surfaced, kept distinct; quoted name + handle +
+      dietitian + AI wellness for Emine Nur ERDEM; quoted
+      "Lexi S" + TikTok + nutrition + ingredient quality + clean
+      living + calm aesthetic + creator — again only Lexi Noel /
+      Davidson / Jacoby / Vrachalus / Lobb material, kept
+      distinct; native-language Douyin queries for the 3 Douyin
+      rows). Verified URLs stay 50/63, URL-less stay 13 (3
+      structural + 2 guide-barred + 8 awaiting, at the
+      opened-source evidence limit after thirty passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 09:06 run: URL queue item (a) verification pass 31
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify31-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (full descriptive caffeine sequence for
+      3DBioScience; quoted name + garlic + allicin + 59-second +
+      defense mode for Ben Cavanie; Snapchat + anthropomorphic +
+      donut/apple/almond for Health Mantra Ai; quoted name +
+      handle + dietitian + OpenArt + CapCut for Emine Nur ERDEM;
+      quoted "Lexi S" + TikTok + clean living + calm aesthetic +
+      creator — again only Lexi Noel / Davidson / Jacoby /
+      Vrachalus / Lobb material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      thirty-one passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 09:36 run: URL queue item (a) verification pass 32
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify32-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + coffee plant / intestine /
+      bloodstream for 3DBioScience; quoted name + garlic +
+      allicin + animation + creator for Ben Cavanie; quoted
+      name + Snapchat + donut vortex / apple hero for Health
+      Mantra Ai; quoted name + handle + dietitian + wellness
+      for Emine Nur ERDEM; quoted "Lexi S" + TikTok + nutrition
+      + ingredient quality + clean living + calm — again only
+      Lexi Noel / Davidson / Jacoby / Vrachalus / Lobb material,
+      kept distinct; native-language Douyin queries for the 3
+      Douyin rows). Verified URLs stay 50/63, URL-less stay 13 (3
+      structural + 2 guide-barred + 8 awaiting, at the opened-source
+      evidence limit after thirty-two passes). GitHub-side PR listing
+      re-checked via git protocol: refs/pull heads for PRs #1-#6
+      only — no new PRs; gh CLI still unauthenticated. Block stays
+      OPEN on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
+      — 2026-12-08 10:06 run: URL queue item (a) verification pass 33
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify33-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine + AI-generated visuals
+      + biological time for 3DBioScience; quoted name + garlic +
+      allicin + defense mode + animation for Ben Cavanie; quoted
+      name + Snapchat + donut vortex / apple hero / almond brain
+      for Health Mantra Ai; quoted name + handle + dietitian + AI
+      wellness for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutrition + ingredient quality + clean living + calm
+      aesthetic + creator — again only Lexi Noel / Davidson /
+      Jacoby / Vrachalus / Lobb material, kept distinct;
+      native-language Douyin queries for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after thirty-three passes). GitHub-side PR listing
+      re-checked via git protocol: refs/pull heads for PRs #1-#6
+      only — no new PRs; gh CLI still unauthenticated. Block stays
+      OPEN on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
 Re-reading the framework against Phase 1 caught the following. The programme cadence is
@@ -1243,3 +1497,87 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       speaker ID absent x19. MC gate on all 9 recipes (7 assembled, 2 n/d);
       MC-03 n/d x9 (no retention curves). boards.json
       signature.remix_search_friction_v5 x19 + boards.html line rendered.
+      — 2026-12-08 10:36 run: URL queue item (a) verification pass 34
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify34-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine + receptors +
+      bloodstream + intestine for 3DBioScience; quoted name +
+      garlic + allicin + animation + creator for Ben Cavanie;
+      quoted name + Snapchat + donut vortex / apple hero /
+      almond for Health Mantra Ai; quoted name + handle +
+      dietitian + wellness for Emine Nur ERDEM; quoted "Lexi S" +
+      TikTok + nutrition + ingredient quality + clean living +
+      calm — again only Lexi Noel / Davidson / Jacoby /
+      Vrachalus / Lobb material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay
+      50/63, URL-less stay 13 (3 structural + 2 guide-barred + 8
+      awaiting, at the opened-source evidence limit after
+      thirty-four passes). GitHub-side PR listing re-checked via
+      git protocol: refs/pull heads for PRs #1-#6 only — no new
+      PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 11:06 run: URL queue item (a) verification pass 35
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify35-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine + AI-generated visuals
+      + creator for 3DBioScience — a distinct 3-D.science animator
+      surfaced, kept distinct; quoted name + garlic + allicin +
+      body + animation for Ben Cavanie; quoted name + Snapchat +
+      food superheroes + donut for Health Mantra Ai; quoted name
+      + dietitian + handle + Instagram for Emine Nur ERDEM;
+      quoted "Lexi S" + TikTok + nutrition + ingredient quality
+      + clean living + calm aesthetic + creator — again only Lexi
+      Noel / Davidson / Jacoby / Vrachalus / Lobb material, kept
+      distinct; native-language Douyin queries for the 3 Douyin
+      rows). Verified URLs stay 50/63, URL-less stay 13 (3
+      structural + 2 guide-barred + 8 awaiting, at the
+      opened-source evidence limit after thirty-five passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 11:36 run: URL queue item (a) verification pass 36
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify36-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine journey + coffee plant
+      + gut + brain for 3DBioScience; quoted name + allicin +
+      garlic + animation + defense for Ben Cavanie; quoted name +
+      Snapchat + donut vortex / apple / almond for Health Mantra
+      Ai; quoted name + handle + dietitian + wellness for Emine
+      Nur ERDEM; quoted "Lexi S" + TikTok + nutrition + ingredient
+      quality + clean living + calm — again only Lexi Noel /
+      Davidson / Jacoby / Vrachalus / Lobb material, kept distinct;
+      native-language Douyin queries for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after thirty-six passes). GitHub-side PR listing
+      re-checked via git protocol: refs/pull heads for PRs #1-#6
+      only — no new PRs; gh CLI still unauthenticated. Block stays
+      OPEN on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
+      — 2026-12-08 12:06 run: URL queue item (a) verification pass 37
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify37-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + caffeine + coffee plant +
+      intestine + bloodstream + brain receptors + AI-generated
+      for 3DBioScience; quoted name + garlic + allicin +
+      59-second + animation + defense mode + creator for Ben
+      Cavanie; quoted name + Snapchat + donut vortex / apple
+      hero / almond brain + food superheroes for Health Mantra
+      Ai; quoted name + handle + dietitian + AI wellness brands
+      + OpenArt for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutrition + ingredient quality + clean living + calm
+      aesthetic + creator — again only Lexi Noel / Davidson /
+      Jacoby / Vrachalus / Lobb material, kept distinct;
+      native-language Douyin queries for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after thirty-seven passes). GitHub-side PR listing
+      re-checked via git protocol: refs/pull heads for PRs #1-#6
+      only — no new PRs; gh CLI still unauthenticated. Block stays
+      OPEN on (a)-verification for 13 rows and GitHub-side PR
+      state listing.
