@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (69 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (72 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -103,6 +103,9 @@ are reported, never endorsed.
 | [watch-board-practice-audit-2026-12-06.md](archive/reports/watch-board-practice-audit-2026-12-06.md) | Practice audit — the real audit (2026-12-06, by Muse personally) | 3 KB |
 | [watch-board-utility-review-2026-12-06.md](archive/reports/watch-board-utility-review-2026-12-06.md) | Watch board utility review — 2026-12-06 (evening) | 1 KB |
 | [url-and-coverage-audit-2026-12-07.md](archive/reports/url-and-coverage-audit-2026-12-07.md) | URL and coverage audit — corpus census, 550 unique URLs, backfill queue (2026-12-07) | 6 KB |
+| [url-repair-fieldguide-2026-12-07.md](archive/reports/url-repair-fieldguide-2026-12-07.md) | URL repair queue (a) indexing pass — field-guide CSV 28 → 63 rows, verified URLs 19 → 39 (2026-12-07) | 5 KB |
+| [url-repair-fieldguide-verify2-2026-12-07.md](archive/reports/url-repair-fieldguide-verify2-2026-12-07.md) | URL repair queue (a) pass 2 — verified URLs 39 → 45 of 63, 6 rows resolved first-hand (2026-12-07) | 3 KB |
+| [url-repair-bare-domains-2026-12-07.md](archive/reports/url-repair-bare-domains-2026-12-07.md) | URL repair queue (b) — 6 of 19 viral-DB bare domains resolved to opened documents, 12 unresolved documented (2026-12-07) | 6 KB |
 | [url-repair-fieldguide-verify3-2026-12-07.md](archive/reports/url-repair-fieldguide-verify3-2026-12-07.md) | URL repair queue (a) pass 3 — field-guide verified URLs 45 → 48 of 63, 3 rows resolved first-hand (2026-12-07) | 5 KB |
 | [url-repair-fieldguide-verify5-2026-12-07.md](archive/reports/url-repair-fieldguide-verify5-2026-12-07.md) | URL repair queue (a) pass 5 — 0 of 10 resolved on new angles; verified URLs stay 48 of 63 (2026-12-07) | 5 KB |
 | [url-repair-fieldguide-verify4-2026-12-07.md](archive/reports/url-repair-fieldguide-verify4-2026-12-07.md) | URL repair queue (a) pass 4 — 0 of 10 resolved, documented searches; verified URLs stay 48 of 63 (2026-12-07) | 2 KB |
@@ -169,3 +172,5 @@ Plus `archive/taxonomy.md` — Taxonomy A–F for health-food social content.
 
 *Addendum (2026-12-07, nav-UX round 9): Layer 3 now lists 62 files + the v4-2-data folder — the P14B and P15 reports, mirrored earlier, were missing from the table and are now listed; the header count is corrected to match.*
 *Addendum (2026-12-07, nav-UX round 10): Layer 3 now lists 64 files + the v4-2-data folder — the P23-upgrade and P29 cover reports, mirrored after round 9, were already listed as rows but the header count was stale; the header is corrected to match the table.*
+
+*Addendum (2026-12-07, 20:06 CT run): URL repair passes 1–5 merged to the private archive's main (merge 369a30a); the three previously unmirrored reports (field-guide indexing pass, verify pass 2, bare domains) are now mirrored above and the updated ledger + master index re-synced. Final audit remains open only on the 15 URL-less field-guide rows and GitHub-side PR state listing.*
