@@ -259,6 +259,21 @@ every live change screenshot-verified by Muse personally before it is reported.
       fetch and the live browser this run — not counted as opened).
       Block stays OPEN on (a)-verification for 24 rows, (b) bare
       domains, and GitHub-side PR listing.
+      — 2026-12-07 19:06 run: URL queue item (a) verification pass 4
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify4-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved — documented
+      description-searches found no identity-matching document for
+      any (3DBioScience, Ben Cavanie, Health Mantra Ai, Emine Nur
+      ERDEM, Alyona Hangri, Tang Lizhi, Pengpeng, Yawei Health,
+      Deivison, Lexi S. — the Lexi S. search surfaced only Lexi Noel
+      material, kept distinct, not reused). Verified URLs stay
+      48/63, URL-less stay 15 (3 structural + 2 guide-barred + 10
+      awaiting). CSV unchanged. GitHub-side PR listing re-checked:
+      gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 15 rows and GitHub-side PR listing;
+      passes 1–3 (+ this pass) sit on branch
+      url-repair-fieldguide-verify2-2026-12-07, not archive main.
       — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify3-2026-12-07.md):
