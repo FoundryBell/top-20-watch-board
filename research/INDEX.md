@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (67 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (68 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -104,6 +104,7 @@ are reported, never endorsed.
 | [watch-board-utility-review-2026-12-06.md](archive/reports/watch-board-utility-review-2026-12-06.md) | Watch board utility review — 2026-12-06 (evening) | 1 KB |
 | [url-and-coverage-audit-2026-12-07.md](archive/reports/url-and-coverage-audit-2026-12-07.md) | URL and coverage audit — corpus census, 550 unique URLs, backfill queue (2026-12-07) | 6 KB |
 | [url-repair-fieldguide-verify3-2026-12-07.md](archive/reports/url-repair-fieldguide-verify3-2026-12-07.md) | URL repair queue (a) pass 3 — field-guide verified URLs 45 → 48 of 63, 3 rows resolved first-hand (2026-12-07) | 5 KB |
+| [url-repair-fieldguide-verify4-2026-12-07.md](archive/reports/url-repair-fieldguide-verify4-2026-12-07.md) | URL repair queue (a) pass 4 — 0 of 10 resolved, documented searches; verified URLs stay 48 of 63 (2026-12-07) | 2 KB |
 | [url-repair-apps-index-2026-12-07.md](archive/reports/url-repair-apps-index-2026-12-07.md) | URL repair queue (d) — apps-index URLs 4/20 → 18/20, all opened first-hand; GoodGuide defunct, Giki DNS-unresolvable (2026-12-07) | 3 KB |
 | [url-status-register-2026-12-07.md](archive/reports/url-status-register-2026-12-07.md) | URL status register — all 543 corpus URLs live-checked, with resolutions (2026-12-07) | 5 KB |
 | [viral-informational-content-operational-database-2026-12-07.md](archive/reports/viral-informational-content-operational-database-2026-12-07.md) | Viral operational database — 52 coded rules, verbatim as supplied (2026-12-07) | 50 KB |
