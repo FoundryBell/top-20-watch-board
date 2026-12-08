@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (100 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (101 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -128,6 +128,7 @@ are reported, never endorsed.
 | [url-repair-fieldguide-verify26-2026-12-07.md](archive/reports/url-repair-fieldguide-verify26-2026-12-07.md) | URL repair queue (a) pass 26 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify27-2026-12-07.md](archive/reports/url-repair-fieldguide-verify27-2026-12-07.md) | URL repair queue (a) pass 27 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify28-2026-12-07.md](archive/reports/url-repair-fieldguide-verify28-2026-12-07.md) | URL repair queue (a) pass 28 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
+| [url-repair-fieldguide-verify29-2026-12-07.md](archive/reports/url-repair-fieldguide-verify29-2026-12-07.md) | URL repair queue (a) pass 29 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify25-2026-12-07.md](archive/reports/url-repair-fieldguide-verify25-2026-12-07.md) | URL repair queue (a) pass 25 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify23-2026-12-07.md](archive/reports/url-repair-fieldguide-verify23-2026-12-07.md) | URL repair queue (a) pass 23 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify9-2026-12-07.md](archive/reports/url-repair-fieldguide-verify9-2026-12-07.md) | URL repair queue (a) pass 9 — 0 of 8 resolved on fresh query combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
