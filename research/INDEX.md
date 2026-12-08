@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (72 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (73 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -108,6 +108,7 @@ are reported, never endorsed.
 | [url-repair-bare-domains-2026-12-07.md](archive/reports/url-repair-bare-domains-2026-12-07.md) | URL repair queue (b) — 6 of 19 viral-DB bare domains resolved to opened documents, 12 unresolved documented (2026-12-07) | 6 KB |
 | [url-repair-fieldguide-verify3-2026-12-07.md](archive/reports/url-repair-fieldguide-verify3-2026-12-07.md) | URL repair queue (a) pass 3 — field-guide verified URLs 45 → 48 of 63, 3 rows resolved first-hand (2026-12-07) | 5 KB |
 | [url-repair-fieldguide-verify5-2026-12-07.md](archive/reports/url-repair-fieldguide-verify5-2026-12-07.md) | URL repair queue (a) pass 5 — 0 of 10 resolved on new angles; verified URLs stay 48 of 63 (2026-12-07) | 5 KB |
+| [url-repair-fieldguide-verify6-2026-12-07.md](archive/reports/url-repair-fieldguide-verify6-2026-12-07.md) | URL repair queue (a) pass 6 — 1 of 10 resolved (Deivison, first-hand); verified URLs 49 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify4-2026-12-07.md](archive/reports/url-repair-fieldguide-verify4-2026-12-07.md) | URL repair queue (a) pass 4 — 0 of 10 resolved, documented searches; verified URLs stay 48 of 63 (2026-12-07) | 2 KB |
 | [url-repair-apps-index-2026-12-07.md](archive/reports/url-repair-apps-index-2026-12-07.md) | URL repair queue (d) — apps-index URLs 4/20 → 18/20, all opened first-hand; GoodGuide defunct, Giki DNS-unresolvable (2026-12-07) | 3 KB |
 | [url-status-register-2026-12-07.md](archive/reports/url-status-register-2026-12-07.md) | URL status register — all 543 corpus URLs live-checked, with resolutions (2026-12-07) | 5 KB |
