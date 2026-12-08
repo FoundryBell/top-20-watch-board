@@ -221,6 +221,97 @@ every live change screenshot-verified by Muse personally before it is reported.
 - [ ] Final audit: every signature field on every board traced to an instrument or a stated
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
+      — TRACE DONE 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md; script
+      ~/workspace/tools/final_audit.py): 70 distinct signature keys / 1,268
+      board×key instances, 0 untraced, 0 missing public datasets; 441
+      instances carry n/d markers; scope absences explained (drift/color/
+      synthetic on 9 AI boards only, claims on 4 garlic boards only).
+      Recipes 9 × 17 sections, mc_gate ×9. Live boards.json SHA == local;
+      boards.html screenshot read personally. Block stays OPEN on the
+      standing integration work only: URL repair queue items (a) field-guide
+      (CSV 28 rows / 19 URLs; 9 accounts URL-less) and (b) bare domains, and
+      GitHub-side PR listing (gh CLI unauthenticated in shell). Queue item
+      (d) apps-index STARTED this run (url columns; 4 opened official
+      pages). Job NOT removed.
+      — 2026-12-07 16:36 run: URL queue item (a) indexing pass DONE
+      (report: reports/url-repair-fieldguide-2026-12-07.md):
+      field-guide-index.csv 28 -> 63 rows (all named guide entries),
+      verified URLs 19 -> 39 (expansion-index + boards.json sources only,
+      never handle-constructed); 24 rows explicitly URL-less with reasons
+      (3 structural networks/lists, 2 guide-barred UNCONFIRMED, rest await
+      a first-hand verification pass). Spot-verified this run: Izzy
+      Gartner profile opened (198,844 followers); Lance Creato Snapchat
+      URL opened — visible content does NOT match the guide's skeleton
+      description, identity UNCONFIRMED, recorded in the row. Block stays
+      OPEN on (a)-verification for 24 rows, (b) bare domains, (d)
+      apps-index 4/20, and GitHub-side PR listing.
+      — 2026-12-07 17:06 run: URL queue item (d) apps-index DONE
+      (report: reports/url-repair-apps-index-2026-12-07.md):
+      data/apps-index.csv named apps with verified URLs 4/20 -> 18/20,
+      every new URL opened first-hand this run (14 added: Fooducate,
+      Think Dirty, ZOE, MyFitnessPal, Bobby Approved + QuelProduit via
+      their official Google Play listings, Fig, Spoonful, Sift,
+      CodeCheck, Buycott, CSPI Chemical Cuisine, INCI Beauty, Olive).
+      Two rows stay URL-less with reasons: GoodGuide defunct (shut down
+      2020-06-01, verified this run) and Giki Badges (badges.giki.earth
+      cited in two opened pages but DNS-unresolvable in both the text
+      fetch and the live browser this run — not counted as opened).
+      Block stays OPEN on (a)-verification for 24 rows, (b) bare
+      domains, and GitHub-side PR listing.
+      — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify3-2026-12-07.md):
+      field-guide-index.csv verified URLs 45 -> 48 of 63, URL-less
+      18 -> 15, every new URL from a page opened first-hand this run
+      (@human_science_hub TikTok garlic video — author confirmed on
+      the opened page; Lexi Noel Substack "Boycott the Yuka App"
+      matching her Yuka-oversimplification critique; Gida Dedektifi
+      via the Turkish Minute article matching the guide's
+      label-analysis + recently-restricted description; no profile
+      URL constructed from a handle). 10 rows searched and left
+      unresolved with reasons (3DBioScience, Ben Cavanie, Health
+      Mantra Ai, Emine Nur ERDEM, Deivison, Tang Lizhi, Pengpeng,
+      Yawei Health, Alyona Hangri, Lexi S.). Remaining 15 = 3
+      structural + 2 guide-barred UNCONFIRMED + 10 awaiting a
+      verification pass. GitHub-side PR listing re-checked this run:
+      gh CLI still unauthenticated in shell ("You are not logged
+      into any GitHub hosts"). Block stays OPEN on (a)-verification
+      for 15 rows and GitHub-side PR listing.
+      — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify2-2026-12-07.md):
+      field-guide-index.csv verified URLs 39 -> 45 of 63, URL-less
+      24 -> 18, every new URL from a page opened first-hand this run
+      (Cuina Lab official site https://www.cuinalab.com/ via the
+      Fundacion Bankinter profile; identifying documents opened for
+      Giulia Biondi — MDPI article naming @bilanciamo, Stephanie
+      Grasso — Health Digest interview matching 2.1M/labels, Violette
+      Babocsay — Doctissimo, Andrea Filipponi — his own YouTube video,
+      Herve This — ckbk profile; no profile URL constructed from a
+      handle). 3DBioScience searched, not identifiable, left URL-less.
+      Remaining 18 = 3 structural + 2 guide-barred UNCONFIRMED + 13
+      awaiting a verification pass. GitHub-side PR listing re-checked
+      this run: gh CLI still unauthenticated in shell ("You are not
+      logged into any GitHub hosts"). Block stays OPEN on
+      (a)-verification for 18 rows and GitHub-side PR listing.
+      — 2026-12-07 17:36 run: URL queue item (b) bare domains DONE as a
+      resolution pass (report:
+      reports/url-repair-bare-domains-2026-12-07.md): 6/19 viral-DB bare
+      domains resolved to documents opened first-hand (APU PurposePresets
+      Leveler page; SoyJB −16 LUFS page, description verbatim; TUNI
+      Narrare Annual Report 2025 PDF listing Georgakopoulou's formatted-
+      narratives lecture; EBSCO entry resolved via the publisher page of
+      the same Narrative Works article; comfy.icu seamless-loop extension
+      page; UNILAB 145/160/180 wpm source work opened at WAC). Netflix
+      20 CPS claim corroborated, Antwerp repository copy unfound. 12
+      unresolved after documented description-search (MSCC, CiteSeerX,
+      SnapOtter, UFC, Aalto x2, Taipei, Alliance, Khan Academy, Esoteric
+      x2, NYT, SkillsMP) — left bare, never substituted. The 4
+      reference-audit-framework domains are prose examples of the problem,
+      not citations; the storyboard exposure-sheet homepage is itself the
+      document. Block stays OPEN on (a)-verification for 24 rows and
+      GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
@@ -290,12 +381,19 @@ now every 30 minutes (Yogi's order, same message).
       or sound-page record names a track), cross-domain spread (no sound identity;
       single-domain corpus). Speech provenance carried from V4-6. boards.json
       signature.sound_structure_p14b x19 + boards.html line rendered.
-- [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+- [x] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
       PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
       all 46 videos in loop-metrics.json; predicted replay multiplier remains
       n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
       (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
       on the multiplier half only.
+      — CLOSED 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md): loop_length_s
+      verified present on 46/46 (= PTS duration, re-derived at V4-1);
+      predicted_replay_multiplier ships as n/d-with-reason on 46/46. No
+      conversion instrument exists in the local files or verified sources;
+      assigning 1x/2x/3x+ would fabricate data. Closed under the programme's
+      n/d discipline, not as a measurement.
 - [x] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
       action carry the SAME proposition (three-channel), plus working-memory load = count
       of concurrent channels carrying novel information — Phase 3 annotation.
@@ -788,6 +886,63 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       PL-01..04, none inferred); PL-03 30-45s band: 3/6 Shorts inside
       (Zack/Gartner/AnatomyBite). boards.json
       signature.retention_platform_v5 x19 + boards.html line rendered.
-- [ ] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
-- [ ] V5-5 Narrative & motion (NS-01..05, MF-01..03)
-- [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+- [x] V5-4 Cuts, sound, text (JC-01..03, SD-01..04, TX-01..04)
+      — DONE 2026-12-07 14:36 run: script ~/workspace/tools/v5_4_cuts_sound_text.py;
+      public dataset cuts-sound-text-v5.json; full report
+      reports/deconstruction-v5-4-cuts-sound-text-2026-12-07.md. Sources verified
+      first-hand: Dost & Huang PDF in full (JC definitions + bands + N=242
+      results); OpenMontage sound-design card (SD-01/02 — DISCREPANCY FILED: its
+      level table dialogue -6..-12 / music -18..-20 / duck 6-12 differs from the
+      database SD-02 text; both recorded); RouteNote BPM bands; CreatorBlade
+      cross-niche passage; TX-04 safe-zone repo (all-three 288/672/120/300).
+      TX-01 npm page 403 (20 CPS corroborated via search; its eye-tracking URL is
+      an XXXX placeholder, UNVERIFIED); TX-02 Wiley 403 + TX-03 ACM not opened —
+      UNVERIFIED, database text only. JC: jump-cut joins on 1/19 boards only
+      (Parrish 9 = 5 panel + 4 adjudicated, 1.52/10s); seamless coded 0;
+      overlapping n/d on every join (ASR cannot represent overlap — JC-02 cap
+      unevaluable). SD-01: dBTP NEW measurement on all 19 copies, -8.09 (Perez)
+      to +1.86 (Yuka), 11/19 over -1.0 dBTP (copies are re-encodes, stated).
+      SD-02 full-mix proxy -2.11..+1.06 dB, stem ducking n/d. SD-03 bands as PG
+      rule applications; cut-to-beat stays QUARANTINED. SD-04 n/d x19 (no sound
+      identity). TX-01 minimum-CPS: exactly 1 text shot over 20 CPS (Yuka shot 2,
+      142 chars, CPS-min 23.7). TX-02/TX-03/TX-04 per-item fields n/d with
+      reasons. boards.json signature.cuts_sound_text_v5 x19 + boards.html line
+      rendered.
+- [x] V5-5 Narrative & motion (NS-01..05, MF-01..03)
+      — DONE 2026-12-07 15:06 run: script ~/workspace/tools/v5_5_narrative_motion.py;
+      public dataset narrative-motion-v5.json; full report
+      reports/deconstruction-v5-5-narrative-motion-2026-12-07.md. Sources:
+      NS-01/02 ACM bot-walled (EX-6, supplied definitions only); NS-03 EX-19;
+      NS-04 EX-5 (Frede, 33% peak); NS-05 OBS (EX-11); MF-01 + MF-02 cited
+      URLs both returned HTTP 404 first-hand this run (PG text as supplied);
+      MF-03 method EX-20. NS-01 stated mapping (E=HOOK/ESTABLISH, I=INSTRUCT/
+      DEMONSTRATE/EVIDENCE, P=PAYOFF/REVEAL, R=post-P PAYOFF/AMBIENT/REACT):
+      full arc E+I+P+R+ 2/19 (InsideYourBody, IYB Daily), E+I+P+ 15/19 (R
+      absent - PAYOFF is the final shot), E+P+I+R+ 3/19 counted within the
+      partial set (Bowring/IHL/TardiBabe), Parrish E+P+, Smart Food E+P+R+;
+      E+I+R+ 0, chain 0. Linker 1/19 (FoodieFun CTA). NS-03 audience
+      awareness A 13/19 / B 14/19, alpha 0.471 (gaze-vs-speech disagreements
+      filed). NS-04: 21 gaps, 11 opened <=3s where timed; close-by-80%
+      evaluable on 4/21 only (ledger stores no close timestamps - n/d rest).
+      NS-05: PAYOFF shots 1 on 18/19, 0 Smart Food; account schedule n/d x19.
+      MF-01 easing n/d x19; MF-02 proxy = 0 Salt-counted movement shots on
+      AMBIENT shots corpus-wide; MF-03 exact fps carried (24.0-30.0).
+      boards.json signature.narrative_motion_v5 x19 + boards.html line
+      rendered, DOM-verified locally pre-push.
+- [x] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+      — DONE 2026-12-07 15:36 run: script ~/workspace/tools/v5_6_remix_search_friction.py;
+      public dataset remix-search-friction-v5.json; full report
+      reports/deconstruction-v5-6-remix-search-friction-2026-12-07.md. Sources:
+      SE-01 (Hootsuite four-layer quote), AC-01 (WCAG 1.2.2), AC-02
+      (accessibility.com, verbatim) and PV-02 (YouTube support 14328491,
+      automatic labels incl. C2PA) VERIFIED first-hand; RM-01/RM-02/SE-02/
+      SE-03/FR-02-primary/PV-01-PDF supplied URLs all HTTP 404; FR-01 ACM 403.
+      RM: original x18, reaction PiP x1, duet/stitch 0; RM-02 n/d x19. SE:
+      primary keyword spoken <=10s on 8 boards; hashtags in record = 1
+      corpus-wide (SE-02 unevaluable); SE-03 question form 5 boards. FR-01:
+      friction-sensitive x1 (ALBY, seamless candidate), resistant x18;
+      FR-02 negative->positive pattern 0/19. PV: V4-12 fields carried, 2.1
+      vocab, platform label n/d x19. AC: tiers 1 x11 / 0 x4 / n/a x4 / 2 x0;
+      speaker ID absent x19. MC gate on all 9 recipes (7 assembled, 2 n/d);
+      MC-03 n/d x9 (no retention curves). boards.json
+      signature.remix_search_friction_v5 x19 + boards.html line rendered.

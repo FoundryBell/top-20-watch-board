@@ -259,6 +259,59 @@ every live change screenshot-verified by Muse personally before it is reported.
       fetch and the live browser this run — not counted as opened).
       Block stays OPEN on (a)-verification for 24 rows, (b) bare
       domains, and GitHub-side PR listing.
+      — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify3-2026-12-07.md):
+      field-guide-index.csv verified URLs 45 -> 48 of 63, URL-less
+      18 -> 15, every new URL from a page opened first-hand this run
+      (@human_science_hub TikTok garlic video — author confirmed on
+      the opened page; Lexi Noel Substack "Boycott the Yuka App"
+      matching her Yuka-oversimplification critique; Gida Dedektifi
+      via the Turkish Minute article matching the guide's
+      label-analysis + recently-restricted description; no profile
+      URL constructed from a handle). 10 rows searched and left
+      unresolved with reasons (3DBioScience, Ben Cavanie, Health
+      Mantra Ai, Emine Nur ERDEM, Deivison, Tang Lizhi, Pengpeng,
+      Yawei Health, Alyona Hangri, Lexi S.). Remaining 15 = 3
+      structural + 2 guide-barred UNCONFIRMED + 10 awaiting a
+      verification pass. GitHub-side PR listing re-checked this run:
+      gh CLI still unauthenticated in shell ("You are not logged
+      into any GitHub hosts"). Block stays OPEN on (a)-verification
+      for 15 rows and GitHub-side PR listing.
+      — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify2-2026-12-07.md):
+      field-guide-index.csv verified URLs 39 -> 45 of 63, URL-less
+      24 -> 18, every new URL from a page opened first-hand this run
+      (Cuina Lab official site https://www.cuinalab.com/ via the
+      Fundacion Bankinter profile; identifying documents opened for
+      Giulia Biondi — MDPI article naming @bilanciamo, Stephanie
+      Grasso — Health Digest interview matching 2.1M/labels, Violette
+      Babocsay — Doctissimo, Andrea Filipponi — his own YouTube video,
+      Herve This — ckbk profile; no profile URL constructed from a
+      handle). 3DBioScience searched, not identifiable, left URL-less.
+      Remaining 18 = 3 structural + 2 guide-barred UNCONFIRMED + 13
+      awaiting a verification pass. GitHub-side PR listing re-checked
+      this run: gh CLI still unauthenticated in shell ("You are not
+      logged into any GitHub hosts"). Block stays OPEN on
+      (a)-verification for 18 rows and GitHub-side PR listing.
+      — 2026-12-07 17:36 run: URL queue item (b) bare domains DONE as a
+      resolution pass (report:
+      reports/url-repair-bare-domains-2026-12-07.md): 6/19 viral-DB bare
+      domains resolved to documents opened first-hand (APU PurposePresets
+      Leveler page; SoyJB −16 LUFS page, description verbatim; TUNI
+      Narrare Annual Report 2025 PDF listing Georgakopoulou's formatted-
+      narratives lecture; EBSCO entry resolved via the publisher page of
+      the same Narrative Works article; comfy.icu seamless-loop extension
+      page; UNILAB 145/160/180 wpm source work opened at WAC). Netflix
+      20 CPS claim corroborated, Antwerp repository copy unfound. 12
+      unresolved after documented description-search (MSCC, CiteSeerX,
+      SnapOtter, UFC, Aalto x2, Taipei, Alliance, Khan Academy, Esoteric
+      x2, NYT, SkillsMP) — left bare, never substituted. The 4
+      reference-audit-framework domains are prose examples of the problem,
+      not citations; the storyboard exposure-sheet homepage is itself the
+      document. Block stays OPEN on (a)-verification for 24 rows and
+      GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
