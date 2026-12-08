@@ -627,6 +627,24 @@ every live change screenshot-verified by Muse personally before it is reported.
       refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
       still unauthenticated. Block stays OPEN on (a)-verification
       for 13 rows and GitHub-side PR state listing.
+      — 2026-12-08 04:36 run: URL queue item (a) verification pass 22
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify22-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      combinations (quoted name + full caffeine-journey terms for
+      3DBioScience; quoted name + garlic + allicin + creator for Ben
+      Cavanie; Snapchat + food superheroes + character elements for
+      Health Mantra Ai; name + handle + Instagram + dietitian + AI
+      wellness for Emine Nur ERDEM; quoted "Lexi S" + TikTok +
+      nutritionist + clean living + calm aesthetic — again only Lexi
+      Noel / Davidson / Jacoby material, kept distinct; native-language
+      Douyin queries for the 3 Douyin rows). Verified URLs stay 50/63,
+      URL-less stay 13 (3 structural + 2 guide-barred + 8 awaiting, at
+      the opened-source evidence limit after twenty-two passes).
+      GitHub-side PR listing re-checked via git protocol:
+      refs/pull heads for PRs #1-#6 only — no new PRs; gh CLI
+      still unauthenticated. Block stays OPEN on (a)-verification
+      for 13 rows and GitHub-side PR state listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
