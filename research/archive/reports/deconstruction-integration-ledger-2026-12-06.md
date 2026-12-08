@@ -290,6 +290,20 @@ every live change screenshot-verified by Muse personally before it is reported.
       via git protocol: refs/pull heads for PRs #1-#6 only — no
       new PRs; gh CLI still unauthenticated. Block stays OPEN on
       (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-07 21:36 run: URL queue item (a) verification pass 8
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify8-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh angles
+      (exact-handle for Emine Nur ERDEM, book-title/native-language
+      queries for the 3 Douyin rows — Tang Lizhi, Pengpeng, Yawei
+      Health; quoted-name/description for the other 4). Lexi S. again
+      surfaced only Lexi Noel material, kept distinct, not reused.
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after eight passes). GitHub-side PR listing re-checked
+      via git protocol: refs/pull heads for PRs #1-#6 only — no
+      new PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
       — 2026-12-07 20:36 run: URL queue item (a) verification pass 6
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify6-2026-12-07.md):

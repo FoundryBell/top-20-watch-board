@@ -221,6 +221,182 @@ every live change screenshot-verified by Muse personally before it is reported.
 - [ ] Final audit: every signature field on every board traced to an instrument or a stated
       rule; integration map updated to final state; closing report to Yogi; remove the
       12-hour job
+      — TRACE DONE 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md; script
+      ~/workspace/tools/final_audit.py): 70 distinct signature keys / 1,268
+      board×key instances, 0 untraced, 0 missing public datasets; 441
+      instances carry n/d markers; scope absences explained (drift/color/
+      synthetic on 9 AI boards only, claims on 4 garlic boards only).
+      Recipes 9 × 17 sections, mc_gate ×9. Live boards.json SHA == local;
+      boards.html screenshot read personally. Block stays OPEN on the
+      standing integration work only: URL repair queue items (a) field-guide
+      (CSV 28 rows / 19 URLs; 9 accounts URL-less) and (b) bare domains, and
+      GitHub-side PR listing (gh CLI unauthenticated in shell). Queue item
+      (d) apps-index STARTED this run (url columns; 4 opened official
+      pages). Job NOT removed.
+      — 2026-12-07 16:36 run: URL queue item (a) indexing pass DONE
+      (report: reports/url-repair-fieldguide-2026-12-07.md):
+      field-guide-index.csv 28 -> 63 rows (all named guide entries),
+      verified URLs 19 -> 39 (expansion-index + boards.json sources only,
+      never handle-constructed); 24 rows explicitly URL-less with reasons
+      (3 structural networks/lists, 2 guide-barred UNCONFIRMED, rest await
+      a first-hand verification pass). Spot-verified this run: Izzy
+      Gartner profile opened (198,844 followers); Lance Creato Snapchat
+      URL opened — visible content does NOT match the guide's skeleton
+      description, identity UNCONFIRMED, recorded in the row. Block stays
+      OPEN on (a)-verification for 24 rows, (b) bare domains, (d)
+      apps-index 4/20, and GitHub-side PR listing.
+      — 2026-12-07 17:06 run: URL queue item (d) apps-index DONE
+      (report: reports/url-repair-apps-index-2026-12-07.md):
+      data/apps-index.csv named apps with verified URLs 4/20 -> 18/20,
+      every new URL opened first-hand this run (14 added: Fooducate,
+      Think Dirty, ZOE, MyFitnessPal, Bobby Approved + QuelProduit via
+      their official Google Play listings, Fig, Spoonful, Sift,
+      CodeCheck, Buycott, CSPI Chemical Cuisine, INCI Beauty, Olive).
+      Two rows stay URL-less with reasons: GoodGuide defunct (shut down
+      2020-06-01, verified this run) and Giki Badges (badges.giki.earth
+      cited in two opened pages but DNS-unresolvable in both the text
+      fetch and the live browser this run — not counted as opened).
+      Block stays OPEN on (a)-verification for 24 rows, (b) bare
+      domains, and GitHub-side PR listing.
+      — 2026-12-07 19:36 run: URL queue item (a) verification pass 5
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify5-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved on new angles
+      (native-language queries for the 3 Douyin rows — Tang Lizhi,
+      Pengpeng, Yawei Health; quoted-name/description for the other
+      7). One near-match documented and NOT counted: a YouTube Short
+      whose description matches 3DBioScience's guide sequence point
+      for point was opened first-hand, but the opened page carries
+      no channel attribution, so identity is unconfirmed. Verified
+      URLs stay 48/63, URL-less stay 15 (3 structural + 2
+      guide-barred + 10 awaiting). CSV unchanged. GitHub-side PR
+      listing partially checked via git protocol: git ls-remote
+      lists refs/pull heads for PRs #1–#6 only — no new PRs exist;
+      gh CLI still unauthenticated, PR state listing still
+      unavailable. Block stays OPEN on (a)-verification for 15
+      rows, the branch-to-main merge of passes 1–5, and GitHub-side
+      PR state listing.
+      — 2026-12-07 21:06 run: URL queue item (a) verification pass 7
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify7-2026-12-07.md):
+      1 of the remaining 9 searchable rows resolved — Alyona Hangri
+      (TikTok page opened first-hand: author_name "алёна хангри",
+      @alena_hungry, bio names Instagram verycoolalena, recipe/ПП
+      hashtags — matches the guide on name, platform and role).
+      Verified URLs 49 -> 50/63, URL-less 14 -> 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after seven passes). GitHub-side PR listing re-checked
+      via git protocol: refs/pull heads for PRs #1-#6 only — no
+      new PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-07 21:36 run: URL queue item (a) verification pass 8
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify8-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh angles
+      (exact-handle for Emine Nur ERDEM, book-title/native-language
+      queries for the 3 Douyin rows — Tang Lizhi, Pengpeng, Yawei
+      Health; quoted-name/description for the other 4). Lexi S. again
+      surfaced only Lexi Noel material, kept distinct, not reused.
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after eight passes). GitHub-side PR listing re-checked
+      via git protocol: refs/pull heads for PRs #1-#6 only — no
+      new PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-07 20:36 run: URL queue item (a) verification pass 6
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify6-2026-12-07.md):
+      1 of the remaining 10 searchable rows resolved — Deivison
+      (TikTok page opened first-hand: author Deivison @deivisonsp,
+      bio "PERSONAL e NUTRICIONISTA", online classes — matches the
+      guide on every element). Verified URLs 48 -> 49/63, URL-less
+      15 -> 14 (3 structural + 2 guide-barred + 9 awaiting, at the
+      opened-source evidence limit after six passes). GitHub-side
+      PR listing re-checked via git protocol: refs/pull heads for
+      PRs #1-#6 only — no new PRs; gh CLI still unauthenticated.
+      Block stays OPEN on (a)-verification for 14 rows and
+      GitHub-side PR state listing.
+      — 2026-12-07 20:06 run: branch-to-main merge DONE as a sub-part:
+      branch url-repair-fieldguide-verify2-2026-12-07 (passes 1-5: (a)
+      indexing + verify2-5, (b) bare domains, (d) apps-index) merged to
+      archive main (merge commit 369a30a, 13 files, 635 insertions);
+      verified present on main post-merge: all 7 url-repair reports,
+      data/field-guide-index.csv 63 rows with 48 http URLs (48/63),
+      data/apps-index.csv 30 rows. Master index updated in the same
+      push. Block stays OPEN on (a)-verification for 15 rows (3
+      structural + 2 guide-barred + 10 at the opened-source evidence
+      limit after passes 4+5 returned 0) and GitHub-side PR state
+      listing (gh CLI still unauthenticated; git ls-remote shows
+      refs/pull heads for PRs #1-#6 only, no new PRs).
+      — 2026-12-07 19:06 run: URL queue item (a) verification pass 4
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify4-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved — documented
+      description-searches found no identity-matching document for
+      any (3DBioScience, Ben Cavanie, Health Mantra Ai, Emine Nur
+      ERDEM, Alyona Hangri, Tang Lizhi, Pengpeng, Yawei Health,
+      Deivison, Lexi S. — the Lexi S. search surfaced only Lexi Noel
+      material, kept distinct, not reused). Verified URLs stay
+      48/63, URL-less stay 15 (3 structural + 2 guide-barred + 10
+      awaiting). CSV unchanged. GitHub-side PR listing re-checked:
+      gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 15 rows and GitHub-side PR listing;
+      passes 1–3 (+ this pass) sit on branch
+      url-repair-fieldguide-verify2-2026-12-07, not archive main.
+      — 2026-12-07 18:36 run: URL queue item (a) verification pass 3
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify3-2026-12-07.md):
+      field-guide-index.csv verified URLs 45 -> 48 of 63, URL-less
+      18 -> 15, every new URL from a page opened first-hand this run
+      (@human_science_hub TikTok garlic video — author confirmed on
+      the opened page; Lexi Noel Substack "Boycott the Yuka App"
+      matching her Yuka-oversimplification critique; Gida Dedektifi
+      via the Turkish Minute article matching the guide's
+      label-analysis + recently-restricted description; no profile
+      URL constructed from a handle). 10 rows searched and left
+      unresolved with reasons (3DBioScience, Ben Cavanie, Health
+      Mantra Ai, Emine Nur ERDEM, Deivison, Tang Lizhi, Pengpeng,
+      Yawei Health, Alyona Hangri, Lexi S.). Remaining 15 = 3
+      structural + 2 guide-barred UNCONFIRMED + 10 awaiting a
+      verification pass. GitHub-side PR listing re-checked this run:
+      gh CLI still unauthenticated in shell ("You are not logged
+      into any GitHub hosts"). Block stays OPEN on (a)-verification
+      for 15 rows and GitHub-side PR listing.
+      — 2026-12-07 18:06 run: URL queue item (a) verification pass 2
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify2-2026-12-07.md):
+      field-guide-index.csv verified URLs 39 -> 45 of 63, URL-less
+      24 -> 18, every new URL from a page opened first-hand this run
+      (Cuina Lab official site https://www.cuinalab.com/ via the
+      Fundacion Bankinter profile; identifying documents opened for
+      Giulia Biondi — MDPI article naming @bilanciamo, Stephanie
+      Grasso — Health Digest interview matching 2.1M/labels, Violette
+      Babocsay — Doctissimo, Andrea Filipponi — his own YouTube video,
+      Herve This — ckbk profile; no profile URL constructed from a
+      handle). 3DBioScience searched, not identifiable, left URL-less.
+      Remaining 18 = 3 structural + 2 guide-barred UNCONFIRMED + 13
+      awaiting a verification pass. GitHub-side PR listing re-checked
+      this run: gh CLI still unauthenticated in shell ("You are not
+      logged into any GitHub hosts"). Block stays OPEN on
+      (a)-verification for 18 rows and GitHub-side PR listing.
+      — 2026-12-07 17:36 run: URL queue item (b) bare domains DONE as a
+      resolution pass (report:
+      reports/url-repair-bare-domains-2026-12-07.md): 6/19 viral-DB bare
+      domains resolved to documents opened first-hand (APU PurposePresets
+      Leveler page; SoyJB −16 LUFS page, description verbatim; TUNI
+      Narrare Annual Report 2025 PDF listing Georgakopoulou's formatted-
+      narratives lecture; EBSCO entry resolved via the publisher page of
+      the same Narrative Works article; comfy.icu seamless-loop extension
+      page; UNILAB 145/160/180 wpm source work opened at WAC). Netflix
+      20 CPS claim corroborated, Antwerp repository copy unfound. 12
+      unresolved after documented description-search (MSCC, CiteSeerX,
+      SnapOtter, UFC, Aalto x2, Taipei, Alliance, Khan Academy, Esoteric
+      x2, NYT, SkillsMP) — left bare, never substituted. The 4
+      reference-audit-framework domains are prose examples of the problem,
+      not citations; the storyboard exposure-sheet homepage is itself the
+      document. Block stays OPEN on (a)-verification for 24 rows and
+      GitHub-side PR listing.
 
 
 ## Careful re-read amendments (Yogi, 2026-12-06 22:37 — "Read what I wrote very carefully")
@@ -290,12 +466,19 @@ now every 30 minutes (Yogi's order, same message).
       or sound-page record names a track), cross-domain spread (no sound identity;
       single-domain corpus). Speech provenance carried from V4-6. boards.json
       signature.sound_structure_p14b x19 + boards.html line rendered.
-- [ ] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
+- [x] P17 completion: loop length (s) + predicted replay multiplier (1x/2x/3x+) — Phase 2.
       PARTIAL 2026-12-07 00:36: loop length (= file duration) now carried for
       all 46 videos in loop-metrics.json; predicted replay multiplier remains
       n/d — no SSIM/ΔE→replay conversion instrument exists in the local files
       (report: deconstruction-p17-loop-all46-2026-12-07.md). Block stays open
       on the multiplier half only.
+      — CLOSED 2026-12-07 16:06 run (report:
+      reports/deconstruction-final-audit-2026-12-07.md): loop_length_s
+      verified present on 46/46 (= PTS duration, re-derived at V4-1);
+      predicted_replay_multiplier ships as n/d-with-reason on 46/46. No
+      conversion instrument exists in the local files or verified sources;
+      assigning 1x/2x/3x+ would fabricate data. Closed under the programme's
+      n/d discipline, not as a measurement.
 - [x] P23 upgrade: redundancy index proper = % shots where speech AND text AND visual
       action carry the SAME proposition (three-channel), plus working-memory load = count
       of concurrent channels carrying novel information — Phase 3 annotation.
@@ -831,4 +1014,20 @@ adjudications A/B/C binding). MC-01..03 are the standing per-post gate from V5 o
       AMBIENT shots corpus-wide; MF-03 exact fps carried (24.0-30.0).
       boards.json signature.narrative_motion_v5 x19 + boards.html line
       rendered, DOM-verified locally pre-push.
-- [ ] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+- [x] V5-6 Remix, search, friction, provenance, accessibility (RM, SE, FR, PV, AC) + MC-01..03 gate on every recipe
+      — DONE 2026-12-07 15:36 run: script ~/workspace/tools/v5_6_remix_search_friction.py;
+      public dataset remix-search-friction-v5.json; full report
+      reports/deconstruction-v5-6-remix-search-friction-2026-12-07.md. Sources:
+      SE-01 (Hootsuite four-layer quote), AC-01 (WCAG 1.2.2), AC-02
+      (accessibility.com, verbatim) and PV-02 (YouTube support 14328491,
+      automatic labels incl. C2PA) VERIFIED first-hand; RM-01/RM-02/SE-02/
+      SE-03/FR-02-primary/PV-01-PDF supplied URLs all HTTP 404; FR-01 ACM 403.
+      RM: original x18, reaction PiP x1, duet/stitch 0; RM-02 n/d x19. SE:
+      primary keyword spoken <=10s on 8 boards; hashtags in record = 1
+      corpus-wide (SE-02 unevaluable); SE-03 question form 5 boards. FR-01:
+      friction-sensitive x1 (ALBY, seamless candidate), resistant x18;
+      FR-02 negative->positive pattern 0/19. PV: V4-12 fields carried, 2.1
+      vocab, platform label n/d x19. AC: tiers 1 x11 / 0 x4 / n/a x4 / 2 x0;
+      speaker ID absent x19. MC gate on all 9 recipes (7 assembled, 2 n/d);
+      MC-03 n/d x9 (no retention curves). boards.json
+      signature.remix_search_friction_v5 x19 + boards.html line rendered.
