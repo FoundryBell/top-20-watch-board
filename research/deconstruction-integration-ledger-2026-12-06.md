@@ -259,6 +259,24 @@ every live change screenshot-verified by Muse personally before it is reported.
       fetch and the live browser this run — not counted as opened).
       Block stays OPEN on (a)-verification for 24 rows, (b) bare
       domains, and GitHub-side PR listing.
+      — 2026-12-07 19:36 run: URL queue item (a) verification pass 5
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify5-2026-12-07.md):
+      0 of the remaining 10 searchable rows resolved on new angles
+      (native-language queries for the 3 Douyin rows — Tang Lizhi,
+      Pengpeng, Yawei Health; quoted-name/description for the other
+      7). One near-match documented and NOT counted: a YouTube Short
+      whose description matches 3DBioScience's guide sequence point
+      for point was opened first-hand, but the opened page carries
+      no channel attribution, so identity is unconfirmed. Verified
+      URLs stay 48/63, URL-less stay 15 (3 structural + 2
+      guide-barred + 10 awaiting). CSV unchanged. GitHub-side PR
+      listing partially checked via git protocol: git ls-remote
+      lists refs/pull heads for PRs #1–#6 only — no new PRs exist;
+      gh CLI still unauthenticated, PR state listing still
+      unavailable. Block stays OPEN on (a)-verification for 15
+      rows, the branch-to-main merge of passes 1–5, and GitHub-side
+      PR state listing.
       — 2026-12-07 19:06 run: URL queue item (a) verification pass 4
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify4-2026-12-07.md):
