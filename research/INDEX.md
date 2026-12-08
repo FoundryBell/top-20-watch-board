@@ -35,7 +35,7 @@ stated so any future gap is visible at a glance.
 - [viral-operational-rules-index.csv](viral-operational-rules-index.csv) —
   the 52 rules, machine-readable.
 
-## Layer 3 — The research archive, mirrored in full (90 files + the v4-2-data folder)
+## Layer 3 — The research archive, mirrored in full (91 files + the v4-2-data folder)
 Byte-identical mirror of the private `food-health-reference` archive
 (main; every branch's content has been merged or re-filed onto main),
 so nothing exists only on a branch or only in a private repo. The private archive remains the editing
@@ -118,6 +118,7 @@ are reported, never endorsed.
 | [url-repair-fieldguide-verify14-2026-12-07.md](archive/reports/url-repair-fieldguide-verify14-2026-12-07.md) | URL repair queue (a) pass 14 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify15-2026-12-07.md](archive/reports/url-repair-fieldguide-verify15-2026-12-07.md) | URL repair queue (a) pass 15 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify16-2026-12-07.md](archive/reports/url-repair-fieldguide-verify16-2026-12-07.md) | URL repair queue (a) pass 16 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
+| [url-repair-fieldguide-verify17-2026-12-07.md](archive/reports/url-repair-fieldguide-verify17-2026-12-07.md) | URL repair queue (a) pass 17 — 0 of 8 resolved on fresh combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify9-2026-12-07.md](archive/reports/url-repair-fieldguide-verify9-2026-12-07.md) | URL repair queue (a) pass 9 — 0 of 8 resolved on fresh query combinations; verified URLs stay 50 of 63 (2026-12-07) | 4 KB |
 | [url-repair-fieldguide-verify4-2026-12-07.md](archive/reports/url-repair-fieldguide-verify4-2026-12-07.md) | URL repair queue (a) pass 4 — 0 of 10 resolved, documented searches; verified URLs stay 48 of 63 (2026-12-07) | 2 KB |
 | [url-repair-apps-index-2026-12-07.md](archive/reports/url-repair-apps-index-2026-12-07.md) | URL repair queue (d) — apps-index URLs 4/20 → 18/20, all opened first-hand; GoodGuide defunct, Giki DNS-unresolvable (2026-12-07) | 3 KB |
