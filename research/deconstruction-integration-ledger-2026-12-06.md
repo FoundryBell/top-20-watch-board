@@ -304,6 +304,22 @@ every live change screenshot-verified by Muse personally before it is reported.
       via git protocol: refs/pull heads for PRs #1-#6 only — no
       new PRs; gh CLI still unauthenticated. Block stays OPEN on
       (a)-verification for 13 rows and GitHub-side PR state listing.
+      — 2026-12-07 22:06 run: URL queue item (a) verification pass 9
+      DONE as a sub-part (report:
+      reports/url-repair-fieldguide-verify9-2026-12-07.md):
+      0 of the remaining 8 searchable rows resolved on fresh
+      query combinations (quoted exact name + guide sequence for
+      3DBioScience / Ben Cavanie; platform + character elements
+      for Health Mantra Ai; name + handle + role for Emine Nur
+      ERDEM; TikTok + guide phrases for Lexi S. — again only Lexi
+      Noel / Davidson / Jacoby / Vrachalus material, kept distinct;
+      native-language name + book/specialty for the 3 Douyin rows).
+      Verified URLs stay 50/63, URL-less stay 13 (3 structural +
+      2 guide-barred + 8 awaiting, at the opened-source evidence
+      limit after nine passes). GitHub-side PR listing re-checked
+      via git protocol: refs/pull heads for PRs #1-#6 only — no
+      new PRs; gh CLI still unauthenticated. Block stays OPEN on
+      (a)-verification for 13 rows and GitHub-side PR state listing.
       — 2026-12-07 20:36 run: URL queue item (a) verification pass 6
       DONE as a sub-part (report:
       reports/url-repair-fieldguide-verify6-2026-12-07.md):
